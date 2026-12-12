@@ -1,0 +1,67 @@
+{
+  "status": "Inspected; not applied",
+  "original_sha256": "0fa29927c4a42a7abf9488a8791d40dda556e3ea690aabeb72a461c0016fd94a",
+  "patched_sha256": "e69b1c7752be2c3dc4e77cfd4d86fcd381e13bd54f6baf892b5f9a243114da8d",
+  "repairs": [
+    {
+      "name": "func_15007830",
+      "vram": "0x15007830",
+      "size": 496,
+      "table_file_offset": "0x1f37a60",
+      "entry_rva": "0x31c41",
+      "body_rva": "0x5d89a0",
+      "body_prefix": "40535556574883ec288b82e8000000488bf9488bda83e8384863d0b834000080",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "sub rsp, 0x28",
+        "mov eax, dword ptr [rdx + 0xe8]"
+      ],
+      "purpose": "boot-return hook"
+    },
+    {
+      "name": "func_15059140",
+      "vram": "0x15059140",
+      "size": 644,
+      "table_file_offset": "0x1f3ad70",
+      "entry_rva": "0x9511",
+      "body_rva": "0x8676f0",
+      "body_prefix": "4053565741544155415641574883ec208b82e8000000488bf983e830488bda4c",
+      "instructions": [
+        "push rbx",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "contact replacement"
+    },
+    {
+      "name": "func_1505D408",
+      "vram": "0x1505d408",
+      "size": 456,
+      "table_file_offset": "0x1f3af20",
+      "entry_rva": "0x169d7",
+      "body_rva": "0x8775a0",
+      "body_prefix": "4053555657415641574883ec388b4238488bda4c8b82e80000004533d20f2974",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r14",
+        "push r15",
+        "sub rsp, 0x38"
+      ],
+      "purpose": "contact replacement"
+    }
+  ],
+  "changed_bytes": 9,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-contact-entry-fix.exe",
+  "original_downloads_untouched": true
+}

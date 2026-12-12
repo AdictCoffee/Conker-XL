@@ -1,0 +1,132 @@
+{
+  "functions": [
+    {
+      "function": "func_1500E738",
+      "vram": "0x1500e738",
+      "size": 344,
+      "indirect_jumps": [
+        {
+          "pc": "0x1500e7e8",
+          "word": "03200008",
+          "register": 25
+        }
+      ],
+      "external_branches": []
+    },
+    {
+      "function": "func_15017114",
+      "vram": "0x15017114",
+      "size": 492,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_1507F640",
+      "vram": "0x1507f640",
+      "size": 1516,
+      "indirect_jumps": [
+        {
+          "pc": "0x1507f810",
+          "word": "01E00008",
+          "register": 15
+        }
+      ],
+      "external_branches": []
+    },
+    {
+      "function": "func_150D3360",
+      "vram": "0x150d3360",
+      "size": 1800,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_150D4C2C",
+      "vram": "0x150d4c2c",
+      "size": 152,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_150D5124",
+      "vram": "0x150d5124",
+      "size": 796,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_150D64E8",
+      "vram": "0x150d64e8",
+      "size": 264,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151BA518",
+      "vram": "0x151ba518",
+      "size": 2860,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151BBA9C",
+      "vram": "0x151bba9c",
+      "size": 1096,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151BC104",
+      "vram": "0x151bc104",
+      "size": 620,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151BFC40",
+      "vram": "0x151bfc40",
+      "size": 352,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151E5FAC",
+      "vram": "0x151e5fac",
+      "size": 72,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151E3344",
+      "vram": "0x151e3344",
+      "size": 3872,
+      "indirect_jumps": [
+        {
+          "pc": "0x151e3abc",
+          "word": "01400008",
+          "register": 10
+        },
+        {
+          "pc": "0x151e3c30",
+          "word": "01C00008",
+          "register": 14
+        }
+      ],
+      "external_branches": []
+    },
+    {
+      "function": "func_15015E80",
+      "vram": "0x15015e80",
+      "size": 192,
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": "func_151674F8",
+      "vram": "0x151674f8",
+      "size": 1392,
+      "indirect_jumps": [],
+      "external_branches": []
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "status": "Read-only prepared-code dispatch inventory; not gameplay proof",
+  "prepared_rewrites": 27,
+  "prepared_image_sha256": "bf99a0b1194ae48d50fc01f3dd1fcc57f19e77bbd2724ad7b0f7f9c428243752",
+  "counts": {
+    "local jump table": 3
+  },
+  "rewritten_original_indirect_sites": [],
+  "indirect_sites": [
+    {
+      "function": "func_150169A0",
+      "vram": "0x150169a0",
+      "size": 1908,
+      "pc": "0x150169d8",
+      "word": "01c00008",
+      "register": 14,
+      "delay_word": "00000000",
+      "context": [
+        {
+          "pc": "0x150169b0",
+          "assembly": "jal 0x15004f30"
+        },
+        {
+          "pc": "0x150169b4",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150169b8",
+          "assembly": "lw $a2, 0x58($sp)"
+        },
+        {
+          "pc": "0x150169bc",
+          "assembly": "addiu $t6, $a2, -0x1a"
+        },
+        {
+          "pc": "0x150169c0",
+          "assembly": "sltiu $at, $t6, 0x26"
+        },
+        {
+          "pc": "0x150169c4",
+          "assembly": "beqz $at, 0x150169f8"
+        },
+        {
+          "pc": "0x150169c8",
+          "assembly": "sll $t6, $t6, 2"
+        },
+        {
+          "pc": "0x150169cc",
+          "assembly": "lui $at, 0x8009"
+        },
+        {
+          "pc": "0x150169d0",
+          "assembly": "addu $at, $at, $t6"
+        },
+        {
+          "pc": "0x150169d4",
+          "assembly": "lw $t6, 0x6760($at)"
+        },
+        {
+          "pc": "0x150169d8",
+          "assembly": "jr $t6"
+        },
+        {
+          "pc": "0x150169dc",
+          "assembly": "nop "
+        }
+      ],
+      "table_address": "0x80096760",
+      "load_pc": "0x150169d4",
+      "entries": [
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169e0",
+        "0x150169e0",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169f8",
+        "0x150169e0"
+      ],
+      "kind": "local jump table",
+      "unique_targets": [
+        "0x150169e0",
+        "0x150169f8"
+      ]
+    },
+    {
+      "function": "func_150169A0",
+      "vram": "0x150169a0",
+      "size": 1908,
+      "pc": "0x15016bfc",
+      "word": "01e00008",
+      "register": 15,
+      "delay_word": "00000000",
+      "context": [
+        {
+          "pc": "0x15016bd4",
+          "assembly": "addiu $t2, $zero, 0x15"
+        },
+        {
+          "pc": "0x15016bd8",
+          "assembly": "addiu $t4, $zero, 0x77"
+        },
+        {
+          "pc": "0x15016bdc",
+          "assembly": "addiu $t5, $zero, 0xa8"
+        },
+        {
+          "pc": "0x15016be0",
+          "assembly": "addiu $ra, $zero, 3"
+        },
+        {
+          "pc": "0x15016be4",
+          "assembly": "beqz $at, 0x15016f78"
+        },
+        {
+          "pc": "0x15016be8",
+          "assembly": "sb $zero, 2($t6)"
+        },
+        {
+          "pc": "0x15016bec",
+          "assembly": "sll $t7, $v0, 2"
+        },
+        {
+          "pc": "0x15016bf0",
+          "assembly": "lui $at, 0x8009"
+        },
+        {
+          "pc": "0x15016bf4",
+          "assembly": "addu $at, $at, $t7"
+        },
+        {
+          "pc": "0x15016bf8",
+          "assembly": "lw $t7, 0x6808($at)"
+        },
+        {
+          "pc": "0x15016bfc",
+          "assembly": "jr $t7"
+        },
+        {
+          "pc": "0x15016c00",
+          "assembly": "nop "
+        }
+      ],
+      "table_address": "0x80096808",
+      "load_pc": "0x15016bf8",
+      "entries": [
+        "0x15016c04",
+        "0x15016c54",
+        "0x15016c68",
+        "0x15016c7c",
+        "0x15016c90",
+        "0x15016f78",
+        "0x15016f78",
+        "0x15016f78",
+        "0x15016e38",
+        "0x15016f10",
+        "0x15016ec0",
+        "0x15016d54",
+        "0x15016dd0",
+        "0x15016dd0",
+        "0x15016dd0",
+        "0x15016dd0",
+        "0x15016c44",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016da8",
+        "0x15016dbc",
+        "0x15016dbc",
+        "0x15016dbc",
+        "0x15016dbc",
+        "0x15016d2c",
+        "0x15016d40",
+        "0x15016d68",
+        "0x15016d88",
+        "0x15016ca4",
+        "0x15016cd4",
+        "0x15016d04",
+        "0x15016d18"
+      ],
+      "kind": "local jump table",
+      "unique_targets": [
+        "0x15016c04",
+        "0x15016c44",
+        "0x15016c54",
+        "0x15016c68",
+        "0x15016c7c",
+        "0x15016c90",
+        "0x15016ca4",
+        "0x15016cd4",
+        "0x15016d04",
+        "0x15016d18",
+        "0x15016d2c",
+        "0x15016d40",
+        "0x15016d54",
+        "0x15016d68",
+        "0x15016d88",
+        "0x15016da8",
+        "0x15016dbc",
+        "0x15016dd0",
+        "0x15016e38",
+        "0x15016ec0",
+        "0x15016f10",
+        "0x15016f78"
+      ]
+    },
+    {
+      "function": "func_150859AC",
+      "vram": "0x150859ac",
+      "size": 272,
+      "pc": "0x150859f0",
+      "word": "01000008",
+      "register": 8,
+      "delay_word": "00000000",
+      "context": [
+        {
+          "pc": "0x150859c8",
+          "assembly": "bnel $at, $zero, 0x150859dc"
+        },
+        {
+          "pc": "0x150859cc",
+          "assembly": "sltiu $at, $a1, 7"
+        },
+        {
+          "pc": "0x150859d0",
+          "assembly": "jr $ra"
+        },
+        {
+          "pc": "0x150859d4",
+          "assembly": "move $v0, $zero"
+        },
+        {
+          "pc": "0x150859d8",
+          "assembly": "sltiu $at, $a1, 7"
+        },
+        {
+          "pc": "0x150859dc",
+          "assembly": "beqz $at, 0x15085ab4"
+        },
+        {
+          "pc": "0x150859e0",
+          "assembly": "sll $t0, $a1, 2"
+        },
+        {
+          "pc": "0x150859e4",
+          "assembly": "lui $at, 0x800a"
+        },
+        {
+          "pc": "0x150859e8",
+          "assembly": "addu $at, $at, $t0"
+        },
+        {
+          "pc": "0x150859ec",
+          "assembly": "lw $t0, -0x2660($at)"
+        },
+        {
+          "pc": "0x150859f0",
+          "assembly": "jr $t0"
+        },
+        {
+          "pc": "0x150859f4",
+          "assembly": "nop "
+        }
+      ],
+      "table_address": "0x8009d9a0",
+      "load_pc": "0x150859ec",
+      "entries": [
+        "0x150859f8",
+        "0x15085a10",
+        "0x15085a2c",
+        "0x15085a48",
+        "0x15085a64",
+        "0x15085a80",
+        "0x15085a9c"
+      ],
+      "kind": "local jump table",
+      "unique_targets": [
+        "0x150859f8",
+        "0x15085a10",
+        "0x15085a2c",
+        "0x15085a48",
+        "0x15085a64",
+        "0x15085a80",
+        "0x15085a9c"
+      ]
+    }
+  ],
+  "external_branches": []
+}

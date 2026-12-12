@@ -1,0 +1,114 @@
+[
+  {
+    "bank": "0x1868",
+    "index": 0,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 2,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 3,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 4,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 6,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 7,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 8,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 9,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 10,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 11,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 12,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 13,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 14,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  },
+  {
+    "bank": "0x1868",
+    "index": 15,
+    "legacy_word": "3e000000",
+    "expanded_word": "00000000",
+    "legacy_float": 0.125,
+    "expanded_float": 0.0
+  }
+]

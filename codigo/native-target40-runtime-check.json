@@ -1,0 +1,188 @@
+{
+  "participants": 16,
+  "humans": 1,
+  "bots_moved": 15,
+  "distinct_states": 16,
+  "target": 40,
+  "field": "0x800E0BF2",
+  "original_max": 40,
+  "resource": "0x80153090",
+  "snapshots": [
+    "native-target40-match-a-ram.bin",
+    "native-target40-match-b-ram.bin"
+  ],
+  "diagnostic_snapshots": [
+    "native-target40-match-a-mod.bin",
+    "native-target40-match-b-mod.bin"
+  ],
+  "frame_counts": [
+    3705,
+    4338
+  ],
+  "motion_samples": [
+    902,
+    1535
+  ],
+  "numeric_build": {
+    "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\numeric_pilot\\build\\conker_numeric_pilot.nrm",
+    "sha256": "04bc9f2cbcde615168fee53ac69288e303cc910705c8b3a0470b8617be1dc8c8",
+    "function": "0x151e1744",
+    "bytes": 2880,
+    "external_calls": [
+      {
+        "pc": "0x151e1830",
+        "target": "0x1504332c",
+        "symbol": "func_1504332C"
+      },
+      {
+        "pc": "0x151e1ed0",
+        "target": "0x1504332c",
+        "symbol": "func_1504332C"
+      },
+      {
+        "pc": "0x151e1ef8",
+        "target": "0x150432fc",
+        "symbol": "func_150432FC"
+      },
+      {
+        "pc": "0x151e1f08",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e1f5c",
+        "target": "0x1504332c",
+        "symbol": "func_1504332C"
+      },
+      {
+        "pc": "0x151e1f70",
+        "target": "0x150432fc",
+        "symbol": "func_150432FC"
+      },
+      {
+        "pc": "0x151e1f94",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e1fb4",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e1fd4",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e1ff4",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e2018",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e2040",
+        "target": "0x15042e3c",
+        "symbol": "func_15042E3C"
+      },
+      {
+        "pc": "0x151e2070",
+        "target": "0x151e24f0",
+        "symbol": "func_151E24F0"
+      },
+      {
+        "pc": "0x151e2088",
+        "target": "0x1504332c",
+        "symbol": "func_1504332C"
+      },
+      {
+        "pc": "0x151e20c8",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      },
+      {
+        "pc": "0x151e213c",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      },
+      {
+        "pc": "0x151e2168",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      },
+      {
+        "pc": "0x151e21ec",
+        "target": "0x10010f30",
+        "symbol": "func_10010F30"
+      },
+      {
+        "pc": "0x151e221c",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      },
+      {
+        "pc": "0x151e223c",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      },
+      {
+        "pc": "0x151e225c",
+        "target": "0x15042d94",
+        "symbol": "func_15042D94"
+      }
+    ],
+    "native_runtime_verified": false,
+    "raptor_target": 40,
+    "raptor_option_address": "0x800E0BF2",
+    "compiler_cpu": "mips2",
+    "limitations": [
+      "Pilot16, not64",
+      "No actor relocation",
+      "Host function replacement and gameplay require validation"
+    ]
+  },
+  "diagnostic_build": {
+    "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\bot_diagnostics\\build\\conker_bot_diagnostics.nrm",
+    "sha256": "90c5a286581ac386d372d2bc1453e1d98d5cc601092314f0975aeed21f9447e3",
+    "hooks": 1,
+    "profile": "one-1508A6FC",
+    "excluded_unsupported_hook_bodies": [
+      "0x15089bc0",
+      "0x1509c440",
+      "0x15097a8c",
+      "0x1509e900",
+      "0x150a03b0",
+      "0x1509f850",
+      "0x15096d78",
+      "0x1509e730",
+      "0x1509d8fc",
+      "0x1509dfc4",
+      "0x150adaf0",
+      "0x150ae118"
+    ],
+    "source_commit": "5ea55d149eef2ff1ea36718013025c5e67619db9",
+    "behavior": "Diagnostic only; original participant counts"
+  },
+  "limitations": [
+    "No64 participants.",
+    "No independently observed40-point victory yet.",
+    "Motion counter counts valid recording segments, not necessarily full matches."
+  ],
+  "retained_after_menu": {
+    "verified": true,
+    "frames": 8943,
+    "participants": 16,
+    "humans": 1,
+    "bots_moved": 15,
+    "distinct_states": 16,
+    "samples": 965,
+    "snapshot": "native-target40-after-menu-mod.bin"
+  },
+  "ai_resource_header_unchanged": 20,
+  "user_goal40_confirmed": true,
+  "user_confirmation": "Llega a 40 puntos"
+}

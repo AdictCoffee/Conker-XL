@@ -1,0 +1,129 @@
+{
+  "status": "Prepared cache provenance reviewed; not installed",
+  "groups": [
+    {
+      "high": "0x15017aec",
+      "low": "0x15017af0",
+      "offset": 0
+    },
+    {
+      "high": "0x150a1600",
+      "low": "0x150a1604",
+      "offset": 0
+    },
+    {
+      "high": "0x150a28cc",
+      "low": "0x150a28d8",
+      "offset": 0
+    },
+    {
+      "high": "0x150a2a3c",
+      "low": "0x150a2a4c",
+      "offset": 0
+    },
+    {
+      "high": "0x150a2a40",
+      "low": "0x150a2a50",
+      "offset": 4
+    },
+    {
+      "high": "0x150a2b4c",
+      "low": "0x150a2b58",
+      "offset": 0
+    },
+    {
+      "high": "0x150a2ce8",
+      "low": "0x150a2cf4",
+      "offset": 0
+    }
+  ],
+  "functions": [
+    {
+      "name": "func_15017930",
+      "vram": "0x15017930",
+      "size": 496,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    },
+    {
+      "name": "func_150A11C4",
+      "vram": "0x150a11c4",
+      "size": 3036,
+      "already_replaced": true,
+      "indirect": [
+        "0x150a1738",
+        "0x150a1790"
+      ],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    },
+    {
+      "name": "func_150A2864",
+      "vram": "0x150a2864",
+      "size": 220,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    },
+    {
+      "name": "func_150A29C8",
+      "vram": "0x150a29c8",
+      "size": 292,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    },
+    {
+      "name": "func_150A2AEC",
+      "vram": "0x150a2aec",
+      "size": 440,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    },
+    {
+      "name": "func_150A2CA4",
+      "vram": "0x150a2ca4",
+      "size": 224,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "native_customizations": {
+        "instruction": [],
+        "hook": []
+      }
+    }
+  ],
+  "stride": 24,
+  "retail_rows": 16,
+  "reserved_rows": 64,
+  "clearing_endpoint": "0x150a28d0/0x150a28d4",
+  "allocation_pointer_alias_kept": "0x800d3270",
+  "init_clear_size_site": "0x15017af8",
+  "bounds16_retained": [
+    "0x150a1608",
+    "0x150a2a00",
+    "0x150a2b20",
+    "0x150a2cf8"
+  ]
+}

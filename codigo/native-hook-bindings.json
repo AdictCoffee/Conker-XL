@@ -1,0 +1,55 @@
+{
+  "status": "Static callback bindings verified against original hook positions, reachable native code and source behavior; forwarding runtime not yet tested",
+  "image_size": 34213888,
+  "executable_sha256": "8929559f5291e4df67e71536138eedb476c87193b7b45f34a1ae9bd84e1b514b",
+  "abi": "Win64 void(uint8_t* rdram, recomp_context* ctx)",
+  "guest_stack_adjustment_for_mod_jal": 16,
+  "callbacks": [
+    {
+      "name": "conker_object_matrix_group_begin",
+      "guest_function": "0x1502ccfc",
+      "before_guest_pc": "0x1502cd00",
+      "reachable_call_rva": "0x70da3b",
+      "host_body_rva": "0x119330",
+      "body_prefix": "40534883ec20488b4220488bda488944243041b955550102488b82e8000000ba"
+    },
+    {
+      "name": "conker_object_matrix_group_end",
+      "guest_function": "0x1502ccfc",
+      "before_guest_pc": "0x1502d544",
+      "reachable_call_rva": "0x70f097",
+      "host_body_rva": "0x1193a0",
+      "body_prefix": "4883ec28488b42104c8bda488d5424384889442438e856ffffff488b4c243849"
+    },
+    {
+      "name": "conker_shadow_matrix_group_begin",
+      "guest_function": "0x15186794",
+      "before_guest_pc": "0x15186798",
+      "reachable_call_rva": "0xa35196",
+      "host_body_rva": "0x1193e0",
+      "body_prefix": "40534883ec20440fb74228488bda488b42204181c80000485341b90100410248"
+    },
+    {
+      "name": "conker_shadow_matrix_group_end",
+      "guest_function": "0x15186794",
+      "before_guest_pc": "0x151872a8",
+      "reachable_call_rva": "0xa37044",
+      "host_body_rva": "0x119430",
+      "body_prefix": "4883ec28488b42104c8bda488d5424384889442438e8c6feffff488b4c243849"
+    },
+    {
+      "name": "conker_aim_stick",
+      "guest_function": "0x15126378",
+      "before_guest_pc": "0x15126ea0",
+      "reachable_call_rva": "0x78c7c9",
+      "host_body_rva": "0x11dff0",
+      "body_prefix": "405356574883ec60488bda488bf9e84dffffff84c07417f30f1083700100000f"
+    }
+  ],
+  "source_files": [
+    "cbfd-native-source/conker.toml",
+    "cbfd-native-source/host/src/interpolation.cpp",
+    "cbfd-native-source/host/src/look_aim.cpp"
+  ],
+  "code_or_process_modified": false
+}

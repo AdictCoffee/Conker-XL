@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "hooks": 52,
+  "all64_index_cases": 3328,
+  "retail_comparisons": 832,
+  "invalid_index_cases": 260,
+  "initialization_cases": 2,
+  "registers_stack_fpr_and_canaries_preserved": true,
+  "guards_cic_probes_valid": true,
+  "limitations": [
+    "Single-precision preceding additions modeled; random calls use return stub",
+    "Not full geometry, interprocedural alias coverage or64-person gameplay",
+    "Runtime verification pending"
+  ]
+}

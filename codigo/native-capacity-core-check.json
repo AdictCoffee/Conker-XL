@@ -1,0 +1,22 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "4435c3602abdc5c02c3cb2d6e60adb80fdebd983f4ae3d2b61e7ea1111d962cc",
+  "reviewed_capacity_words": 36,
+  "reset_bytes": 62524,
+  "sentinel_record_preserved": true,
+  "free_slot_cases": [
+    0,
+    24,
+    25,
+    31,
+    32,
+    63,
+    64,
+    76,
+    77
+  ],
+  "failed_scan_returns77": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitation": "Actual compiled reset prefix with bzero callback and first free-slot scan; fallback actor reclamation and gameplay are not simulated."
+}

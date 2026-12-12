@@ -1,0 +1,285 @@
+{
+  "sites": [
+    {
+      "kind": "writer",
+      "hook": "0x1508c534",
+      "row_register": 6,
+      "column_register": 9,
+      "channels": 1,
+      "operation": "set",
+      "store_pc": "0x1508c538",
+      "delayed_call": false,
+      "pc": "0x1508c538",
+      "word": "ac4e16c0",
+      "owner": "0x1508c1a4",
+      "previous_word": "014d7025"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c550",
+      "row_register": 9,
+      "column_register": 6,
+      "channels": 1,
+      "operation": "set",
+      "store_pc": "0x1508c554",
+      "delayed_call": false,
+      "pc": "0x1508c554",
+      "word": "ac6a16c0",
+      "owner": "0x1508c1a4",
+      "previous_word": "030c5025"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c588",
+      "row_register": 6,
+      "column_register": 9,
+      "channels": 2,
+      "operation": "set",
+      "store_pc": "0x1508c58c",
+      "delayed_call": false,
+      "pc": "0x1508c58c",
+      "word": "ac5816c0",
+      "owner": "0x1508c1a4",
+      "previous_word": "032bc025"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c5a0",
+      "row_register": 9,
+      "column_register": 6,
+      "channels": 2,
+      "operation": "set",
+      "store_pc": "0x1508c5a4",
+      "delayed_call": false,
+      "pc": "0x1508c5a4",
+      "word": "ac6f16c0",
+      "owner": "0x1508c1a4",
+      "previous_word": "01ae7825"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c7b0",
+      "row_register": 20,
+      "column_register": 6,
+      "channels": 3,
+      "operation": "clear",
+      "store_pc": "0x1508c7b4",
+      "delayed_call": false,
+      "pc": "0x1508c7b4",
+      "word": "ac5916c0",
+      "owner": "0x1508c5b8",
+      "previous_word": "01d8c824"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c7d8",
+      "row_register": 6,
+      "column_register": 20,
+      "channels": 3,
+      "operation": "clear",
+      "store_pc": "0x1508c7dc",
+      "delayed_call": true,
+      "pc": "0x1508c7dc",
+      "word": "ac7916c0",
+      "owner": "0x1508c5b8",
+      "previous_word": "0d423069"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c8dc",
+      "row_register": 19,
+      "column_register": 5,
+      "channels": 3,
+      "operation": "clear",
+      "store_pc": "0x1508c8e0",
+      "delayed_call": false,
+      "pc": "0x1508c8e0",
+      "word": "ac4d16c0",
+      "owner": "0x1508c5b8",
+      "previous_word": "030c6824"
+    },
+    {
+      "kind": "writer",
+      "hook": "0x1508c914",
+      "row_register": 18,
+      "column_register": 19,
+      "channels": 3,
+      "operation": "clear",
+      "store_pc": "0x1508c918",
+      "delayed_call": false,
+      "pc": "0x1508c918",
+      "word": "ac6d16c0",
+      "owner": "0x1508c5b8",
+      "previous_word": "28e10040"
+    },
+    {
+      "kind": "query",
+      "hook": "0x1508a098",
+      "row_source": [
+        "offset",
+        21
+      ],
+      "column_register": 16,
+      "channels": 2,
+      "result_register": 13,
+      "branch_opcode": 20,
+      "target": "0x1508a168",
+      "resume": "0x1508a0a4",
+      "pc": "0x1508a098",
+      "word": "016c6824",
+      "owner": "0x15089f9c",
+      "previous_word": "8d4b16c0"
+    },
+    {
+      "kind": "query",
+      "hook": "0x1508a3b4",
+      "row_source": [
+        "stack",
+        136
+      ],
+      "column_register": 16,
+      "channels": 2,
+      "result_register": 14,
+      "branch_opcode": 4,
+      "target": "0x1508a3e0",
+      "resume": "0x1508a3c0",
+      "pc": "0x1508a3b4",
+      "word": "03197024",
+      "owner": "0x1508a1bc",
+      "previous_word": "250801f4"
+    },
+    {
+      "kind": "query",
+      "hook": "0x1508c6d0",
+      "row_source": [
+        "direct",
+        20
+      ],
+      "column_register": 4,
+      "channels": 3,
+      "result_register": 25,
+      "branch_opcode": 21,
+      "target": "0x1508c778",
+      "resume": "0x1508c6dc",
+      "pc": "0x1508c6d0",
+      "word": "01f8c824",
+      "owner": "0x1508c5b8",
+      "previous_word": "00c76021"
+    },
+    {
+      "kind": "query",
+      "hook": "0x1508d4f8",
+      "row_source": [
+        "offset",
+        8
+      ],
+      "column_register": 14,
+      "channels": 3,
+      "result_register": 15,
+      "branch_opcode": 20,
+      "target": "0x1508d7d4",
+      "resume": "0x1508d504",
+      "pc": "0x1508d4f8",
+      "word": "03387824",
+      "owner": "0x1508cad8",
+      "previous_word": "01cfc004"
+    },
+    {
+      "kind": "query",
+      "hook": "0x1508d988",
+      "row_source": [
+        "pointer",
+        13
+      ],
+      "column_register": 14,
+      "channels": 2,
+      "result_register": 14,
+      "branch_opcode": 20,
+      "target": "0x1508d9ac",
+      "resume": "0x1508d994",
+      "pc": "0x1508d988",
+      "word": "030f7024",
+      "owner": "0x1508d850",
+      "previous_word": "24050061"
+    },
+    {
+      "kind": "row_copy",
+      "hook": "0x1508ea58",
+      "pc": "0x1508ea58",
+      "word": "00435821",
+      "owner": "0x1508e89c",
+      "previous_word": "2508c2d0"
+    }
+  ],
+  "functions": [
+    {
+      "function": {
+        "name": "func_15089F9C",
+        "vram": 352886684,
+        "size": 544
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508A1BC",
+        "vram": 352887228,
+        "size": 1344
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508C1A4",
+        "vram": 352895396,
+        "size": 1044
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508C5B8",
+        "vram": 352896440,
+        "size": 1044
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508CAD8",
+        "vram": 352897752,
+        "size": 3448
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508D850",
+        "vram": 352901200,
+        "size": 460
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508E89C",
+        "vram": 352905372,
+        "size": 756
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    }
+  ],
+  "capacity": 64,
+  "live_count": 16,
+  "lifted_call_delays_are_not_branch_targets": true,
+  "limitations": [
+    "Script scalar row aggregation and unused legacy high-row loads still need conversion"
+  ]
+}

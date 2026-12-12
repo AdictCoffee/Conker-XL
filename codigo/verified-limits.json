@@ -1,0 +1,89 @@
+{
+  "target": 64,
+  "status": "not implemented",
+  "verified_instructions": [
+    {
+      "pc": "0x15016378",
+      "word": "808e0000",
+      "finding": "Participant count is read with signed LB; 128 would become negative."
+    },
+    {
+      "pc": "0x1501639c",
+      "word": "2463032c",
+      "finding": "Actor record stride is 812 bytes."
+    },
+    {
+      "pc": "0x15016b68",
+      "word": "95ce2340",
+      "finding": "Actor creation reads a 16-bit participant mask at 0x800D2340."
+    },
+    {
+      "pc": "0x15016b70",
+      "word": "00d8c804",
+      "finding": "Actor creation tests a 32-bit variable shift; indices >=32 alias."
+    },
+    {
+      "pc": "0x15018700",
+      "word": "a42018a0",
+      "finding": "Reset stores a halfword to the participant mask at 0x800D18A0."
+    },
+    {
+      "pc": "0x151e2c7c",
+      "word": "28e10010",
+      "finding": "Multiplayer initializer iterates 16 roster slots."
+    },
+    {
+      "pc": "0x151e2d20",
+      "word": "28410010",
+      "finding": "Another initializer path is explicitly bounded at 16."
+    },
+    {
+      "pc": "0x151e2e60",
+      "word": "24010010",
+      "finding": "Actor-kind roster is bounded at 16."
+    },
+    {
+      "pc": "0x151e2f1c",
+      "word": "24050010",
+      "finding": "Result/participant table clears only 16 bytes."
+    },
+    {
+      "pc": "0x151e8b20",
+      "word": "a42d0bcc",
+      "finding": "Multiplayer state writes a halfword mask at 0x800E0BCC."
+    },
+    {
+      "pc": "0x1505ed58",
+      "word": "24060019",
+      "finding": "Generic actor allocator reserves record25 as its failure/sentinel slot."
+    },
+    {
+      "pc": "0x1505ed60",
+      "word": "28410019",
+      "finding": "Generic actor allocation scans at most25 usable records."
+    },
+    {
+      "pc": "0x15082b64",
+      "word": "24010019",
+      "finding": "Object creation rejects actor index25, even for explicit-slot allocation."
+    },
+    {
+      "pc": "0x1505f190",
+      "word": "2483032c",
+      "finding": "Actor initialization clears exactly one812-byte record."
+    }
+  ],
+  "estimated_actor_records_bytes": {
+    "16": 12992,
+    "64": 51968,
+    "128": 103936,
+    "256": 207872,
+    "512": 415744,
+    "1024": 831488
+  },
+  "notes": [
+    "Retail allocator and creation instructions confirm25 usable actor records plus a sentinel record. Other iterator and reset paths still need audit.",
+    "Existing map objects share the actor array; capacity must cover participants, world objects and a relocated sentinel. Bots require state allocations beyond the812-byte records.",
+    "The experimental RAPTOR pilot remains within16 participants and does not resolve these64-participant constraints."
+  ]
+}

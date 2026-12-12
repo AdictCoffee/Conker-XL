@@ -1,0 +1,39 @@
+[
+  {
+    "rom": "raptor16-capacity77-v2.z64",
+    "guards": [
+      {
+        "name": "Graphics task integrity",
+        "actual": "0xbfc8e248",
+        "expected": "0xbfc8e248",
+        "matches": true,
+        "failure_path_preserved": true,
+        "synthetic_corruption_detected": true
+      },
+      {
+        "name": "Code page table integrity",
+        "actual": "0xa3c31fcd",
+        "expected": "0xa3c31fcd",
+        "matches": true,
+        "failure_path_preserved": true,
+        "synthetic_corruption_detected": true
+      },
+      {
+        "name": "Page checker integrity",
+        "actual": "0x79840ef4",
+        "expected": "0x79840ef4",
+        "matches": true,
+        "failure_path_preserved": true,
+        "synthetic_corruption_detected": true
+      },
+      {
+        "name": "Graphics checker integrity",
+        "actual": "0x38424bfa",
+        "expected": "0x38424bfa",
+        "matches": true,
+        "failure_path_preserved": true,
+        "synthetic_corruption_detected": true
+      }
+    ]
+  }
+]

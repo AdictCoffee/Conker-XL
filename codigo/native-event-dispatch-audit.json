@@ -1,0 +1,102 @@
+{
+  "status": "Read-only prepared-code dispatch inventory; not gameplay proof",
+  "prepared_rewrites": 27,
+  "prepared_image_sha256": "bf99a0b1194ae48d50fc01f3dd1fcc57f19e77bbd2724ad7b0f7f9c428243752",
+  "counts": {
+    "local jump table": 1
+  },
+  "rewritten_original_indirect_sites": [],
+  "indirect_sites": [
+    {
+      "function": "func_15085710",
+      "vram": "0x15085710",
+      "size": 668,
+      "pc": "0x15085748",
+      "word": "01000008",
+      "register": 8,
+      "delay_word": "00000000",
+      "context": [
+        {
+          "pc": "0x15085720",
+          "assembly": "sra $a1, $t8, 0x10"
+        },
+        {
+          "pc": "0x15085724",
+          "assembly": "sra $a0, $t6, 0x10"
+        },
+        {
+          "pc": "0x15085728",
+          "assembly": "slti $at, $a0, 0xff"
+        },
+        {
+          "pc": "0x1508572c",
+          "assembly": "beqz $at, 0x150859a4"
+        },
+        {
+          "pc": "0x15085730",
+          "assembly": "sltiu $at, $a1, 0xc"
+        },
+        {
+          "pc": "0x15085734",
+          "assembly": "beqz $at, 0x150859a4"
+        },
+        {
+          "pc": "0x15085738",
+          "assembly": "sll $t0, $a1, 2"
+        },
+        {
+          "pc": "0x1508573c",
+          "assembly": "lui $at, 0x800a"
+        },
+        {
+          "pc": "0x15085740",
+          "assembly": "addu $at, $at, $t0"
+        },
+        {
+          "pc": "0x15085744",
+          "assembly": "lw $t0, -0x2690($at)"
+        },
+        {
+          "pc": "0x15085748",
+          "assembly": "jr $t0"
+        },
+        {
+          "pc": "0x1508574c",
+          "assembly": "nop "
+        }
+      ],
+      "table_address": "0x8009d970",
+      "load_pc": "0x15085744",
+      "entries": [
+        "0x15085750",
+        "0x1508576c",
+        "0x15085788",
+        "0x150857b8",
+        "0x15085804",
+        "0x15085840",
+        "0x1508585c",
+        "0x150858a8",
+        "0x150858ec",
+        "0x15085908",
+        "0x15085924",
+        "0x1508596c"
+      ],
+      "kind": "local jump table",
+      "unique_targets": [
+        "0x15085750",
+        "0x1508576c",
+        "0x15085788",
+        "0x150857b8",
+        "0x15085804",
+        "0x15085840",
+        "0x1508585c",
+        "0x150858a8",
+        "0x150858ec",
+        "0x15085908",
+        "0x15085924",
+        "0x1508596c"
+      ]
+    }
+  ],
+  "external_branches": []
+}

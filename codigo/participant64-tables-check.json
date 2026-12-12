@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "rom": "raptor16-tables64-v1",
+  "cases": [
+    {
+      "case": "Boot initializes all64 slots and replays original prologue",
+      "instructions": 1961
+    },
+    {
+      "case": "Menu reset clears64 roster/team slots, preserves endpoint-aliased settings",
+      "instructions": 290
+    },
+    {
+      "case": "0x151e1164",
+      "retained_humans": 0,
+      "instructions": 196
+    },
+    {
+      "case": "0x151e1164",
+      "retained_humans": 1,
+      "instructions": 193
+    },
+    {
+      "case": "0x151e1164",
+      "retained_humans": 4,
+      "instructions": 184
+    },
+    {
+      "case": "0x151e19a0",
+      "retained_humans": 0,
+      "instructions": 195
+    },
+    {
+      "case": "0x151e19a0",
+      "retained_humans": 1,
+      "instructions": 192
+    },
+    {
+      "case": "0x151e19a0",
+      "retained_humans": 4,
+      "instructions": 183
+    },
+    {
+      "case": "Unrolled roster clear",
+      "retained_prefix": 0,
+      "instructions": 85
+    },
+    {
+      "case": "Unrolled roster clear",
+      "retained_prefix": 4,
+      "instructions": 80
+    },
+    {
+      "case": "Unrolled roster clear",
+      "retained_prefix": 16,
+      "instructions": 65
+    }
+  ],
+  "code_pages": 507,
+  "table_entries": 508,
+  "final_page_bytes": 4096,
+  "four_integrity_guards": true,
+  "cic6105": true,
+  "bounded_helper_writes": true,
+  "limitations": "Synthetic RAM and real instructions; final-page paging and table relocation require real emulator verification. Live participant limit remains16."
+}

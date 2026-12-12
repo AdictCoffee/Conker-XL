@@ -1,0 +1,102 @@
+{
+  "status": "Verified original ROM-read ABI and reachable caller",
+  "executable_sha256": "77578f0250caa9e2c20bc47257ed1da6bd8287acf0191112d5de1108a77a4833",
+  "guest_call_pc": "0x150a1b70",
+  "native_call_rva": "0x214647",
+  "host_body_rva": "0x108130",
+  "body_prefix": "40534883ec204c8b4228488bda8b5220e8fbfbffff4863c848894b104883c420",
+  "instructions": [
+    "push rbx",
+    "sub rsp, 0x20",
+    "mov r8, qword ptr [rdx + 0x28]",
+    "mov rbx, rdx",
+    "mov edx, dword ptr [rdx + 0x20]",
+    "call 0x107d40",
+    "movsxd rcx, eax",
+    "mov qword ptr [rbx + 0x10], rcx",
+    "add rsp, 0x20",
+    "pop rbx",
+    "ret "
+  ],
+  "source": "host/src/ultra_extras.cpp",
+  "guest_stack_adjustment": 0,
+  "surrounding_pi_access_callbacks_verified_empty": true,
+  "other_unresolved_caller_edges": [
+    {
+      "rva": "0x213db2",
+      "instruction": "jmp rax",
+      "kind": "indirect jump",
+      "previous_reachable_instructions": [
+        {
+          "rva": "0x213d6a",
+          "instruction": "add rax, r12"
+        },
+        {
+          "rva": "0x213d6d",
+          "instruction": "movzx edx, byte ptr [rax + rdi]"
+        },
+        {
+          "rva": "0x213d71",
+          "instruction": "mov rax, r13"
+        },
+        {
+          "rva": "0x213d74",
+          "instruction": "cmp dl, 0xa"
+        },
+        {
+          "rva": "0x213d77",
+          "instruction": "setb al"
+        },
+        {
+          "rva": "0x213d7a",
+          "instruction": "mov qword ptr [rbx + 8], rax"
+        },
+        {
+          "rva": "0x213d7e",
+          "instruction": "lea rax, [rdx*4]"
+        },
+        {
+          "rva": "0x213d86",
+          "instruction": "jb 0x213d91"
+        },
+        {
+          "rva": "0x213d88",
+          "instruction": "mov qword ptr [rbx + 0x60], rax"
+        },
+        {
+          "rva": "0x213d8c",
+          "instruction": "jmp 0x214c0a"
+        },
+        {
+          "rva": "0x213d91",
+          "instruction": "or rax, 0xffffffff800a0000"
+        },
+        {
+          "rva": "0x213d97",
+          "instruction": "mov qword ptr [rbx + 8], rax"
+        },
+        {
+          "rva": "0x213d9b",
+          "instruction": "add eax, 0xfffff618"
+        },
+        {
+          "rva": "0x213da0",
+          "instruction": "movsxd rcx, eax"
+        },
+        {
+          "rva": "0x213da3",
+          "instruction": "mov eax, dword ptr [r8 + rdx*4 + 0x214ebc]"
+        },
+        {
+          "rva": "0x213dab",
+          "instruction": "add rax, r8"
+        },
+        {
+          "rva": "0x213dae",
+          "instruction": "mov qword ptr [rbx + 0x60], rcx"
+        }
+      ]
+    }
+  ],
+  "runtime_forwarding_tested": false
+}

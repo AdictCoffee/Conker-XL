@@ -1,0 +1,10 @@
+{
+  "mod": "<carpeta-del-proyecto>\\experimental-war224-v59\\cbfd-native-source\\mods\\numeric_options64\\build\\conker_numeric_pilot.nrm",
+  "sha256": "28085996f6402f49570d53a965ccb873af42e8f91727fa3676ea2a2ea1dcf60d",
+  "config_source_sha256": "50b37b5c7a1336de030c2d8fe524f1adb2ac5c412add7ab2f506db39f22ce148",
+  "menu_replacement": false,
+  "menu_in_companion": "conker_participant_vectors",
+  "participants": 224,
+  "raptor_goal": "1..5 x100",
+  "runtime_verified": false
+}

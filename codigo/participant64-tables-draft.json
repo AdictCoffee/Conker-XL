@@ -1,0 +1,1601 @@
+{
+  "status": "Unapplied pointer/layout draft; capacity and initialization fixes required",
+  "target_participants": 64,
+  "regions": [
+    {
+      "name": "roster",
+      "base": "0x80430000",
+      "end": "0x80430040",
+      "bytes": 64
+    },
+    {
+      "name": "teams",
+      "base": "0x80430040",
+      "end": "0x80430080",
+      "bytes": 64
+    },
+    {
+      "name": "kind",
+      "base": "0x80430080",
+      "end": "0x804300c0",
+      "bytes": 64
+    },
+    {
+      "name": "results",
+      "base": "0x804300c0",
+      "end": "0x80430100",
+      "bytes": 64
+    },
+    {
+      "name": "events",
+      "base": "0x80431000",
+      "end": "0x8043174c",
+      "bytes": 1868
+    }
+  ],
+  "patches": [
+    {
+      "offset": "0x82da4",
+      "old": "814afe44",
+      "new": "814a0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x82d9c",
+      "old": "3c0a8009",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1dea10",
+      "old": "2739fe44",
+      "new": "27390000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1dea04",
+      "old": "3c198009",
+      "new": "3c198043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1dea34",
+      "old": "81effe44",
+      "new": "81ef0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1dea28",
+      "old": "3c0f8009",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1df12c",
+      "old": "2442fe45",
+      "new": "24420001",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1defbc",
+      "old": "3c028009",
+      "new": "3c028043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1df13c",
+      "old": "a020fe44",
+      "new": "a0200000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1df138",
+      "old": "3c018009",
+      "new": "3c018043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e0e50",
+      "old": "258cfe44",
+      "new": "258c0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e0e40",
+      "old": "3c0c8009",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e0ea0",
+      "old": "24a5fe44",
+      "new": "24a50000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e0e9c",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e0f30",
+      "old": "81cefe44",
+      "new": "81ce0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e0f2c",
+      "old": "3c0e8009",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1130",
+      "old": "258cfe44",
+      "new": "258c0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1114",
+      "old": "3c0c8009",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1160",
+      "old": "2718fe44",
+      "new": "27180000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e115c",
+      "old": "3c188009",
+      "new": "3c188043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1358",
+      "old": "2610fe44",
+      "new": "26100000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1338",
+      "old": "3c108009",
+      "new": "3c108043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e149c",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1490",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e14d4",
+      "old": "25adfe44",
+      "new": "25ad0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e14d0",
+      "old": "3c0d8009",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1538",
+      "old": "254afe44",
+      "new": "254a0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1534",
+      "old": "3c0a8009",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1558",
+      "old": "2718fe44",
+      "new": "27180000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1554",
+      "old": "3c188009",
+      "new": "3c188043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e168c",
+      "old": "2610fe44",
+      "new": "26100000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1680",
+      "old": "3c108009",
+      "new": "3c108043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e199c",
+      "old": "25effe44",
+      "new": "25ef0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e198c",
+      "old": "3c0f8009",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e19d8",
+      "old": "2529fe44",
+      "new": "25290000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e19c4",
+      "old": "3c098009",
+      "new": "3c098043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e1dcc",
+      "old": "24a5fe44",
+      "new": "24a50000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e1dc8",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e257c",
+      "old": "2508fe44",
+      "new": "25080000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2570",
+      "old": "3c088009",
+      "new": "3c088043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2578",
+      "old": "256bfe48",
+      "new": "256b0004",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2574",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e264c",
+      "old": "25cefe44",
+      "new": "25ce0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2648",
+      "old": "3c0e8009",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e26b0",
+      "old": "2718fe44",
+      "new": "27180000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e26ac",
+      "old": "3c188009",
+      "new": "3c188043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2744",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2740",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e28b4",
+      "old": "2739fe44",
+      "new": "27390000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e28b0",
+      "old": "3c198009",
+      "new": "3c198043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e28c4",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e28b8",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2a08",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e29fc",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2bbc",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2bb0",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2c0c",
+      "old": "24a5fe48",
+      "new": "24a50004",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2c08",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2de8",
+      "old": "256bfe44",
+      "new": "256b0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2ddc",
+      "old": "3c0b8009",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2eb4",
+      "old": "24a5fe44",
+      "new": "24a50000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2ea8",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e2fb8",
+      "old": "24a5fe44",
+      "new": "24a50000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e2fb4",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e4478",
+      "old": "2652fe44",
+      "new": "26520000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e4464",
+      "old": "3c128009",
+      "new": "3c128043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e4658",
+      "old": "2652fe44",
+      "new": "26520000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e4654",
+      "old": "3c128009",
+      "new": "3c128043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e4764",
+      "old": "2592fe44",
+      "new": "25920000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e4758",
+      "old": "3c0c8009",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e4ab0",
+      "old": "25effe44",
+      "new": "25ef0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e4aac",
+      "old": "3c0f8009",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1e4ac8",
+      "old": "24a5fe44",
+      "new": "24a50000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1e4ac4",
+      "old": "3c058009",
+      "new": "3c058043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1ea320",
+      "old": "27defe44",
+      "new": "27de0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1ea310",
+      "old": "3c1e8009",
+      "new": "3c1e8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1ea31c",
+      "old": "2610fe48",
+      "new": "26100004",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1ea314",
+      "old": "3c108009",
+      "new": "3c108043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1ea4ac",
+      "old": "27defe44",
+      "new": "27de0000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1ea4a4",
+      "old": "3c1e8009",
+      "new": "3c1e8043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1eccd4",
+      "old": "2694fe44",
+      "new": "26940000",
+      "reason": "Relocate literal reference to roster table"
+    },
+    {
+      "offset": "0x1eccd0",
+      "old": "3c148009",
+      "new": "3c148043",
+      "reason": "Relocate high half for roster table"
+    },
+    {
+      "offset": "0x1dea0c",
+      "old": "25ce0c00",
+      "new": "25ce0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1dea08",
+      "old": "3c0e800e",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1dea20",
+      "old": "24a50c00",
+      "new": "24a50040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1dea1c",
+      "old": "3c05800e",
+      "new": "3c058043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1df164",
+      "old": "24420c00",
+      "new": "24420040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1df158",
+      "old": "3c02800e",
+      "new": "3c028043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e1000",
+      "old": "254a0c00",
+      "new": "254a0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e0ffc",
+      "old": "3c0a800e",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e1498",
+      "old": "258c0c00",
+      "new": "258c0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e1494",
+      "old": "3c0c800e",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e14cc",
+      "old": "25ef0c00",
+      "new": "25ef0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e14c8",
+      "old": "3c0f800e",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e1958",
+      "old": "25e60c00",
+      "new": "25e60040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e1954",
+      "old": "3c0f800e",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e19d4",
+      "old": "256b0c00",
+      "new": "256b0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e19c8",
+      "old": "3c0b800e",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e1b0c",
+      "old": "256b0c00",
+      "new": "256b0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e1b08",
+      "old": "3c0b800e",
+      "new": "3c0b8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e2660",
+      "old": "25ef0c00",
+      "new": "25ef0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e2654",
+      "old": "3c0f800e",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e265c",
+      "old": "27180c00",
+      "new": "27180040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e2658",
+      "old": "3c18800e",
+      "new": "3c188043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e26a8",
+      "old": "27390c00",
+      "new": "27390040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e26a4",
+      "old": "3c19800e",
+      "new": "3c198043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e2748",
+      "old": "258c0c00",
+      "new": "258c0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e273c",
+      "old": "3c0c800e",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e28ac",
+      "old": "25ce0c00",
+      "new": "25ce0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e28a8",
+      "old": "3c0e800e",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e28c0",
+      "old": "24630c00",
+      "new": "24630040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e28bc",
+      "old": "3c03800e",
+      "new": "3c038043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e2d5c",
+      "old": "25ce0c00",
+      "new": "25ce0040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e2d50",
+      "old": "3c0e800e",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e2eb0",
+      "old": "24840c00",
+      "new": "24840040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e2eac",
+      "old": "3c04800e",
+      "new": "3c048043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e2fb0",
+      "old": "27060c00",
+      "new": "27060040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e2fac",
+      "old": "3c18800e",
+      "new": "3c188043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e4354",
+      "old": "83390c00",
+      "new": "83390040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4328",
+      "old": "3c19800e",
+      "new": "3c198043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e4474",
+      "old": "26310c00",
+      "new": "26310040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4468",
+      "old": "3c11800e",
+      "new": "3c118043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e474c",
+      "old": "26310c00",
+      "new": "26310040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4744",
+      "old": "3c11800e",
+      "new": "3c118043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e47fc",
+      "old": "26310c00",
+      "new": "26310040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e47f4",
+      "old": "3c11800e",
+      "new": "3c118043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e4828",
+      "old": "26310c00",
+      "new": "26310040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4824",
+      "old": "3c11800e",
+      "new": "3c118043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e491c",
+      "old": "26310c00",
+      "new": "26310040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4918",
+      "old": "3c11800e",
+      "new": "3c118043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e4ac0",
+      "old": "27180c00",
+      "new": "27180040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e4abc",
+      "old": "3c18800e",
+      "new": "3c188043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e5f8c",
+      "old": "80630c00",
+      "new": "80630040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e5f6c",
+      "old": "3c03800e",
+      "new": "3c038043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e6108",
+      "old": "24c60c00",
+      "new": "24c60040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e6104",
+      "old": "3c06800e",
+      "new": "3c068043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e61e4",
+      "old": "24c60c00",
+      "new": "24c60040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e61d4",
+      "old": "3c06800e",
+      "new": "3c068043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e9858",
+      "old": "26100c00",
+      "new": "26100040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e9854",
+      "old": "3c10800e",
+      "new": "3c108043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1e9ff8",
+      "old": "25e20c00",
+      "new": "25e20040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1e9ff4",
+      "old": "3c0f800e",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1ea4e0",
+      "old": "82d60c00",
+      "new": "82d60040",
+      "reason": "Relocate literal reference to teams table"
+    },
+    {
+      "offset": "0x1ea4d8",
+      "old": "3c16800e",
+      "new": "3c168043",
+      "reason": "Relocate high half for teams table"
+    },
+    {
+      "offset": "0x1737c",
+      "old": "26947270",
+      "new": "26940080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1736c",
+      "old": "3c148008",
+      "new": "3c148043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x91b70",
+      "old": "25ad7270",
+      "new": "25ad0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x91b64",
+      "old": "3c0d8008",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x92090",
+      "old": "25ad7270",
+      "new": "25ad0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x92084",
+      "old": "3c0d8008",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x92658",
+      "old": "25ad7270",
+      "new": "25ad0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x92650",
+      "old": "3c0d8008",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x9fea8",
+      "old": "24637270",
+      "new": "24630080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x9fea4",
+      "old": "3c038008",
+      "new": "3c038043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1de534",
+      "old": "a0207270",
+      "new": "a0200080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1de52c",
+      "old": "3c018008",
+      "new": "3c018043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e274c",
+      "old": "25ad7270",
+      "new": "25ad0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e2738",
+      "old": "3c0d8008",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e2b84",
+      "old": "24637270",
+      "new": "24630080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e2b78",
+      "old": "3c038008",
+      "new": "3c038043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e2cc8",
+      "old": "25ce7270",
+      "new": "25ce0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e2cbc",
+      "old": "3c0e8008",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e2d30",
+      "old": "27397270",
+      "new": "27390080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e2d2c",
+      "old": "3c198008",
+      "new": "3c198043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e3070",
+      "old": "83187270",
+      "new": "83180080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e306c",
+      "old": "3c188008",
+      "new": "3c188043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e3220",
+      "old": "a0207270",
+      "new": "a0200080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e320c",
+      "old": "3c018008",
+      "new": "3c018043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e32b8",
+      "old": "a0207270",
+      "new": "a0200080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e329c",
+      "old": "3c018008",
+      "new": "3c018043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e5414",
+      "old": "a0207270",
+      "new": "a0200080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e540c",
+      "old": "3c018008",
+      "new": "3c018043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e5890",
+      "old": "26737270",
+      "new": "26730080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e588c",
+      "old": "3c138008",
+      "new": "3c138043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e58ac",
+      "old": "25ad7270",
+      "new": "25ad0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e58a0",
+      "old": "3c0d8008",
+      "new": "3c0d8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1e5d70",
+      "old": "26737270",
+      "new": "26730080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1e5d5c",
+      "old": "3c138008",
+      "new": "3c138043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x1ea4bc",
+      "old": "254a7270",
+      "new": "254a0080",
+      "reason": "Relocate literal reference to kind table"
+    },
+    {
+      "offset": "0x1ea4b8",
+      "old": "3c0a8008",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for kind table"
+    },
+    {
+      "offset": "0x8a8a8",
+      "old": "27390bb8",
+      "new": "273900c0",
+      "reason": "Relocate literal reference to results table"
+    },
+    {
+      "offset": "0x8a894",
+      "old": "3c19800e",
+      "new": "3c198043",
+      "reason": "Relocate high half for results table"
+    },
+    {
+      "offset": "0x9a2a4",
+      "old": "27390bb8",
+      "new": "273900c0",
+      "reason": "Relocate literal reference to results table"
+    },
+    {
+      "offset": "0x9a2a0",
+      "old": "3c19800e",
+      "new": "3c198043",
+      "reason": "Relocate high half for results table"
+    },
+    {
+      "offset": "0x1e2f18",
+      "old": "24840bb8",
+      "new": "248400c0",
+      "reason": "Relocate literal reference to results table"
+    },
+    {
+      "offset": "0x1e2f04",
+      "old": "3c04800e",
+      "new": "3c048043",
+      "reason": "Relocate high half for results table"
+    },
+    {
+      "offset": "0x1e60fc",
+      "old": "a02e0bb8",
+      "new": "a02e00c0",
+      "reason": "Relocate literal reference to results table"
+    },
+    {
+      "offset": "0x1e60f0",
+      "old": "3c01800e",
+      "new": "3c018043",
+      "reason": "Relocate high half for results table"
+    },
+    {
+      "offset": "0x7ad8",
+      "old": "8f392138",
+      "new": "8f391000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x7ad4",
+      "old": "3c19800d",
+      "new": "3c198043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x7ffc",
+      "old": "84842340",
+      "new": "84841748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x7ff4",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x162cc",
+      "old": "8c422138",
+      "new": "8c421000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x162c8",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x16b68",
+      "old": "95ce2340",
+      "new": "95ce1748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x16b64",
+      "old": "3c0e800d",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x17350",
+      "old": "24842138",
+      "new": "24841000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x1734c",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x17374",
+      "old": "ac302138",
+      "new": "ac301000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x1735c",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x17450",
+      "old": "a4332340",
+      "new": "a4331748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x1744c",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x174a4",
+      "old": "24842138",
+      "new": "24841000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x174a0",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x18e64",
+      "old": "84842340",
+      "new": "84841748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x18e5c",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x2e58c",
+      "old": "958c2340",
+      "new": "958c1748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x2e580",
+      "old": "3c0c800d",
+      "new": "3c0c8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x8270c",
+      "old": "24c62138",
+      "new": "24c61000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x82708",
+      "old": "3c06800d",
+      "new": "3c068043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85768",
+      "old": "ac26213c",
+      "new": "ac261004",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x8575c",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85784",
+      "old": "ac262140",
+      "new": "ac261008",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85778",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x857b4",
+      "old": "a0262144",
+      "new": "a026100c",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x857a8",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x857c8",
+      "old": "27182138",
+      "new": "27181000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x857c4",
+      "old": "3c18800d",
+      "new": "3c188043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85824",
+      "old": "25ce2138",
+      "new": "25ce1000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85820",
+      "old": "3c0e800d",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85858",
+      "old": "a0262145",
+      "new": "a026100d",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x8584c",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x8586c",
+      "old": "254a2138",
+      "new": "254a1000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85868",
+      "old": "3c0a800d",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x858b8",
+      "old": "27182138",
+      "new": "27181000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x858b4",
+      "old": "3c18800d",
+      "new": "3c188043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85904",
+      "old": "a0262146",
+      "new": "a026100e",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x858f8",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85920",
+      "old": "ac262148",
+      "new": "ac261010",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85914",
+      "old": "3c01800d",
+      "new": "3c018043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x8594c",
+      "old": "25ef2138",
+      "new": "25ef1000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85948",
+      "old": "3c0f800d",
+      "new": "3c0f8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x8597c",
+      "old": "254a2138",
+      "new": "254a1000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85978",
+      "old": "3c0a800d",
+      "new": "3c0a8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x859fc",
+      "old": "95292340",
+      "new": "95291748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x859f8",
+      "old": "3c09800d",
+      "new": "3c098043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85a28",
+      "old": "8c42213c",
+      "new": "8c421004",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85a1c",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85a44",
+      "old": "8c422140",
+      "new": "8c421008",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85a38",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85a60",
+      "old": "80422144",
+      "new": "8042100c",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85a54",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85a7c",
+      "old": "80422145",
+      "new": "8042100d",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85a70",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85a98",
+      "old": "90422146",
+      "new": "9042100e",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85a8c",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x85ab0",
+      "old": "8c422148",
+      "new": "8c421010",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x85aa8",
+      "old": "3c02800d",
+      "new": "3c028043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0xa2a10",
+      "old": "97392340",
+      "new": "97391748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0xa2a08",
+      "old": "3c19800d",
+      "new": "3c198043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0xa2b2c",
+      "old": "95ce2340",
+      "new": "95ce1748",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0xa2b28",
+      "old": "3c0e800d",
+      "new": "3c0e8043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0xa2cf0",
+      "old": "26522138",
+      "new": "26521000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0xa2cec",
+      "old": "3c12800d",
+      "new": "3c128043",
+      "reason": "Relocate high half for events table"
+    },
+    {
+      "offset": "0x1767dc",
+      "old": "8f392138",
+      "new": "8f391000",
+      "reason": "Relocate literal reference to events table"
+    },
+    {
+      "offset": "0x1767d8",
+      "old": "3c19800d",
+      "new": "3c198043",
+      "reason": "Relocate high half for events table"
+    }
+  ],
+  "blocked_numeric_menu_references": [
+    {
+      "pc": "0x151e209c",
+      "reason": "Numeric-menu code replaced this retail instruction; re-audit actual built code"
+    },
+    {
+      "pc": "0x151e2098",
+      "reason": "Numeric-menu code replaced this retail instruction; re-audit actual built code"
+    },
+    {
+      "pc": "0x151e20a0",
+      "reason": "Numeric-menu code replaced this retail instruction; re-audit actual built code"
+    },
+    {
+      "pc": "0x151e2094",
+      "reason": "Numeric-menu code replaced this retail instruction; re-audit actual built code"
+    }
+  ],
+  "shifted_event_mask": "0x80431748",
+  "remaining": [
+    "Initial contents of relocated type table and all reset/clear paths",
+    "Retarget numeric-menu code and audit computed pointers and kernel references",
+    "Widen16-bit masks, caller arguments and event/sound caches",
+    "Review exact end-pointer aliases and enlarge all per-participant loops",
+    "Provision heap space without overlapping reserved expansion buffers",
+    "RAPTOR51/13 distribution and actual64-participant gameplay"
+  ]
+}

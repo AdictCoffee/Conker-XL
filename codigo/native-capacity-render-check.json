@@ -1,0 +1,19 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "4435c3602abdc5c02c3cb2d6e60adb80fdebd983f4ae3d2b61e7ea1111d962cc",
+  "single_bit_cases": 79,
+  "actual_wrapper_cases": 30,
+  "capacity": 77,
+  "boundaries_checked": [
+    31,
+    32,
+    63,
+    64,
+    76,
+    77
+  ],
+  "original_temporaries_and_hi_lo_preserved": true,
+  "low32_mirror_and_canaries_checked": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false
+}

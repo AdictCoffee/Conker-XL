@@ -1,0 +1,18 @@
+[manifest]
+id = "conker_participant_vectors"
+version = "0.1.9"
+display_name = "Experimental RAPTOR 224 participants"
+description = "Expands flag and target storage, script array accesses the64x64 ranking matrix four64-slot float banks and64x64 candidate lists. Enables RAPTOR roster224 with a 179/45 balance. Experimental gameplay, with remaining script aggregate limitations."
+short_description = "Experimental RAPTOR224; gameplay validation pending."
+authors = ["AdictCoffee"]
+game_id = "conker"
+minimum_recomp_version = "0.1.5"
+dependencies = []
+optional_dependencies = []
+native_libraries = [{name = "conker_host_hooks", funcs = ["conker_forward_object_begin", "conker_forward_object_end", "conker_forward_shadow_begin", "conker_forward_shadow_end", "conker_forward_aim", "conker_forward_pi_read_io", "conker_forward_camera_pass", "conker_forward_depth_camera", "conker_bridge_status", "conker_bridge_pi_status", "conker_bridge_camera_status"]}]
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "conker_participant_vectors"
+func_reference_syms_file = "../syms/conker.us.syms.toml"
+data_reference_syms_files = ["../syms/conker.us.datasyms.toml"]
+additional_files = []

@@ -1,0 +1,9 @@
+{
+  "compiled_mips_cases": 7,
+  "nested_hook_cases": 1,
+  "motion_masks_correct": true,
+  "retains_match_after_menu": true,
+  "dimension_guards_correct": true,
+  "guest_actor_resource_writes": false,
+  "limitation": "Synthetic integer instruction checks; gameplay and host hook compatibility require live testing."
+}

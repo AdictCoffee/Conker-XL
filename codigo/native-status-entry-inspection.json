@@ -1,0 +1,135 @@
+{
+  "status": "Inspected; not applied",
+  "original_sha256": "e69b1c7752be2c3dc4e77cfd4d86fcd381e13bd54f6baf892b5f9a243114da8d",
+  "patched_sha256": "51a90c939b31197000748d862917bfa36032e5e097dac66c79c4d791e4bd25c6",
+  "repairs": [
+    {
+      "name": "func_150186D0",
+      "vram": "0x150186d0",
+      "size": 188,
+      "table_file_offset": "0x1f38a90",
+      "entry_rva": "0x60d4d",
+      "body_rva": "0x67eba0",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda83e818be14000080",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "mov qword ptr [rsp + 0x10], rsi",
+        "push rdi",
+        "sub rsp, 0x20"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_15019464",
+      "vram": "0x15019464",
+      "size": 316,
+      "table_file_offset": "0x1f38b20",
+      "entry_rva": "0x29bbd",
+      "body_rva": "0x681790",
+      "body_prefix": "405355565741564883ec208b82e8000000488bf983e82841be200000804c63c0",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r14",
+        "sub rsp, 0x20",
+        "mov eax, dword ptr [rdx + 0xe8]"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_150195A0",
+      "vram": "0x150195a0",
+      "size": 860,
+      "table_file_offset": "0x1f38b30",
+      "entry_rva": "0x17efe",
+      "body_rva": "0x681bc0",
+      "body_prefix": "40535557415641574883ec208b82e8000000488bf983e830488bda4c63c041bf",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rdi",
+        "push r14",
+        "push r15",
+        "sub rsp, 0x20"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_15019BB8",
+      "vram": "0x15019bb8",
+      "size": 272,
+      "table_file_offset": "0x1f38b50",
+      "entry_rva": "0x371be",
+      "body_rva": "0x682e40",
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda83e830488bf94c63c033",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r14",
+        "push r15",
+        "sub rsp, 0x28"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_1507DB6C",
+      "vram": "0x1507db6c",
+      "size": 736,
+      "table_file_offset": "0x1f3d730",
+      "entry_rva": "0x53c1",
+      "body_rva": "0x9d3d70",
+      "body_prefix": "48896c241048897424185741544155415641574883ec208b82e8000000488bfa",
+      "instructions": [
+        "mov qword ptr [rsp + 0x10], rbp",
+        "mov qword ptr [rsp + 0x18], rsi",
+        "push rdi",
+        "push r12"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_1510B9D0",
+      "vram": "0x1510b9d0",
+      "size": 1424,
+      "table_file_offset": "0x1f43890",
+      "entry_rva": "0x4e1ac",
+      "body_rva": "0x69e260",
+      "body_prefix": "405355565741544155415641574883ec288b82e8000000488bda2d9800000048",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    },
+    {
+      "name": "func_151DDC20",
+      "vram": "0x151ddc20",
+      "size": 2740,
+      "table_file_offset": "0x1f4c400",
+      "entry_rva": "0x3eb21",
+      "body_rva": "0x4d4ae0",
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82e8000000488bda48",
+      "instructions": [
+        "mov qword ptr [rsp + 0x10], rbx",
+        "mov qword ptr [rsp + 0x18], rbp",
+        "push rsi",
+        "push rdi"
+      ],
+      "purpose": "status replacement; native camera callbacks preserved"
+    }
+  ],
+  "changed_bytes": 21,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-status-entry-fix.exe",
+  "original_downloads_untouched": true
+}

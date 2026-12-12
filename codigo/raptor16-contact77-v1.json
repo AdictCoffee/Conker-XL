@@ -1,0 +1,670 @@
+{
+  "code_pages": 510,
+  "page_table_entries": 511,
+  "code_end": "0x151fe000",
+  "page_table_end": "0x80044b38",
+  "audio_heap_start": "0x80044b40",
+  "audio_heap_bytes": 253920,
+  "audio_heap_end": "0x80082b20",
+  "probes": [
+    {
+      "pc": "0x151fb000",
+      "new": "27bdfff8afa800003c0880433c01504134214731ad0130180947f00000000000"
+    },
+    {
+      "pc": "0x151fc000",
+      "new": "3c0880433c01504134214732ad0130180947f40000000000"
+    },
+    {
+      "pc": "0x151fd000",
+      "new": "3c0880433c01504134214733ad0130188fa8000027bd00080947eb0900000000"
+    }
+  ],
+  "probe_marker": "0x80433018",
+  "probe_value": "0x50414733",
+  "banks": {
+    "eliminated": "0x80433000",
+    "transition": "0x80433008",
+    "hud": "0x80433010"
+  },
+  "legacy": {
+    "eliminated": "0x800d18a0",
+    "transition": "0x800d18a2",
+    "hud": "0x800e0bcc"
+  },
+  "source": "raptor16-pages510-v1",
+  "source_sha256": "6267e49135b45f53e3e6ded4dccebdfb394eddf3b5b0267b8106d1fc89e942de",
+  "output_sha256": "c9fdae04f46cfcda298529a4826b04ca5ca866329e4504cf47805ee160f348ef",
+  "crc1_crc2": "86ad6e45f9d9195f",
+  "patches": [
+    {
+      "offset": "0x54650",
+      "old": "8dcec268",
+      "new": "0947ec10",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x54654",
+      "old": "0000c012",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x54658",
+      "old": "24190001",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x5465c",
+      "old": "03194004",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x54660",
+      "old": "01c84824",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x59838",
+      "old": "00ae7804",
+      "new": "0947ec21",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x5983c",
+      "old": "01e3c024",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x631d0",
+      "old": "8e680000",
+      "new": "0947ec31",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x631d4",
+      "old": "24180001",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x631d8",
+      "old": "0218c804",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x631dc",
+      "old": "03284824",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xd7d00",
+      "old": "8d29c268",
+      "new": "0947ec41",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0xd7d04",
+      "old": "24180001",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0xd7d08",
+      "old": "0118c804",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xd7d0c",
+      "old": "03295024",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd94",
+      "old": "004a5804",
+      "new": "0947ec51",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0xbdd98",
+      "old": "01636024",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0xbddb4",
+      "old": "004d7004",
+      "new": "0947ec67",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0xbddb8",
+      "old": "01c37824",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x4fcf8",
+      "old": "8d6bc268",
+      "new": "0947ec7d",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x4fcfc",
+      "old": "51600008",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x4fd00",
+      "old": "960f007a",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x5920c",
+      "old": "8d6bc268",
+      "new": "0947ec8e",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x59210",
+      "old": "51600003",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x59214",
+      "old": "820200b0",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xceec4",
+      "old": "8dcec268",
+      "new": "0947ec9f",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0xceec8",
+      "old": "51c0000a",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0xceecc",
+      "old": "8fbf0034",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x54620",
+      "old": "8d4ac268",
+      "new": "0947ecb0",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x54624",
+      "old": "000a6043",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0xbdd34",
+      "old": "3c0c800d",
+      "new": "0947ecba",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0xbdd38",
+      "old": "958c18a0",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0xbdd3c",
+      "old": "3c0e800d",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd40",
+      "old": "8dcec268",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd44",
+      "old": "01806827",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd48",
+      "old": "02002025",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd4c",
+      "old": "01ae7824",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0xbdd70",
+      "old": "3c19800d",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdd74",
+      "old": "973918a0",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdd78",
+      "old": "3c09800d",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdd7c",
+      "old": "8d29c268",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdd80",
+      "old": "0320c027",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdd8c",
+      "old": "03091824",
+      "new": "00000000",
+      "reason": "Remove obsolete preloaded32-bit contact/status masks"
+    },
+    {
+      "offset": "0xbdda0",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Candidate loop bounded by77 actor slots"
+    },
+    {
+      "offset": "0xbdda8",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Candidate loop bounded by77 actor slots"
+    },
+    {
+      "offset": "0xbddc0",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Candidate loop bounded by77 actor slots"
+    },
+    {
+      "offset": "0xbddcc",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Candidate loop bounded by77 actor slots"
+    },
+    {
+      "offset": "0xbde6c",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Candidate loop bounded by77 actor slots"
+    },
+    {
+      "offset": "0x5d754",
+      "old": "24150019",
+      "new": "2415004d",
+      "reason": "Contact producer scans all77 actor slots"
+    },
+    {
+      "offset": "0x59158",
+      "old": "3c01800d",
+      "new": "0947ecc9",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x5915c",
+      "old": "ac20c268",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x5d734",
+      "old": "3c01800d",
+      "new": "0947ecd1",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x5d738",
+      "old": "ac20c268",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x5d480",
+      "old": "240f0001",
+      "new": "0947ecd9",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x5d484",
+      "old": "008fc004",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x5d488",
+      "old": "01d8c825",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x5d48c",
+      "old": "acd90000",
+      "new": "00000000",
+      "reason": "Operation moved into helper"
+    },
+    {
+      "offset": "0x7830",
+      "old": "0947ec00",
+      "new": "0947ecea",
+      "reason": "Reviewed contact-bitmap operation moved to helper"
+    },
+    {
+      "offset": "0x7834",
+      "old": "00000000",
+      "new": "00000000",
+      "reason": "Reviewed delay instruction"
+    },
+    {
+      "offset": "0x1e7f38",
+      "old": "3c010e2a",
+      "new": "3c010e2a",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0x1e7f3c",
+      "old": "3421d267",
+      "new": "3421d267",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0x193d18",
+      "old": "3c01a3c3",
+      "new": "3c01a3c3",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0x193d1c",
+      "old": "34210f23",
+      "new": "34210f23",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0xca258",
+      "old": "3c017984",
+      "new": "3c017984",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0xca25c",
+      "old": "34211e1a",
+      "new": "34211e1a",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0xb9f24",
+      "old": "3c013843",
+      "new": "3c013843",
+      "reason": "Preserve enabled integrity guard"
+    },
+    {
+      "offset": "0xb9f28",
+      "old": "34210d79",
+      "new": "34210d79",
+      "reason": "Preserve enabled integrity guard"
+    }
+  ],
+  "queries": [
+    {
+      "name": "selected_actor",
+      "pc": "0x15054650",
+      "resume": "0x15054664",
+      "index": 24,
+      "mask": 14,
+      "bit": 8,
+      "result": 9,
+      "filtered": false,
+      "mflo_prefix": true
+    },
+    {
+      "name": "participant_loop",
+      "pc": "0x15059838",
+      "resume": "0x15059840",
+      "index": 5,
+      "mask": 3,
+      "bit": 15,
+      "result": 24,
+      "filtered": false,
+      "mflo_prefix": false
+    },
+    {
+      "name": "contact_notify",
+      "pc": "0x150631d0",
+      "resume": "0x150631e0",
+      "index": 16,
+      "mask": 8,
+      "bit": 25,
+      "result": 9,
+      "filtered": false,
+      "mflo_prefix": false
+    },
+    {
+      "name": "actor_action",
+      "pc": "0x150d7d00",
+      "resume": "0x150d7d10",
+      "index": 8,
+      "mask": 9,
+      "bit": 25,
+      "result": 10,
+      "filtered": false,
+      "mflo_prefix": false
+    },
+    {
+      "name": "eligible_first",
+      "pc": "0x150bdd94",
+      "resume": "0x150bdd9c",
+      "index": 2,
+      "mask": 3,
+      "bit": 11,
+      "result": 12,
+      "filtered": true,
+      "mflo_prefix": false
+    },
+    {
+      "name": "eligible_next",
+      "pc": "0x150bddb4",
+      "resume": "0x150bddbc",
+      "index": 2,
+      "mask": 3,
+      "bit": 14,
+      "result": 15,
+      "filtered": true,
+      "mflo_prefix": false
+    }
+  ],
+  "aggregates": [
+    {
+      "name": "any_contact_a",
+      "pc": "0x1504fcf8",
+      "result": 11,
+      "taken": "0x1504fd20",
+      "fall": "0x1504fd04",
+      "delay": "960f007a"
+    },
+    {
+      "name": "any_contact_b",
+      "pc": "0x1505920c",
+      "result": 11,
+      "taken": "0x15059220",
+      "fall": "0x15059218",
+      "delay": "820200b0"
+    },
+    {
+      "name": "any_contact_c",
+      "pc": "0x150ceec4",
+      "result": 14,
+      "taken": "0x150ceef4",
+      "fall": "0x150ceed0",
+      "delay": "8fbf0034"
+    },
+    {
+      "name": "any_except_actor0",
+      "pc": "0x15054620",
+      "result": 12,
+      "resume": "0x15054628",
+      "exclude_zero": true
+    },
+    {
+      "name": "any_eligible",
+      "pc": "0x150bdd34",
+      "result": 15,
+      "resume": "0x150bdd50",
+      "filtered": true
+    }
+  ],
+  "writers": [
+    {
+      "name": "clear_actor",
+      "pc": "0x15059158",
+      "resume": "0x15059160",
+      "operation": "clear"
+    },
+    {
+      "name": "clear_collision",
+      "pc": "0x1505d734",
+      "resume": "0x1505d73c",
+      "operation": "clear"
+    },
+    {
+      "name": "set_contact",
+      "pc": "0x1505d480",
+      "resume": "0x1505d490",
+      "index": 4,
+      "operation": "set"
+    }
+  ],
+  "interaction_bank": "0x80433020",
+  "interaction_bits": 77,
+  "interaction_legacy": "0x800cc268",
+  "actual_participant_limit": 16,
+  "extension": {
+    "offset": "0x1fb040",
+    "new": "0000c0122f01004d1020000b0000000000184942000948803c018043002908218c2e3020240800010308400401c8482410000002000000002409000009415199000000002ca1004d1020000b000000000005c1420018c0803c018043003808218c233020240f000100af7804006fc02410000002000000002418000009416610000000002e01004d1020000b0000000000104942000948803c018043002908218c283020241900010219c8040119482410000002000000002409000009418c78000000002d01004d1020000b0000000000085142000a50803c018043002a08218c293020241900010119c804013950241000000200000000240a000009435f44000000002c41004d102000110000000000026142000c60803c018043002c08218c2330202c4b004011600004000000008c2b300001605827006b1824240b0001004b5804006b60241000000200000000240c00000942f767000000002c41004d102000110000000000027942000f78803c018043002f08218c2330202c4e004011c00004000000008c2e300001c07027006e1824240e0001004e7004006e78241000000200000000240f00000942f76f0000000027bdfff8afa800003c0180438c2b30208c283024016858258c283028016858258fa8000027bd0008116000030000000009413f4100000000960f007a09413f480000000027bdfff8afa800003c0180438c2b30208c283024016858258c283028016858258fa8000027bd000811600003000000000941648600000000820200b0094164880000000027bdfff8afa800003c0180438c2e30208c28302401c870258c28302801c870258fa8000027bd000811c000030000000009433bb4000000008fbf003409433bbd000000003c0180438c2c3020240afffe018a60248c2a3024018a60258c2a3028018a60250941518a000000003c0180438c2f30208c2e300001c0702701ee78248c2e30248c2d300401a0682701cd702401ee78258c2e302801ee7825020020250942f754000000003c018043ac203020ac203024ac2030283c01800dac20c26809416458000000003c018043ac203020ac203024ac2030283c01800dac20c268094175cf000000002c81004d1020000a0000000000047942000f78803c018043002f08218c2e3020241800010098c00401d8c825ac3930203c0180438c213020acc1000009417524000000003c018043ac203020ac203024ac2030280947ec0000000000",
+    "labels": {
+      "selected_actor": "0x151fb040",
+      "selected_actor_invalid": "0x151fb078",
+      "selected_actor_done": "0x151fb07c",
+      "participant_loop": "0x151fb084",
+      "participant_loop_invalid": "0x151fb0b8",
+      "participant_loop_done": "0x151fb0bc",
+      "contact_notify": "0x151fb0c4",
+      "contact_notify_invalid": "0x151fb0f8",
+      "contact_notify_done": "0x151fb0fc",
+      "actor_action": "0x151fb104",
+      "actor_action_invalid": "0x151fb138",
+      "actor_action_done": "0x151fb13c",
+      "eligible_first": "0x151fb144",
+      "eligible_first_no_status": "0x151fb17c",
+      "eligible_first_invalid": "0x151fb190",
+      "eligible_first_done": "0x151fb194",
+      "eligible_next": "0x151fb19c",
+      "eligible_next_no_status": "0x151fb1d4",
+      "eligible_next_invalid": "0x151fb1e8",
+      "eligible_next_done": "0x151fb1ec",
+      "any_contact_a": "0x151fb1f4",
+      "any_contact_a_taken": "0x151fb22c",
+      "any_contact_b": "0x151fb238",
+      "any_contact_b_taken": "0x151fb270",
+      "any_contact_c": "0x151fb27c",
+      "any_contact_c_taken": "0x151fb2b4",
+      "any_except_actor0": "0x151fb2c0",
+      "any_eligible": "0x151fb2e8",
+      "clear_actor": "0x151fb324",
+      "clear_collision": "0x151fb344",
+      "set_contact": "0x151fb364",
+      "set_contact_done": "0x151fb394",
+      "boot_contact": "0x151fb3a8"
+    }
+  },
+  "guards": [
+    {
+      "name": "Graphics task integrity",
+      "start": 1956896,
+      "end": 1959892,
+      "constant": 1998648,
+      "operation": "sum",
+      "original": 3217630435,
+      "modified": "0xe2ad267"
+    },
+    {
+      "name": "Code page table integrity",
+      "start": 659908,
+      "end": 662944,
+      "constant": 1654040,
+      "operation": "xor",
+      "original": 2747489618,
+      "modified": "0xa3c30f23"
+    },
+    {
+      "name": "Page checker integrity",
+      "start": 1653920,
+      "end": 1655472,
+      "constant": 827992,
+      "operation": "not_xor",
+      "original": 2038713451,
+      "modified": "0x79841e1a"
+    },
+    {
+      "name": "Graphics checker integrity",
+      "start": 1998584,
+      "end": 1998688,
+      "constant": 761636,
+      "operation": "not_sum",
+      "original": 943917406,
+      "modified": "0x38430d79"
+    }
+  ],
+  "compressed_blocks_changed": [
+    7,
+    79,
+    84,
+    89,
+    93,
+    99,
+    189,
+    206,
+    215,
+    507
+  ],
+  "limitations": [
+    "Only16 live participants",
+    "Pair relations and projectile filters remain pending",
+    "Runtime verification pending"
+  ]
+}

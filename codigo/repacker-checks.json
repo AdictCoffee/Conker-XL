@@ -1,0 +1,8 @@
+{
+  "lossless_rebuild_identical": true,
+  "one_code_block_mutation_roundtrip": true,
+  "code_mutation_checksum_valid": true,
+  "pilot_exactly_two_intended_data_bytes": true,
+  "pilot_checksum_valid": true,
+  "pilot_runtime_participant_test": "pending"
+}

@@ -1,0 +1,17 @@
+{
+  "description": "Experimental RAPTOR pilot, up to 16 total participants; not the 64-participant mod",
+  "patches": [
+    {
+      "offset": "0x222d52",
+      "old": "0c",
+      "new": "10",
+      "reason": "RAPTOR team-menu maximum total: 12 -> 16"
+    },
+    {
+      "offset": "0x222d57",
+      "old": "02",
+      "new": "00",
+      "reason": "Remove separate 2-raptor team cap; existing per-team clamp stays at 8"
+    }
+  ]
+}

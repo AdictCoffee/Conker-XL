@@ -1,0 +1,150 @@
+{
+  "pid": 34172,
+  "checked_regions": 154,
+  "found": [
+    {
+      "base": "0x206b6240000",
+      "allocation": "0x206b6240000",
+      "region_size": 536870912,
+      "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-34172.bin",
+      "participants": 16,
+      "humans": 1,
+      "resource": "0x8017ec80",
+      "paused_snapshot": true,
+      "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-34172.bin",
+      "diagnostics": {
+        "magic": 1112424788,
+        "version": 1,
+        "frames": 7119,
+        "event_count": 1762,
+        "resource": 2149051520,
+        "participants": 16,
+        "humans": 1,
+        "allocation": 2164519200,
+        "allocation_size": 1048576,
+        "allocation_ok": 1,
+        "last_owner": 352960064,
+        "last_hook": 352960064,
+        "depth": 0,
+        "overflow": 0,
+        "address": "0x81001880",
+        "canaries": [
+          "4d454d31",
+          "4d454d32"
+        ]
+      },
+      "raptor_cap": 16,
+      "mode_index": 2,
+      "multiplayer_flag": 1,
+      "score_option18": 40,
+      "score_option18_max": 40,
+      "native_vectors": {
+        "magic": 1447379766,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2149051520,
+        "participants": 16,
+        "initializations": 1,
+        "vm_stores": 70789,
+        "vm_reads": 171197,
+        "direct_stores": 122,
+        "direct_reads": 0,
+        "comparison_frames": 4521,
+        "mismatch_frames": 0,
+        "address": "0x8103ea40",
+        "low16_matches": {
+          "0x5c": true,
+          "0x11c": true
+        }
+      },
+      "hook_calls": [
+        {
+          "pc": 352894740,
+          "entries": 4522,
+          "returns": 4522
+        },
+        {
+          "pc": 352957808,
+          "entries": 2,
+          "returns": 2
+        },
+        {
+          "pc": 352957868,
+          "entries": 4,
+          "returns": 4
+        },
+        {
+          "pc": 352958212,
+          "entries": 11,
+          "returns": 11
+        },
+        {
+          "pc": 352960064,
+          "entries": 11645,
+          "returns": 11645
+        },
+        {
+          "pc": 352960432,
+          "entries": 7302,
+          "returns": 7302
+        },
+        {
+          "pc": 352970304,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352973444,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352968188,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352977616,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352974872,
+          "entries": 0,
+          "returns": 0
+        }
+      ],
+      "last_match_motion": {
+        "magic": 1297045041,
+        "version": 1,
+        "matches": 3,
+        "active": 1,
+        "resource": 2149051520,
+        "participants": 16,
+        "humans": 1,
+        "samples": 51,
+        "moved_mask": 65534,
+        "first_frame": 7069,
+        "last_frame": 7119,
+        "distinct_last_states": 16,
+        "bots_moved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  ]
+}

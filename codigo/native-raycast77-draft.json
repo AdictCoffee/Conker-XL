@@ -1,0 +1,441 @@
+{
+  "status": "Reviewed draft only; not compiled or installed",
+  "participants": 16,
+  "actor_capacity": 25,
+  "raycast_frame_bytes": 360,
+  "parent_map_offset": 208,
+  "parent_records_reserved": 77,
+  "first_shifted_local": 304,
+  "guard_gap_bytes": 19,
+  "reserve_only_changes": [
+    {
+      "pc": "0x15081690",
+      "old": "27bdfed8",
+      "new": "27bdfe98",
+      "reason": "Grow raycast frame128->168 for77-entry parent map"
+    },
+    {
+      "pc": "0x150816b4",
+      "old": "c7b40148",
+      "new": "c7b40188",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816b8",
+      "old": "8fb30144",
+      "new": "8fb30184",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816e0",
+      "old": "afa40128",
+      "new": "afa40168",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816e4",
+      "old": "afa70134",
+      "new": "afa70174",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816e8",
+      "old": "c7a40134",
+      "new": "c7a40174",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816ec",
+      "old": "c7a60138",
+      "new": "c7a60178",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816f0",
+      "old": "c7a8013c",
+      "new": "c7a8017c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150816f4",
+      "old": "c7aa0140",
+      "new": "c7aa0180",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081788",
+      "old": "afac00f0",
+      "new": "afac0130",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081798",
+      "old": "afab00f0",
+      "new": "afab0130",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x1508179c",
+      "old": "afac00f0",
+      "new": "afac0130",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150817a0",
+      "old": "afa60128",
+      "new": "afa60168",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150817a4",
+      "old": "e7ac012c",
+      "new": "e7ac016c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150817ac",
+      "old": "e7ae0130",
+      "new": "e7ae0170",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150817b4",
+      "old": "c7ac012c",
+      "new": "c7ac016c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150817b8",
+      "old": "c7ae0130",
+      "new": "c7ae0170",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081800",
+      "old": "8fb8014c",
+      "new": "8fb8018c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081804",
+      "old": "8fa60134",
+      "new": "8fa60174",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081808",
+      "old": "8fa70138",
+      "new": "8fa70178",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081810",
+      "old": "c7b2013c",
+      "new": "c7b2017c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081814",
+      "old": "c7a40140",
+      "new": "c7a40180",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x1508181c",
+      "old": "27a80124",
+      "new": "27a80164",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081824",
+      "old": "27a90120",
+      "new": "27a90160",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081828",
+      "old": "27aa011c",
+      "new": "27aa015c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x1508182c",
+      "old": "27ab0118",
+      "new": "27ab0158",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081830",
+      "old": "27ac0114",
+      "new": "27ac0154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081870",
+      "old": "c7a80114",
+      "new": "c7a80154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081880",
+      "old": "8fac0150",
+      "new": "8fac0190",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x1508188c",
+      "old": "c7aa0120",
+      "new": "c7aa0160",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081898",
+      "old": "c7b0011c",
+      "new": "c7b0015c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150818a4",
+      "old": "c7b20118",
+      "new": "c7b20158",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150818ec",
+      "old": "8fac0150",
+      "new": "8fac0190",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150818f4",
+      "old": "83b7015b",
+      "new": "83b7019b",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081904",
+      "old": "8fae0160",
+      "new": "8fae01a0",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081918",
+      "old": "8fa800f0",
+      "new": "8fa80130",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x1508197c",
+      "old": "8fac0128",
+      "new": "8fac0168",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150819d4",
+      "old": "8fa50128",
+      "new": "8fa50168",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150819dc",
+      "old": "8fa6015c",
+      "new": "8fa6019c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150819e4",
+      "old": "8fb80154",
+      "new": "8fb80194",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x150819f0",
+      "old": "8fb80154",
+      "new": "8fb80194",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a08",
+      "old": "27a90114",
+      "new": "27a90154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a10",
+      "old": "27ab0108",
+      "new": "27ab0148",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a14",
+      "old": "27ac010c",
+      "new": "27ac014c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a18",
+      "old": "27ad0100",
+      "new": "27ad0140",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a44",
+      "old": "c7a40114",
+      "new": "c7a40154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a84",
+      "old": "c7a60114",
+      "new": "c7a60154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081a98",
+      "old": "8fb9010c",
+      "new": "8fb9014c",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081aa8",
+      "old": "8fb80108",
+      "new": "8fb80148",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081b10",
+      "old": "27b80114",
+      "new": "27b80154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081b1c",
+      "old": "27b80114",
+      "new": "27b80154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081b20",
+      "old": "27a80110",
+      "new": "27a80150",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081b4c",
+      "old": "c7a80114",
+      "new": "c7a80154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081b8c",
+      "old": "c7aa0114",
+      "new": "c7aa0154",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    },
+    {
+      "pc": "0x15081c1c",
+      "old": "27bd0128",
+      "new": "27bd0168",
+      "reason": "Move raycast local or caller-argument reference after expanded parent map"
+    }
+  ],
+  "six_scan_and_clear_limits_retained25": [
+    {
+      "pc": "0x15081758",
+      "old": "24050019",
+      "new": "2405004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    },
+    {
+      "pc": "0x150817f0",
+      "old": "2a010019",
+      "new": "2a01004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    },
+    {
+      "pc": "0x15081b5c",
+      "old": "24010019",
+      "new": "2401004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    },
+    {
+      "pc": "0x15081b84",
+      "old": "24010019",
+      "new": "2401004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    },
+    {
+      "pc": "0x15081b94",
+      "old": "24010019",
+      "new": "2401004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    },
+    {
+      "pc": "0x15081bdc",
+      "old": "24010019",
+      "new": "2401004d",
+      "reason": "Expand reviewed raycast actor-count literal; blocked on mask audit"
+    }
+  ],
+  "all_direct_high_stack_accesses_accounted_for": true,
+  "mask_producer": {
+    "function": "0x151d5b6c",
+    "init": "0x151d5bb8",
+    "clear": "0x151d5d0c..0x151d5d14",
+    "limit": "0x151d5d20",
+    "representation": "Three u32 words,77 valid bits",
+    "initial_words": [
+      "0xffffffff",
+      "0xffffffff",
+      "0x00001fff"
+    ],
+    "semantics": "One means excluded; clear only the eligible intersecting actor bit"
+  },
+  "copied_mask_paths": [
+    {
+      "constructor": "0x151c0698",
+      "producer_call": "0x151c0998",
+      "intermediate_stack_store": "0x151c0a14",
+      "intermediate_stack_offset": 568,
+      "template_mask_store": "0x151c0a44",
+      "template_start": 328,
+      "template_mask_offset": 532,
+      "object_field": 204,
+      "allocation_extra_bytes": 208,
+      "object_data_offset": 368,
+      "copy_call": "0x151c0cc0",
+      "copy_source": 328,
+      "copy_bytes": 208,
+      "raycast_consumer": "0x151c1304",
+      "consumer_field": 204
+    },
+    {
+      "constructor": "0x151c229c",
+      "producer_call": "0x151c2454",
+      "template_mask_store": "0x151c24dc",
+      "template_start": 148,
+      "template_mask_offset": 320,
+      "object_field": 172,
+      "allocation_extra_bytes": 176,
+      "object_data_offset": 272,
+      "copy_call": "0x151c2698",
+      "copy_source": 148,
+      "copy_bytes": 176,
+      "raycast_consumer": "0x151c44b8",
+      "consumer_field": 172
+    }
+  ],
+  "proposal": [
+    "Keep the existing low32 fields intact and extend both allocated payloads by8 for upper words",
+    "Capture producer upper words before further geometry calls and copy them with their projectile payload",
+    "Widen mask forwarding through151C196C/151C1D5C and151C4B0C without treating a mask value as an unverified pointer",
+    "Handle constant zero and all-excluded masks explicitly across all77 actors",
+    "Audit payload allocation, copies and teardown before changing sizes; the copy chain alone is not allocation proof"
+  ],
+  "next": "Compile reserve-only55 layout changes with six loops still25, or integrate full mask producer and payload ownership first",
+  "limitations": [
+    "No raycast capacity or masks changed in the installed event pilot",
+    "Allocation and payload lifecycle still require audit",
+    "Indirect callbacks and packed script aggregates remain outside this draft"
+  ]
+}

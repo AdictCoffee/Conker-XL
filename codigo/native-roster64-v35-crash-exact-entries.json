@@ -1,0 +1,80 @@
+[
+  {
+    "rva": "0x45073e",
+    "entry": "0x44f320",
+    "distance": 5150,
+    "possible_functions": [
+      {
+        "section": ".init",
+        "name": "_n_handleEvent",
+        "vram": 268523844,
+        "size": 5452
+      }
+    ]
+  },
+  {
+    "rva": "0x4588da",
+    "entry": "0x458800",
+    "distance": 218,
+    "possible_functions": [
+      {
+        "section": ".init",
+        "name": "func_10015878",
+        "vram": 268523640,
+        "size": 204
+      }
+    ]
+  },
+  {
+    "rva": "0x48219a",
+    "entry": "0x481f50",
+    "distance": 586,
+    "possible_functions": [
+      {
+        "section": ".init",
+        "name": "n_alAudioFrame",
+        "vram": 268539032,
+        "size": 588
+      }
+    ]
+  },
+  {
+    "rva": "0x3aa05e",
+    "entry": "0x3a9d00",
+    "distance": 862,
+    "possible_functions": [
+      {
+        "section": ".init",
+        "name": "func_100095A0",
+        "vram": 268473760,
+        "size": 556
+      }
+    ]
+  },
+  {
+    "rva": "0x3a9ae0",
+    "entry": "0x3a97e0",
+    "distance": 768,
+    "possible_functions": [
+      {
+        "section": ".init",
+        "name": "func_10009400",
+        "vram": 268473344,
+        "size": 416
+      }
+    ]
+  },
+  {
+    "rva": "0xa7e0e4",
+    "entry": "0xa71620",
+    "distance": 51908,
+    "possible_functions": [
+      {
+        "section": ".game",
+        "name": "func_1518E5D8",
+        "vram": 353953240,
+        "size": 148
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "status": "Static source/ABI bindings verified; forwarding not runtime-tested",
+  "image_size": 34213888,
+  "executable_sha256": "e69b1c7752be2c3dc4e77cfd4d86fcd381e13bd54f6baf892b5f9a243114da8d",
+  "callbacks": [
+    {
+      "name": "conker_camera_pass_sync",
+      "guest_function": "0x15019464",
+      "before_guest_pc": "0x150194f8",
+      "reachable_call_rva": "0x681966",
+      "host_body_rva": "0x117280",
+      "body_prefix": "4883ec284c8b42104181bc08f0ffff7f000000e7498d40f04889442430752841",
+      "guest_stack_adjustment": 16
+    },
+    {
+      "name": "conker_depth_copy_camera",
+      "guest_function": "0x1510b9d0",
+      "before_guest_pc": "0x1510be18",
+      "reachable_call_rva": "0x69eeb8",
+      "host_body_rva": "0x119470",
+      "body_prefix": "40534883ec208b0d60b1e801488bda65488b042558000000ba20100000488b04",
+      "guest_stack_adjustment": 16
+    }
+  ],
+  "code_or_process_modified": false
+}

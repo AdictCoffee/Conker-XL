@@ -1,0 +1,539 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "5325be418beba4a9432a6b946477c26b8d54352c9e55d414f0e1ac33d0c7294a",
+  "integrated_payload_cases": 48,
+  "integrated_mask_queries": 3696,
+  "frame_reference_cases": 361,
+  "compiled_query_wrapper_cases": 30,
+  "original_reader_forwarding_cases": 15,
+  "full_constructor_cases": [
+    {
+      "family": "CC",
+      "producer": false,
+      "pattern": "0x0",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 11
+    },
+    {
+      "family": "CC",
+      "producer": false,
+      "pattern": "0x0",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 11
+    },
+    {
+      "family": "CC",
+      "producer": false,
+      "pattern": "0x0",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 11
+    },
+    {
+      "family": "CC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 12
+    },
+    {
+      "family": "CC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 12
+    },
+    {
+      "family": "CC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 12
+    },
+    {
+      "family": "CC",
+      "producer": true,
+      "pattern": "0x1",
+      "extra": 0,
+      "allocation_ok": false,
+      "forward_ok": true,
+      "service_calls": 5
+    },
+    {
+      "family": "CC",
+      "producer": true,
+      "pattern": "0x1",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": false,
+      "service_calls": 3
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": false,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 8
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x0",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1fffffffffffffffffff",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 1,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 3,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 4,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 15,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 20,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 255,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x10018000000180000000",
+      "extra": 256,
+      "allocation_ok": true,
+      "forward_ok": true,
+      "service_calls": 9
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1",
+      "extra": 0,
+      "allocation_ok": false,
+      "forward_ok": true,
+      "service_calls": 4
+    },
+    {
+      "family": "AC",
+      "producer": true,
+      "pattern": "0x1",
+      "extra": 0,
+      "allocation_ok": true,
+      "forward_ok": false,
+      "service_calls": 3
+    }
+  ],
+  "caller_extras_preserved": true,
+  "allocation_and_forwarding_failures": true,
+  "saved_registers_and_canaries": true,
+  "participants": 16,
+  "actor_scan_limit": 25,
+  "limitations": "Full actual constructor MIPS with explicit environment/geometry/allocation/audio callbacks. No native gameplay, universal alias proof or77 actor scan."
+}

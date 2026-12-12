@@ -1,0 +1,23 @@
+{
+  "cases": [
+    {
+      "rom": "raptor16-relocated-v2.z64",
+      "code_checksum": "0xbfc86247",
+      "expected_checksum": "0xbfc924e3",
+      "matches": false,
+      "failure_path_unchanged": true,
+      "crc_verified": true
+    },
+    {
+      "rom": "raptor16-relocated-v3.z64",
+      "code_checksum": "0xbfc86247",
+      "expected_checksum": "0xbfc86247",
+      "matches": true,
+      "failure_path_unchanged": true,
+      "crc_verified": true
+    }
+  ],
+  "modified_code_passes_guard": true,
+  "synthetic_corruption_still_fails_guard": true,
+  "scope": "Decoded-ROM comparison and retained guard instructions, not runtime gameplay"
+}

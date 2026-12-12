@@ -1,0 +1,16 @@
+{
+  "rom": "raptor16-relations64-v1",
+  "result": "PASSED",
+  "writer_coordinates": 32768,
+  "query_coordinates_and_flags": 81920,
+  "row_copies": 4096,
+  "retail_register_comparisons": 7168,
+  "invalid_coordinates": 130,
+  "initializer_cases": 2,
+  "guards_cic_valid": true,
+  "limitations": [
+    "Geometry replaced by return stub",
+    "Script-facing scalar row return not widened",
+    "Still16 live participants"
+  ]
+}

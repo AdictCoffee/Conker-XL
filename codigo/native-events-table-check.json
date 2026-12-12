@@ -1,0 +1,18 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "40ed0ca638c75f518c5773ff64b7d22a1747e77d6337159ce28db38883fe75f2",
+  "literal_pairs": 100,
+  "literal_sites": 200,
+  "executed_boundary_accesses": 388,
+  "cleared_loops": 5,
+  "dispatch_routes": 36,
+  "canaries": true,
+  "retail_initial_roster_preserved": true,
+  "aliased_settings_addresses_preserved": true,
+  "numeric_menu_cases": 3,
+  "numeric_counts_and_p1_from_new_tables": true,
+  "result_records_reserved": 77,
+  "participants": 16,
+  "capacity": 64,
+  "runtime_tested": false
+}

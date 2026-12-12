@@ -1,0 +1,29 @@
+{
+  "description": "Internal pilot: numeric team counts plus controller labels P1-P4; RAPTOR maximum16, not64. Balance still8/8.",
+  "patches": [
+    {
+      "offset": "0x222d52",
+      "old": "0c",
+      "new": "10",
+      "reason": "RAPTOR team-menu maximum total: 12 -> 16"
+    },
+    {
+      "offset": "0x222d57",
+      "old": "02",
+      "new": "00",
+      "reason": "Remove separate 2-raptor team cap; existing per-team clamp stays at 8"
+    },
+    {
+      "offset": "0x1e2090",
+      "old_sha256": "78cad3a79c2e904cf24e698d9cba7d3e374ae531c13736e537d6739a90e96319",
+      "new": "2412000027b3008c27b400a03c11800e92310bb01220000e00000000866400002405006e240600813c07800b24e7b88092880000afa800100d410b650000000026520001267300021651fff42694000197b1005a2412000027b3008c3c14800e26940c00122000160000000002924021910800000008404002684021850400000012290024a50082240600813c07800b24e7b8833c0880092508fe44011240219108000025080001afa800100d410b6500000000265200011651ffec000000002404009424050096240600813c07800b24e7b887afb000100d410b65000000001000001300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "Draw counts per team, controller labels and total in place of participant glyph columns"
+    },
+    {
+      "offset": "0x222e90",
+      "old": "23000000202020203a25640023000000",
+      "new": "25640050256400544f54414c20256400",
+      "reason": "Dedicated count formats in strings used exclusively by replaced glyph loop"
+    }
+  ]
+}

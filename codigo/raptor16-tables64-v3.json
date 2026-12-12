@@ -1,0 +1,251 @@
+{
+  "description": "64 participant cache rows;16 live players retained",
+  "source": "raptor16-tables64-v2",
+  "source_sha256": "386a5e2bd715965dd46bdb9a1777d6f3094e65fcef354cdb061a3e045043420d",
+  "output_sha256": "11d56253c85412d97ec7e10be42a343af6c1eb7bed740bac92615a13836f9718",
+  "crc1_crc2": "8fb28d4380f95b3a",
+  "cache_base": "0x80432000",
+  "cache_bytes": 1536,
+  "patches": [
+    {
+      "offset": "0x17af0",
+      "old": "248430f0",
+      "new": "24842000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0x17aec",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa1604",
+      "old": "254a30f0",
+      "new": "254a2000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa1600",
+      "old": "3c0a800d",
+      "new": "3c0a8043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa28d8",
+      "old": "261030f0",
+      "new": "26102000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa28cc",
+      "old": "3c10800d",
+      "new": "3c108043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa2a4c",
+      "old": "8c8430f0",
+      "new": "8c842000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa2a3c",
+      "old": "3c04800d",
+      "new": "3c048043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa2a50",
+      "old": "8ca530f4",
+      "new": "8ca52004",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa2a40",
+      "old": "3c05800d",
+      "new": "3c058043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa2b58",
+      "old": "269430f0",
+      "new": "26942000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa2b4c",
+      "old": "3c14800d",
+      "new": "3c148043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa2cf4",
+      "old": "267330f0",
+      "new": "26732000",
+      "reason": "Relocate participant cache row access"
+    },
+    {
+      "offset": "0xa2ce8",
+      "old": "3c13800d",
+      "new": "3c138043",
+      "reason": "Relocate cache reference high half"
+    },
+    {
+      "offset": "0xa28d0",
+      "old": "3c12800d",
+      "new": "3c128043",
+      "reason": "Retarget only the cache clearing endpoint"
+    },
+    {
+      "offset": "0xa28d4",
+      "old": "26523270",
+      "new": "26522600",
+      "reason": "Clear asset bit from all64 cache rows"
+    },
+    {
+      "offset": "0x17af8",
+      "old": "24050180",
+      "new": "24050600",
+      "reason": "Clear64 complete24-byte cache rows at resource initialization"
+    },
+    {
+      "offset": "0xa1608",
+      "old": "29c10010",
+      "new": "29c10040",
+      "reason": "Use64 participant cache rows with the widened activation mask"
+    },
+    {
+      "offset": "0xa2a00",
+      "old": "2f010010",
+      "new": "2f010040",
+      "reason": "Use64 participant cache rows with the widened activation mask"
+    },
+    {
+      "offset": "0xa2b20",
+      "old": "2fc10010",
+      "new": "2fc10040",
+      "reason": "Use64 participant cache rows with the widened activation mask"
+    },
+    {
+      "offset": "0xa2cf8",
+      "old": "24140010",
+      "new": "24140040",
+      "reason": "Use64 participant cache rows with the widened activation mask"
+    },
+    {
+      "offset": "0x7830",
+      "old": "0947e84c",
+      "new": "0947e925",
+      "reason": "Initialize relocated64-row cache before existing table boot helper"
+    },
+    {
+      "offset": "0x1e7f38",
+      "old": "3c01bfc8",
+      "new": "3c01bfc8",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0x1e7f3c",
+      "old": "34217093",
+      "new": "34217093",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0x193d18",
+      "old": "3c01a3c3",
+      "new": "3c01a3c3",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0x193d1c",
+      "old": "34211fcd",
+      "new": "34210f23",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0xca258",
+      "old": "3c017984",
+      "new": "3c017984",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0xca25c",
+      "old": "34210ef4",
+      "new": "34211e1a",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0xb9f24",
+      "old": "3c013842",
+      "new": "3c013842",
+      "reason": "Preserve code integrity after cache expansion"
+    },
+    {
+      "offset": "0xb9f28",
+      "old": "3421bdaf",
+      "new": "3421bdaf",
+      "reason": "Preserve code integrity after cache expansion"
+    }
+  ],
+  "extension": {
+    "offset": "0x1fa494",
+    "new": "3c088043350820003c09804335292600ad000000250800041509fffd000000000947e84c00000000",
+    "labels": {
+      "boot_cache": "0x151fa494",
+      "clear_cache": "0x151fa4a4"
+    }
+  },
+  "guards": [
+    {
+      "name": "Graphics task integrity",
+      "start": 1956896,
+      "end": 1959892,
+      "constant": 1998648,
+      "operation": "sum",
+      "original": 3217630435,
+      "modified": "0xbfc87093"
+    },
+    {
+      "name": "Code page table integrity",
+      "start": 659908,
+      "end": 662944,
+      "constant": 1654040,
+      "operation": "xor",
+      "original": 2747489618,
+      "modified": "0xa3c30f23"
+    },
+    {
+      "name": "Page checker integrity",
+      "start": 1653920,
+      "end": 1655472,
+      "constant": 827992,
+      "operation": "not_xor",
+      "original": 2038713451,
+      "modified": "0x79841e1a"
+    },
+    {
+      "name": "Graphics checker integrity",
+      "start": 1998584,
+      "end": 1998688,
+      "constant": 761636,
+      "operation": "not_sum",
+      "original": 943917406,
+      "modified": "0x3842bdaf"
+    }
+  ],
+  "actual_participant_limit": 16,
+  "compressed_blocks_changed": [
+    7,
+    23,
+    161,
+    162,
+    202,
+    403,
+    506
+  ],
+  "limitations": [
+    "Other team masks and raycast scratch buffers remain pending",
+    "Cache rows alone do not enable64 live participants"
+  ]
+}

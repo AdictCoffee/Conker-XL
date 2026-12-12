@@ -1,0 +1,147 @@
+{
+  "status": "Applied",
+  "original_sha256": "c689e2447bab19903b3b03a5e337ad826deb21a77c4ad65c250140fb62c635cb",
+  "patched_sha256": "511fe30f244e9afb41caeacd3f197b85aa5be50e34a923f4320a25a7ad0b335d",
+  "repairs": [
+    {
+      "name": "func_150229E4",
+      "pc": "0x150229e4",
+      "table_offset": "0x1f39010",
+      "entry_rva": "0x52c89",
+      "body_rva": "0x6d5c80",
+      "chain": [
+        [
+          "0x52c89",
+          "0x6d5c80"
+        ]
+      ],
+      "body_prefix": "4883ec084c8b4a204c8bd148c74210000000004d85c90f84",
+      "guest_size": 292,
+      "original_ilt_bytes": "e9f22f6800e9ad65ba00e9e8885501"
+    },
+    {
+      "name": "func_15051558",
+      "pc": "0x15051558",
+      "table_offset": "0x1f3aa50",
+      "entry_rva": "0x186b0",
+      "body_rva": "0x83d1a0",
+      "chain": [
+        [
+          "0x186b0",
+          "0x83d1a0"
+        ]
+      ],
+      "body_prefix": "48895c241048896c241856574154415541564883ec408b82",
+      "guest_size": 2996,
+      "original_ilt_bytes": "e9eb4a8200e9e6a7a600e9e196c400"
+    },
+    {
+      "name": "func_1505F298",
+      "pc": "0x1505f298",
+      "table_offset": "0x1f3b040",
+      "entry_rva": "0x517cb",
+      "body_rva": "0x88a6a0",
+      "chain": [
+        [
+          "0x517cb",
+          "0x88a6a0"
+        ]
+      ],
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "guest_size": 4548,
+      "original_ilt_bytes": "e9d08e8300e98bb45701e996bb6001"
+    },
+    {
+      "name": "func_1506045C",
+      "pc": "0x1506045c",
+      "table_offset": "0x1f3b050",
+      "entry_rva": "0x2b517",
+      "body_rva": "0x88e980",
+      "chain": [
+        [
+          "0x2b517",
+          "0x88e980"
+        ]
+      ],
+      "body_prefix": "40535657415441564883ec208b82e8000000488bf983e850",
+      "guest_size": 796,
+      "original_ilt_bytes": "e964348600e9df2dc700e96aef1a01"
+    },
+    {
+      "name": "func_15084044",
+      "pc": "0x15084044",
+      "table_offset": "0x1f3dc00",
+      "entry_rva": "0x73dd",
+      "body_rva": "0xa1c5e0",
+      "chain": [
+        [
+          "0x73dd",
+          "0xa1c5e0"
+        ]
+      ],
+      "body_prefix": "48895c241048896c241856574154415641574883ec208b82",
+      "guest_size": 776,
+      "original_ilt_bytes": "e9fe51a100e9591db800e93468be00"
+    },
+    {
+      "name": "func_151C9BA0",
+      "pc": "0x151c9ba0",
+      "table_offset": "0x1f4b430",
+      "entry_rva": "0x1a974",
+      "body_rva": "0x3d4e50",
+      "chain": [
+        [
+          "0x1a974",
+          "0x3d4e50"
+        ]
+      ],
+      "body_prefix": "405356574154415641574883ec288b82e8000000488bf983",
+      "guest_size": 584,
+      "original_ilt_bytes": "e9d7a43b00e9922f5f01e92d426701"
+    },
+    {
+      "name": "func_1508DA1C",
+      "pc": "0x1508da1c",
+      "table_offset": "0x1f3e0e0",
+      "entry_rva": "0x2520c",
+      "body_rva": "0xa58370",
+      "chain": [
+        [
+          "0x2520c",
+          "0xa58370"
+        ]
+      ],
+      "body_prefix": "405355565741568b82e80000004c8bd183e80848c74268b0",
+      "guest_size": 208,
+      "original_ilt_bytes": "e95f31a300e9ca436500e945d01300"
+    }
+  ],
+  "changed_bytes": 21,
+  "changed_offsets": [
+    "0x1f39010",
+    "0x1f39011",
+    "0x1f39012",
+    "0x1f3aa50",
+    "0x1f3aa51",
+    "0x1f3aa52",
+    "0x1f3b040",
+    "0x1f3b041",
+    "0x1f3b042",
+    "0x1f3b050",
+    "0x1f3b051",
+    "0x1f3b052",
+    "0x1f3dc00",
+    "0x1f3dc01",
+    "0x1f3dc02",
+    "0x1f3e0e0",
+    "0x1f3e0e1",
+    "0x1f3e0e2",
+    "0x1f4b430",
+    "0x1f4b431",
+    "0x1f4b432"
+  ],
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-owner-entry-fix.exe",
+  "code_bytes_unchanged": true,
+  "exact_unwind_function_entries_verified": true,
+  "original_downloads_untouched": true
+}

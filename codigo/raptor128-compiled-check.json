@@ -1,0 +1,1285 @@
+{
+  "result": "PASSED",
+  "mod_sha256": "34111be5899a14cf59beb7dd7aff7893a8c15a360aad9bb3bd6c453378048d13",
+  "groups": {
+    "unsigned_counters": 117,
+    "participant_index_wrap": true,
+    "unsigned_descriptor_maximum": true,
+    "raptor_add_ten_bot_slots": [
+      {
+        "mode": 2,
+        "buttons": 1,
+        "counters": [
+          0,
+          5,
+          5
+        ],
+        "total_before": 2,
+        "total_after": 12
+      },
+      {
+        "mode": 2,
+        "buttons": 1,
+        "counters": [
+          5,
+          10,
+          10
+        ],
+        "total_before": 12,
+        "total_after": 22
+      },
+      {
+        "mode": 2,
+        "buttons": 1,
+        "counters": [
+          106,
+          111,
+          111
+        ],
+        "total_before": 214,
+        "total_after": 224
+      },
+      {
+        "mode": 2,
+        "buttons": 1,
+        "counters": [
+          108,
+          113,
+          111
+        ],
+        "total_before": 218,
+        "total_after": 224
+      },
+      {
+        "mode": 2,
+        "buttons": 1,
+        "counters": [
+          111,
+          116,
+          111
+        ],
+        "total_before": 224,
+        "total_after": 224
+      },
+      {
+        "mode": 2,
+        "buttons": 2,
+        "counters": [
+          5,
+          0,
+          0
+        ],
+        "total_before": 12,
+        "total_after": 2
+      },
+      {
+        "mode": 2,
+        "buttons": 2,
+        "counters": [
+          10,
+          5,
+          5
+        ],
+        "total_before": 22,
+        "total_after": 12
+      },
+      {
+        "mode": 2,
+        "buttons": 2,
+        "counters": [
+          0,
+          0,
+          0
+        ],
+        "total_before": 2,
+        "total_after": 2
+      },
+      {
+        "mode": 2,
+        "buttons": 0,
+        "counters": [
+          5,
+          5,
+          5
+        ],
+        "total_before": 12,
+        "total_after": 12
+      },
+      {
+        "mode": 2,
+        "buttons": 3,
+        "counters": [
+          5,
+          5,
+          5
+        ],
+        "total_before": 12,
+        "total_after": 12
+      },
+      {
+        "mode": 1,
+        "buttons": 1,
+        "counters": [
+          5,
+          6,
+          6
+        ],
+        "total_before": 12,
+        "total_after": 14
+      },
+      {
+        "mode": 0,
+        "buttons": 1,
+        "counters": [
+          5,
+          10,
+          10
+        ],
+        "total_before": 12,
+        "total_after": 22
+      },
+      {
+        "mode": 9,
+        "buttons": 2,
+        "counters": [
+          10,
+          5,
+          5
+        ],
+        "total_before": 22,
+        "total_after": 12
+      },
+      {
+        "mode": 8,
+        "buttons": 1,
+        "counters": [
+          5,
+          6,
+          6
+        ],
+        "total_before": 12,
+        "total_after": 14
+      },
+      {
+        "mode": 8,
+        "buttons": 2,
+        "counters": [
+          5,
+          4,
+          4
+        ],
+        "total_before": 12,
+        "total_after": 10
+      }
+    ],
+    "compiled_menu_and_roster": [
+      {
+        "total": 2,
+        "teams": [
+          1,
+          1
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 2,
+        "teams": [
+          1,
+          1
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 12,
+        "teams": [
+          9,
+          3
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 12,
+        "teams": [
+          9,
+          3
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 16,
+        "teams": [
+          12,
+          4
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 16,
+        "teams": [
+          12,
+          4
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 32,
+        "teams": [
+          25,
+          7
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 32,
+        "teams": [
+          25,
+          7
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 64,
+        "teams": [
+          51,
+          13
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 64,
+        "teams": [
+          51,
+          13
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 96,
+        "teams": [
+          76,
+          20
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 96,
+        "teams": [
+          76,
+          20
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 128,
+        "teams": [
+          102,
+          26
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 128,
+        "teams": [
+          102,
+          26
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 130,
+        "teams": [
+          104,
+          26
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 130,
+        "teams": [
+          104,
+          26
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 202,
+        "teams": [
+          161,
+          41
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 202,
+        "teams": [
+          161,
+          41
+        ],
+        "human_team": 1
+      },
+      {
+        "total": 224,
+        "teams": [
+          179,
+          45
+        ],
+        "human_team": 0
+      },
+      {
+        "total": 224,
+        "teams": [
+          179,
+          45
+        ],
+        "human_team": 1
+      }
+    ],
+    "raptor_first_spawn_spacing": {
+      "unique_per_point": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6,
+        "4": 6,
+        "5": 5,
+        "6": 5,
+        "7": 5,
+        "8": 19,
+        "9": 19,
+        "10": 19,
+        "11": 19,
+        "12": 19,
+        "13": 19,
+        "14": 19,
+        "15": 19
+      },
+      "positions_checked": 224,
+      "spaced": 196,
+      "overflow_keeps_retail": 27,
+      "human_fixed": true,
+      "wrong_team_and_respawn_keep_retail": true
+    },
+    "retail_apply_accepted_damage": 672,
+    "raptor_stalled_routes": {
+      "recovered_weapon": 31,
+      "replanned_combat": [
+        222,
+        223
+      ],
+      "moving_armed_human_and_close_melee_preserved": true
+    },
+    "candidate_refresh_rows": {
+      "rows_per_frame": {
+        "16": 1,
+        "17": 2,
+        "100": 7,
+        "224": 14
+      },
+      "refresh_frames": 16
+    },
+    "target_crowd": {
+      "chasers6_weight": 1000,
+      "reordered": true,
+      "chasers3_unchanged": true,
+      "free": 3,
+      "step": 300
+    },
+    "raptor_half_hunt": {
+      "odd_hunter_leaves_base": true,
+      "even_defender_unchanged": true,
+      "adjacent_caveman_kept": true,
+      "base_radius": 2500,
+      "near": 300,
+      "step": 2000
+    },
+    "target_inertia": {
+      "current_kept_against_450": true,
+      "clearly_nearer_300_wins": true,
+      "shift": 2,
+      "bonus": 64
+    },
+    "war_near_visible": {
+      "near_visible_first": true,
+      "weight": "distance/4",
+      "near": 700,
+      "unseen_far_teammate_raptor_unchanged": true
+    },
+    "tank_kind_fill": {
+      "filled": 224,
+      "stops_at_table_end": true,
+      "other_modes_untouched": true
+    },
+    "dl_guard": {
+      "skipped_near_limit": true,
+      "drawn_with_room": true,
+      "small_buffers_untouched": true
+    },
+    "heist_fx_budget": {
+      "effect_skipped_when_empty": true,
+      "effect_drawn_and_counted": true,
+      "other_drawers_untouched": true,
+      "budget_modes_heist_raptor_war": true
+    },
+    "heist_bag_hud": {
+      "goal50_one_icon": true,
+      "counter_flag": "have+1",
+      "raptor_unchanged": true,
+      "goal5_unchanged": true
+    },
+    "war_stuck": {
+      "heist_same_rules": true,
+      "combat_target_blocked": true,
+      "relation_set_refused": true,
+      "hitting_bot_kept": true,
+      "walk_goal_dropped": true,
+      "walking_bot_kept": true,
+      "melee_longer_window": true,
+      "target_losing_health_kept": true,
+      "dead_target_switched": [
+        "bot 100",
+        "retail bot 5"
+      ],
+      "raptor_unchanged": true
+    },
+    "nearby_visibility": {
+      "checked_nearest": [
+        11,
+        10,
+        12
+      ],
+      "target_checked": 16,
+      "dead_same_team_far_skipped": true,
+      "stale_seen_cleared": true,
+      "count16_retail": true,
+      "nearest": 3,
+      "range": 4000
+    },
+    "physics_guard": {
+      "nan_restored": true,
+      "overlap_nudged": true
+    },
+    "audio_stream_guard": {
+      "cases": [
+        [
+          1,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "freed_tables_stop": true,
+      "valid_streams_untouched": true
+    },
+    "raptor_goal500": [
+      100,
+      300,
+      500,
+      3,
+      100,
+      6
+    ],
+    "raptor_score_display": [
+      100,
+      400,
+      4,
+      4,
+      "lives6->INFINITE"
+    ],
+    "infinite_lives": {
+      "refill_to": 6,
+      "rows": 224,
+      "past_end_untouched": true,
+      "needs_option6_raptor_over16": true
+    },
+    "menu_heap_guard": {
+      "live_kept": true,
+      "stale_bd4_dropped": true,
+      "stale_group_skipped": true
+    },
+    "war_init_loop": {
+      "bounds": [
+        [
+          9,
+          224,
+          224
+        ],
+        [
+          10,
+          100,
+          100
+        ],
+        [
+          9,
+          16,
+          16
+        ],
+        [
+          2,
+          224,
+          16
+        ]
+      ],
+      "stores_per_index": 12,
+      "changed_bytes_refused": true
+    },
+    "tank_spawn": {
+      "teammate_of_p1": [
+        7355,
+        -901,
+        670
+      ],
+      "moved": 12,
+      "tank223": [
+        -682,
+        -1185,
+        -7739
+      ]
+    },
+    "tank_groups": {
+      "team_index_and3": [
+        1,
+        1,
+        0,
+        13,
+        13,
+        1,
+        2,
+        0
+      ],
+      "menu_max": [
+        224,
+        8,
+        8
+      ]
+    },
+    "tank_menu": {
+      "unsigned_counter": 200,
+      "steps": [
+        [
+          39,
+          0
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          239,
+          199
+        ],
+        [
+          39,
+          0
+        ],
+        [
+          119,
+          39
+        ]
+      ],
+      "teams_drawn_from_1": true
+    },
+    "tank_ai_sides": {
+      "tank16": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ],
+      "targets16": [
+        -1,
+        -1,
+        -1,
+        4,
+        11,
+        2,
+        9,
+        6,
+        -1,
+        -1,
+        5,
+        4,
+        11,
+        2,
+        8,
+        200
+      ],
+      "others_untouched": true
+    },
+    "tank_banks": {
+      "side_bank_200": 0,
+      "target_same_team_dropped": true,
+      "raptor_untouched": true
+    },
+    "tank_matrix_pool": {
+      "count": 360,
+      "full_pool_refused": true
+    },
+    "tank_ally_relations": {
+      "teammates_cleared": true,
+      "enemy_kept": true,
+      "other_modes_untouched": true
+    },
+    "tank_script_224": {
+      "loop_bounds": [
+        224,
+        224,
+        224,
+        224
+      ],
+      "tests": [
+        1,
+        0,
+        32,
+        1,
+        0,
+        32,
+        1,
+        1
+      ]
+    },
+    "tank_team_slots": {
+      "full_mask_slots": [
+        40,
+        32
+      ],
+      "free_bit_kept": true
+    },
+    "tank_script_shadow": {
+      "high_index_shadowed": true,
+      "low_index_in_memory": true
+    },
+    "tank_kill_goal": {
+      "team_goal": 200,
+      "gate": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "tank_object_cap": {
+      "bot_cap": 560,
+      "human_cap": 640,
+      "others_retail_301": true
+    },
+    "tank_attack_focus": {
+      "replan_on_visible_enemy": true,
+      "teammate_or_unseen_or_combat_untouched": true
+    },
+    "dl_outside_heap": {
+      "buffers": [
+        "0x80800000",
+        "0x80880000"
+      ],
+      "dirty_region_refused": true
+    },
+    "tank_hud_kills": {
+      "called_from_hud": true
+    },
+    "tank_nearest_targets": {
+      "bot20_target": 21,
+      "unseen_nearer_ignored": true,
+      "no_sight_written": true
+    },
+    "tank_vertex_sweep": {
+      "first": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "second": [
+        1,
+        3,
+        1,
+        1,
+        1
+      ]
+    },
+    "tank_rank_text": {
+      "hud": [
+        15,
+        5,
+        200,
+        13,
+        12
+      ],
+      "retail_up_to": 12
+    },
+    "war_mode": {
+      "pickup_identity": true,
+      "dl_commands": [
+        64000,
+        64000,
+        22400,
+        22400,
+        64000,
+        22400,
+        64000,
+        22400
+      ],
+      "spawn_by_team": true,
+      "instant_weapons": true,
+      "shadow_whitelist": true,
+      "limits": [
+        [
+          0,
+          224,
+          8
+        ],
+        [
+          2,
+          224,
+          224
+        ],
+        [
+          9,
+          224,
+          8
+        ],
+        [
+          10,
+          224,
+          8
+        ],
+        [
+          8,
+          8,
+          8
+        ]
+      ],
+      "balance_war": [
+        112,
+        112
+      ],
+      "raptor_balance": [
+        179,
+        45
+      ],
+      "shadow_store_read": true,
+      "raptor_untouched": true
+    },
+    "war_relations": {
+      "kind_bank_war": [
+        [
+          33,
+          0
+        ],
+        [
+          33,
+          0
+        ]
+      ],
+      "relation_cases": 160,
+      "fallbacks": 4
+    },
+    "heist_mode": {
+      "relation_cases": 208,
+      "fallbacks": 3,
+      "init_loop": [
+        [
+          0,
+          224,
+          224
+        ],
+        [
+          0,
+          100,
+          100
+        ],
+        [
+          0,
+          8,
+          16
+        ],
+        [
+          9,
+          224,
+          16
+        ]
+      ],
+      "shadow_offsets": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spawn_bases": true,
+      "learned_anchor": 2
+    },
+    "war_classes": {
+      "team0_base_b": [
+        11,
+        18,
+        5,
+        5,
+        10
+      ],
+      "team0_base_a": [
+        10,
+        6,
+        5,
+        17,
+        11
+      ],
+      "raptor_and_16_untouched": true
+    },
+    "war_scores": {
+      "score_reads": [
+        7,
+        7,
+        291,
+        291,
+        7
+      ],
+      "death_reads": [
+        3,
+        85,
+        85,
+        3
+      ],
+      "hud_team_sum_reads": [
+        7,
+        7,
+        291,
+        291,
+        7
+      ],
+      "cleared_at_match_start": true
+    },
+    "war_ray_commit": {
+      "commits": [
+        [
+          1,
+          true,
+          1345467699,
+          0,
+          2,
+          65536
+        ],
+        [
+          1,
+          true,
+          1345467699,
+          0,
+          2,
+          65536
+        ]
+      ],
+      "mismatch_rejected": true,
+      "constructor_sites": [
+        [
+          true,
+          true,
+          true,
+          0,
+          2,
+          65536
+        ],
+        [
+          true,
+          true,
+          true,
+          0,
+          2,
+          65536
+        ]
+      ],
+      "weapon_shots_probe": true
+    },
+    "tank_spawn_rows": {
+      "tank224_rows": 231,
+      "other_mode_rows": 23
+    },
+    "spawn_rows_and_identity_allocation": {
+      "participants": 224,
+      "total_rows": 236,
+      "unique_identities": 236,
+      "canary": true
+    },
+    "participant_vm_banks": 640,
+    "candidate_cursor_wrap_and_stride_224": 10,
+    "candidate_ranking_float_and_signed_input_224": true,
+    "relation_channel_cases": 288,
+    "script_remap_and_high_relation_tests": 11,
+    "real_vm_stack_relation_cases": {
+      "decisions": 600,
+      "rejected_frames": 4
+    },
+    "mask_boundary_cases": 477,
+    "ray_payload_and_filter_queries": 759,
+    "actor_identity_search_cases": 506,
+    "pickup_producer_consumer_cases": 896,
+    "area_damage_candidate_scans": 12,
+    "matrix_double_buffer_and_restore": true,
+    "aux_identities_avoid_rows": {
+      "sites": [
+        "0x1506c700",
+        "0x1507336c",
+        "0x15074478",
+        "0x15083b2c"
+      ],
+      "cases": 44,
+      "range224": [
+        237,
+        255
+      ]
+    },
+    "animation_interpreter_guard": {
+      "default_sequence_stopped": true,
+      "null_handler_refused": true,
+      "diagnostics": "ANG1"
+    },
+    "hit_reaction_guard": {
+      "unknown_type_skipped": 253,
+      "known_type_dispatched": 5,
+      "handlers": 37
+    },
+    "stack_frame_and_long_memset_words": 14,
+    "wall_floor_128": {
+      "result": "PASSED",
+      "v12": {
+        "ramp_flat": {
+          "old": [
+            2560,
+            71.69,
+            -752
+          ],
+          "slide": "x"
+        },
+        "ramp_slope": {
+          "old": [
+            2496,
+            133.79,
+            -1100
+          ],
+          "slide": "z"
+        },
+        "ramp_detour": {
+          "slot": 39,
+          "moved": [
+            1.875,
+            -5.75
+          ]
+        },
+        "vertical_rise": {
+          "candidate": 120,
+          "restored": 71.69,
+          "triangle": "VERTICAL"
+        },
+        "vertical_saved_keeps_step": {
+          "saved_triangle": "FROZEN",
+          "candidate": 120,
+          "held": 71,
+          "moved_to": [
+            2531,
+            -760
+          ]
+        },
+        "vertical_edge_step": {
+          "saved_triangle": "FROZEN",
+          "roof": 257,
+          "old": [
+            2531.75,
+            -763.25
+          ],
+          "into": [
+            0,
+            4
+          ],
+          "moved_to": [
+            2534.0,
+            -763.75
+          ]
+        },
+        "vertical_edge_tangent": {
+          "moved": [
+            15.75,
+            8.25
+          ]
+        },
+        "void_step": "blocked",
+        "void_deep_drop": "blocked",
+        "ledge_drop_allowed": "unchanged",
+        "jump_into_void_blocked": "blocked",
+        "war_deep_drop_allowed": "unchanged",
+        "war_void_step_blocked": "blocked",
+        "heist_deep_drop_allowed": "unchanged",
+        "heist_void_step_blocked": "blocked",
+        "heist_jump_into_void_blocked": "blocked",
+        "heist_void_rescue": {
+          "back_to": 1300.0
+        },
+        "heist_void_rescue_controls": "war unchanged, far refused",
+        "ramp_rise": "unchanged",
+        "vertical_falling": "unchanged",
+        "oversize": "unchanged"
+      },
+      "captured_floor_before": 71.0859375,
+      "captured_roof": 997,
+      "participant_cases": 224,
+      "wall_normal_blocked": true,
+      "tangent_axes": [
+        "x",
+        "z"
+      ],
+      "bot_detour_slots": [
+        33,
+        223
+      ],
+      "floor_metadata_restored": true,
+      "controls_unchanged": [
+        "step",
+        "jump",
+        "fall",
+        "respawn",
+        "sentinel"
+      ],
+      "mode_capacity_guards": 3,
+      "wrapper_register_cases": 3,
+      "airborne_roof_cases": 2,
+      "limitation": "Compiled projection guard replay; temple entrance/interior require live verification. Root geometry defect not fully diagnosed."
+    },
+    "instant_weapons_128": {
+      "result": "PASSED",
+      "weapon_points": 8,
+      "cooldown_after_pickup": 0,
+      "pickup_phase": "ready",
+      "scale_restored": true,
+      "bonus_timers_unchanged": true,
+      "no_repeated_reset": true,
+      "mode_and_capacity_guards": 4,
+      "invalid_point_guards": 6,
+      "wrapper_registers_preserved": true,
+      "live_gameplay_pending": true
+    },
+    "armed_goal_128": {
+      "result": "PASSED",
+      "armed_bot_cases": 219,
+      "exclusions": [
+        0,
+        25,
+        32,
+        33,
+        51
+      ],
+      "human_and_raptor_unchanged": true,
+      "weapon_ammo_not_granted": true,
+      "other_mode_unchanged": true,
+      "limitation": "Preference consistency only; bot combat and departure from pickup points await gameplay."
+    },
+    "weapon_navigation_128": {
+      "result": "PASSED",
+      "captured_stationary_bots": [
+        31,
+        39,
+        47
+      ],
+      "reroutes": 4,
+      "moving_human_armed_and_raptor_unchanged": true,
+      "position_health_ammo_not_changed": true,
+      "map_markers_not_modified": true,
+      "marker_expiry_and_mode_guards": true,
+      "v13f_crowd_spread": {
+        "crowded_point": 121,
+        "seekers": 14,
+        "newcomer_reads": 118,
+        "assigned_keeps": 121
+      },
+      "v12d_blocked_mask": {
+        "both_3F_behind_wall_read_as": 118,
+        "all_3F_blocked_reads_other_weapon": 37,
+        "all_blocked_keeps_retail": true,
+        "expiry_ticks": 1800
+      },
+      "limitation": "Recovery policy replay; movement to an alternative pickup still requires gameplay validation."
+    },
+    "spawn_points_128": {
+      "result": "PASSED",
+      "compiled_vm_cases": 7168,
+      "retail_property31_setter": true,
+      "fallback_cases": 3,
+      "constructor_cases": 896,
+      "unrecognized_constructor_falls_back": true,
+      "team_distributions": {
+        "0x2430": {
+          "0xd008": 23,
+          "0xd009": 23,
+          "0xd00a": 23,
+          "0xd00b": 22,
+          "0xd00c": 22,
+          "0xd00d": 22,
+          "0xd00e": 22,
+          "0xd00f": 22
+        },
+        "0x2450": {
+          "0xd000": 6,
+          "0xd001": 6,
+          "0xd002": 6,
+          "0xd003": 6,
+          "0xd004": 6,
+          "0xd005": 5,
+          "0xd006": 5,
+          "0xd007": 5
+        }
+      },
+      "no_neighbor_reads": true,
+      "callee_saved_registers_sp_hi_lo_preserved": true,
+      "audit": {
+        "caveman_table": "0x2430",
+        "raptor_table": "0x2450",
+        "authored_points_per_team": 8,
+        "audited_initial_reads": [
+          "0x6f0",
+          "0x714"
+        ]
+      },
+      "callbacks": false,
+      "limitation": "Compiled spawn lookup and retail setter; live spawn distribution, AI and damage need gameplay validation."
+    },
+    "tank_powerup_guard": {
+      "bad_state_skipped": true,
+      "good_state_written": true
+    },
+    "tank_shell_cap": {
+      "tank224": 20,
+      "others": 5
+    },
+    "dl_not_freed": {
+      "outside_heap_skipped": true
+    },
+    "tank_ally_pass": {
+      "ally": "skip",
+      "enemy": "push",
+      "raptor": "push",
+      "not_participant": "push",
+      "small": "push"
+    },
+    "tank_walls": {
+      "tank30": 20,
+      "tank1": 20,
+      "raptor30": 224,
+      "raptor1": 20,
+      "war30": 224
+    },
+    "tank_move_probe": {
+      "call_reached": true,
+      "rise": 190
+    },
+    "tank_target_height": {
+      "level_enemy_taken": true,
+      "high_target_dropped": true
+    },
+    "tank_wall_guard": {
+      "climb_blocked": true,
+      "ramp_kept": true,
+      "hook_args": true
+    },
+    "war_kill_goal": {
+      "hud": [
+        12,
+        103
+      ],
+      "below_goal_not_over": true,
+      "goal_winner": 1,
+      "other_modes_retail": true
+    },
+    "sound_gate": {
+      "hook_args": true,
+      "logged": true,
+      "allowed_without_ids": true
+    },
+    "pickup_voice": {
+      "sound_gate": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    }
+  },
+  "callbacks": "No gameplay geometry callbacks; raw tag allocation uses original guest instructions",
+  "gameplay_verified": false,
+  "limitations": [
+    "Bounded compiled component fixtures, not full game/RT64/audio simulation",
+    "Walls and weapon navigation inherited from128 need224 gameplay regression",
+    "No running224 match observed yet"
+  ]
+}

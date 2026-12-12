@@ -1,0 +1,9 @@
+{
+  "result": "PASSED",
+  "dll_sha256": "d87b21504522369ff5253e7fb518b8c42a1830ea04f5cf676a165ce85b23c6e7",
+  "api_version": 1,
+  "all_six_native_exports_loaded": true,
+  "different_host_refused_before_address_calls": true,
+  "context_preserved_on_refusal": true,
+  "runtime_forwarding_into_conker_tested": false
+}

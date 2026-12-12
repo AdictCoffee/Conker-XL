@@ -1,0 +1,22 @@
+{
+  "dll": "<carpeta-del-proyecto>\\experimental-war224-v59\\native-host-hooks-camera\\conker_host_hooks.dll",
+  "sha256": "7b7520fc8d2477eff662e53964adc982846b3e73a93dd7827787559532e9ff3a",
+  "exports": [
+    "conker_forward_object_begin",
+    "conker_forward_object_end",
+    "conker_forward_shadow_begin",
+    "conker_forward_shadow_end",
+    "conker_forward_aim",
+    "conker_forward_pi_read_io",
+    "conker_forward_camera_pass",
+    "conker_forward_depth_camera",
+    "conker_bridge_status",
+    "conker_bridge_pi_status",
+    "conker_bridge_camera_status"
+  ],
+  "binding_proof": "native-hook-bindings.json",
+  "pi_binding_proof": "native-pi-binding.json",
+  "status": "Compiled, not runtime-validated",
+  "executable_bytes_changed": false,
+  "camera_binding_proof": "native-camera-bindings.json"
+}

@@ -1,0 +1,51 @@
+{
+  "sites": {
+    "0x1508a220": "244b05dc",
+    "0x1508a224": "244909dc",
+    "0x1508b9f8": "266805dc",
+    "0x1508b9fc": "266a09dc",
+    "0x1508bf88": "246a05dc",
+    "0x1508bf8c": "1a600014",
+    "0x1508bf90": "246b09dc",
+    "0x1508a264": "00035100",
+    "0x1508ba84": "000b1900",
+    "0x1508c088": "00071100",
+    "0x1508ba88": "24650010",
+    "0x1508c094": "24450010",
+    "0x1508a280": "24040040",
+    "0x1508a63c": "29810010",
+    "0x1508a64c": "24050010",
+    "0x1508a690": "24040040"
+  },
+  "functions": [
+    {
+      "function": {
+        "name": "func_1508A1BC",
+        "vram": 352887228,
+        "size": 1344
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508B9BC",
+        "vram": 352893372,
+        "size": 612
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    },
+    {
+      "function": {
+        "name": "func_1508BF14",
+        "vram": 352894740,
+        "size": 640
+      },
+      "indirect_jumps": [],
+      "external_branches": []
+    }
+  ],
+  "capacity": 64,
+  "live_count": 16
+}

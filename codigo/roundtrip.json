@@ -1,0 +1,9 @@
+{
+  "manifest": "work\\conker-bots\\roundtrip.json",
+  "changed_code_blocks": [],
+  "source_canonical_sha1": "4cbadd3c4e0729dec46af64ad018050eada4f47a",
+  "output_sha256": "32e6a8b970ec12ac5f782344945aa0c98a193832eefb687529d03bab6948714b",
+  "crc1_crc2": "30c7ac507704072d",
+  "verified_decompression": true,
+  "patch_count": 0
+}

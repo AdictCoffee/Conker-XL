@@ -1,0 +1,15 @@
+{
+  "result": "PASSED",
+  "installed_sha256": "604fd69de072120260ea75c4a9f8f5b0e65d5fbc0763c87431808426b6f10110",
+  "rebuilt_sha256": "ff6c54b003d2233c2f7f9148d5f63799815c6a8c4345a6f180d0e819b369b661",
+  "equal_sections": [
+    ".text",
+    ".rdata",
+    ".data",
+    ".pdata",
+    ".tls",
+    ".reloc"
+  ],
+  "only_section_difference": ".buildid",
+  "mod_unchanged": true
+}

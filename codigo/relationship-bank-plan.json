@@ -1,0 +1,1930 @@
+{
+  "source": "raptor16-floats64-v1",
+  "references": [
+    {
+      "pc": "0x15089d04",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "15089cdc 000b6080 sll $t4, $t3, 2",
+        "15089ce0 002c0821 addu $at, $at, $t4",
+        "15089ce4 c42472b0 lwc1 $f4, 0x72b0($at)",
+        "15089ce8 248472f8 addiu $a0, $a0, 0x72f8",
+        "15089cec e5a416b8 swc1 $f4, 0x16b8($t5)",
+        "15089cf0 8c6e0000 lw $t6, ($v1)",
+        "15089cf4 a1c01745 sb $zero, 0x1745($t6)",
+        "15089cf8 8c6f0000 lw $t7, ($v1)",
+        "15089cfc 24c6fff0 addiu $a2, $a2, -0x10",
+        "15089d00 01e2c021 addu $t8, $t7, $v0",
+        "15089d04 af0016c0 sw $zero, 0x16c0($t8)",
+        "15089d08 80b90000 lb $t9, ($a1)",
+        "15089d0c 8c6a0000 lw $t2, ($v1)",
+        "15089d10 00194080 sll $t0, $t9, 2",
+        "15089d14 00884821 addu $t1, $a0, $t0",
+        "15089d18 c5320000 lwc1 $f18, ($t1)",
+        "15089d1c 0947f010 j 0x151fc040",
+        "15089d20 00000000 nop ",
+        "15089d24 1046004f beq $v0, $a2, 0x15089e64"
+      ]
+    },
+    {
+      "pc": "0x15089d54",
+      "offsets": [
+        "0x16c4"
+      ],
+      "context": [
+        "15089d2c 0947f02d j 0x151fc0b4",
+        "15089d30 00000000 nop ",
+        "15089d34 8c6e0000 lw $t6, ($v1)",
+        "15089d38 0947f04a j 0x151fc128",
+        "15089d3c 00000000 nop ",
+        "15089d40 8c780000 lw $t8, ($v1)",
+        "15089d44 0947f067 j 0x151fc19c",
+        "15089d48 00000000 nop ",
+        "15089d4c 8c680000 lw $t0, ($v1)",
+        "15089d50 01024821 addu $t1, $t0, $v0",
+        "15089d54 ad2016c4 sw $zero, 0x16c4($t1)",
+        "15089d58 80aa0000 lb $t2, ($a1)",
+        "15089d5c 8c6d0000 lw $t5, ($v1)",
+        "15089d60 000a5880 sll $t3, $t2, 2",
+        "15089d64 008b6021 addu $t4, $a0, $t3",
+        "15089d68 c5920000 lwc1 $f18, ($t4)",
+        "15089d6c 0947f084 j 0x151fc210",
+        "15089d70 00000000 nop ",
+        "15089d74 8c6f0000 lw $t7, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x15089da0",
+      "offsets": [
+        "0x16c8"
+      ],
+      "context": [
+        "15089d78 0947f0a1 j 0x151fc284",
+        "15089d7c 00000000 nop ",
+        "15089d80 8c790000 lw $t9, ($v1)",
+        "15089d84 0947f0be j 0x151fc2f8",
+        "15089d88 00000000 nop ",
+        "15089d8c 8c690000 lw $t1, ($v1)",
+        "15089d90 0947f0db j 0x151fc36c",
+        "15089d94 00000000 nop ",
+        "15089d98 8c6b0000 lw $t3, ($v1)",
+        "15089d9c 01626021 addu $t4, $t3, $v0",
+        "15089da0 ad8016c8 sw $zero, 0x16c8($t4)",
+        "15089da4 80ad0000 lb $t5, ($a1)",
+        "15089da8 8c780000 lw $t8, ($v1)",
+        "15089dac 000d7080 sll $t6, $t5, 2",
+        "15089db0 008e7821 addu $t7, $a0, $t6",
+        "15089db4 c5f20000 lwc1 $f18, ($t7)",
+        "15089db8 0947f0f8 j 0x151fc3e0",
+        "15089dbc 00000000 nop ",
+        "15089dc0 8c680000 lw $t0, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x15089dec",
+      "offsets": [
+        "0x16cc"
+      ],
+      "context": [
+        "15089dc4 0947f115 j 0x151fc454",
+        "15089dc8 00000000 nop ",
+        "15089dcc 8c6a0000 lw $t2, ($v1)",
+        "15089dd0 0947f132 j 0x151fc4c8",
+        "15089dd4 00000000 nop ",
+        "15089dd8 8c6c0000 lw $t4, ($v1)",
+        "15089ddc 0947f14f j 0x151fc53c",
+        "15089de0 00000000 nop ",
+        "15089de4 8c6e0000 lw $t6, ($v1)",
+        "15089de8 01c27821 addu $t7, $t6, $v0",
+        "15089dec ade016cc sw $zero, 0x16cc($t7)",
+        "15089df0 80b80000 lb $t8, ($a1)",
+        "15089df4 8c690000 lw $t1, ($v1)",
+        "15089df8 0018c880 sll $t9, $t8, 2",
+        "15089dfc 00994021 addu $t0, $a0, $t9",
+        "15089e00 c5120000 lwc1 $f18, ($t0)",
+        "15089e04 0947f16c j 0x151fc5b0",
+        "15089e08 00000000 nop ",
+        "15089e0c 8c6b0000 lw $t3, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x15089e3c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "15089e14 00000000 nop ",
+        "15089e18 8c6d0000 lw $t5, ($v1)",
+        "15089e1c 0947f1a6 j 0x151fc698",
+        "15089e20 00000000 nop ",
+        "15089e24 8c6f0000 lw $t7, ($v1)",
+        "15089e28 0947f1c3 j 0x151fc70c",
+        "15089e2c 00000000 nop ",
+        "15089e30 8c6f0000 lw $t7, ($v1)",
+        "15089e34 24420010 addiu $v0, $v0, 0x10",
+        "15089e38 01e2c021 addu $t8, $t7, $v0",
+        "15089e3c af0016c0 sw $zero, 0x16c0($t8)",
+        "15089e40 80b90000 lb $t9, ($a1)",
+        "15089e44 8c6a0000 lw $t2, ($v1)",
+        "15089e48 00194080 sll $t0, $t9, 2",
+        "15089e4c 00884821 addu $t1, $a0, $t0",
+        "15089e50 c5320000 lwc1 $f18, ($t1)",
+        "15089e54 0947f1e0 j 0x151fc780",
+        "15089e58 00000000 nop ",
+        "15089e5c 1446ffb3 bne $v0, $a2, 0x15089d2c"
+      ]
+    },
+    {
+      "pc": "0x15089e90",
+      "offsets": [
+        "0x16c4"
+      ],
+      "context": [
+        "15089e68 00000000 nop ",
+        "15089e6c 8c6e0000 lw $t6, ($v1)",
+        "15089e70 24c60010 addiu $a2, $a2, 0x10",
+        "15089e74 0947f21a j 0x151fc868",
+        "15089e78 00000000 nop ",
+        "15089e7c 8c780000 lw $t8, ($v1)",
+        "15089e80 0947f237 j 0x151fc8dc",
+        "15089e84 00000000 nop ",
+        "15089e88 8c680000 lw $t0, ($v1)",
+        "15089e8c 01024821 addu $t1, $t0, $v0",
+        "15089e90 ad2016c4 sw $zero, 0x16c4($t1)",
+        "15089e94 80aa0000 lb $t2, ($a1)",
+        "15089e98 8c6d0000 lw $t5, ($v1)",
+        "15089e9c 000a5880 sll $t3, $t2, 2",
+        "15089ea0 008b6021 addu $t4, $a0, $t3",
+        "15089ea4 c5920000 lwc1 $f18, ($t4)",
+        "15089ea8 0947f254 j 0x151fc950",
+        "15089eac 00000000 nop ",
+        "15089eb0 8c6f0000 lw $t7, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x15089edc",
+      "offsets": [
+        "0x16c8"
+      ],
+      "context": [
+        "15089eb4 0947f271 j 0x151fc9c4",
+        "15089eb8 00000000 nop ",
+        "15089ebc 8c790000 lw $t9, ($v1)",
+        "15089ec0 0947f28e j 0x151fca38",
+        "15089ec4 00000000 nop ",
+        "15089ec8 8c690000 lw $t1, ($v1)",
+        "15089ecc 0947f2ab j 0x151fcaac",
+        "15089ed0 00000000 nop ",
+        "15089ed4 8c6b0000 lw $t3, ($v1)",
+        "15089ed8 01626021 addu $t4, $t3, $v0",
+        "15089edc ad8016c8 sw $zero, 0x16c8($t4)",
+        "15089ee0 80ad0000 lb $t5, ($a1)",
+        "15089ee4 8c780000 lw $t8, ($v1)",
+        "15089ee8 000d7080 sll $t6, $t5, 2",
+        "15089eec 008e7821 addu $t7, $a0, $t6",
+        "15089ef0 c5f20000 lwc1 $f18, ($t7)",
+        "15089ef4 0947f2c8 j 0x151fcb20",
+        "15089ef8 00000000 nop ",
+        "15089efc 8c680000 lw $t0, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x15089f28",
+      "offsets": [
+        "0x16cc"
+      ],
+      "context": [
+        "15089f00 0947f2e5 j 0x151fcb94",
+        "15089f04 00000000 nop ",
+        "15089f08 8c6a0000 lw $t2, ($v1)",
+        "15089f0c 0947f302 j 0x151fcc08",
+        "15089f10 00000000 nop ",
+        "15089f14 8c6c0000 lw $t4, ($v1)",
+        "15089f18 0947f31f j 0x151fcc7c",
+        "15089f1c 00000000 nop ",
+        "15089f20 8c6e0000 lw $t6, ($v1)",
+        "15089f24 01c27821 addu $t7, $t6, $v0",
+        "15089f28 ade016cc sw $zero, 0x16cc($t7)",
+        "15089f2c 80b80000 lb $t8, ($a1)",
+        "15089f30 8c690000 lw $t1, ($v1)",
+        "15089f34 0018c880 sll $t9, $t8, 2",
+        "15089f38 00994021 addu $t0, $a0, $t9",
+        "15089f3c c5120000 lwc1 $f18, ($t0)",
+        "15089f40 0947f33c j 0x151fccf0",
+        "15089f44 00000000 nop ",
+        "15089f48 8c6b0000 lw $t3, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a094",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508a06c 8e380000 lw $t8, ($s1)",
+        "1508a070 24190001 addiu $t9, $zero, 1",
+        "1508a074 02191004 sllv $v0, $t9, $s0",
+        "1508a078 12f8003a beq $s7, $t8, 0x1508a164",
+        "1508a07c 03c24024 and $t0, $fp, $v0",
+        "1508a080 11000038 beqz $t0, 0x1508a164",
+        "1508a084 3c09800d lui $t1, 0x800d",
+        "1508a088 8d2923b0 lw $t1, 0x23b0($t1)",
+        "1508a08c 00026400 sll $t4, $v0, 0x10",
+        "1508a090 01355021 addu $t2, $t1, $s5",
+        "1508a094 8d4b16c0 lw $t3, 0x16c0($t2)",
+        "1508a098 016c6824 and $t5, $t3, $t4",
+        "1508a09c 51a00032 beql $t5, $zero, 0x1508a168",
+        "1508a0a0 26100001 addiu $s0, $s0, 1",
+        "1508a0a4 02130019 multu $s0, $s3",
+        "1508a0a8 4614b181 sub.s $f6, $f22, $f20",
+        "1508a0ac 3c01800a lui $at, 0x800a",
+        "1508a0b0 c424da58 lwc1 $f4, -0x25a8($at)",
+        "1508a0b4 46062403 div.s $f16, $f4, $f6"
+      ]
+    },
+    {
+      "pc": "0x1508a28c",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a264 00035100 sll $t2, $v1, 4",
+        "1508a268 03247024 and $t6, $t9, $a0",
+        "1508a26c 00603025 move $a2, $v1",
+        "1508a270 15c0000d bnez $t6, 0x1508a2a8",
+        "1508a274 01408825 move $s1, $t2",
+        "1508a278 000a7880 sll $t7, $t2, 2",
+        "1508a27c 016f1821 addu $v1, $t3, $t7",
+        "1508a280 24040040 addiu $a0, $zero, 0x40",
+        "1508a284 006d1021 addu $v0, $v1, $t5",
+        "1508a288 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a28c ac5f0000 sw $ra, ($v0)",
+        "1508a290 ac5f0004 sw $ra, 4($v0)",
+        "1508a294 ac5f0008 sw $ra, 8($v0)",
+        "1508a298 15a4fffa bne $t5, $a0, 0x1508a284",
+        "1508a29c ac5f000c sw $ra, 0xc($v0)",
+        "1508a2a0 1000010b b 0x1508a6d0",
+        "1508a2a4 00001025 move $v0, $zero",
+        "1508a2a8 8fb90078 lw $t9, 0x78($sp)",
+        "1508a2ac 00067080 sll $t6, $a2, 2"
+      ]
+    },
+    {
+      "pc": "0x1508a290",
+      "offsets": [
+        "0x5e0"
+      ],
+      "context": [
+        "1508a268 03247024 and $t6, $t9, $a0",
+        "1508a26c 00603025 move $a2, $v1",
+        "1508a270 15c0000d bnez $t6, 0x1508a2a8",
+        "1508a274 01408825 move $s1, $t2",
+        "1508a278 000a7880 sll $t7, $t2, 2",
+        "1508a27c 016f1821 addu $v1, $t3, $t7",
+        "1508a280 24040040 addiu $a0, $zero, 0x40",
+        "1508a284 006d1021 addu $v0, $v1, $t5",
+        "1508a288 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a28c ac5f0000 sw $ra, ($v0)",
+        "1508a290 ac5f0004 sw $ra, 4($v0)",
+        "1508a294 ac5f0008 sw $ra, 8($v0)",
+        "1508a298 15a4fffa bne $t5, $a0, 0x1508a284",
+        "1508a29c ac5f000c sw $ra, 0xc($v0)",
+        "1508a2a0 1000010b b 0x1508a6d0",
+        "1508a2a4 00001025 move $v0, $zero",
+        "1508a2a8 8fb90078 lw $t9, 0x78($sp)",
+        "1508a2ac 00067080 sll $t6, $a2, 2",
+        "1508a2b0 afae0040 sw $t6, 0x40($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508a294",
+      "offsets": [
+        "0x5e4"
+      ],
+      "context": [
+        "1508a26c 00603025 move $a2, $v1",
+        "1508a270 15c0000d bnez $t6, 0x1508a2a8",
+        "1508a274 01408825 move $s1, $t2",
+        "1508a278 000a7880 sll $t7, $t2, 2",
+        "1508a27c 016f1821 addu $v1, $t3, $t7",
+        "1508a280 24040040 addiu $a0, $zero, 0x40",
+        "1508a284 006d1021 addu $v0, $v1, $t5",
+        "1508a288 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a28c ac5f0000 sw $ra, ($v0)",
+        "1508a290 ac5f0004 sw $ra, 4($v0)",
+        "1508a294 ac5f0008 sw $ra, 8($v0)",
+        "1508a298 15a4fffa bne $t5, $a0, 0x1508a284",
+        "1508a29c ac5f000c sw $ra, 0xc($v0)",
+        "1508a2a0 1000010b b 0x1508a6d0",
+        "1508a2a4 00001025 move $v0, $zero",
+        "1508a2a8 8fb90078 lw $t9, 0x78($sp)",
+        "1508a2ac 00067080 sll $t6, $a2, 2",
+        "1508a2b0 afae0040 sw $t6, 0x40($sp)",
+        "1508a2b4 032e7821 addu $t7, $t9, $t6"
+      ]
+    },
+    {
+      "pc": "0x1508a29c",
+      "offsets": [
+        "0x5e8"
+      ],
+      "context": [
+        "1508a274 01408825 move $s1, $t2",
+        "1508a278 000a7880 sll $t7, $t2, 2",
+        "1508a27c 016f1821 addu $v1, $t3, $t7",
+        "1508a280 24040040 addiu $a0, $zero, 0x40",
+        "1508a284 006d1021 addu $v0, $v1, $t5",
+        "1508a288 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a28c ac5f0000 sw $ra, ($v0)",
+        "1508a290 ac5f0004 sw $ra, 4($v0)",
+        "1508a294 ac5f0008 sw $ra, 8($v0)",
+        "1508a298 15a4fffa bne $t5, $a0, 0x1508a284",
+        "1508a29c ac5f000c sw $ra, 0xc($v0)",
+        "1508a2a0 1000010b b 0x1508a6d0",
+        "1508a2a4 00001025 move $v0, $zero",
+        "1508a2a8 8fb90078 lw $t9, 0x78($sp)",
+        "1508a2ac 00067080 sll $t6, $a2, 2",
+        "1508a2b0 afae0040 sw $t6, 0x40($sp)",
+        "1508a2b4 032e7821 addu $t7, $t9, $t6",
+        "1508a2b8 8df80000 lw $t8, ($t7)",
+        "1508a2bc 004ec821 addu $t9, $v0, $t6"
+      ]
+    },
+    {
+      "pc": "0x1508a51c",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508a4f4 460a4402 mul.s $f16, $f8, $f10",
+        "1508a4f8 4600848d trunc.w.s $f18, $f16",
+        "1508a4fc 44089000 mfc1 $t0, $f18",
+        "1508a500 00000000 nop ",
+        "1508a504 05020045 bltzl $t0, 0x1508a61c",
+        "1508a508 0257082a slt $at, $s2, $s7",
+        "1508a50c 19800012 blez $t4, 0x1508a558",
+        "1508a510 00003025 move $a2, $zero",
+        "1508a514 000ac880 sll $t9, $t2, 2",
+        "1508a518 01397021 addu $t6, $t1, $t9",
+        "1508a51c 8dcf0000 lw $t7, ($t6)",
+        "1508a520 01e8082a slt $at, $t7, $t0",
+        "1508a524 5020000d beql $at, $zero, 0x1508a55c",
+        "1508a528 00cc082a slt $at, $a2, $t4",
+        "1508a52c 24c60001 addiu $a2, $a2, 1",
+        "1508a530 00cc082a slt $at, $a2, $t4",
+        "1508a534 10200008 beqz $at, 0x1508a558",
+        "1508a538 0011c080 sll $t8, $s1, 2",
+        "1508a53c 0138c821 addu $t9, $t1, $t8"
+      ]
+    },
+    {
+      "pc": "0x1508a548",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508a520 01e8082a slt $at, $t7, $t0",
+        "1508a524 5020000d beql $at, $zero, 0x1508a55c",
+        "1508a528 00cc082a slt $at, $a2, $t4",
+        "1508a52c 24c60001 addiu $a2, $a2, 1",
+        "1508a530 00cc082a slt $at, $a2, $t4",
+        "1508a534 10200008 beqz $at, 0x1508a558",
+        "1508a538 0011c080 sll $t8, $s1, 2",
+        "1508a53c 0138c821 addu $t9, $t1, $t8",
+        "1508a540 00067080 sll $t6, $a2, 2",
+        "1508a544 032e7821 addu $t7, $t9, $t6",
+        "1508a548 8df80000 lw $t8, ($t7)",
+        "1508a54c 0308082a slt $at, $t8, $t0",
+        "1508a550 5420fff7 bnel $at, $zero, 0x1508a530",
+        "1508a554 24c60001 addiu $a2, $a2, 1",
+        "1508a558 00cc082a slt $at, $a2, $t4",
+        "1508a55c 10200027 beqz $at, 0x1508a5fc",
+        "1508a560 01802825 move $a1, $t4",
+        "1508a564 01861023 subu $v0, $t4, $a2",
+        "1508a568 30590003 andi $t9, $v0, 3"
+      ]
+    },
+    {
+      "pc": "0x1508a584",
+      "offsets": [
+        "0x5d8"
+      ],
+      "context": [
+        "1508a55c 10200027 beqz $at, 0x1508a5fc",
+        "1508a560 01802825 move $a1, $t4",
+        "1508a564 01861023 subu $v0, $t4, $a2",
+        "1508a568 30590003 andi $t9, $v0, 3",
+        "1508a56c 00191023 negu $v0, $t9",
+        "1508a570 1040000c beqz $v0, 0x1508a5a4",
+        "1508a574 004c3821 addu $a3, $v0, $t4",
+        "1508a578 01452021 addu $a0, $t2, $a1",
+        "1508a57c 00047080 sll $t6, $a0, 2",
+        "1508a580 016e1021 addu $v0, $t3, $t6",
+        "1508a584 8c4ffffc lw $t7, -4($v0)",
+        "1508a588 012e1821 addu $v1, $t1, $t6",
+        "1508a58c 24a5ffff addiu $a1, $a1, -1",
+        "1508a590 ac4f0000 sw $t7, ($v0)",
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1"
+      ]
+    },
+    {
+      "pc": "0x1508a590",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a568 30590003 andi $t9, $v0, 3",
+        "1508a56c 00191023 negu $v0, $t9",
+        "1508a570 1040000c beqz $v0, 0x1508a5a4",
+        "1508a574 004c3821 addu $a3, $v0, $t4",
+        "1508a578 01452021 addu $a0, $t2, $a1",
+        "1508a57c 00047080 sll $t6, $a0, 2",
+        "1508a580 016e1021 addu $v0, $t3, $t6",
+        "1508a584 8c4ffffc lw $t7, -4($v0)",
+        "1508a588 012e1821 addu $v1, $t1, $t6",
+        "1508a58c 24a5ffff addiu $a1, $a1, -1",
+        "1508a590 ac4f0000 sw $t7, ($v0)",
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)"
+      ]
+    },
+    {
+      "pc": "0x1508a594",
+      "offsets": [
+        "0x9d8"
+      ],
+      "context": [
+        "1508a56c 00191023 negu $v0, $t9",
+        "1508a570 1040000c beqz $v0, 0x1508a5a4",
+        "1508a574 004c3821 addu $a3, $v0, $t4",
+        "1508a578 01452021 addu $a0, $t2, $a1",
+        "1508a57c 00047080 sll $t6, $a0, 2",
+        "1508a580 016e1021 addu $v0, $t3, $t6",
+        "1508a584 8c4ffffc lw $t7, -4($v0)",
+        "1508a588 012e1821 addu $v1, $t1, $t6",
+        "1508a58c 24a5ffff addiu $a1, $a1, -1",
+        "1508a590 ac4f0000 sw $t7, ($v0)",
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9"
+      ]
+    },
+    {
+      "pc": "0x1508a59c",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508a574 004c3821 addu $a3, $v0, $t4",
+        "1508a578 01452021 addu $a0, $t2, $a1",
+        "1508a57c 00047080 sll $t6, $a0, 2",
+        "1508a580 016e1021 addu $v0, $t3, $t6",
+        "1508a584 8c4ffffc lw $t7, -4($v0)",
+        "1508a588 012e1821 addu $v1, $t1, $t6",
+        "1508a58c 24a5ffff addiu $a1, $a1, -1",
+        "1508a590 ac4f0000 sw $t7, ($v0)",
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)"
+      ]
+    },
+    {
+      "pc": "0x1508a5b0",
+      "offsets": [
+        "0x5d8"
+      ],
+      "context": [
+        "1508a588 012e1821 addu $v1, $t1, $t6",
+        "1508a58c 24a5ffff addiu $a1, $a1, -1",
+        "1508a590 ac4f0000 sw $t7, ($v0)",
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a5bc",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a594 8c78fffc lw $t8, -4($v1)",
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)"
+      ]
+    },
+    {
+      "pc": "0x1508a5c0",
+      "offsets": [
+        "0x9d8"
+      ],
+      "context": [
+        "1508a598 14e5fff7 bne $a3, $a1, 0x1508a578",
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a5c4",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508a59c ac780000 sw $t8, ($v1)",
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a5c8",
+      "offsets": [
+        "0x5d4"
+      ],
+      "context": [
+        "1508a5a0 10c50016 beq $a2, $a1, 0x1508a5fc",
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)"
+      ]
+    },
+    {
+      "pc": "0x1508a5cc",
+      "offsets": [
+        "0x5d8"
+      ],
+      "context": [
+        "1508a5a4 01452021 addu $a0, $t2, $a1",
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)"
+      ]
+    },
+    {
+      "pc": "0x1508a5d0",
+      "offsets": [
+        "0x9d4"
+      ],
+      "context": [
+        "1508a5a8 0004c880 sll $t9, $a0, 2",
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a5d4",
+      "offsets": [
+        "0x9d8"
+      ],
+      "context": [
+        "1508a5ac 01791021 addu $v0, $t3, $t9",
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4"
+      ]
+    },
+    {
+      "pc": "0x1508a5d8",
+      "offsets": [
+        "0x5d0"
+      ],
+      "context": [
+        "1508a5b0 8c4efffc lw $t6, -4($v0)",
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508a5dc",
+      "offsets": [
+        "0x5d4"
+      ],
+      "context": [
+        "1508a5b4 01391821 addu $v1, $t1, $t9",
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2"
+      ]
+    },
+    {
+      "pc": "0x1508a5e0",
+      "offsets": [
+        "0x9d0"
+      ],
+      "context": [
+        "1508a5b8 24a5fffc addiu $a1, $a1, -4",
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2"
+      ]
+    },
+    {
+      "pc": "0x1508a5e4",
+      "offsets": [
+        "0x9d4"
+      ],
+      "context": [
+        "1508a5bc ac4e0000 sw $t6, ($v0)",
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6"
+      ]
+    },
+    {
+      "pc": "0x1508a5e8",
+      "offsets": [
+        "0x5cc"
+      ],
+      "context": [
+        "1508a5c0 8c6ffffc lw $t7, -4($v1)",
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)"
+      ]
+    },
+    {
+      "pc": "0x1508a5ec",
+      "offsets": [
+        "0x5d0"
+      ],
+      "context": [
+        "1508a5c4 ac6f0000 sw $t7, ($v1)",
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)",
+        "1508a60c 012ec021 addu $t8, $t1, $t6"
+      ]
+    },
+    {
+      "pc": "0x1508a5f0",
+      "offsets": [
+        "0x9cc"
+      ],
+      "context": [
+        "1508a5c8 8c58fff8 lw $t8, -8($v0)",
+        "1508a5cc ac58fffc sw $t8, -4($v0)",
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)",
+        "1508a60c 012ec021 addu $t8, $t1, $t6",
+        "1508a610 258c0001 addiu $t4, $t4, 1"
+      ]
+    },
+    {
+      "pc": "0x1508a5f8",
+      "offsets": [
+        "0x9d0"
+      ],
+      "context": [
+        "1508a5d0 8c79fff8 lw $t9, -8($v1)",
+        "1508a5d4 ac79fffc sw $t9, -4($v1)",
+        "1508a5d8 8c4efff4 lw $t6, -0xc($v0)",
+        "1508a5dc ac4efff8 sw $t6, -8($v0)",
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)",
+        "1508a60c 012ec021 addu $t8, $t1, $t6",
+        "1508a610 258c0001 addiu $t4, $t4, 1",
+        "1508a614 af080000 sw $t0, ($t8)",
+        "1508a618 0257082a slt $at, $s2, $s7"
+      ]
+    },
+    {
+      "pc": "0x1508a608",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a5e0 8c6ffff4 lw $t7, -0xc($v1)",
+        "1508a5e4 ac6ffff8 sw $t7, -8($v1)",
+        "1508a5e8 8c58fff0 lw $t8, -0x10($v0)",
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)",
+        "1508a60c 012ec021 addu $t8, $t1, $t6",
+        "1508a610 258c0001 addiu $t4, $t4, 1",
+        "1508a614 af080000 sw $t0, ($t8)",
+        "1508a618 0257082a slt $at, $s2, $s7",
+        "1508a61c 50200003 beql $at, $zero, 0x1508a62c",
+        "1508a620 8fb90070 lw $t9, 0x70($sp)",
+        "1508a624 0240b825 move $s7, $s2",
+        "1508a628 8fb90070 lw $t9, 0x70($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508a614",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508a5ec ac58fff4 sw $t8, -0xc($v0)",
+        "1508a5f0 8c79fff0 lw $t9, -0x10($v1)",
+        "1508a5f4 14c5ffeb bne $a2, $a1, 0x1508a5a4",
+        "1508a5f8 ac79fff4 sw $t9, -0xc($v1)",
+        "1508a5fc 01461021 addu $v0, $t2, $a2",
+        "1508a600 00027080 sll $t6, $v0, 2",
+        "1508a604 016e7821 addu $t7, $t3, $t6",
+        "1508a608 adf00000 sw $s0, ($t7)",
+        "1508a60c 012ec021 addu $t8, $t1, $t6",
+        "1508a610 258c0001 addiu $t4, $t4, 1",
+        "1508a614 af080000 sw $t0, ($t8)",
+        "1508a618 0257082a slt $at, $s2, $s7",
+        "1508a61c 50200003 beql $at, $zero, 0x1508a62c",
+        "1508a620 8fb90070 lw $t9, 0x70($sp)",
+        "1508a624 0240b825 move $s7, $s2",
+        "1508a628 8fb90070 lw $t9, 0x70($sp)",
+        "1508a62c 26100001 addiu $s0, $s0, 1",
+        "1508a630 25ad0004 addiu $t5, $t5, 4",
+        "1508a634 1619ff2f bne $s0, $t9, 0x1508a2f4"
+      ]
+    },
+    {
+      "pc": "0x1508a674",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a64c 24050010 addiu $a1, $zero, 0x10",
+        "1508a650 00ac2023 subu $a0, $a1, $t4",
+        "1508a654 308e0003 andi $t6, $a0, 3",
+        "1508a658 11c0000a beqz $t6, 0x1508a684",
+        "1508a65c 01cc1021 addu $v0, $t6, $t4",
+        "1508a660 000a7880 sll $t7, $t2, 2",
+        "1508a664 016f1821 addu $v1, $t3, $t7",
+        "1508a668 000c6880 sll $t5, $t4, 2",
+        "1508a66c 006dc021 addu $t8, $v1, $t5",
+        "1508a670 26100001 addiu $s0, $s0, 1",
+        "1508a674 af1f0000 sw $ra, ($t8)",
+        "1508a678 1450fffc bne $v0, $s0, 0x1508a66c",
+        "1508a67c 25ad0004 addiu $t5, $t5, 4",
+        "1508a680 1205000b beq $s0, $a1, 0x1508a6b0",
+        "1508a684 000ac880 sll $t9, $t2, 2",
+        "1508a688 01791821 addu $v1, $t3, $t9",
+        "1508a68c 00106880 sll $t5, $s0, 2",
+        "1508a690 24040040 addiu $a0, $zero, 0x40",
+        "1508a694 006d1021 addu $v0, $v1, $t5"
+      ]
+    },
+    {
+      "pc": "0x1508a69c",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508a674 af1f0000 sw $ra, ($t8)",
+        "1508a678 1450fffc bne $v0, $s0, 0x1508a66c",
+        "1508a67c 25ad0004 addiu $t5, $t5, 4",
+        "1508a680 1205000b beq $s0, $a1, 0x1508a6b0",
+        "1508a684 000ac880 sll $t9, $t2, 2",
+        "1508a688 01791821 addu $v1, $t3, $t9",
+        "1508a68c 00106880 sll $t5, $s0, 2",
+        "1508a690 24040040 addiu $a0, $zero, 0x40",
+        "1508a694 006d1021 addu $v0, $v1, $t5",
+        "1508a698 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a69c ac5f0000 sw $ra, ($v0)",
+        "1508a6a0 ac5f0004 sw $ra, 4($v0)",
+        "1508a6a4 ac5f0008 sw $ra, 8($v0)",
+        "1508a6a8 15a4fffa bne $t5, $a0, 0x1508a694",
+        "1508a6ac ac5f000c sw $ra, 0xc($v0)",
+        "1508a6b0 3c02800d lui $v0, 0x800d",
+        "1508a6b4 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508a6b8 8faf0040 lw $t7, 0x40($sp)",
+        "1508a6bc 244e051c addiu $t6, $v0, 0x51c"
+      ]
+    },
+    {
+      "pc": "0x1508a6a0",
+      "offsets": [
+        "0x5e0"
+      ],
+      "context": [
+        "1508a678 1450fffc bne $v0, $s0, 0x1508a66c",
+        "1508a67c 25ad0004 addiu $t5, $t5, 4",
+        "1508a680 1205000b beq $s0, $a1, 0x1508a6b0",
+        "1508a684 000ac880 sll $t9, $t2, 2",
+        "1508a688 01791821 addu $v1, $t3, $t9",
+        "1508a68c 00106880 sll $t5, $s0, 2",
+        "1508a690 24040040 addiu $a0, $zero, 0x40",
+        "1508a694 006d1021 addu $v0, $v1, $t5",
+        "1508a698 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a69c ac5f0000 sw $ra, ($v0)",
+        "1508a6a0 ac5f0004 sw $ra, 4($v0)",
+        "1508a6a4 ac5f0008 sw $ra, 8($v0)",
+        "1508a6a8 15a4fffa bne $t5, $a0, 0x1508a694",
+        "1508a6ac ac5f000c sw $ra, 0xc($v0)",
+        "1508a6b0 3c02800d lui $v0, 0x800d",
+        "1508a6b4 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508a6b8 8faf0040 lw $t7, 0x40($sp)",
+        "1508a6bc 244e051c addiu $t6, $v0, 0x51c",
+        "1508a6c0 11c00002 beqz $t6, 0x1508a6cc"
+      ]
+    },
+    {
+      "pc": "0x1508a6a4",
+      "offsets": [
+        "0x5e4"
+      ],
+      "context": [
+        "1508a67c 25ad0004 addiu $t5, $t5, 4",
+        "1508a680 1205000b beq $s0, $a1, 0x1508a6b0",
+        "1508a684 000ac880 sll $t9, $t2, 2",
+        "1508a688 01791821 addu $v1, $t3, $t9",
+        "1508a68c 00106880 sll $t5, $s0, 2",
+        "1508a690 24040040 addiu $a0, $zero, 0x40",
+        "1508a694 006d1021 addu $v0, $v1, $t5",
+        "1508a698 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a69c ac5f0000 sw $ra, ($v0)",
+        "1508a6a0 ac5f0004 sw $ra, 4($v0)",
+        "1508a6a4 ac5f0008 sw $ra, 8($v0)",
+        "1508a6a8 15a4fffa bne $t5, $a0, 0x1508a694",
+        "1508a6ac ac5f000c sw $ra, 0xc($v0)",
+        "1508a6b0 3c02800d lui $v0, 0x800d",
+        "1508a6b4 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508a6b8 8faf0040 lw $t7, 0x40($sp)",
+        "1508a6bc 244e051c addiu $t6, $v0, 0x51c",
+        "1508a6c0 11c00002 beqz $t6, 0x1508a6cc",
+        "1508a6c4 004fc021 addu $t8, $v0, $t7"
+      ]
+    },
+    {
+      "pc": "0x1508a6ac",
+      "offsets": [
+        "0x5e8"
+      ],
+      "context": [
+        "1508a684 000ac880 sll $t9, $t2, 2",
+        "1508a688 01791821 addu $v1, $t3, $t9",
+        "1508a68c 00106880 sll $t5, $s0, 2",
+        "1508a690 24040040 addiu $a0, $zero, 0x40",
+        "1508a694 006d1021 addu $v0, $v1, $t5",
+        "1508a698 25ad0010 addiu $t5, $t5, 0x10",
+        "1508a69c ac5f0000 sw $ra, ($v0)",
+        "1508a6a0 ac5f0004 sw $ra, 4($v0)",
+        "1508a6a4 ac5f0008 sw $ra, 8($v0)",
+        "1508a6a8 15a4fffa bne $t5, $a0, 0x1508a694",
+        "1508a6ac ac5f000c sw $ra, 0xc($v0)",
+        "1508a6b0 3c02800d lui $v0, 0x800d",
+        "1508a6b4 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508a6b8 8faf0040 lw $t7, 0x40($sp)",
+        "1508a6bc 244e051c addiu $t6, $v0, 0x51c",
+        "1508a6c0 11c00002 beqz $t6, 0x1508a6cc",
+        "1508a6c4 004fc021 addu $t8, $v0, $t7",
+        "1508a6c8 af17051c sw $s7, 0x51c($t8)",
+        "1508a6cc 00001025 move $v0, $zero"
+      ]
+    },
+    {
+      "pc": "0x1508a2cc",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508a2a4 00001025 move $v0, $zero",
+        "1508a2a8 8fb90078 lw $t9, 0x78($sp)",
+        "1508a2ac 00067080 sll $t6, $a2, 2",
+        "1508a2b0 afae0040 sw $t6, 0x40($sp)",
+        "1508a2b4 032e7821 addu $t7, $t9, $t6",
+        "1508a2b8 8df80000 lw $t8, ($t7)",
+        "1508a2bc 004ec821 addu $t9, $v0, $t6",
+        "1508a2c0 00008025 move $s0, $zero",
+        "1508a2c4 afb8008c sw $t8, 0x8c($sp)",
+        "1508a2c8 8fb80070 lw $t8, 0x70($sp)",
+        "1508a2cc 8f2f16c0 lw $t7, 0x16c0($t9)",
+        "1508a2d0 afa60088 sw $a2, 0x88($sp)",
+        "1508a2d4 1b0000d9 blez $t8, 0x1508a63c",
+        "1508a2d8 afaf0084 sw $t7, 0x84($sp)",
+        "1508a2dc 3c148042 lui $s4, 0x8042",
+        "1508a2e0 26948000 addiu $s4, $s4, -0x8000",
+        "1508a2e4 00006825 move $t5, $zero",
+        "1508a2e8 00a09825 move $s3, $a1",
+        "1508a2ec 2415032c addiu $s5, $zero, 0x32c"
+      ]
+    },
+    {
+      "pc": "0x1508c0ac",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508c084 8f2e0000 lw $t6, ($t9)",
+        "1508c088 00071100 sll $v0, $a3, 4",
+        "1508c08c 01003025 move $a2, $t0",
+        "1508c090 12ae0022 beq $s5, $t6, 0x1508c11c",
+        "1508c094 24450010 addiu $a1, $v0, 0x10",
+        "1508c098 0045082a slt $at, $v0, $a1",
+        "1508c09c 10200016 beqz $at, 0x1508c0f8",
+        "1508c0a0 00402025 move $a0, $v0",
+        "1508c0a4 00027880 sll $t7, $v0, 2",
+        "1508c0a8 014fc021 addu $t8, $t2, $t7",
+        "1508c0ac 8f190000 lw $t9, ($t8)",
+        "1508c0b0 00021080 sll $v0, $v0, 2",
+        "1508c0b4 01427021 addu $t6, $t2, $v0",
+        "1508c0b8 1119000f beq $t0, $t9, 0x1508c0f8",
+        "1508c0bc 00000000 nop ",
+        "1508c0c0 8dc30000 lw $v1, ($t6)",
+        "1508c0c4 15230005 bne $t1, $v1, 0x1508c0dc",
+        "1508c0c8 24840001 addiu $a0, $a0, 1",
+        "1508c0cc 01627821 addu $t7, $t3, $v0"
+      ]
+    },
+    {
+      "pc": "0x1508c0c0",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508c098 0045082a slt $at, $v0, $a1",
+        "1508c09c 10200016 beqz $at, 0x1508c0f8",
+        "1508c0a0 00402025 move $a0, $v0",
+        "1508c0a4 00027880 sll $t7, $v0, 2",
+        "1508c0a8 014fc021 addu $t8, $t2, $t7",
+        "1508c0ac 8f190000 lw $t9, ($t8)",
+        "1508c0b0 00021080 sll $v0, $v0, 2",
+        "1508c0b4 01427021 addu $t6, $t2, $v0",
+        "1508c0b8 1119000f beq $t0, $t9, 0x1508c0f8",
+        "1508c0bc 00000000 nop ",
+        "1508c0c0 8dc30000 lw $v1, ($t6)",
+        "1508c0c4 15230005 bne $t1, $v1, 0x1508c0dc",
+        "1508c0c8 24840001 addiu $a0, $a0, 1",
+        "1508c0cc 01627821 addu $t7, $t3, $v0",
+        "1508c0d0 8de60000 lw $a2, ($t7)",
+        "1508c0d4 10000001 b 0x1508c0dc",
+        "1508c0d8 00a02025 move $a0, $a1",
+        "1508c0dc 0085082a slt $at, $a0, $a1",
+        "1508c0e0 10200005 beqz $at, 0x1508c0f8"
+      ]
+    },
+    {
+      "pc": "0x1508c0d0",
+      "offsets": [
+        "0x9dc"
+      ],
+      "context": [
+        "1508c0a8 014fc021 addu $t8, $t2, $t7",
+        "1508c0ac 8f190000 lw $t9, ($t8)",
+        "1508c0b0 00021080 sll $v0, $v0, 2",
+        "1508c0b4 01427021 addu $t6, $t2, $v0",
+        "1508c0b8 1119000f beq $t0, $t9, 0x1508c0f8",
+        "1508c0bc 00000000 nop ",
+        "1508c0c0 8dc30000 lw $v1, ($t6)",
+        "1508c0c4 15230005 bne $t1, $v1, 0x1508c0dc",
+        "1508c0c8 24840001 addiu $a0, $a0, 1",
+        "1508c0cc 01627821 addu $t7, $t3, $v0",
+        "1508c0d0 8de60000 lw $a2, ($t7)",
+        "1508c0d4 10000001 b 0x1508c0dc",
+        "1508c0d8 00a02025 move $a0, $a1",
+        "1508c0dc 0085082a slt $at, $a0, $a1",
+        "1508c0e0 10200005 beqz $at, 0x1508c0f8",
+        "1508c0e4 00041080 sll $v0, $a0, 2",
+        "1508c0e8 0142c021 addu $t8, $t2, $v0",
+        "1508c0ec 8f030000 lw $v1, ($t8)",
+        "1508c0f0 1503fff4 bne $t0, $v1, 0x1508c0c4"
+      ]
+    },
+    {
+      "pc": "0x1508c0ec",
+      "offsets": [
+        "0x5dc"
+      ],
+      "context": [
+        "1508c0c4 15230005 bne $t1, $v1, 0x1508c0dc",
+        "1508c0c8 24840001 addiu $a0, $a0, 1",
+        "1508c0cc 01627821 addu $t7, $t3, $v0",
+        "1508c0d0 8de60000 lw $a2, ($t7)",
+        "1508c0d4 10000001 b 0x1508c0dc",
+        "1508c0d8 00a02025 move $a0, $a1",
+        "1508c0dc 0085082a slt $at, $a0, $a1",
+        "1508c0e0 10200005 beqz $at, 0x1508c0f8",
+        "1508c0e4 00041080 sll $v0, $a0, 2",
+        "1508c0e8 0142c021 addu $t8, $t2, $v0",
+        "1508c0ec 8f030000 lw $v1, ($t8)",
+        "1508c0f0 1503fff4 bne $t0, $v1, 0x1508c0c4",
+        "1508c0f4 00000000 nop ",
+        "1508c0f8 10c80008 beq $a2, $t0, 0x1508c11c",
+        "1508c0fc 0247c821 addu $t9, $s2, $a3",
+        "1508c100 832e0000 lb $t6, ($t9)",
+        "1508c104 01c63004 sllv $a2, $a2, $t6",
+        "1508c108 00d0082a slt $at, $a2, $s0",
+        "1508c10c 50200004 beql $at, $zero, 0x1508c120"
+      ]
+    },
+    {
+      "pc": "0x1508c528",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c500 00000000 nop ",
+        "1508c504 00004025 move $t0, $zero",
+        "1508c508 11000013 beqz $t0, 0x1508c558",
+        "1508c50c 3c04800d lui $a0, 0x800d",
+        "1508c510 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c514 248423b0 addiu $a0, $a0, 0x23b0",
+        "1508c518 8c980000 lw $t8, ($a0)",
+        "1508c51c 00065880 sll $t3, $a2, 2",
+        "1508c520 240c0001 addiu $t4, $zero, 1",
+        "1508c524 030b1021 addu $v0, $t8, $t3",
+        "1508c528 8c4a16c0 lw $t2, 0x16c0($v0)",
+        "1508c52c 012c6804 sllv $t5, $t4, $t1",
+        "1508c530 0009c880 sll $t9, $t1, 2",
+        "1508c534 014d7025 or $t6, $t2, $t5",
+        "1508c538 ac4e16c0 sw $t6, 0x16c0($v0)",
+        "1508c53c 8c8f0000 lw $t7, ($a0)",
+        "1508c540 240b0001 addiu $t3, $zero, 1",
+        "1508c544 00cb6004 sllv $t4, $t3, $a2",
+        "1508c548 01f91821 addu $v1, $t7, $t9"
+      ]
+    },
+    {
+      "pc": "0x1508c538",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c510 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c514 248423b0 addiu $a0, $a0, 0x23b0",
+        "1508c518 8c980000 lw $t8, ($a0)",
+        "1508c51c 00065880 sll $t3, $a2, 2",
+        "1508c520 240c0001 addiu $t4, $zero, 1",
+        "1508c524 030b1021 addu $v0, $t8, $t3",
+        "1508c528 8c4a16c0 lw $t2, 0x16c0($v0)",
+        "1508c52c 012c6804 sllv $t5, $t4, $t1",
+        "1508c530 0009c880 sll $t9, $t1, 2",
+        "1508c534 014d7025 or $t6, $t2, $t5",
+        "1508c538 ac4e16c0 sw $t6, 0x16c0($v0)",
+        "1508c53c 8c8f0000 lw $t7, ($a0)",
+        "1508c540 240b0001 addiu $t3, $zero, 1",
+        "1508c544 00cb6004 sllv $t4, $t3, $a2",
+        "1508c548 01f91821 addu $v1, $t7, $t9",
+        "1508c54c 8c7816c0 lw $t8, 0x16c0($v1)",
+        "1508c550 030c5025 or $t2, $t8, $t4",
+        "1508c554 ac6a16c0 sw $t2, 0x16c0($v1)",
+        "1508c558 8fad00a0 lw $t5, 0xa0($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508c54c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c524 030b1021 addu $v0, $t8, $t3",
+        "1508c528 8c4a16c0 lw $t2, 0x16c0($v0)",
+        "1508c52c 012c6804 sllv $t5, $t4, $t1",
+        "1508c530 0009c880 sll $t9, $t1, 2",
+        "1508c534 014d7025 or $t6, $t2, $t5",
+        "1508c538 ac4e16c0 sw $t6, 0x16c0($v0)",
+        "1508c53c 8c8f0000 lw $t7, ($a0)",
+        "1508c540 240b0001 addiu $t3, $zero, 1",
+        "1508c544 00cb6004 sllv $t4, $t3, $a2",
+        "1508c548 01f91821 addu $v1, $t7, $t9",
+        "1508c54c 8c7816c0 lw $t8, 0x16c0($v1)",
+        "1508c550 030c5025 or $t2, $t8, $t4",
+        "1508c554 ac6a16c0 sw $t2, 0x16c0($v1)",
+        "1508c558 8fad00a0 lw $t5, 0xa0($sp)",
+        "1508c55c 3c04800d lui $a0, 0x800d",
+        "1508c560 248423b0 addiu $a0, $a0, 0x23b0",
+        "1508c564 11a00010 beqz $t5, 0x1508c5a8",
+        "1508c568 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c56c 8c8e0000 lw $t6, ($a0)"
+      ]
+    },
+    {
+      "pc": "0x1508c554",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c52c 012c6804 sllv $t5, $t4, $t1",
+        "1508c530 0009c880 sll $t9, $t1, 2",
+        "1508c534 014d7025 or $t6, $t2, $t5",
+        "1508c538 ac4e16c0 sw $t6, 0x16c0($v0)",
+        "1508c53c 8c8f0000 lw $t7, ($a0)",
+        "1508c540 240b0001 addiu $t3, $zero, 1",
+        "1508c544 00cb6004 sllv $t4, $t3, $a2",
+        "1508c548 01f91821 addu $v1, $t7, $t9",
+        "1508c54c 8c7816c0 lw $t8, 0x16c0($v1)",
+        "1508c550 030c5025 or $t2, $t8, $t4",
+        "1508c554 ac6a16c0 sw $t2, 0x16c0($v1)",
+        "1508c558 8fad00a0 lw $t5, 0xa0($sp)",
+        "1508c55c 3c04800d lui $a0, 0x800d",
+        "1508c560 248423b0 addiu $a0, $a0, 0x23b0",
+        "1508c564 11a00010 beqz $t5, 0x1508c5a8",
+        "1508c568 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c56c 8c8e0000 lw $t6, ($a0)",
+        "1508c570 00067880 sll $t7, $a2, 2",
+        "1508c574 3c050001 lui $a1, 1"
+      ]
+    },
+    {
+      "pc": "0x1508c57c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c554 ac6a16c0 sw $t2, 0x16c0($v1)",
+        "1508c558 8fad00a0 lw $t5, 0xa0($sp)",
+        "1508c55c 3c04800d lui $a0, 0x800d",
+        "1508c560 248423b0 addiu $a0, $a0, 0x23b0",
+        "1508c564 11a00010 beqz $t5, 0x1508c5a8",
+        "1508c568 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c56c 8c8e0000 lw $t6, ($a0)",
+        "1508c570 00067880 sll $t7, $a2, 2",
+        "1508c574 3c050001 lui $a1, 1",
+        "1508c578 01cf1021 addu $v0, $t6, $t7",
+        "1508c57c 8c5916c0 lw $t9, 0x16c0($v0)",
+        "1508c580 01255804 sllv $t3, $a1, $t1",
+        "1508c584 00095080 sll $t2, $t1, 2",
+        "1508c588 032bc025 or $t8, $t9, $t3",
+        "1508c58c ac5816c0 sw $t8, 0x16c0($v0)",
+        "1508c590 8c8c0000 lw $t4, ($a0)",
+        "1508c594 00c57004 sllv $t6, $a1, $a2",
+        "1508c598 018a1821 addu $v1, $t4, $t2",
+        "1508c59c 8c6d16c0 lw $t5, 0x16c0($v1)"
+      ]
+    },
+    {
+      "pc": "0x1508c58c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c564 11a00010 beqz $t5, 0x1508c5a8",
+        "1508c568 8fa600a8 lw $a2, 0xa8($sp)",
+        "1508c56c 8c8e0000 lw $t6, ($a0)",
+        "1508c570 00067880 sll $t7, $a2, 2",
+        "1508c574 3c050001 lui $a1, 1",
+        "1508c578 01cf1021 addu $v0, $t6, $t7",
+        "1508c57c 8c5916c0 lw $t9, 0x16c0($v0)",
+        "1508c580 01255804 sllv $t3, $a1, $t1",
+        "1508c584 00095080 sll $t2, $t1, 2",
+        "1508c588 032bc025 or $t8, $t9, $t3",
+        "1508c58c ac5816c0 sw $t8, 0x16c0($v0)",
+        "1508c590 8c8c0000 lw $t4, ($a0)",
+        "1508c594 00c57004 sllv $t6, $a1, $a2",
+        "1508c598 018a1821 addu $v1, $t4, $t2",
+        "1508c59c 8c6d16c0 lw $t5, 0x16c0($v1)",
+        "1508c5a0 01ae7825 or $t7, $t5, $t6",
+        "1508c5a4 ac6f16c0 sw $t7, 0x16c0($v1)",
+        "1508c5a8 8fbf0044 lw $ra, 0x44($sp)",
+        "1508c5ac 27bd00a8 addiu $sp, $sp, 0xa8"
+      ]
+    },
+    {
+      "pc": "0x1508c59c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c574 3c050001 lui $a1, 1",
+        "1508c578 01cf1021 addu $v0, $t6, $t7",
+        "1508c57c 8c5916c0 lw $t9, 0x16c0($v0)",
+        "1508c580 01255804 sllv $t3, $a1, $t1",
+        "1508c584 00095080 sll $t2, $t1, 2",
+        "1508c588 032bc025 or $t8, $t9, $t3",
+        "1508c58c ac5816c0 sw $t8, 0x16c0($v0)",
+        "1508c590 8c8c0000 lw $t4, ($a0)",
+        "1508c594 00c57004 sllv $t6, $a1, $a2",
+        "1508c598 018a1821 addu $v1, $t4, $t2",
+        "1508c59c 8c6d16c0 lw $t5, 0x16c0($v1)",
+        "1508c5a0 01ae7825 or $t7, $t5, $t6",
+        "1508c5a4 ac6f16c0 sw $t7, 0x16c0($v1)",
+        "1508c5a8 8fbf0044 lw $ra, 0x44($sp)",
+        "1508c5ac 27bd00a8 addiu $sp, $sp, 0xa8",
+        "1508c5b0 03e00008 jr $ra",
+        "1508c5b4 00000000 nop ",
+        "1508c5b8 27bdff40 addiu $sp, $sp, -0xc0",
+        "1508c5bc afb60040 sw $s6, 0x40($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508c5a4",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c57c 8c5916c0 lw $t9, 0x16c0($v0)",
+        "1508c580 01255804 sllv $t3, $a1, $t1",
+        "1508c584 00095080 sll $t2, $t1, 2",
+        "1508c588 032bc025 or $t8, $t9, $t3",
+        "1508c58c ac5816c0 sw $t8, 0x16c0($v0)",
+        "1508c590 8c8c0000 lw $t4, ($a0)",
+        "1508c594 00c57004 sllv $t6, $a1, $a2",
+        "1508c598 018a1821 addu $v1, $t4, $t2",
+        "1508c59c 8c6d16c0 lw $t5, 0x16c0($v1)",
+        "1508c5a0 01ae7825 or $t7, $t5, $t6",
+        "1508c5a4 ac6f16c0 sw $t7, 0x16c0($v1)",
+        "1508c5a8 8fbf0044 lw $ra, 0x44($sp)",
+        "1508c5ac 27bd00a8 addiu $sp, $sp, 0xa8",
+        "1508c5b0 03e00008 jr $ra",
+        "1508c5b4 00000000 nop ",
+        "1508c5b8 27bdff40 addiu $sp, $sp, -0xc0",
+        "1508c5bc afb60040 sw $s6, 0x40($sp)",
+        "1508c5c0 3c16800d lui $s6, 0x800d",
+        "1508c5c4 26d623b0 addiu $s6, $s6, 0x23b0"
+      ]
+    },
+    {
+      "pc": "0x1508c8d0",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c8a8 00002025 move $a0, $zero",
+        "1508c8ac 02740019 multu $s3, $s4",
+        "1508c8b0 24920001 addiu $s2, $a0, 1",
+        "1508c8b4 324500ff andi $a1, $s2, 0xff",
+        "1508c8b8 00a09025 move $s2, $a1",
+        "1508c8bc 00006812 mflo $t5",
+        "1508c8c0 022d8021 addu $s0, $s1, $t5",
+        "1508c8c4 920a0128 lbu $t2, 0x128($s0)",
+        "1508c8c8 00137880 sll $t7, $s3, 2",
+        "1508c8cc 00cf1021 addu $v0, $a2, $t7",
+        "1508c8d0 8c5816c0 lw $t8, 0x16c0($v0)",
+        "1508c8d4 00b5c804 sllv $t9, $s5, $a1",
+        "1508c8d8 03206027 not $t4, $t9",
+        "1508c8dc 030c6824 and $t5, $t8, $t4",
+        "1508c8e0 ac4d16c0 sw $t5, 0x16c0($v0)",
+        "1508c8e4 8ece0000 lw $t6, ($s6)",
+        "1508c8e8 00127880 sll $t7, $s2, 2",
+        "1508c8ec 0275c004 sllv $t8, $s5, $s3",
+        "1508c8f0 01cf1821 addu $v1, $t6, $t7"
+      ]
+    },
+    {
+      "pc": "0x1508c8e0",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c8b8 00a09025 move $s2, $a1",
+        "1508c8bc 00006812 mflo $t5",
+        "1508c8c0 022d8021 addu $s0, $s1, $t5",
+        "1508c8c4 920a0128 lbu $t2, 0x128($s0)",
+        "1508c8c8 00137880 sll $t7, $s3, 2",
+        "1508c8cc 00cf1021 addu $v0, $a2, $t7",
+        "1508c8d0 8c5816c0 lw $t8, 0x16c0($v0)",
+        "1508c8d4 00b5c804 sllv $t9, $s5, $a1",
+        "1508c8d8 03206027 not $t4, $t9",
+        "1508c8dc 030c6824 and $t5, $t8, $t4",
+        "1508c8e0 ac4d16c0 sw $t5, 0x16c0($v0)",
+        "1508c8e4 8ece0000 lw $t6, ($s6)",
+        "1508c8e8 00127880 sll $t7, $s2, 2",
+        "1508c8ec 0275c004 sllv $t8, $s5, $s3",
+        "1508c8f0 01cf1821 addu $v1, $t6, $t7",
+        "1508c8f4 8c7916c0 lw $t9, 0x16c0($v1)",
+        "1508c8f8 03006027 not $t4, $t8",
+        "1508c8fc 24180001 addiu $t8, $zero, 1",
+        "1508c900 240e0001 addiu $t6, $zero, 1"
+      ]
+    },
+    {
+      "pc": "0x1508c8f4",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c8cc 00cf1021 addu $v0, $a2, $t7",
+        "1508c8d0 8c5816c0 lw $t8, 0x16c0($v0)",
+        "1508c8d4 00b5c804 sllv $t9, $s5, $a1",
+        "1508c8d8 03206027 not $t4, $t9",
+        "1508c8dc 030c6824 and $t5, $t8, $t4",
+        "1508c8e0 ac4d16c0 sw $t5, 0x16c0($v0)",
+        "1508c8e4 8ece0000 lw $t6, ($s6)",
+        "1508c8e8 00127880 sll $t7, $s2, 2",
+        "1508c8ec 0275c004 sllv $t8, $s5, $s3",
+        "1508c8f0 01cf1821 addu $v1, $t6, $t7",
+        "1508c8f4 8c7916c0 lw $t9, 0x16c0($v1)",
+        "1508c8f8 03006027 not $t4, $t8",
+        "1508c8fc 24180001 addiu $t8, $zero, 1",
+        "1508c900 240e0001 addiu $t6, $zero, 1",
+        "1508c904 24e70001 addiu $a3, $a3, 1",
+        "1508c908 032c6824 and $t5, $t9, $t4",
+        "1508c90c 00b8c804 sllv $t9, $t8, $a1",
+        "1508c910 026e7804 sllv $t7, $t6, $s3",
+        "1508c914 28e10040 slti $at, $a3, 0x40"
+      ]
+    },
+    {
+      "pc": "0x1508c918",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c8f0 01cf1821 addu $v1, $t6, $t7",
+        "1508c8f4 8c7916c0 lw $t9, 0x16c0($v1)",
+        "1508c8f8 03006027 not $t4, $t8",
+        "1508c8fc 24180001 addiu $t8, $zero, 1",
+        "1508c900 240e0001 addiu $t6, $zero, 1",
+        "1508c904 24e70001 addiu $a3, $a3, 1",
+        "1508c908 032c6824 and $t5, $t9, $t4",
+        "1508c90c 00b8c804 sllv $t9, $t8, $a1",
+        "1508c910 026e7804 sllv $t7, $t6, $s3",
+        "1508c914 28e10040 slti $at, $a3, 0x40",
+        "1508c918 ac6d16c0 sw $t5, 0x16c0($v1)",
+        "1508c91c 02602025 move $a0, $s3",
+        "1508c920 1020000b beqz $at, 0x1508c950",
+        "1508c924 01f94025 or $t0, $t7, $t9",
+        "1508c928 0947ea3d j 0x151fa8f4",
+        "1508c92c 00000000 nop ",
+        "1508c930 55a0ffd0 bnel $t5, $zero, 0x1508c874",
+        "1508c934 82e90000 lb $t1, ($s7)",
+        "1508c938 02540019 multu $s2, $s4"
+      ]
+    },
+    {
+      "pc": "0x1508c994",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508c96c afa200c4 sw $v0, 0xc4($sp)",
+        "1508c970 8ed90000 lw $t9, ($s6)",
+        "1508c974 a3331700 sb $s3, 0x1700($t9)",
+        "1508c978 8ecc0000 lw $t4, ($s6)",
+        "1508c97c a1921701 sb $s2, 0x1701($t4)",
+        "1508c980 8fae00c0 lw $t6, 0xc0($sp)",
+        "1508c984 8ecd0000 lw $t5, ($s6)",
+        "1508c988 d7b40018 ldc1 $f20, 0x18($sp)",
+        "1508c98c 000ec080 sll $t8, $t6, 2",
+        "1508c990 01b87821 addu $t7, $t5, $t8",
+        "1508c994 8de216c0 lw $v0, 0x16c0($t7)",
+        "1508c998 8fbf004c lw $ra, 0x4c($sp)",
+        "1508c99c d7b60020 ldc1 $f22, 0x20($sp)",
+        "1508c9a0 8fb00028 lw $s0, 0x28($sp)",
+        "1508c9a4 8fb1002c lw $s1, 0x2c($sp)",
+        "1508c9a8 8fb20030 lw $s2, 0x30($sp)",
+        "1508c9ac 8fb30034 lw $s3, 0x34($sp)",
+        "1508c9b0 8fb40038 lw $s4, 0x38($sp)",
+        "1508c9b4 8fb5003c lw $s5, 0x3c($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508d4e8",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508d4c0 3c01c248 lui $at, 0xc248",
+        "1508d4c4 44812000 mtc1 $at, $f4",
+        "1508d4c8 3c0f800d lui $t7, 0x800d",
+        "1508d4cc 4604903c c.lt.s $f18, $f4",
+        "1508d4d0 00000000 nop ",
+        "1508d4d4 450200bf bc1fl 0x1508d7d4",
+        "1508d4d8 8ce2031c lw $v0, 0x31c($a3)",
+        "1508d4dc 8def23b0 lw $t7, 0x23b0($t7)",
+        "1508d4e0 8fae00a4 lw $t6, 0xa4($sp)",
+        "1508d4e4 01e8c021 addu $t8, $t7, $t0",
+        "1508d4e8 8f1916c0 lw $t9, 0x16c0($t8)",
+        "1508d4ec 3c0f0001 lui $t7, 1",
+        "1508d4f0 35ef0001 ori $t7, $t7, 1",
+        "1508d4f4 01cfc004 sllv $t8, $t7, $t6",
+        "1508d4f8 03387824 and $t7, $t9, $t8",
+        "1508d4fc 51e000b5 beql $t7, $zero, 0x1508d7d4",
+        "1508d500 8ce2031c lw $v0, 0x31c($a3)",
+        "1508d504 8ce2031c lw $v0, 0x31c($a3)",
+        "1508d508 24030002 addiu $v1, $zero, 2"
+      ]
+    },
+    {
+      "pc": "0x1508d97c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508d954 8ced0000 lw $t5, ($a3)",
+        "1508d958 006d082a slt $at, $v1, $t5",
+        "1508d95c 50200013 beql $at, $zero, 0x1508d9ac",
+        "1508d960 8cf90000 lw $t9, ($a3)",
+        "1508d964 ace00000 sw $zero, ($a3)",
+        "1508d968 8d990000 lw $t9, ($t4)",
+        "1508d96c 8d0e0000 lw $t6, ($t0)",
+        "1508d970 3c0f0001 lui $t7, 1",
+        "1508d974 03266821 addu $t5, $t9, $a2",
+        "1508d978 01cfc004 sllv $t8, $t7, $t6",
+        "1508d97c 8daf16c0 lw $t7, 0x16c0($t5)",
+        "1508d980 24062000 addiu $a2, $zero, 0x2000",
+        "1508d984 24050061 addiu $a1, $zero, 0x61",
+        "1508d988 030f7024 and $t6, $t8, $t7",
+        "1508d98c 51c00007 beql $t6, $zero, 0x1508d9ac",
+        "1508d990 8cf90000 lw $t9, ($a3)",
+        "1508d994 afa70018 sw $a3, 0x18($sp)",
+        "1508d998 0d423ae4 jal 0x1508eb90",
+        "1508d99c afa90024 sw $t1, 0x24($sp)"
+      ]
+    },
+    {
+      "pc": "0x1508ea4c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508ea24 00436021 addu $t4, $v0, $v1",
+        "1508ea28 8d840eb0 lw $a0, 0xeb0($t4)",
+        "1508ea2c 04800005 bltz $a0, 0x1508ea44",
+        "1508ea30 00046880 sll $t5, $a0, 2",
+        "1508ea34 004d7821 addu $t7, $v0, $t5",
+        "1508ea38 ade70f70 sw $a3, 0xf70($t7)",
+        "1508ea3c 3c02800d lui $v0, 0x800d",
+        "1508ea40 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508ea44 00e90019 multu $a3, $t1",
+        "1508ea48 0046c021 addu $t8, $v0, $a2",
+        "1508ea4c 8f1916c0 lw $t9, 0x16c0($t8)",
+        "1508ea50 3c088042 lui $t0, 0x8042",
+        "1508ea54 25088000 addiu $t0, $t0, -0x8000",
+        "1508ea58 00435821 addu $t3, $v0, $v1",
+        "1508ea5c ad7916c0 sw $t9, 0x16c0($t3)",
+        "1508ea60 00007012 mflo $t6",
+        "1508ea64 010e2821 addu $a1, $t0, $t6",
+        "1508ea68 8cac031c lw $t4, 0x31c($a1)",
+        "1508ea6c 01490019 multu $t2, $t1"
+      ]
+    },
+    {
+      "pc": "0x1508ea5c",
+      "offsets": [
+        "0x16c0"
+      ],
+      "context": [
+        "1508ea34 004d7821 addu $t7, $v0, $t5",
+        "1508ea38 ade70f70 sw $a3, 0xf70($t7)",
+        "1508ea3c 3c02800d lui $v0, 0x800d",
+        "1508ea40 8c4223b0 lw $v0, 0x23b0($v0)",
+        "1508ea44 00e90019 multu $a3, $t1",
+        "1508ea48 0046c021 addu $t8, $v0, $a2",
+        "1508ea4c 8f1916c0 lw $t9, 0x16c0($t8)",
+        "1508ea50 3c088042 lui $t0, 0x8042",
+        "1508ea54 25088000 addiu $t0, $t0, -0x8000",
+        "1508ea58 00435821 addu $t3, $v0, $v1",
+        "1508ea5c ad7916c0 sw $t9, 0x16c0($t3)",
+        "1508ea60 00007012 mflo $t6",
+        "1508ea64 010e2821 addu $a1, $t0, $t6",
+        "1508ea68 8cac031c lw $t4, 0x31c($a1)",
+        "1508ea6c 01490019 multu $t2, $t1",
+        "1508ea70 858d01aa lh $t5, 0x1aa($t4)",
+        "1508ea74 afa5002c sw $a1, 0x2c($sp)",
+        "1508ea78 afad0048 sw $t5, 0x48($sp)",
+        "1508ea7c 00007812 mflo $t7"
+      ]
+    }
+  ],
+  "direct_callers": {
+    "0x1508c1a4": [
+      {
+        "pc": "0x1508c7d8",
+        "context": [
+          "1508c798 00146880 sll $t5, $s4, 2",
+          "1508c79c 00d57804 sllv $t7, $s5, $a2",
+          "1508c7a0 018d1021 addu $v0, $t4, $t5",
+          "1508c7a4 8c4e16c0 lw $t6, 0x16c0($v0)",
+          "1508c7a8 01e0c027 not $t8, $t7",
+          "1508c7ac 00066880 sll $t5, $a2, 2",
+          "1508c7b0 01d8c824 and $t9, $t6, $t8",
+          "1508c7b4 ac5916c0 sw $t9, 0x16c0($v0)",
+          "1508c7b8 8ecc0000 lw $t4, ($s6)",
+          "1508c7bc 02957004 sllv $t6, $s5, $s4",
+          "1508c7c0 01c0c027 not $t8, $t6",
+          "1508c7c4 018d1821 addu $v1, $t4, $t5",
+          "1508c7c8 8c6f16c0 lw $t7, 0x16c0($v1)",
+          "1508c7cc 00c02825 move $a1, $a2",
+          "1508c7d0 02802025 move $a0, $s4",
+          "1508c7d4 01f8c824 and $t9, $t7, $t8",
+          "1508c7d8 0d423069 jal 0x1508c1a4",
+          "1508c7dc ac7916c0 sw $t9, 0x16c0($v1)",
+          "1508c7e0 26100001 addiu $s0, $s0, 1",
+          "1508c7e4 27ac0093 addiu $t4, $sp, 0x93",
+          "1508c7e8 560cffe8 bnel $s0, $t4, 0x1508c78c",
+          "1508c7ec 82060000 lb $a2, ($s0)",
+          "1508c7f0 3c038009 lui $v1, 0x8009",
+          "1508c7f4 8063fd90 lb $v1, -0x270($v1)",
+          "1508c7f8 26940001 addiu $s4, $s4, 1",
+          "1508c7fc 27de032c addiu $fp, $fp, 0x32c",
+          "1508c800 0283082a slt $at, $s4, $v1",
+          "1508c804 5420ff93 bnel $at, $zero, 0x1508c654",
+          "1508c808 c7cc0014 lwc1 $f12, 0x14($fp)",
+          "1508c80c 8fad00c4 lw $t5, 0xc4($sp)",
+          "1508c810 3c150001 lui $s5, 1",
+          "1508c814 36b50001 ori $s5, $s5, 1",
+          "1508c818 11a00055 beqz $t5, 0x1508c970",
+          "1508c81c 00137080 sll $t6, $s3, 2",
+          "1508c820 01d37023 subu $t6, $t6, $s3",
+          "1508c824 000e7080 sll $t6, $t6, 2",
+          "1508c828 01d37021 addu $t6, $t6, $s3",
+          "1508c82c 000e7080 sll $t6, $t6, 2",
+          "1508c830 01d37023 subu $t6, $t6, $s3",
+          "1508c834 000e7080 sll $t6, $t6, 2"
+        ]
+      },
+      {
+        "pc": "0x1508c950",
+        "context": [
+          "1508c910 026e7804 sllv $t7, $t6, $s3",
+          "1508c914 28e10040 slti $at, $a3, 0x40",
+          "1508c918 ac6d16c0 sw $t5, 0x16c0($v1)",
+          "1508c91c 02602025 move $a0, $s3",
+          "1508c920 1020000b beqz $at, 0x1508c950",
+          "1508c924 01f94025 or $t0, $t7, $t9",
+          "1508c928 0947ea3d j 0x151fa8f4",
+          "1508c92c 00000000 nop ",
+          "1508c930 55a0ffd0 bnel $t5, $zero, 0x1508c874",
+          "1508c934 82e90000 lb $t1, ($s7)",
+          "1508c938 02540019 multu $s2, $s4",
+          "1508c93c 00007012 mflo $t6",
+          "1508c940 022ec021 addu $t8, $s1, $t6",
+          "1508c944 930f0128 lbu $t7, 0x128($t8)",
+          "1508c948 514fffca beql $t2, $t7, 0x1508c874",
+          "1508c94c 82e90000 lb $t1, ($s7)",
+          "1508c950 0d423069 jal 0x1508c1a4",
+          "1508c954 00000000 nop ",
+          "1508c958 8fa200c4 lw $v0, 0xc4($sp)",
+          "1508c95c 3c0b800d lui $t3, 0x800d",
+          "1508c960 256b18a0 addiu $t3, $t3, 0x18a0",
+          "1508c964 2442ffff addiu $v0, $v0, -1",
+          "1508c968 1440ffbf bnez $v0, 0x1508c868",
+          "1508c96c afa200c4 sw $v0, 0xc4($sp)",
+          "1508c970 8ed90000 lw $t9, ($s6)",
+          "1508c974 a3331700 sb $s3, 0x1700($t9)",
+          "1508c978 8ecc0000 lw $t4, ($s6)",
+          "1508c97c a1921701 sb $s2, 0x1701($t4)",
+          "1508c980 8fae00c0 lw $t6, 0xc0($sp)",
+          "1508c984 8ecd0000 lw $t5, ($s6)",
+          "1508c988 d7b40018 ldc1 $f20, 0x18($sp)",
+          "1508c98c 000ec080 sll $t8, $t6, 2",
+          "1508c990 01b87821 addu $t7, $t5, $t8",
+          "1508c994 8de216c0 lw $v0, 0x16c0($t7)",
+          "1508c998 8fbf004c lw $ra, 0x4c($sp)",
+          "1508c99c d7b60020 ldc1 $f22, 0x20($sp)",
+          "1508c9a0 8fb00028 lw $s0, 0x28($sp)",
+          "1508c9a4 8fb1002c lw $s1, 0x2c($sp)",
+          "1508c9a8 8fb20030 lw $s2, 0x30($sp)",
+          "1508c9ac 8fb30034 lw $s3, 0x34($sp)"
+        ]
+      }
+    ],
+    "0x1508c5b8": [
+      {
+        "pc": "0x1508ba14",
+        "context": [
+          "1508b9d4 3c13800d lui $s3, 0x800d",
+          "1508b9d8 8e7323b0 lw $s3, 0x23b0($s3)",
+          "1508b9dc 24050001 addiu $a1, $zero, 1",
+          "1508b9e0 00002025 move $a0, $zero",
+          "1508b9e4 8e700010 lw $s0, 0x10($s3)",
+          "1508b9e8 8e690004 lw $t1, 4($s3)",
+          "1508b9ec 266e039c addiu $t6, $s3, 0x39c",
+          "1508b9f0 2a010009 slti $at, $s0, 9",
+          "1508b9f4 afae0030 sw $t6, 0x30($sp)",
+          "1508b9f8 266805dc addiu $t0, $s3, 0x5dc",
+          "1508b9fc 266a09dc addiu $t2, $s3, 0x9dc",
+          "1508ba00 14200002 bnez $at, 0x1508ba0c",
+          "1508ba04 2672011c addiu $s2, $s3, 0x11c",
+          "1508ba08 24050004 addiu $a1, $zero, 4",
+          "1508ba0c afa8002c sw $t0, 0x2c($sp)",
+          "1508ba10 afa90038 sw $t1, 0x38($sp)",
+          "1508ba14 0d42316e jal 0x1508c5b8",
+          "1508ba18 afaa0028 sw $t2, 0x28($sp)",
+          "1508ba1c 0d42286f jal 0x1508a1bc",
+          "1508ba20 00000000 nop ",
+          "1508ba24 8fa90038 lw $t1, 0x38($sp)",
+          "1508ba28 3c13800d lui $s3, 0x800d",
+          "1508ba2c 8e7323b0 lw $s3, 0x23b0($s3)",
+          "1508ba30 00097900 sll $t7, $t1, 4",
+          "1508ba34 3c0d0098 lui $t5, 0x98",
+          "1508ba38 026f8821 addu $s1, $s3, $t7",
+          "1508ba3c 8fa8002c lw $t0, 0x2c($sp)",
+          "1508ba40 8faa0028 lw $t2, 0x28($sp)",
+          "1508ba44 263115b4 addiu $s1, $s1, 0x15b4",
+          "1508ba48 241fffff addiu $ra, $zero, -1",
+          "1508ba4c 35ad9680 ori $t5, $t5, 0x9680",
+          "1508ba50 1a000045 blez $s0, 0x1508bb68",
+          "1508ba54 00005825 move $t3, $zero",
+          "1508ba58 3c01800a lui $at, 0x800a",
+          "1508ba5c c42cda60 lwc1 $f12, -0x25a0($at)",
+          "1508ba60 3c01800a lui $at, 0x800a",
+          "1508ba64 c422da64 lwc1 $f2, -0x259c($at)",
+          "1508ba68 8fac0030 lw $t4, 0x30($sp)",
+          "1508ba6c 2407ffff addiu $a3, $zero, -1",
+          "1508ba70 8d980000 lw $t8, ($t4)"
+        ]
+      },
+      {
+        "pc": "0x1509e49c",
+        "context": [
+          "1509e45c 00000000 nop ",
+          "1509e460 46803020 cvt.s.w $f0, $f6",
+          "1509e464 46000004 sqrt.s $f0, $f0",
+          "1509e468 4600020d trunc.w.s $f8, $f0",
+          "1509e46c 44024000 mfc1 $v0, $f8",
+          "1509e470 1000006e b 0x1509e62c",
+          "1509e474 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e478 0d4232a2 jal 0x1508ca88",
+          "1509e47c 00000000 nop ",
+          "1509e480 1000006a b 0x1509e62c",
+          "1509e484 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e488 0d423273 jal 0x1508c9cc",
+          "1509e48c 00000000 nop ",
+          "1509e490 10000066 b 0x1509e62c",
+          "1509e494 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e498 8cc40008 lw $a0, 8($a2)",
+          "1509e49c 0d42316e jal 0x1508c5b8",
+          "1509e4a0 8cc5000c lw $a1, 0xc($a2)",
+          "1509e4a4 10000061 b 0x1509e62c",
+          "1509e4a8 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e4ac 3c02800e lui $v0, 0x800e",
+          "1509e4b0 1000005d b 0x1509e628",
+          "1509e4b4 80420bd0 lb $v0, 0xbd0($v0)",
+          "1509e4b8 0d4227e7 jal 0x15089f9c",
+          "1509e4bc 8cc40008 lw $a0, 8($a2)",
+          "1509e4c0 1000005a b 0x1509e62c",
+          "1509e4c4 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e4c8 0d4239b4 jal 0x1508e6d0",
+          "1509e4cc 8cc40008 lw $a0, 8($a2)",
+          "1509e4d0 10000056 b 0x1509e62c",
+          "1509e4d4 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e4d8 10000053 b 0x1509e628",
+          "1509e4dc 00001025 move $v0, $zero",
+          "1509e4e0 0d422073 jal 0x150881cc",
+          "1509e4e4 8cc40008 lw $a0, 8($a2)",
+          "1509e4e8 10000050 b 0x1509e62c",
+          "1509e4ec 8fbf0014 lw $ra, 0x14($sp)",
+          "1509e4f0 0d422086 jal 0x15088218",
+          "1509e4f4 8cc40008 lw $a0, 8($a2)",
+          "1509e4f8 1000004c b 0x1509e62c"
+        ]
+      }
+    ]
+  },
+  "known_shape": {
+    "0x16c0": "16 rows, two16-bit channels; constants00010001/00040004/000b000b/000c000c shift by participant index",
+    "0x5dc": "Dimensions/stride require actual index-expression analysis",
+    "0x9dc": "Dimensions/stride require actual index-expression analysis"
+  },
+  "limitations": [
+    "Inventory derives from bounded pre-float resource pointer analysis",
+    "Direct calls exclude script dispatch, indirect calls and tail calls",
+    "Channels must both widen; upper half is in use",
+    "No ROM or runtime mutation"
+  ]
+}

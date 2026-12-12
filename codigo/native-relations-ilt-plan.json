@@ -1,0 +1,56 @@
+{
+  "status": "Inspected; not applied",
+  "original_sha256": "47fdda239e0be6aa22c8ce0b76730dc24b6c354bef084ca4b7423df563e8aef2",
+  "patched_sha256": "8929559f5291e4df67e71536138eedb476c87193b7b45f34a1ae9bd84e1b514b",
+  "repairs": [
+    {
+      "guest_pc": "0x15089f9c",
+      "table_file_offset": "0x1f3dfc0",
+      "old_pointer": "0x14000522c",
+      "new_pointer": "0x140a498b0",
+      "body_prefix": "40535557415541564883ec408b82e8000000488bf983e870",
+      "first_unwind_fragment_bytes": 768
+    },
+    {
+      "guest_pc": "0x1508c1a4",
+      "table_file_offset": "0x1f3e080",
+      "old_pointer": "0x1400183ef",
+      "new_pointer": "0x140a52660",
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "first_unwind_fragment_bytes": 3353
+    },
+    {
+      "guest_pc": "0x1508c5b8",
+      "table_file_offset": "0x1f3e090",
+      "old_pointer": "0x14003cf97",
+      "new_pointer": "0x140a536c0",
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "first_unwind_fragment_bytes": 3796
+    },
+    {
+      "guest_pc": "0x1508e89c",
+      "table_file_offset": "0x1f3e140",
+      "old_pointer": "0x140046ff1",
+      "new_pointer": "0x1401b2a70",
+      "body_prefix": "48895c241848897c24204155415641574883ec208b82e800",
+      "first_unwind_fragment_bytes": 162
+    }
+  ],
+  "changed_byte_offsets": [
+    "0x1f3dfc0",
+    "0x1f3dfc1",
+    "0x1f3dfc2",
+    "0x1f3e080",
+    "0x1f3e081",
+    "0x1f3e082",
+    "0x1f3e090",
+    "0x1f3e091",
+    "0x1f3e092",
+    "0x1f3e140",
+    "0x1f3e141",
+    "0x1f3e142"
+  ],
+  "executable_code_bytes_unchanged": true,
+  "original_downloads_untouched": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-relations-ilt-fix.exe"
+}

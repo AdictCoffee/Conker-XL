@@ -1,0 +1,159 @@
+{
+  "version": "0.0.45",
+  "mod_sha256": "a83c836dac92a9cf9758587dec2f58e7a2e64762859d9b3a13db3d8d72ab81b1",
+  "executable_sha256": "511fe30f244e9afb41caeacd3f197b85aa5be50e34a923f4320a25a7ad0b335d",
+  "compiled_proofs": 21,
+  "code_reports": [
+    "native-roster64-bounds-check.json",
+    "native-roster64-branch-check.json",
+    "native-roster64-cache-check.json",
+    "native-roster64-code-check.json",
+    "native-roster64-contact-check.json",
+    "native-roster64-core-check.json",
+    "native-roster64-event-check.json",
+    "native-roster64-imports-check.json",
+    "native-roster64-inherited-code-check.json",
+    "native-roster64-initialization-check.json",
+    "native-roster64-literals-check.json",
+    "native-roster64-mask-check.json",
+    "native-roster64-pipeline-check.json",
+    "native-roster64-producer-check.json",
+    "native-roster64-ray-check.json",
+    "native-roster64-render-check.json",
+    "native-roster64-roster-check.json",
+    "native-roster64-routines-check.json",
+    "native-roster64-scan-check.json",
+    "native-roster64-status-check.json",
+    "native-roster64-table-check.json"
+  ],
+  "pid": 49276,
+  "ram_base": "0x236762f0000",
+  "script_byte_operands": 5,
+  "native_bound_sites": [
+    "0x15093784",
+    "0x1509483c",
+    "0x15082b64"
+  ],
+  "new_script_bank": "VM64",
+  "script_fixture": {
+    "result": "PASSED",
+    "counts": [
+      17,
+      18,
+      24,
+      25,
+      31,
+      32,
+      33,
+      51,
+      63,
+      64,
+      17,
+      64
+    ],
+    "patch_bytes_only": 10,
+    "transactional_rejection": true,
+    "vm_wrapper_script_pointer_and_registers": true,
+    "compiled_initialization_writes": 768,
+    "isolated_extra20D0": true,
+    "cached64_to16_restored": true,
+    "retail16_and_other_modes": true,
+    "callbacks": false,
+    "actual_actor_lookup": [
+      {
+        "original_id": 20,
+        "adapted_id": 68,
+        "map_actor": true
+      },
+      {
+        "original_id": 21,
+        "adapted_id": 69,
+        "map_actor": true
+      },
+      {
+        "original_id": 22,
+        "adapted_id": 70,
+        "map_actor": true
+      },
+      {
+        "original_id": 17,
+        "adapted_id": 65,
+        "map_actor": true
+      }
+    ],
+    "audit": {
+      "script_size": 18874,
+      "patch_sites": [
+        "0x70",
+        "0x43c",
+        "0x444",
+        "0x44c",
+        "0x494"
+      ],
+      "scratch_offset": "0x20d0",
+      "map_refs": [
+        "0x2014",
+        "0x2015",
+        "0x2016",
+        "0x2011"
+      ]
+    },
+    "gameplay_verified": false
+  },
+  "radar_fixture": {
+    "result": "PASSED",
+    "overview_rows": 77,
+    "local_raptor_cases": [
+      {
+        "index": 51,
+        "palette_index": 0,
+        "actor_rows_visited": 52
+      },
+      {
+        "index": 63,
+        "palette_index": 0,
+        "actor_rows_visited": 64
+      }
+    ],
+    "allocator_sentinel_cases": [
+      {
+        "index": 0,
+        "rejected": false
+      },
+      {
+        "index": 24,
+        "rejected": false
+      },
+      {
+        "index": 25,
+        "rejected": false
+      },
+      {
+        "index": 51,
+        "rejected": false
+      },
+      {
+        "index": 63,
+        "rejected": false
+      },
+      {
+        "index": 76,
+        "rejected": false
+      },
+      {
+        "index": 77,
+        "rejected": true
+      }
+    ],
+    "actual_compiled_paths": true,
+    "callbacks": false,
+    "graphics_emission_not_executed": true,
+    "gameplay_verified": false
+  },
+  "short_native_replacement_entries": 0,
+  "boot_monitor_seconds": 35,
+  "boot_exceptions": 0,
+  "debugger_detached": true,
+  "gameplay64_verified": false,
+  "remaining": "RAPTOR64 damage, radar, scoring, map actors, crowds and repeated matches; HEIST/WAR later"
+}

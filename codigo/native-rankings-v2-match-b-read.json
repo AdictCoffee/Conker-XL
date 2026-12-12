@@ -1,0 +1,163 @@
+{
+  "pid": 21600,
+  "checked_regions": 172,
+  "found": [
+    {
+      "base": "0x1a5d7b30000",
+      "allocation": "0x1a5d7b30000",
+      "region_size": 536870912,
+      "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-21600.bin",
+      "participants": 1,
+      "humans": 1,
+      "resource": "0x801835b0",
+      "paused_snapshot": true,
+      "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-21600.bin",
+      "diagnostics": {
+        "magic": 1112424788,
+        "version": 1,
+        "frames": 8106,
+        "event_count": 1785,
+        "resource": 2149070256,
+        "participants": 1,
+        "humans": 1,
+        "allocation": 2164525792,
+        "allocation_size": 1048576,
+        "allocation_ok": 1,
+        "last_owner": 352960432,
+        "last_hook": 352960432,
+        "depth": 0,
+        "overflow": 0,
+        "address": "0x81001880",
+        "canaries": [
+          "4d454d31",
+          "4d454d32"
+        ]
+      },
+      "raptor_cap": 16,
+      "mode_index": 2,
+      "multiplayer_flag": 1,
+      "score_option18": 40,
+      "score_option18_max": 40,
+      "native_vectors": {
+        "magic": 1447379766,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2148872384,
+        "participants": 16,
+        "initializations": 1,
+        "vm_stores": 67364,
+        "vm_reads": 162748,
+        "direct_stores": 116,
+        "direct_reads": 0,
+        "comparison_frames": 4325,
+        "mismatch_frames": 0,
+        "address": "0x8103f3d0",
+        "low16_matches": {
+          "0x5c": true,
+          "0x11c": true
+        }
+      },
+      "native_rankings": {
+        "magic": 1380857396,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2149070256,
+        "participants": 1,
+        "initializations": 3,
+        "mirrors": 3,
+        "comparison_frames": 4325,
+        "mismatch_frames": 0,
+        "reserved": 0,
+        "address": "0x8103f600"
+      },
+      "hook_calls": [
+        {
+          "pc": 352894740,
+          "entries": 4326,
+          "returns": 4326
+        },
+        {
+          "pc": 352957808,
+          "entries": 3,
+          "returns": 3
+        },
+        {
+          "pc": 352957868,
+          "entries": 5,
+          "returns": 5
+        },
+        {
+          "pc": 352958212,
+          "entries": 14,
+          "returns": 14
+        },
+        {
+          "pc": 352960064,
+          "entries": 9319,
+          "returns": 9319
+        },
+        {
+          "pc": 352960432,
+          "entries": 8272,
+          "returns": 8272
+        },
+        {
+          "pc": 352970304,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352973444,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352968188,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352977616,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352974872,
+          "entries": 0,
+          "returns": 0
+        }
+      ],
+      "last_match_motion": {
+        "magic": 1297045041,
+        "version": 1,
+        "matches": 2,
+        "active": 0,
+        "resource": 2148872384,
+        "participants": 16,
+        "humans": 1,
+        "samples": 1826,
+        "moved_mask": 65535,
+        "first_frame": 5220,
+        "last_frame": 7045,
+        "distinct_last_states": 16,
+        "bots_moved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  ]
+}

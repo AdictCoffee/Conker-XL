@@ -1,0 +1,1487 @@
+[
+  {
+    "offset": "0x5dc",
+    "uses": [
+      {
+        "pc": "0x8014e6ee",
+        "end": "0x8014e6f6",
+        "opcode": 30,
+        "word": "0x841e",
+        "operands": [
+          [
+            4,
+            -1
+          ],
+          [
+            1,
+            1500
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "841effff05dcfffc"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a28c",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a590",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a5bc",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a608",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a674",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508a1e8",
+        "pc": "0x1508a69c",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508b9d8",
+        "pc": "0x1508baa0",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508b9d8",
+        "pc": "0x1508bab4",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508b9d8",
+        "pc": "0x1508bae0",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508bf44",
+        "pc": "0x1508c0ac",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508bf44",
+        "pc": "0x1508c0c0",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508bf44",
+        "pc": "0x1508c0ec",
+        "resource_offset": "0x5dc",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0x1174",
+    "uses": [
+      {
+        "pc": "0x8014f254",
+        "end": "0x8014f25c",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -104
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -100
+          ]
+        ],
+        "bytes": "041dff981174ff9c"
+      },
+      {
+        "pc": "0x801507da",
+        "end": "0x801507e2",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -72
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -68
+          ]
+        ],
+        "bytes": "041dffb81174ffbc"
+      },
+      {
+        "pc": "0x801508fc",
+        "end": "0x80150904",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -52
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -48
+          ]
+        ],
+        "bytes": "041dffcc1174ffd0"
+      },
+      {
+        "pc": "0x80150a88",
+        "end": "0x80150a90",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -148
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -28
+          ]
+        ],
+        "bytes": "041dff6c1174ffe4"
+      },
+      {
+        "pc": "0x80150e16",
+        "end": "0x80150e1e",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -112
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -108
+          ]
+        ],
+        "bytes": "041dff901174ff94"
+      },
+      {
+        "pc": "0x801515b6",
+        "end": "0x801515be",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -40
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            0,
+            -36
+          ]
+        ],
+        "bytes": "041dffd81174ffdc"
+      },
+      {
+        "pc": "0x8015217a",
+        "end": "0x80152182",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            65
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "bytes": "861e004111740000"
+      },
+      {
+        "pc": "0x80152182",
+        "end": "0x8015218a",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            65
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "bytes": "861e004111740001"
+      },
+      {
+        "pc": "0x8015218a",
+        "end": "0x80152192",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            63
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "bytes": "861e003f11740002"
+      },
+      {
+        "pc": "0x80152192",
+        "end": "0x8015219a",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            63
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "bytes": "861e003f11740003"
+      },
+      {
+        "pc": "0x8015219a",
+        "end": "0x801521a2",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            65
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "bytes": "861e004111740004"
+      },
+      {
+        "pc": "0x801521a2",
+        "end": "0x801521aa",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            65
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "bytes": "861e004111740005"
+      },
+      {
+        "pc": "0x801521aa",
+        "end": "0x801521b2",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            63
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "bytes": "861e003f11740006"
+      },
+      {
+        "pc": "0x801521b2",
+        "end": "0x801521ba",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            63
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "bytes": "861e003f11740007"
+      },
+      {
+        "pc": "0x801521c4",
+        "end": "0x801521cc",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            34
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "bytes": "861e002211740000"
+      },
+      {
+        "pc": "0x801521cc",
+        "end": "0x801521d4",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            35
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "bytes": "861e002311740001"
+      },
+      {
+        "pc": "0x801521d4",
+        "end": "0x801521dc",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            36
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "bytes": "861e002411740002"
+      },
+      {
+        "pc": "0x801521dc",
+        "end": "0x801521e4",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            9
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "bytes": "861e000911740003"
+      },
+      {
+        "pc": "0x801521e4",
+        "end": "0x801521ec",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            33
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "bytes": "861e002111740004"
+      },
+      {
+        "pc": "0x801521ec",
+        "end": "0x801521f4",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            55
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "bytes": "861e003711740005"
+      },
+      {
+        "pc": "0x801521f4",
+        "end": "0x801521fc",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            57
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "bytes": "861e003911740006"
+      },
+      {
+        "pc": "0x801521fc",
+        "end": "0x80152204",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            21
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "bytes": "861e001511740007"
+      },
+      {
+        "pc": "0x8015220a",
+        "end": "0x80152212",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            2222
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "bytes": "861e08ae11740008"
+      },
+      {
+        "pc": "0x80152212",
+        "end": "0x8015221a",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            2222
+          ],
+          [
+            1,
+            4468
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "bytes": "861e08ae11740009"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508dd7c",
+        "resource_offset": "0x1174",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508e4a8",
+        "resource_offset": "0x1174",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508e620",
+        "resource_offset": "0x1174",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0x14f4",
+    "uses": [
+      {
+        "pc": "0x80150a9e",
+        "end": "0x80150aa6",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -156
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            0,
+            -28
+          ]
+        ],
+        "bytes": "041dff6414f4ffe4"
+      },
+      {
+        "pc": "0x80152220",
+        "end": "0x80152228",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            37
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "bytes": "861e002514f40000"
+      },
+      {
+        "pc": "0x80152228",
+        "end": "0x80152230",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            32
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "bytes": "861e002014f40001"
+      },
+      {
+        "pc": "0x80152230",
+        "end": "0x80152238",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            118
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "bytes": "861e007614f40002"
+      },
+      {
+        "pc": "0x80152238",
+        "end": "0x80152240",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            119
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "bytes": "861e007714f40003"
+      },
+      {
+        "pc": "0x80152240",
+        "end": "0x80152248",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            120
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "bytes": "861e007814f40004"
+      },
+      {
+        "pc": "0x80152248",
+        "end": "0x80152250",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            117
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "bytes": "861e007514f40005"
+      },
+      {
+        "pc": "0x80152250",
+        "end": "0x80152258",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            121
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            6
+          ]
+        ],
+        "bytes": "861e007914f40006"
+      },
+      {
+        "pc": "0x80152258",
+        "end": "0x80152260",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            123
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "bytes": "861e007b14f40007"
+      },
+      {
+        "pc": "0x80152260",
+        "end": "0x80152268",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            14
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "bytes": "861e000e14f40008"
+      },
+      {
+        "pc": "0x80152268",
+        "end": "0x80152270",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            27
+          ],
+          [
+            1,
+            5364
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "bytes": "861e001b14f40009"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508e408",
+        "pc": "0x1508e418",
+        "resource_offset": "0x14f4",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0xff0",
+    "uses": [
+      {
+        "pc": "0x80150e24",
+        "end": "0x80150e2c",
+        "opcode": 29,
+        "word": "0x49d",
+        "operands": [
+          [
+            0,
+            -116
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bytes": "049dff8c0ff00004"
+      },
+      {
+        "pc": "0x80150e3a",
+        "end": "0x80150e42",
+        "opcode": 29,
+        "word": "0x49d",
+        "operands": [
+          [
+            0,
+            -124
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bytes": "049dff840ff00004"
+      },
+      {
+        "pc": "0x8015158c",
+        "end": "0x80151594",
+        "opcode": 29,
+        "word": "0x49d",
+        "operands": [
+          [
+            0,
+            -24
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bytes": "049dffe80ff00004"
+      },
+      {
+        "pc": "0x801515c4",
+        "end": "0x801515cc",
+        "opcode": 29,
+        "word": "0x49d",
+        "operands": [
+          [
+            0,
+            -44
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bytes": "049dffd40ff00004"
+      },
+      {
+        "pc": "0x801515da",
+        "end": "0x801515e2",
+        "opcode": 29,
+        "word": "0x49d",
+        "operands": [
+          [
+            0,
+            -52
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "bytes": "049dffcc0ff00004"
+      },
+      {
+        "pc": "0x80152d0c",
+        "end": "0x80152d14",
+        "opcode": 30,
+        "word": "0x841e",
+        "operands": [
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            0,
+            -144
+          ]
+        ],
+        "bytes": "841e00000ff0ff70"
+      },
+      {
+        "pc": "0x80152f84",
+        "end": "0x80152f8c",
+        "opcode": 30,
+        "word": "0x841e",
+        "operands": [
+          [
+            4,
+            1111
+          ],
+          [
+            1,
+            4080
+          ],
+          [
+            0,
+            -24
+          ]
+        ],
+        "bytes": "841e04570ff0ffe8"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508ab0c",
+        "pc": "0x1508ab2c",
+        "resource_offset": "0xff0",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508da2c",
+        "pc": "0x1508daa8",
+        "resource_offset": "0xff0",
+        "indexed": false,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508da2c",
+        "pc": "0x1508daa8",
+        "resource_offset": "0xff0",
+        "indexed": true,
+        "access": "write",
+        "opcode": 43
+      },
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508dd38",
+        "resource_offset": "0xff0",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0xe1c",
+    "uses": [
+      {
+        "pc": "0x80151c0e",
+        "end": "0x80151c16",
+        "opcode": 30,
+        "word": "0x41e",
+        "operands": [
+          [
+            0,
+            -80
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "041effb00e1cfffc"
+      },
+      {
+        "pc": "0x80151ca6",
+        "end": "0x80151cae",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -116
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -112
+          ]
+        ],
+        "bytes": "041dff8c0e1cff90"
+      },
+      {
+        "pc": "0x80151cb6",
+        "end": "0x80151cbe",
+        "opcode": 30,
+        "word": "0x41e",
+        "operands": [
+          [
+            0,
+            -120
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -112
+          ]
+        ],
+        "bytes": "041eff880e1cff90"
+      },
+      {
+        "pc": "0x80151cbe",
+        "end": "0x80151cc6",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -124
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff840e1cfff4"
+      },
+      {
+        "pc": "0x80151cce",
+        "end": "0x80151cd6",
+        "opcode": 30,
+        "word": "0x41e",
+        "operands": [
+          [
+            0,
+            -128
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041eff800e1cfff4"
+      },
+      {
+        "pc": "0x80151cf6",
+        "end": "0x80151cfe",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -132
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff7c0e1cfff4"
+      },
+      {
+        "pc": "0x80151d0e",
+        "end": "0x80151d16",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -136
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff780e1cfff4"
+      },
+      {
+        "pc": "0x80151d24",
+        "end": "0x80151d2c",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -144
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff700e1cfff4"
+      },
+      {
+        "pc": "0x80151d3a",
+        "end": "0x80151d42",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -152
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff680e1cfff4"
+      },
+      {
+        "pc": "0x80151d50",
+        "end": "0x80151d58",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -160
+          ],
+          [
+            1,
+            3612
+          ],
+          [
+            0,
+            -12
+          ]
+        ],
+        "bytes": "041dff600e1cfff4"
+      }
+    ],
+    "native_candidates": []
+  },
+  {
+    "offset": "0x1274",
+    "uses": [
+      {
+        "pc": "0x80152302",
+        "end": "0x8015230a",
+        "opcode": 30,
+        "word": "0x41e",
+        "operands": [
+          [
+            0,
+            -4
+          ],
+          [
+            1,
+            4724
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "041efffc1274fffc"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508e3fc",
+        "resource_offset": "0x1274",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0x11f4",
+    "uses": [
+      {
+        "pc": "0x8015230a",
+        "end": "0x80152312",
+        "opcode": 30,
+        "word": "0x841e",
+        "operands": [
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            4596
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "841e000611f4fffc"
+      }
+    ],
+    "native_candidates": [
+      {
+        "origin_load": "0x1508db30",
+        "pc": "0x1508db3c",
+        "resource_offset": "0x11f4",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508e354",
+        "resource_offset": "0x11f4",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      },
+      {
+        "origin_load": "0x1508dc58",
+        "pc": "0x1508e528",
+        "resource_offset": "0x11f4",
+        "indexed": true,
+        "access": "read",
+        "opcode": 35
+      }
+    ]
+  },
+  {
+    "offset": "0xef0",
+    "uses": [
+      {
+        "pc": "0x80152328",
+        "end": "0x80152330",
+        "opcode": 30,
+        "word": "0x41e",
+        "operands": [
+          [
+            0,
+            -28
+          ],
+          [
+            1,
+            3824
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "041effe40ef0fffc"
+      },
+      {
+        "pc": "0x8015233c",
+        "end": "0x80152344",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            12292
+          ],
+          [
+            1,
+            3824
+          ],
+          [
+            4,
+            8
+          ]
+        ],
+        "bytes": "861e30040ef00008"
+      },
+      {
+        "pc": "0x80152344",
+        "end": "0x8015234c",
+        "opcode": 30,
+        "word": "0x861e",
+        "operands": [
+          [
+            4,
+            12293
+          ],
+          [
+            1,
+            3824
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "bytes": "861e30050ef00009"
+      },
+      {
+        "pc": "0x8015236e",
+        "end": "0x80152376",
+        "opcode": 29,
+        "word": "0x41d",
+        "operands": [
+          [
+            0,
+            -40
+          ],
+          [
+            1,
+            3824
+          ],
+          [
+            0,
+            -4
+          ]
+        ],
+        "bytes": "041dffd80ef0fffc"
+      }
+    ],
+    "native_candidates": []
+  }
+]

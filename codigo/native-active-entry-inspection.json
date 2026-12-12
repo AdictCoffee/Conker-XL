@@ -1,0 +1,83 @@
+{
+  "status": "Inspected; not applied",
+  "original_sha256": "51a90c939b31197000748d862917bfa36032e5e097dac66c79c4d791e4bd25c6",
+  "patched_sha256": "ec74938a82951a12c8b267185090bcd8d48c2e5696cf99f8184dddb57345f641",
+  "repairs": [
+    {
+      "name": "func_15017300",
+      "vram": "0x15017300",
+      "size": 396,
+      "table_file_offset": "0x1f38900",
+      "entry_rva": "0x36cc8",
+      "body_rva": "0x668b30",
+      "body_prefix": "405355565741544155415641574883ec288b82e8000000488bda488bf983e840",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "activation replacement; original ABI retained"
+    },
+    {
+      "name": "func_15017498",
+      "vram": "0x15017498",
+      "size": 40,
+      "table_file_offset": "0x1f38920",
+      "entry_rva": "0x2f4b9",
+      "body_rva": "0x6691e0",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400008083e818488bfa",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "mov qword ptr [rsp + 0x10], rsi",
+        "push rdi",
+        "sub rsp, 0x20"
+      ],
+      "purpose": "activation replacement; original ABI retained"
+    },
+    {
+      "name": "func_150859AC",
+      "vram": "0x150859ac",
+      "size": 272,
+      "table_file_offset": "0x1f3dd00",
+      "entry_rva": "0xf02e",
+      "body_rva": "0xa224d0",
+      "body_prefix": "48895c2408574883ec208b4220488bda4c8b82e8000000488bf941bb00000080",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "push rdi",
+        "sub rsp, 0x20",
+        "mov eax, dword ptr [rdx + 0x20]"
+      ],
+      "purpose": "activation replacement; original ABI retained"
+    },
+    {
+      "name": "func_150A2CA4",
+      "vram": "0x150a2ca4",
+      "size": 224,
+      "table_file_offset": "0x1f3eac0",
+      "entry_rva": "0x5ac04",
+      "body_rva": "0x237110",
+      "body_prefix": "405355565741544155415641574883ec288b82e8000000488bda488bf983e830",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "activation replacement; original ABI retained"
+    }
+  ],
+  "changed_bytes": 12,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-active-entry-fix.exe",
+  "original_downloads_untouched": true
+}

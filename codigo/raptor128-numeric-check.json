@@ -1,0 +1,52 @@
+{
+  "result": "PASSED",
+  "numeric_mod_sha256": "28085996f6402f49570d53a965ccb873af42e8f91727fa3676ea2a2ea1dcf60d",
+  "raptor_goal": "1..5 x100",
+  "compiled_hook_cases": [
+    {
+      "mode": 2,
+      "original_max": 40,
+      "active": 1,
+      "goal": 1
+    },
+    {
+      "mode": 2,
+      "original_max": 100,
+      "active": 1,
+      "goal": 1
+    },
+    {
+      "mode": 2,
+      "original_max": 5,
+      "active": 1,
+      "goal": 1
+    },
+    {
+      "mode": 2,
+      "original_max": 40,
+      "active": 0,
+      "goal": 7
+    },
+    {
+      "mode": 1,
+      "original_max": 40,
+      "active": 1,
+      "goal": 7
+    },
+    {
+      "mode": 0,
+      "original_max": 40,
+      "active": 1,
+      "goal": 7
+    },
+    {
+      "mode": 2,
+      "original_max": 41,
+      "active": 1,
+      "goal": 7
+    }
+  ],
+  "neighbors_preserved": true,
+  "callbacks": false,
+  "live_menu_verified": false
+}

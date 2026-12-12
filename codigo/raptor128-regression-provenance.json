@@ -1,0 +1,152 @@
+[
+  {
+    "source": "check_native_wall_floor.py",
+    "source_sha256": "2104ef3f7b5098f79ea7fc9b610e14c9dc19d357f0fd7bf4f5316ed0cd3dc3c8",
+    "adapted": "check_128_wall_floor.py",
+    "edits": [
+      [
+        "n=64",
+        "n=224"
+      ],
+      [
+        "range(64)",
+        "range(224)"
+      ],
+      [
+        "index<51",
+        "index<179"
+      ],
+      [
+        "(2,65)",
+        "(2,225)"
+      ]
+    ]
+  },
+  {
+    "source": "check_native_instant_weapons.py",
+    "source_sha256": "a9ec0d80072ffd02250c522a7a7d05cba7fc724bcfebe35a59d60a6b28abfdbf",
+    "adapted": "check_128_instant_weapons.py",
+    "edits": [
+      [
+        "n=64",
+        "n=224"
+      ],
+      [
+        "(2,65)",
+        "(2,225)"
+      ]
+    ]
+  },
+  {
+    "source": "check_native_armed_goal.py",
+    "source_sha256": "906966af53431d212c3a980c7c711c4e8e4380571d363df61aa2fd21fccfcb7a",
+    "adapted": "check_128_armed_goal.py",
+    "edits": [
+      [
+        "0x8008FD8C,64,1",
+        "0x8008FD8C,224,1"
+      ],
+      [
+        "r+16,64,4",
+        "r+16,224,4"
+      ],
+      [
+        "range(64)",
+        "range(224)"
+      ],
+      [
+        "*64+",
+        "*224+"
+      ],
+      [
+        "==59",
+        "==219"
+      ],
+      [
+        "armed_bot_cases=59",
+        "armed_bot_cases=219"
+      ]
+    ]
+  },
+  {
+    "source": "check_native_weapon_navigation.py",
+    "source_sha256": "296bab6508362c26bb7a0c3269fb6bf173462939d9f31d0c80b01fac290b946c",
+    "adapted": "check_128_weapon_navigation.py",
+    "edits": [
+      [
+        "0x8008FD8C,64,1",
+        "0x8008FD8C,224,1"
+      ],
+      [
+        "r+16,64,4",
+        "r+16,224,4"
+      ],
+      [
+        "links+20,64,4",
+        "links+20,224,4"
+      ],
+      [
+        "*64+",
+        "*224+"
+      ],
+      [
+        "51:[0,0,0]",
+        "51:[0,0,0],178:[0,0,0]"
+      ],
+      [
+        "(31,39,47)",
+        "(31,39,47,178)"
+      ],
+      [
+        "weapon_route']+16,4)==3",
+        "weapon_route']+16,4)==4"
+      ],
+      [
+        "reroutes=3",
+        "reroutes=4"
+      ],
+      [
+        "+32+64*44",
+        "+32+224*44"
+      ]
+    ]
+  },
+  {
+    "source": "check_native_spawn_points.py",
+    "source_sha256": "ba05597d7029854b79c220416c7edeafc7d9bc920c9a55014c357400d8d5c706",
+    "adapted": "check_128_spawn_points.py",
+    "edits": [
+      [
+        "range(64)",
+        "range(224)"
+      ],
+      [
+        "63,64)",
+        "63,64,96,127,128,178,179,223,224)"
+      ],
+      [
+        "(17,64)",
+        "(17,224)"
+      ],
+      [
+        "((0x2430,51),(0x2450,13))",
+        "((0x2430,179),(0x2450,45))"
+      ]
+    ]
+  },
+  {
+    "source": "check_native_numeric_goal100.py",
+    "source_sha256": "e4e744bab2cd4cce38c17ecaa255655d2348ba17c389df581e0f482f8163dd86",
+    "adapted": "check_128_numeric_goal100.py",
+    "edits": [
+      [
+        "==64 and",
+        "==224 and"
+      ],
+      [
+        "R/'native-numeric-goal100-check.json'",
+        "R/'raptor128-numeric-check.json'"
+      ]
+    ]
+  }
+]

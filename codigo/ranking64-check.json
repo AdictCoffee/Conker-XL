@@ -1,0 +1,15 @@
+{
+  "rom": "raptor16-ranking64-v1",
+  "result": "PASSED",
+  "full_ranking_initializations": 65,
+  "retail_ranking_comparisons": 40,
+  "actual_scratch_clear_cases": 64,
+  "row_consumers": 64,
+  "frame_references": 12,
+  "guards_cic_valid": true,
+  "limitations": [
+    "Random generator uses explicit modeled values",
+    "Full decision selector and remaining resource vectors not validated",
+    "Still16 actual participants"
+  ]
+}

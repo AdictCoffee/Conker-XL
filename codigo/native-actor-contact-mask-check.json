@@ -1,0 +1,15 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "3272421486c99f8f7491f29bc66da3fa81d2f3770a38ee5679fd2a1e8dbb707f",
+  "single_bit_cases": 79,
+  "aggregate_cases": 120,
+  "wrapper_cases": 140,
+  "branch_delay_cases": 110,
+  "actor_initialization_reset_cases": 4,
+  "low32_mirror_and_canaries_checked": true,
+  "other_dest_preserves_original32_operation": true,
+  "capacity": 77,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "status_filter": "Legacy low16; status64 pending"
+}

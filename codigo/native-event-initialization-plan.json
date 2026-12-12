@@ -1,0 +1,39 @@
+{
+  "status": "Prepared; not integrated, compiled or installed",
+  "sites": {
+    "0x1501739c": [
+      "15017394 addiu $t8, $zero, 1",
+      "15017398 sllv $t9, $t8, $s1",
+      "1501739C and $t0, $t9, $s3",
+      "150173A0 beqz $t0, 0x1501742c",
+      "150173A4 sll $s0, $s1, 0x10",
+      "150173A8 sra $t1, $s0, 0x10",
+      "150173AC sll $a0, $t1, 0x10"
+    ],
+    "0x15017440": [
+      "15017438 move $a0, $t9",
+      "1501743C addiu $s1, $s1, 1",
+      "15017440 addiu $at, $zero, 0x10",
+      "15017444 bnel $s1, $at, 0x15017398",
+      "15017448 addiu $t8, $zero, 1",
+      "1501744C lui $at, 0x800d",
+      "15017450 sh $s3, 0x2340($at)"
+    ]
+  },
+  "function": "func_15017300",
+  "additional_native_functions": 0,
+  "selection_source": "Real native_active_query(index) over ACT6 initialized at function entry",
+  "iteration_limit": "min(64,max(16,COUNT))",
+  "low16_selection_preserved": true,
+  "record_stride": 28,
+  "reserved_records": 64,
+  "kind_source": "Already relocated conker_native_kind64",
+  "requires": [
+    "Integrate two register/HI/LO preserving wrappers and helper into a separate variant",
+    "Execute original-vs-new initialization at COUNT<=16 and selection0/1/55AA/FFFF",
+    "Execute COUNT17/32/64 with real setters, compare low16 and high records to original setter reference",
+    "Check selection has no alias at32/48/63 and low16 legacy halfword remains unchanged",
+    "Check stack/guard/clear boundaries and package import hashes, then low16 gameplay"
+  ],
+  "high_count_gameplay_tested": false
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "Recognized word-reduction loops; not exhaustive proof",
+  "candidates": [
+    {
+      "loop_start": "0x150b9f0c",
+      "loop_end": "0x150b9f24",
+      "operation": "not_sum",
+      "code_addresses": [
+        "0x151e7f60",
+        "0x151e7ef8",
+        "0x151e7efc"
+      ],
+      "following_words": [
+        "3c013843",
+        "3421095e",
+        "10610003",
+        "241800ff",
+        "3c018008",
+        "a0384060",
+        "c6040014",
+        "c6080018",
+        "24040002",
+        "4600218d",
+        "c604001c",
+        "4600428d"
+      ]
+    },
+    {
+      "loop_start": "0x150ca240",
+      "loop_end": "0x150ca258",
+      "operation": "not_xor",
+      "code_addresses": [
+        "0x151942b0",
+        "0x15193ca0",
+        "0x15193ca4"
+      ],
+      "following_words": [
+        "3c017984",
+        "34214c6b",
+        "10610003",
+        "27a50158",
+        "3c01800c",
+        "a4203e7c",
+        "c7ac0164",
+        "27a60154",
+        "0d433364",
+        "27a70150",
+        "444df800",
+        "240e0001"
+      ]
+    },
+    {
+      "loop_start": "0x15193d04",
+      "loop_end": "0x15193d18",
+      "operation": "xor",
+      "code_addresses": [
+        "0x150a11c4",
+        "0x150a1da0",
+        "0x150a11c8"
+      ],
+      "following_words": [
+        "3c01a3c3",
+        "34215d52",
+        "50410010",
+        "24030006",
+        "0c0091dc",
+        "00000000",
+        "305800ff",
+        "3c088004",
+        "25083b40",
+        "0018c940",
+        "03281821",
+        "0c0091dc"
+      ]
+    },
+    {
+      "loop_start": "0x151e7f24",
+      "loop_end": "0x151e7f38",
+      "operation": "sum",
+      "code_addresses": [
+        "0x151ddc20",
+        "0x151de7d4",
+        "0x151ddc24"
+      ],
+      "following_words": [
+        "3c01bfc9",
+        "342124e3",
+        "10610003",
+        "3c0f1000",
+        "25ef3330",
+        "ade00000",
+        "8fbf0014",
+        "27bd0018",
+        "03e00008",
+        "00000000",
+        "27bdffb0",
+        "afbf0024"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4087 @@
+{
+  "status": "Read-only prepared-code filter inventory; not widened",
+  "prepared_sha256": "ae0630c707781a614fc66828dd5ac0b7b520ffb96209e334fc8d8bbdc5ef8920",
+  "prepared_rewrites": 27,
+  "raycast": "0x15081690",
+  "function_size": 1424,
+  "calls": [
+    {
+      "call": "0x150542ac",
+      "owner": "func_150538CC",
+      "already_replaced": true,
+      "mask_store": "0x1505428c",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150541ec",
+          "word": "c608001c",
+          "assembly": "lwc1 $f8, 0x1c($s0)"
+        },
+        {
+          "pc": "0x150541f0",
+          "word": "c7a60098",
+          "assembly": "lwc1 $f6, 0x98($sp)"
+        },
+        {
+          "pc": "0x150541f4",
+          "word": "460a4101",
+          "assembly": "sub.s $f4, $f8, $f10"
+        },
+        {
+          "pc": "0x150541f8",
+          "word": "46063202",
+          "assembly": "mul.s $f8, $f6, $f6"
+        },
+        {
+          "pc": "0x150541fc",
+          "word": "c7aa009c",
+          "assembly": "lwc1 $f10, 0x9c($sp)"
+        },
+        {
+          "pc": "0x15054200",
+          "word": "e7a400a0",
+          "assembly": "swc1 $f4, 0xa0($sp)"
+        },
+        {
+          "pc": "0x15054204",
+          "word": "460a5102",
+          "assembly": "mul.s $f4, $f10, $f10"
+        },
+        {
+          "pc": "0x15054208",
+          "word": "c7aa00a0",
+          "assembly": "lwc1 $f10, 0xa0($sp)"
+        },
+        {
+          "pc": "0x1505420c",
+          "word": "46044180",
+          "assembly": "add.s $f6, $f8, $f4"
+        },
+        {
+          "pc": "0x15054210",
+          "word": "460a5202",
+          "assembly": "mul.s $f8, $f10, $f10"
+        },
+        {
+          "pc": "0x15054214",
+          "word": "44802000",
+          "assembly": "mtc1 $zero, $f4"
+        },
+        {
+          "pc": "0x15054218",
+          "word": "46064300",
+          "assembly": "add.s $f12, $f8, $f6"
+        },
+        {
+          "pc": "0x1505421c",
+          "word": "c7a80098",
+          "assembly": "lwc1 $f8, 0x98($sp)"
+        },
+        {
+          "pc": "0x15054220",
+          "word": "46006004",
+          "assembly": "sqrt.s $f0, $f12"
+        },
+        {
+          "pc": "0x15054224",
+          "word": "46040032",
+          "assembly": "c.eq.s $f0, $f4"
+        },
+        {
+          "pc": "0x15054228",
+          "word": "46000306",
+          "assembly": "mov.s $f12, $f0"
+        },
+        {
+          "pc": "0x1505422c",
+          "word": "45010005",
+          "assembly": "bc1t 0x15054244"
+        },
+        {
+          "pc": "0x15054230",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x15054234",
+          "word": "3c013f80",
+          "assembly": "lui $at, 0x3f80"
+        },
+        {
+          "pc": "0x15054238",
+          "word": "44815000",
+          "assembly": "mtc1 $at, $f10"
+        },
+        {
+          "pc": "0x1505423c",
+          "word": "10000002",
+          "assembly": "b 0x15054248"
+        },
+        {
+          "pc": "0x15054240",
+          "word": "46005083",
+          "assembly": "div.s $f2, $f10, $f0"
+        },
+        {
+          "pc": "0x15054244",
+          "word": "c42293fc",
+          "assembly": "lwc1 $f2, -0x6c04($at)"
+        },
+        {
+          "pc": "0x15054248",
+          "word": "46024182",
+          "assembly": "mul.s $f6, $f8, $f2"
+        },
+        {
+          "pc": "0x1505424c",
+          "word": "c7a4009c",
+          "assembly": "lwc1 $f4, 0x9c($sp)"
+        },
+        {
+          "pc": "0x15054250",
+          "word": "c7a800a0",
+          "assembly": "lwc1 $f8, 0xa0($sp)"
+        },
+        {
+          "pc": "0x15054254",
+          "word": "2408ffff",
+          "assembly": "addiu $t0, $zero, -1"
+        },
+        {
+          "pc": "0x15054258",
+          "word": "46022282",
+          "assembly": "mul.s $f10, $f4, $f2"
+        },
+        {
+          "pc": "0x1505425c",
+          "word": "02002025",
+          "assembly": "move $a0, $s0"
+        },
+        {
+          "pc": "0x15054260",
+          "word": "46024102",
+          "assembly": "mul.s $f4, $f8, $f2"
+        },
+        {
+          "pc": "0x15054264",
+          "word": "e7a60098",
+          "assembly": "swc1 $f6, 0x98($sp)"
+        },
+        {
+          "pc": "0x15054268",
+          "word": "e7aa009c",
+          "assembly": "swc1 $f10, 0x9c($sp)"
+        },
+        {
+          "pc": "0x1505426c",
+          "word": "e7a400a0",
+          "assembly": "swc1 $f4, 0xa0($sp)"
+        },
+        {
+          "pc": "0x15054270",
+          "word": "8e070034",
+          "assembly": "lw $a3, 0x34($s0)"
+        },
+        {
+          "pc": "0x15054274",
+          "word": "8e060030",
+          "assembly": "lw $a2, 0x30($s0)"
+        },
+        {
+          "pc": "0x15054278",
+          "word": "8e05002c",
+          "assembly": "lw $a1, 0x2c($s0)"
+        },
+        {
+          "pc": "0x1505427c",
+          "word": "e7a40018",
+          "assembly": "swc1 $f4, 0x18($sp)"
+        },
+        {
+          "pc": "0x15054280",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x15054284",
+          "word": "e7a60010",
+          "assembly": "swc1 $f6, 0x10($sp)"
+        },
+        {
+          "pc": "0x15054288",
+          "word": "8e18031c",
+          "assembly": "lw $t8, 0x31c($s0)"
+        },
+        {
+          "pc": "0x1505428c",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x15054290",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x15054294",
+          "word": "271900b0",
+          "assembly": "addiu $t9, $t8, 0xb0"
+        },
+        {
+          "pc": "0x15054298",
+          "word": "afb9001c",
+          "assembly": "sw $t9, 0x1c($sp)"
+        },
+        {
+          "pc": "0x1505429c",
+          "word": "afa80030",
+          "assembly": "sw $t0, 0x30($sp)"
+        },
+        {
+          "pc": "0x150542a0",
+          "word": "afa0002c",
+          "assembly": "sw $zero, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150542a4",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150542a8",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x150542ac",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150542b0",
+          "word": "e7ac0020",
+          "assembly": "swc1 $f12, 0x20($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x15063684",
+      "owner": "func_15063628",
+      "already_replaced": false,
+      "mask_store": "0x15063664",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x15063628",
+          "word": "27bdffb8",
+          "assembly": "addiu $sp, $sp, -0x48"
+        },
+        {
+          "pc": "0x1506362c",
+          "word": "44856000",
+          "assembly": "mtc1 $a1, $f12"
+        },
+        {
+          "pc": "0x15063630",
+          "word": "afbf0044",
+          "assembly": "sw $ra, 0x44($sp)"
+        },
+        {
+          "pc": "0x15063634",
+          "word": "8c82031c",
+          "assembly": "lw $v0, 0x31c($a0)"
+        },
+        {
+          "pc": "0x15063638",
+          "word": "240fffff",
+          "assembly": "addiu $t7, $zero, -1"
+        },
+        {
+          "pc": "0x1506363c",
+          "word": "c4440130",
+          "assembly": "lwc1 $f4, 0x130($v0)"
+        },
+        {
+          "pc": "0x15063640",
+          "word": "8c45013c",
+          "assembly": "lw $a1, 0x13c($v0)"
+        },
+        {
+          "pc": "0x15063644",
+          "word": "8c460140",
+          "assembly": "lw $a2, 0x140($v0)"
+        },
+        {
+          "pc": "0x15063648",
+          "word": "8c470144",
+          "assembly": "lw $a3, 0x144($v0)"
+        },
+        {
+          "pc": "0x1506364c",
+          "word": "e7a40010",
+          "assembly": "swc1 $f4, 0x10($sp)"
+        },
+        {
+          "pc": "0x15063650",
+          "word": "c4460134",
+          "assembly": "lwc1 $f6, 0x134($v0)"
+        },
+        {
+          "pc": "0x15063654",
+          "word": "244e00b0",
+          "assembly": "addiu $t6, $v0, 0xb0"
+        },
+        {
+          "pc": "0x15063658",
+          "word": "e7a60014",
+          "assembly": "swc1 $f6, 0x14($sp)"
+        },
+        {
+          "pc": "0x1506365c",
+          "word": "c4480138",
+          "assembly": "lwc1 $f8, 0x138($v0)"
+        },
+        {
+          "pc": "0x15063660",
+          "word": "afa40048",
+          "assembly": "sw $a0, 0x48($sp)"
+        },
+        {
+          "pc": "0x15063664",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x15063668",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x1506366c",
+          "word": "afaf0030",
+          "assembly": "sw $t7, 0x30($sp)"
+        },
+        {
+          "pc": "0x15063670",
+          "word": "afa0002c",
+          "assembly": "sw $zero, 0x2c($sp)"
+        },
+        {
+          "pc": "0x15063674",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x15063678",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x1506367c",
+          "word": "e7ac0020",
+          "assembly": "swc1 $f12, 0x20($sp)"
+        },
+        {
+          "pc": "0x15063680",
+          "word": "afae001c",
+          "assembly": "sw $t6, 0x1c($sp)"
+        },
+        {
+          "pc": "0x15063684",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x15063688",
+          "word": "e7a80018",
+          "assembly": "swc1 $f8, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x150d96d4",
+      "owner": "func_150D942C",
+      "already_replaced": true,
+      "mask_store": "0x150d96ac",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150d9614",
+          "word": "92090025",
+          "assembly": "lbu $t1, 0x25($s0)"
+        },
+        {
+          "pc": "0x150d9618",
+          "word": "55220004",
+          "assembly": "bnel $t1, $v0, 0x150d962c"
+        },
+        {
+          "pc": "0x150d961c",
+          "word": "820a002c",
+          "assembly": "lb $t2, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150d9620",
+          "word": "a200002d",
+          "assembly": "sb $zero, 0x2d($s0)"
+        },
+        {
+          "pc": "0x150d9624",
+          "word": "8202002d",
+          "assembly": "lb $v0, 0x2d($s0)"
+        },
+        {
+          "pc": "0x150d9628",
+          "word": "820a002c",
+          "assembly": "lb $t2, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150d962c",
+          "word": "254bffff",
+          "assembly": "addiu $t3, $t2, -1"
+        },
+        {
+          "pc": "0x150d9630",
+          "word": "1662fff5",
+          "assembly": "bne $s3, $v0, 0x150d9608"
+        },
+        {
+          "pc": "0x150d9634",
+          "word": "a20b002c",
+          "assembly": "sb $t3, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150d9638",
+          "word": "c6420018",
+          "assembly": "lwc1 $f2, 0x18($s2)"
+        },
+        {
+          "pc": "0x150d963c",
+          "word": "44803000",
+          "assembly": "mtc1 $zero, $f6"
+        },
+        {
+          "pc": "0x150d9640",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150d9644",
+          "word": "46023032",
+          "assembly": "c.eq.s $f6, $f2"
+        },
+        {
+          "pc": "0x150d9648",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150d964c",
+          "word": "450300fe",
+          "assembly": "bc1tl 0x150d9a48"
+        },
+        {
+          "pc": "0x150d9650",
+          "word": "02408825",
+          "assembly": "move $s1, $s2"
+        },
+        {
+          "pc": "0x150d9654",
+          "word": "c4280b70",
+          "assembly": "lwc1 $f8, 0xb70($at)"
+        },
+        {
+          "pc": "0x150d9658",
+          "word": "46086032",
+          "assembly": "c.eq.s $f12, $f8"
+        },
+        {
+          "pc": "0x150d965c",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150d9660",
+          "word": "4502000d",
+          "assembly": "bc1fl 0x150d9698"
+        },
+        {
+          "pc": "0x150d9664",
+          "word": "8e250000",
+          "assembly": "lw $a1, ($s1)"
+        },
+        {
+          "pc": "0x150d9668",
+          "word": "4602b303",
+          "assembly": "div.s $f12, $f22, $f2"
+        },
+        {
+          "pc": "0x150d966c",
+          "word": "c7aa0164",
+          "assembly": "lwc1 $f10, 0x164($sp)"
+        },
+        {
+          "pc": "0x150d9670",
+          "word": "c7a60168",
+          "assembly": "lwc1 $f6, 0x168($sp)"
+        },
+        {
+          "pc": "0x150d9674",
+          "word": "460c5102",
+          "assembly": "mul.s $f4, $f10, $f12"
+        },
+        {
+          "pc": "0x150d9678",
+          "word": "c7aa016c",
+          "assembly": "lwc1 $f10, 0x16c($sp)"
+        },
+        {
+          "pc": "0x150d967c",
+          "word": "460c3202",
+          "assembly": "mul.s $f8, $f6, $f12"
+        },
+        {
+          "pc": "0x150d9680",
+          "word": "e7a40150",
+          "assembly": "swc1 $f4, 0x150($sp)"
+        },
+        {
+          "pc": "0x150d9684",
+          "word": "460c5102",
+          "assembly": "mul.s $f4, $f10, $f12"
+        },
+        {
+          "pc": "0x150d9688",
+          "word": "e7a80154",
+          "assembly": "swc1 $f8, 0x154($sp)"
+        },
+        {
+          "pc": "0x150d968c",
+          "word": "e7a40158",
+          "assembly": "swc1 $f4, 0x158($sp)"
+        },
+        {
+          "pc": "0x150d9690",
+          "word": "c6420018",
+          "assembly": "lwc1 $f2, 0x18($s2)"
+        },
+        {
+          "pc": "0x150d9694",
+          "word": "8e250000",
+          "assembly": "lw $a1, ($s1)"
+        },
+        {
+          "pc": "0x150d9698",
+          "word": "8e260004",
+          "assembly": "lw $a2, 4($s1)"
+        },
+        {
+          "pc": "0x150d969c",
+          "word": "8e270008",
+          "assembly": "lw $a3, 8($s1)"
+        },
+        {
+          "pc": "0x150d96a0",
+          "word": "c7a60150",
+          "assembly": "lwc1 $f6, 0x150($sp)"
+        },
+        {
+          "pc": "0x150d96a4",
+          "word": "c7a80154",
+          "assembly": "lwc1 $f8, 0x154($sp)"
+        },
+        {
+          "pc": "0x150d96a8",
+          "word": "c7aa0158",
+          "assembly": "lwc1 $f10, 0x158($sp)"
+        },
+        {
+          "pc": "0x150d96ac",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x150d96b0",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x150d96b4",
+          "word": "afae0030",
+          "assembly": "sw $t6, 0x30($sp)"
+        },
+        {
+          "pc": "0x150d96b8",
+          "word": "afad002c",
+          "assembly": "sw $t5, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150d96bc",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150d96c0",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x150d96c4",
+          "word": "e7a20020",
+          "assembly": "swc1 $f2, 0x20($sp)"
+        },
+        {
+          "pc": "0x150d96c8",
+          "word": "afac001c",
+          "assembly": "sw $t4, 0x1c($sp)"
+        },
+        {
+          "pc": "0x150d96cc",
+          "word": "e7a60010",
+          "assembly": "swc1 $f6, 0x10($sp)"
+        },
+        {
+          "pc": "0x150d96d0",
+          "word": "e7a80014",
+          "assembly": "swc1 $f8, 0x14($sp)"
+        },
+        {
+          "pc": "0x150d96d4",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150d96d8",
+          "word": "e7aa0018",
+          "assembly": "swc1 $f10, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x150ef6dc",
+      "owner": "func_150EF38C",
+      "already_replaced": true,
+      "mask_store": "0x150ef6c4",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150ef61c",
+          "word": "92190018",
+          "assembly": "lbu $t9, 0x18($s0)"
+        },
+        {
+          "pc": "0x150ef620",
+          "word": "44cff800",
+          "assembly": "ctc1 $t7, $31"
+        },
+        {
+          "pc": "0x150ef624",
+          "word": "33290001",
+          "assembly": "andi $t1, $t9, 1"
+        },
+        {
+          "pc": "0x150ef628",
+          "word": "5120004b",
+          "assembly": "beql $t1, $zero, 0x150ef758"
+        },
+        {
+          "pc": "0x150ef62c",
+          "word": "8e03002c",
+          "assembly": "lw $v1, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150ef630",
+          "word": "8e03002c",
+          "assembly": "lw $v1, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150ef634",
+          "word": "27a90064",
+          "assembly": "addiu $t1, $sp, 0x64"
+        },
+        {
+          "pc": "0x150ef638",
+          "word": "50600015",
+          "assembly": "beql $v1, $zero, 0x150ef690"
+        },
+        {
+          "pc": "0x150ef63c",
+          "word": "c6060030",
+          "assembly": "lwc1 $f6, 0x30($s0)"
+        },
+        {
+          "pc": "0x150ef640",
+          "word": "8c6a0014",
+          "assembly": "lw $t2, 0x14($v1)"
+        },
+        {
+          "pc": "0x150ef644",
+          "word": "a1400009",
+          "assembly": "sb $zero, 9($t2)"
+        },
+        {
+          "pc": "0x150ef648",
+          "word": "c6260034",
+          "assembly": "lwc1 $f6, 0x34($s1)"
+        },
+        {
+          "pc": "0x150ef64c",
+          "word": "8e0b002c",
+          "assembly": "lw $t3, 0x2c($s0)"
+        },
+        {
+          "pc": "0x150ef650",
+          "word": "4600328d",
+          "assembly": "trunc.w.s $f10, $f6"
+        },
+        {
+          "pc": "0x150ef654",
+          "word": "8d620014",
+          "assembly": "lw $v0, 0x14($t3)"
+        },
+        {
+          "pc": "0x150ef658",
+          "word": "440d5000",
+          "assembly": "mfc1 $t5, $f10"
+        },
+        {
+          "pc": "0x150ef65c",
+          "word": "2442000e",
+          "assembly": "addiu $v0, $v0, 0xe"
+        },
+        {
+          "pc": "0x150ef660",
+          "word": "a44d0000",
+          "assembly": "sh $t5, ($v0)"
+        },
+        {
+          "pc": "0x150ef664",
+          "word": "c6280038",
+          "assembly": "lwc1 $f8, 0x38($s1)"
+        },
+        {
+          "pc": "0x150ef668",
+          "word": "4600440d",
+          "assembly": "trunc.w.s $f16, $f8"
+        },
+        {
+          "pc": "0x150ef66c",
+          "word": "440f8000",
+          "assembly": "mfc1 $t7, $f16"
+        },
+        {
+          "pc": "0x150ef670",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150ef674",
+          "word": "a44f0002",
+          "assembly": "sh $t7, 2($v0)"
+        },
+        {
+          "pc": "0x150ef678",
+          "word": "c624003c",
+          "assembly": "lwc1 $f4, 0x3c($s1)"
+        },
+        {
+          "pc": "0x150ef67c",
+          "word": "4600248d",
+          "assembly": "trunc.w.s $f18, $f4"
+        },
+        {
+          "pc": "0x150ef680",
+          "word": "44199000",
+          "assembly": "mfc1 $t9, $f18"
+        },
+        {
+          "pc": "0x150ef684",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x150ef688",
+          "word": "a4590004",
+          "assembly": "sh $t9, 4($v0)"
+        },
+        {
+          "pc": "0x150ef68c",
+          "word": "c6060030",
+          "assembly": "lwc1 $f6, 0x30($s0)"
+        },
+        {
+          "pc": "0x150ef690",
+          "word": "8e250034",
+          "assembly": "lw $a1, 0x34($s1)"
+        },
+        {
+          "pc": "0x150ef694",
+          "word": "8e260038",
+          "assembly": "lw $a2, 0x38($s1)"
+        },
+        {
+          "pc": "0x150ef698",
+          "word": "8e27003c",
+          "assembly": "lw $a3, 0x3c($s1)"
+        },
+        {
+          "pc": "0x150ef69c",
+          "word": "e7a60010",
+          "assembly": "swc1 $f6, 0x10($sp)"
+        },
+        {
+          "pc": "0x150ef6a0",
+          "word": "c60a0034",
+          "assembly": "lwc1 $f10, 0x34($s0)"
+        },
+        {
+          "pc": "0x150ef6a4",
+          "word": "240a0001",
+          "assembly": "addiu $t2, $zero, 1"
+        },
+        {
+          "pc": "0x150ef6a8",
+          "word": "240b0001",
+          "assembly": "addiu $t3, $zero, 1"
+        },
+        {
+          "pc": "0x150ef6ac",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x150ef6b0",
+          "word": "c6080038",
+          "assembly": "lwc1 $f8, 0x38($s0)"
+        },
+        {
+          "pc": "0x150ef6b4",
+          "word": "afa9001c",
+          "assembly": "sw $t1, 0x1c($sp)"
+        },
+        {
+          "pc": "0x150ef6b8",
+          "word": "8fa400d0",
+          "assembly": "lw $a0, 0xd0($sp)"
+        },
+        {
+          "pc": "0x150ef6bc",
+          "word": "e7a80018",
+          "assembly": "swc1 $f8, 0x18($sp)"
+        },
+        {
+          "pc": "0x150ef6c0",
+          "word": "c610003c",
+          "assembly": "lwc1 $f16, 0x3c($s0)"
+        },
+        {
+          "pc": "0x150ef6c4",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x150ef6c8",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x150ef6cc",
+          "word": "afac0030",
+          "assembly": "sw $t4, 0x30($sp)"
+        },
+        {
+          "pc": "0x150ef6d0",
+          "word": "afab002c",
+          "assembly": "sw $t3, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150ef6d4",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150ef6d8",
+          "word": "afaa0024",
+          "assembly": "sw $t2, 0x24($sp)"
+        },
+        {
+          "pc": "0x150ef6dc",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150ef6e0",
+          "word": "e7b00020",
+          "assembly": "swc1 $f16, 0x20($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x150f71b8",
+      "owner": "func_150F706C",
+      "already_replaced": false,
+      "mask_store": "0x150f71a8",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150f70f8",
+          "word": "3c014238",
+          "assembly": "lui $at, 0x4238"
+        },
+        {
+          "pc": "0x150f70fc",
+          "word": "44814000",
+          "assembly": "mtc1 $at, $f8"
+        },
+        {
+          "pc": "0x150f7100",
+          "word": "e7a4006c",
+          "assembly": "swc1 $f4, 0x6c($sp)"
+        },
+        {
+          "pc": "0x150f7104",
+          "word": "c6460018",
+          "assembly": "lwc1 $f6, 0x18($s2)"
+        },
+        {
+          "pc": "0x150f7108",
+          "word": "44809000",
+          "assembly": "mtc1 $zero, $f18"
+        },
+        {
+          "pc": "0x150f710c",
+          "word": "02402025",
+          "assembly": "move $a0, $s2"
+        },
+        {
+          "pc": "0x150f7110",
+          "word": "46083280",
+          "assembly": "add.s $f10, $f6, $f8"
+        },
+        {
+          "pc": "0x150f7114",
+          "word": "02002825",
+          "assembly": "move $a1, $s0"
+        },
+        {
+          "pc": "0x150f7118",
+          "word": "00003025",
+          "assembly": "move $a2, $zero"
+        },
+        {
+          "pc": "0x150f711c",
+          "word": "00003825",
+          "assembly": "move $a3, $zero"
+        },
+        {
+          "pc": "0x150f7120",
+          "word": "e7aa0070",
+          "assembly": "swc1 $f10, 0x70($sp)"
+        },
+        {
+          "pc": "0x150f7124",
+          "word": "c650001c",
+          "assembly": "lwc1 $f16, 0x1c($s2)"
+        },
+        {
+          "pc": "0x150f7128",
+          "word": "e7b20010",
+          "assembly": "swc1 $f18, 0x10($sp)"
+        },
+        {
+          "pc": "0x150f712c",
+          "word": "0d4515d0",
+          "assembly": "jal 0x15145740"
+        },
+        {
+          "pc": "0x150f7130",
+          "word": "e7b00074",
+          "assembly": "swc1 $f16, 0x74($sp)"
+        },
+        {
+          "pc": "0x150f7134",
+          "word": "3c01800a",
+          "assembly": "lui $at, 0x800a"
+        },
+        {
+          "pc": "0x150f7138",
+          "word": "c4201bb4",
+          "assembly": "lwc1 $f0, 0x1bb4($at)"
+        },
+        {
+          "pc": "0x150f713c",
+          "word": "c6040000",
+          "assembly": "lwc1 $f4, ($s0)"
+        },
+        {
+          "pc": "0x150f7140",
+          "word": "c6080004",
+          "assembly": "lwc1 $f8, 4($s0)"
+        },
+        {
+          "pc": "0x150f7144",
+          "word": "c6100008",
+          "assembly": "lwc1 $f16, 8($s0)"
+        },
+        {
+          "pc": "0x150f7148",
+          "word": "46002182",
+          "assembly": "mul.s $f6, $f4, $f0"
+        },
+        {
+          "pc": "0x150f714c",
+          "word": "3c01800a",
+          "assembly": "lui $at, 0x800a"
+        },
+        {
+          "pc": "0x150f7150",
+          "word": "262b0010",
+          "assembly": "addiu $t3, $s1, 0x10"
+        },
+        {
+          "pc": "0x150f7154",
+          "word": "46004282",
+          "assembly": "mul.s $f10, $f8, $f0"
+        },
+        {
+          "pc": "0x150f7158",
+          "word": "240c0001",
+          "assembly": "addiu $t4, $zero, 1"
+        },
+        {
+          "pc": "0x150f715c",
+          "word": "240dffff",
+          "assembly": "addiu $t5, $zero, -1"
+        },
+        {
+          "pc": "0x150f7160",
+          "word": "46008482",
+          "assembly": "mul.s $f18, $f16, $f0"
+        },
+        {
+          "pc": "0x150f7164",
+          "word": "e6060000",
+          "assembly": "swc1 $f6, ($s0)"
+        },
+        {
+          "pc": "0x150f7168",
+          "word": "c6040000",
+          "assembly": "lwc1 $f4, ($s0)"
+        },
+        {
+          "pc": "0x150f716c",
+          "word": "afad0030",
+          "assembly": "sw $t5, 0x30($sp)"
+        },
+        {
+          "pc": "0x150f7170",
+          "word": "e60a0004",
+          "assembly": "swc1 $f10, 4($s0)"
+        },
+        {
+          "pc": "0x150f7174",
+          "word": "c6060004",
+          "assembly": "lwc1 $f6, 4($s0)"
+        },
+        {
+          "pc": "0x150f7178",
+          "word": "afac002c",
+          "assembly": "sw $t4, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150f717c",
+          "word": "e6120008",
+          "assembly": "swc1 $f18, 8($s0)"
+        },
+        {
+          "pc": "0x150f7180",
+          "word": "c42a1bb8",
+          "assembly": "lwc1 $f10, 0x1bb8($at)"
+        },
+        {
+          "pc": "0x150f7184",
+          "word": "c6080008",
+          "assembly": "lwc1 $f8, 8($s0)"
+        },
+        {
+          "pc": "0x150f7188",
+          "word": "afab001c",
+          "assembly": "sw $t3, 0x1c($sp)"
+        },
+        {
+          "pc": "0x150f718c",
+          "word": "02402025",
+          "assembly": "move $a0, $s2"
+        },
+        {
+          "pc": "0x150f7190",
+          "word": "8fa5006c",
+          "assembly": "lw $a1, 0x6c($sp)"
+        },
+        {
+          "pc": "0x150f7194",
+          "word": "8fa60070",
+          "assembly": "lw $a2, 0x70($sp)"
+        },
+        {
+          "pc": "0x150f7198",
+          "word": "8fa70074",
+          "assembly": "lw $a3, 0x74($sp)"
+        },
+        {
+          "pc": "0x150f719c",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x150f71a0",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150f71a4",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x150f71a8",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x150f71ac",
+          "word": "e7a40010",
+          "assembly": "swc1 $f4, 0x10($sp)"
+        },
+        {
+          "pc": "0x150f71b0",
+          "word": "e7a60014",
+          "assembly": "swc1 $f6, 0x14($sp)"
+        },
+        {
+          "pc": "0x150f71b4",
+          "word": "e7aa0020",
+          "assembly": "swc1 $f10, 0x20($sp)"
+        },
+        {
+          "pc": "0x150f71b8",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150f71bc",
+          "word": "e7a80018",
+          "assembly": "swc1 $f8, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x150f79f0",
+      "owner": "func_150F78B4",
+      "already_replaced": false,
+      "mask_store": "0x150f79e4",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150f7930",
+          "word": "46000606",
+          "assembly": "mov.s $f24, $f0"
+        },
+        {
+          "pc": "0x150f7934",
+          "word": "8e220088",
+          "assembly": "lw $v0, 0x88($s1)"
+        },
+        {
+          "pc": "0x150f7938",
+          "word": "50400013",
+          "assembly": "beql $v0, $zero, 0x150f7988"
+        },
+        {
+          "pc": "0x150f793c",
+          "word": "c606006c",
+          "assembly": "lwc1 $f6, 0x6c($s0)"
+        },
+        {
+          "pc": "0x150f7940",
+          "word": "c6260038",
+          "assembly": "lwc1 $f6, 0x38($s1)"
+        },
+        {
+          "pc": "0x150f7944",
+          "word": "c62a003c",
+          "assembly": "lwc1 $f10, 0x3c($s1)"
+        },
+        {
+          "pc": "0x150f7948",
+          "word": "c6320040",
+          "assembly": "lwc1 $f18, 0x40($s1)"
+        },
+        {
+          "pc": "0x150f794c",
+          "word": "4600320d",
+          "assembly": "trunc.w.s $f8, $f6"
+        },
+        {
+          "pc": "0x150f7950",
+          "word": "3044ffff",
+          "assembly": "andi $a0, $v0, 0xffff"
+        },
+        {
+          "pc": "0x150f7954",
+          "word": "4600540d",
+          "assembly": "trunc.w.s $f16, $f10"
+        },
+        {
+          "pc": "0x150f7958",
+          "word": "44054000",
+          "assembly": "mfc1 $a1, $f8"
+        },
+        {
+          "pc": "0x150f795c",
+          "word": "4600910d",
+          "assembly": "trunc.w.s $f4, $f18"
+        },
+        {
+          "pc": "0x150f7960",
+          "word": "44068000",
+          "assembly": "mfc1 $a2, $f16"
+        },
+        {
+          "pc": "0x150f7964",
+          "word": "0005c400",
+          "assembly": "sll $t8, $a1, 0x10"
+        },
+        {
+          "pc": "0x150f7968",
+          "word": "00182c03",
+          "assembly": "sra $a1, $t8, 0x10"
+        },
+        {
+          "pc": "0x150f796c",
+          "word": "44072000",
+          "assembly": "mfc1 $a3, $f4"
+        },
+        {
+          "pc": "0x150f7970",
+          "word": "00064c00",
+          "assembly": "sll $t1, $a2, 0x10"
+        },
+        {
+          "pc": "0x150f7974",
+          "word": "00093403",
+          "assembly": "sra $a2, $t1, 0x10"
+        },
+        {
+          "pc": "0x150f7978",
+          "word": "00076400",
+          "assembly": "sll $t4, $a3, 0x10"
+        },
+        {
+          "pc": "0x150f797c",
+          "word": "0c003e75",
+          "assembly": "jal 0x1000f9d4"
+        },
+        {
+          "pc": "0x150f7980",
+          "word": "000c3c03",
+          "assembly": "sra $a3, $t4, 0x10"
+        },
+        {
+          "pc": "0x150f7984",
+          "word": "c606006c",
+          "assembly": "lwc1 $f6, 0x6c($s0)"
+        },
+        {
+          "pc": "0x150f7988",
+          "word": "92030070",
+          "assembly": "lbu $v1, 0x70($s0)"
+        },
+        {
+          "pc": "0x150f798c",
+          "word": "27b30134",
+          "assembly": "addiu $s3, $sp, 0x134"
+        },
+        {
+          "pc": "0x150f7990",
+          "word": "46183682",
+          "assembly": "mul.s $f26, $f6, $f24"
+        },
+        {
+          "pc": "0x150f7994",
+          "word": "306e0002",
+          "assembly": "andi $t6, $v1, 2"
+        },
+        {
+          "pc": "0x150f7998",
+          "word": "11c00032",
+          "assembly": "beqz $t6, 0x150f7a64"
+        },
+        {
+          "pc": "0x150f799c",
+          "word": "30620004",
+          "assembly": "andi $v0, $v1, 4"
+        },
+        {
+          "pc": "0x150f79a0",
+          "word": "c6080038",
+          "assembly": "lwc1 $f8, 0x38($s0)"
+        },
+        {
+          "pc": "0x150f79a4",
+          "word": "8e250038",
+          "assembly": "lw $a1, 0x38($s1)"
+        },
+        {
+          "pc": "0x150f79a8",
+          "word": "8e26003c",
+          "assembly": "lw $a2, 0x3c($s1)"
+        },
+        {
+          "pc": "0x150f79ac",
+          "word": "8e270040",
+          "assembly": "lw $a3, 0x40($s1)"
+        },
+        {
+          "pc": "0x150f79b0",
+          "word": "e7a80010",
+          "assembly": "swc1 $f8, 0x10($sp)"
+        },
+        {
+          "pc": "0x150f79b4",
+          "word": "c60a003c",
+          "assembly": "lwc1 $f10, 0x3c($s0)"
+        },
+        {
+          "pc": "0x150f79b8",
+          "word": "2c4f0001",
+          "assembly": "sltiu $t7, $v0, 1"
+        },
+        {
+          "pc": "0x150f79bc",
+          "word": "24180001",
+          "assembly": "addiu $t8, $zero, 1"
+        },
+        {
+          "pc": "0x150f79c0",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x150f79c4",
+          "word": "c6100040",
+          "assembly": "lwc1 $f16, 0x40($s0)"
+        },
+        {
+          "pc": "0x150f79c8",
+          "word": "afaf002c",
+          "assembly": "sw $t7, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150f79cc",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150f79d0",
+          "word": "afb80024",
+          "assembly": "sw $t8, 0x24($sp)"
+        },
+        {
+          "pc": "0x150f79d4",
+          "word": "e7ba0020",
+          "assembly": "swc1 $f26, 0x20($sp)"
+        },
+        {
+          "pc": "0x150f79d8",
+          "word": "afb3001c",
+          "assembly": "sw $s3, 0x1c($sp)"
+        },
+        {
+          "pc": "0x150f79dc",
+          "word": "e7b00018",
+          "assembly": "swc1 $f16, 0x18($sp)"
+        },
+        {
+          "pc": "0x150f79e0",
+          "word": "821900b0",
+          "assembly": "lb $t9, 0xb0($s0)"
+        },
+        {
+          "pc": "0x150f79e4",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x150f79e8",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x150f79ec",
+          "word": "02402025",
+          "assembly": "move $a0, $s2"
+        },
+        {
+          "pc": "0x150f79f0",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150f79f4",
+          "word": "afb90030",
+          "assembly": "sw $t9, 0x30($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x150ffb38",
+      "owner": "func_150FF840",
+      "already_replaced": false,
+      "mask_store": "0x150ffb30",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x150ffa78",
+          "word": "0d43fedb",
+          "assembly": "jal 0x150ffb6c"
+        },
+        {
+          "pc": "0x150ffa7c",
+          "word": "e7a800ec",
+          "assembly": "swc1 $f8, 0xec($sp)"
+        },
+        {
+          "pc": "0x150ffa80",
+          "word": "27a400d8",
+          "assembly": "addiu $a0, $sp, 0xd8"
+        },
+        {
+          "pc": "0x150ffa84",
+          "word": "27a5011c",
+          "assembly": "addiu $a1, $sp, 0x11c"
+        },
+        {
+          "pc": "0x150ffa88",
+          "word": "02003025",
+          "assembly": "move $a2, $s0"
+        },
+        {
+          "pc": "0x150ffa8c",
+          "word": "0d43fedb",
+          "assembly": "jal 0x150ffb6c"
+        },
+        {
+          "pc": "0x150ffa90",
+          "word": "24070030",
+          "assembly": "addiu $a3, $zero, 0x30"
+        },
+        {
+          "pc": "0x150ffa94",
+          "word": "27a400e4",
+          "assembly": "addiu $a0, $sp, 0xe4"
+        },
+        {
+          "pc": "0x150ffa98",
+          "word": "27a5011c",
+          "assembly": "addiu $a1, $sp, 0x11c"
+        },
+        {
+          "pc": "0x150ffa9c",
+          "word": "02003025",
+          "assembly": "move $a2, $s0"
+        },
+        {
+          "pc": "0x150ffaa0",
+          "word": "0d43fedb",
+          "assembly": "jal 0x150ffb6c"
+        },
+        {
+          "pc": "0x150ffaa4",
+          "word": "24070031",
+          "assembly": "addiu $a3, $zero, 0x31"
+        },
+        {
+          "pc": "0x150ffaa8",
+          "word": "93ab0133",
+          "assembly": "lbu $t3, 0x133($sp)"
+        },
+        {
+          "pc": "0x150ffaac",
+          "word": "3c01800a",
+          "assembly": "lui $at, 0x800a"
+        },
+        {
+          "pc": "0x150ffab0",
+          "word": "02002025",
+          "assembly": "move $a0, $s0"
+        },
+        {
+          "pc": "0x150ffab4",
+          "word": "11600026",
+          "assembly": "beqz $t3, 0x150ffb50"
+        },
+        {
+          "pc": "0x150ffab8",
+          "word": "240fffff",
+          "assembly": "addiu $t7, $zero, -1"
+        },
+        {
+          "pc": "0x150ffabc",
+          "word": "8e02031c",
+          "assembly": "lw $v0, 0x31c($s0)"
+        },
+        {
+          "pc": "0x150ffac0",
+          "word": "27ad0068",
+          "assembly": "addiu $t5, $sp, 0x68"
+        },
+        {
+          "pc": "0x150ffac4",
+          "word": "10400003",
+          "assembly": "beqz $v0, 0x150ffad4"
+        },
+        {
+          "pc": "0x150ffac8",
+          "word": "244c00b0",
+          "assembly": "addiu $t4, $v0, 0xb0"
+        },
+        {
+          "pc": "0x150ffacc",
+          "word": "10000002",
+          "assembly": "b 0x150ffad8"
+        },
+        {
+          "pc": "0x150ffad0",
+          "word": "afac0064",
+          "assembly": "sw $t4, 0x64($sp)"
+        },
+        {
+          "pc": "0x150ffad4",
+          "word": "afad0064",
+          "assembly": "sw $t5, 0x64($sp)"
+        },
+        {
+          "pc": "0x150ffad8",
+          "word": "c4202188",
+          "assembly": "lwc1 $f0, 0x2188($at)"
+        },
+        {
+          "pc": "0x150ffadc",
+          "word": "c7ae0110",
+          "assembly": "lwc1 $f14, 0x110($sp)"
+        },
+        {
+          "pc": "0x150ffae0",
+          "word": "c7b20114",
+          "assembly": "lwc1 $f18, 0x114($sp)"
+        },
+        {
+          "pc": "0x150ffae4",
+          "word": "c7a40118",
+          "assembly": "lwc1 $f4, 0x118($sp)"
+        },
+        {
+          "pc": "0x150ffae8",
+          "word": "46007182",
+          "assembly": "mul.s $f6, $f14, $f0"
+        },
+        {
+          "pc": "0x150ffaec",
+          "word": "c7b0011c",
+          "assembly": "lwc1 $f16, 0x11c($sp)"
+        },
+        {
+          "pc": "0x150ffaf0",
+          "word": "3c0144fa",
+          "assembly": "lui $at, 0x44fa"
+        },
+        {
+          "pc": "0x150ffaf4",
+          "word": "46009282",
+          "assembly": "mul.s $f10, $f18, $f0"
+        },
+        {
+          "pc": "0x150ffaf8",
+          "word": "8fae0064",
+          "assembly": "lw $t6, 0x64($sp)"
+        },
+        {
+          "pc": "0x150ffafc",
+          "word": "44058000",
+          "assembly": "mfc1 $a1, $f16"
+        },
+        {
+          "pc": "0x150ffb00",
+          "word": "46002202",
+          "assembly": "mul.s $f8, $f4, $f0"
+        },
+        {
+          "pc": "0x150ffb04",
+          "word": "e7a60010",
+          "assembly": "swc1 $f6, 0x10($sp)"
+        },
+        {
+          "pc": "0x150ffb08",
+          "word": "44813000",
+          "assembly": "mtc1 $at, $f6"
+        },
+        {
+          "pc": "0x150ffb0c",
+          "word": "8fa60120",
+          "assembly": "lw $a2, 0x120($sp)"
+        },
+        {
+          "pc": "0x150ffb10",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x150ffb14",
+          "word": "8fa70124",
+          "assembly": "lw $a3, 0x124($sp)"
+        },
+        {
+          "pc": "0x150ffb18",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x150ffb1c",
+          "word": "e7a80018",
+          "assembly": "swc1 $f8, 0x18($sp)"
+        },
+        {
+          "pc": "0x150ffb20",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x150ffb24",
+          "word": "afa0002c",
+          "assembly": "sw $zero, 0x2c($sp)"
+        },
+        {
+          "pc": "0x150ffb28",
+          "word": "afaf0030",
+          "assembly": "sw $t7, 0x30($sp)"
+        },
+        {
+          "pc": "0x150ffb2c",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x150ffb30",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x150ffb34",
+          "word": "afae001c",
+          "assembly": "sw $t6, 0x1c($sp)"
+        },
+        {
+          "pc": "0x150ffb38",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x150ffb3c",
+          "word": "e7a60020",
+          "assembly": "swc1 $f6, 0x20($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x15107850",
+      "owner": "func_15107700",
+      "already_replaced": false,
+      "mask_store": "0x1510784c",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x15107790",
+          "word": "87af0142",
+          "assembly": "lh $t7, 0x142($sp)"
+        },
+        {
+          "pc": "0x15107794",
+          "word": "8fb90144",
+          "assembly": "lw $t9, 0x144($sp)"
+        },
+        {
+          "pc": "0x15107798",
+          "word": "a3a200c2",
+          "assembly": "sb $v0, 0xc2($sp)"
+        },
+        {
+          "pc": "0x1510779c",
+          "word": "a3a000f4",
+          "assembly": "sb $zero, 0xf4($sp)"
+        },
+        {
+          "pc": "0x151077a0",
+          "word": "afad00f8",
+          "assembly": "sw $t5, 0xf8($sp)"
+        },
+        {
+          "pc": "0x151077a4",
+          "word": "e7a400fc",
+          "assembly": "swc1 $f4, 0xfc($sp)"
+        },
+        {
+          "pc": "0x151077a8",
+          "word": "e7a60100",
+          "assembly": "swc1 $f6, 0x100($sp)"
+        },
+        {
+          "pc": "0x151077ac",
+          "word": "a7ae0104",
+          "assembly": "sh $t6, 0x104($sp)"
+        },
+        {
+          "pc": "0x151077b0",
+          "word": "a7af0106",
+          "assembly": "sh $t7, 0x106($sp)"
+        },
+        {
+          "pc": "0x151077b4",
+          "word": "8b210000",
+          "assembly": "lwl $at, ($t9)"
+        },
+        {
+          "pc": "0x151077b8",
+          "word": "9b210003",
+          "assembly": "lwr $at, 3($t9)"
+        },
+        {
+          "pc": "0x151077bc",
+          "word": "27b80108",
+          "assembly": "addiu $t8, $sp, 0x108"
+        },
+        {
+          "pc": "0x151077c0",
+          "word": "240b0002",
+          "assembly": "addiu $t3, $zero, 2"
+        },
+        {
+          "pc": "0x151077c4",
+          "word": "ab010000",
+          "assembly": "swl $at, ($t8)"
+        },
+        {
+          "pc": "0x151077c8",
+          "word": "bb010003",
+          "assembly": "swr $at, 3($t8)"
+        },
+        {
+          "pc": "0x151077cc",
+          "word": "a3ab010c",
+          "assembly": "sb $t3, 0x10c($sp)"
+        },
+        {
+          "pc": "0x151077d0",
+          "word": "27a700c4",
+          "assembly": "addiu $a3, $sp, 0xc4"
+        },
+        {
+          "pc": "0x151077d4",
+          "word": "afac0010",
+          "assembly": "sw $t4, 0x10($sp)"
+        },
+        {
+          "pc": "0x151077d8",
+          "word": "0d441e88",
+          "assembly": "jal 0x15107a20"
+        },
+        {
+          "pc": "0x151077dc",
+          "word": "afa40120",
+          "assembly": "sw $a0, 0x120($sp)"
+        },
+        {
+          "pc": "0x151077e0",
+          "word": "c7a000c4",
+          "assembly": "lwc1 $f0, 0xc4($sp)"
+        },
+        {
+          "pc": "0x151077e4",
+          "word": "c7a80050",
+          "assembly": "lwc1 $f8, 0x50($sp)"
+        },
+        {
+          "pc": "0x151077e8",
+          "word": "c7a200c8",
+          "assembly": "lwc1 $f2, 0xc8($sp)"
+        },
+        {
+          "pc": "0x151077ec",
+          "word": "c7ac00cc",
+          "assembly": "lwc1 $f12, 0xcc($sp)"
+        },
+        {
+          "pc": "0x151077f0",
+          "word": "c7b00054",
+          "assembly": "lwc1 $f16, 0x54($sp)"
+        },
+        {
+          "pc": "0x151077f4",
+          "word": "c7a40058",
+          "assembly": "lwc1 $f4, 0x58($sp)"
+        },
+        {
+          "pc": "0x151077f8",
+          "word": "46080281",
+          "assembly": "sub.s $f10, $f0, $f8"
+        },
+        {
+          "pc": "0x151077fc",
+          "word": "44804000",
+          "assembly": "mtc1 $zero, $f8"
+        },
+        {
+          "pc": "0x15107800",
+          "word": "27ad005c",
+          "assembly": "addiu $t5, $sp, 0x5c"
+        },
+        {
+          "pc": "0x15107804",
+          "word": "46101481",
+          "assembly": "sub.s $f18, $f2, $f16"
+        },
+        {
+          "pc": "0x15107808",
+          "word": "240e0001",
+          "assembly": "addiu $t6, $zero, 1"
+        },
+        {
+          "pc": "0x1510780c",
+          "word": "240f0001",
+          "assembly": "addiu $t7, $zero, 1"
+        },
+        {
+          "pc": "0x15107810",
+          "word": "46046181",
+          "assembly": "sub.s $f6, $f12, $f4"
+        },
+        {
+          "pc": "0x15107814",
+          "word": "2409ffff",
+          "assembly": "addiu $t1, $zero, -1"
+        },
+        {
+          "pc": "0x15107818",
+          "word": "44050000",
+          "assembly": "mfc1 $a1, $f0"
+        },
+        {
+          "pc": "0x1510781c",
+          "word": "44061000",
+          "assembly": "mfc1 $a2, $f2"
+        },
+        {
+          "pc": "0x15107820",
+          "word": "44076000",
+          "assembly": "mfc1 $a3, $f12"
+        },
+        {
+          "pc": "0x15107824",
+          "word": "8fa40120",
+          "assembly": "lw $a0, 0x120($sp)"
+        },
+        {
+          "pc": "0x15107828",
+          "word": "afa90030",
+          "assembly": "sw $t1, 0x30($sp)"
+        },
+        {
+          "pc": "0x1510782c",
+          "word": "e7a60018",
+          "assembly": "swc1 $f6, 0x18($sp)"
+        },
+        {
+          "pc": "0x15107830",
+          "word": "afaf002c",
+          "assembly": "sw $t7, 0x2c($sp)"
+        },
+        {
+          "pc": "0x15107834",
+          "word": "afae0028",
+          "assembly": "sw $t6, 0x28($sp)"
+        },
+        {
+          "pc": "0x15107838",
+          "word": "e7b20014",
+          "assembly": "swc1 $f18, 0x14($sp)"
+        },
+        {
+          "pc": "0x1510783c",
+          "word": "afad001c",
+          "assembly": "sw $t5, 0x1c($sp)"
+        },
+        {
+          "pc": "0x15107840",
+          "word": "e7aa0010",
+          "assembly": "swc1 $f10, 0x10($sp)"
+        },
+        {
+          "pc": "0x15107844",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x15107848",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x1510784c",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x15107850",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x15107854",
+          "word": "e7a80020",
+          "assembly": "swc1 $f8, 0x20($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x15107d74",
+      "owner": "func_15107C1C",
+      "already_replaced": false,
+      "mask_store": "0x15107d64",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x15107cb4",
+          "word": "c7a60148",
+          "assembly": "lwc1 $f6, 0x148($sp)"
+        },
+        {
+          "pc": "0x15107cb8",
+          "word": "87ae014e",
+          "assembly": "lh $t6, 0x14e($sp)"
+        },
+        {
+          "pc": "0x15107cbc",
+          "word": "87af0152",
+          "assembly": "lh $t7, 0x152($sp)"
+        },
+        {
+          "pc": "0x15107cc0",
+          "word": "8fa90154",
+          "assembly": "lw $t1, 0x154($sp)"
+        },
+        {
+          "pc": "0x15107cc4",
+          "word": "a3a200be",
+          "assembly": "sb $v0, 0xbe($sp)"
+        },
+        {
+          "pc": "0x15107cc8",
+          "word": "a3ac00f0",
+          "assembly": "sb $t4, 0xf0($sp)"
+        },
+        {
+          "pc": "0x15107ccc",
+          "word": "afad00f4",
+          "assembly": "sw $t5, 0xf4($sp)"
+        },
+        {
+          "pc": "0x15107cd0",
+          "word": "e7a400f8",
+          "assembly": "swc1 $f4, 0xf8($sp)"
+        },
+        {
+          "pc": "0x15107cd4",
+          "word": "e7a600fc",
+          "assembly": "swc1 $f6, 0xfc($sp)"
+        },
+        {
+          "pc": "0x15107cd8",
+          "word": "a7ae0100",
+          "assembly": "sh $t6, 0x100($sp)"
+        },
+        {
+          "pc": "0x15107cdc",
+          "word": "a7af0102",
+          "assembly": "sh $t7, 0x102($sp)"
+        },
+        {
+          "pc": "0x15107ce0",
+          "word": "89210000",
+          "assembly": "lwl $at, ($t1)"
+        },
+        {
+          "pc": "0x15107ce4",
+          "word": "99210003",
+          "assembly": "lwr $at, 3($t1)"
+        },
+        {
+          "pc": "0x15107ce8",
+          "word": "27b80104",
+          "assembly": "addiu $t8, $sp, 0x104"
+        },
+        {
+          "pc": "0x15107cec",
+          "word": "240b0003",
+          "assembly": "addiu $t3, $zero, 3"
+        },
+        {
+          "pc": "0x15107cf0",
+          "word": "ab010000",
+          "assembly": "swl $at, ($t8)"
+        },
+        {
+          "pc": "0x15107cf4",
+          "word": "bb010003",
+          "assembly": "swr $at, 3($t8)"
+        },
+        {
+          "pc": "0x15107cf8",
+          "word": "a3ab0108",
+          "assembly": "sb $t3, 0x108($sp)"
+        },
+        {
+          "pc": "0x15107cfc",
+          "word": "0d441fd5",
+          "assembly": "jal 0x15107f54"
+        },
+        {
+          "pc": "0x15107d00",
+          "word": "afa40128",
+          "assembly": "sw $a0, 0x128($sp)"
+        },
+        {
+          "pc": "0x15107d04",
+          "word": "87a40136",
+          "assembly": "lh $a0, 0x136($sp)"
+        },
+        {
+          "pc": "0x15107d08",
+          "word": "87a5013a",
+          "assembly": "lh $a1, 0x13a($sp)"
+        },
+        {
+          "pc": "0x15107d0c",
+          "word": "3c063f80",
+          "assembly": "lui $a2, 0x3f80"
+        },
+        {
+          "pc": "0x15107d10",
+          "word": "0d450de5",
+          "assembly": "jal 0x15143794"
+        },
+        {
+          "pc": "0x15107d14",
+          "word": "27a7004c",
+          "assembly": "addiu $a3, $sp, 0x4c"
+        },
+        {
+          "pc": "0x15107d18",
+          "word": "3c014396",
+          "assembly": "lui $at, 0x4396"
+        },
+        {
+          "pc": "0x15107d1c",
+          "word": "44810000",
+          "assembly": "mtc1 $at, $f0"
+        },
+        {
+          "pc": "0x15107d20",
+          "word": "c7a8004c",
+          "assembly": "lwc1 $f8, 0x4c($sp)"
+        },
+        {
+          "pc": "0x15107d24",
+          "word": "c7aa0050",
+          "assembly": "lwc1 $f10, 0x50($sp)"
+        },
+        {
+          "pc": "0x15107d28",
+          "word": "c7b00054",
+          "assembly": "lwc1 $f16, 0x54($sp)"
+        },
+        {
+          "pc": "0x15107d2c",
+          "word": "27ac0058",
+          "assembly": "addiu $t4, $sp, 0x58"
+        },
+        {
+          "pc": "0x15107d30",
+          "word": "240d0001",
+          "assembly": "addiu $t5, $zero, 1"
+        },
+        {
+          "pc": "0x15107d34",
+          "word": "240e0001",
+          "assembly": "addiu $t6, $zero, 1"
+        },
+        {
+          "pc": "0x15107d38",
+          "word": "240fffff",
+          "assembly": "addiu $t7, $zero, -1"
+        },
+        {
+          "pc": "0x15107d3c",
+          "word": "afaf0030",
+          "assembly": "sw $t7, 0x30($sp)"
+        },
+        {
+          "pc": "0x15107d40",
+          "word": "afae002c",
+          "assembly": "sw $t6, 0x2c($sp)"
+        },
+        {
+          "pc": "0x15107d44",
+          "word": "afad0028",
+          "assembly": "sw $t5, 0x28($sp)"
+        },
+        {
+          "pc": "0x15107d48",
+          "word": "afac001c",
+          "assembly": "sw $t4, 0x1c($sp)"
+        },
+        {
+          "pc": "0x15107d4c",
+          "word": "8fa40128",
+          "assembly": "lw $a0, 0x128($sp)"
+        },
+        {
+          "pc": "0x15107d50",
+          "word": "8fa500c0",
+          "assembly": "lw $a1, 0xc0($sp)"
+        },
+        {
+          "pc": "0x15107d54",
+          "word": "8fa600c4",
+          "assembly": "lw $a2, 0xc4($sp)"
+        },
+        {
+          "pc": "0x15107d58",
+          "word": "8fa700c8",
+          "assembly": "lw $a3, 0xc8($sp)"
+        },
+        {
+          "pc": "0x15107d5c",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x15107d60",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x15107d64",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x15107d68",
+          "word": "e7a80010",
+          "assembly": "swc1 $f8, 0x10($sp)"
+        },
+        {
+          "pc": "0x15107d6c",
+          "word": "e7a00020",
+          "assembly": "swc1 $f0, 0x20($sp)"
+        },
+        {
+          "pc": "0x15107d70",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x15107d74",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x15107d78",
+          "word": "e7b00018",
+          "assembly": "swc1 $f16, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x15160ff0",
+      "owner": "func_15160E30",
+      "already_replaced": false,
+      "mask_store": "0x15160fdc",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x15160f30",
+          "word": "8fa30054",
+          "assembly": "lw $v1, 0x54($sp)"
+        },
+        {
+          "pc": "0x15160f34",
+          "word": "c60a0014",
+          "assembly": "lwc1 $f10, 0x14($s0)"
+        },
+        {
+          "pc": "0x15160f38",
+          "word": "8e2b0014",
+          "assembly": "lw $t3, 0x14($s1)"
+        },
+        {
+          "pc": "0x15160f3c",
+          "word": "24090001",
+          "assembly": "addiu $t1, $zero, 1"
+        },
+        {
+          "pc": "0x15160f40",
+          "word": "4600540d",
+          "assembly": "trunc.w.s $f16, $f10"
+        },
+        {
+          "pc": "0x15160f44",
+          "word": "24020001",
+          "assembly": "addiu $v0, $zero, 1"
+        },
+        {
+          "pc": "0x15160f48",
+          "word": "440a8000",
+          "assembly": "mfc1 $t2, $f16"
+        },
+        {
+          "pc": "0x15160f4c",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x15160f50",
+          "word": "a56a000e",
+          "assembly": "sh $t2, 0xe($t3)"
+        },
+        {
+          "pc": "0x15160f54",
+          "word": "c6120018",
+          "assembly": "lwc1 $f18, 0x18($s0)"
+        },
+        {
+          "pc": "0x15160f58",
+          "word": "8e2e0014",
+          "assembly": "lw $t6, 0x14($s1)"
+        },
+        {
+          "pc": "0x15160f5c",
+          "word": "4600910d",
+          "assembly": "trunc.w.s $f4, $f18"
+        },
+        {
+          "pc": "0x15160f60",
+          "word": "440d2000",
+          "assembly": "mfc1 $t5, $f4"
+        },
+        {
+          "pc": "0x15160f64",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x15160f68",
+          "word": "a5cd0010",
+          "assembly": "sh $t5, 0x10($t6)"
+        },
+        {
+          "pc": "0x15160f6c",
+          "word": "c606001c",
+          "assembly": "lwc1 $f6, 0x1c($s0)"
+        },
+        {
+          "pc": "0x15160f70",
+          "word": "8e380014",
+          "assembly": "lw $t8, 0x14($s1)"
+        },
+        {
+          "pc": "0x15160f74",
+          "word": "4600320d",
+          "assembly": "trunc.w.s $f8, $f6"
+        },
+        {
+          "pc": "0x15160f78",
+          "word": "44194000",
+          "assembly": "mfc1 $t9, $f8"
+        },
+        {
+          "pc": "0x15160f7c",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x15160f80",
+          "word": "a7190012",
+          "assembly": "sh $t9, 0x12($t8)"
+        },
+        {
+          "pc": "0x15160f84",
+          "word": "8e280014",
+          "assembly": "lw $t0, 0x14($s1)"
+        },
+        {
+          "pc": "0x15160f88",
+          "word": "a100002f",
+          "assembly": "sb $zero, 0x2f($t0)"
+        },
+        {
+          "pc": "0x15160f8c",
+          "word": "8e2a0014",
+          "assembly": "lw $t2, 0x14($s1)"
+        },
+        {
+          "pc": "0x15160f90",
+          "word": "100000a4",
+          "assembly": "b 0x15161224"
+        },
+        {
+          "pc": "0x15160f94",
+          "word": "a1490009",
+          "assembly": "sb $t1, 9($t2)"
+        },
+        {
+          "pc": "0x15160f98",
+          "word": "c7aa00dc",
+          "assembly": "lwc1 $f10, 0xdc($sp)"
+        },
+        {
+          "pc": "0x15160f9c",
+          "word": "c7b000e0",
+          "assembly": "lwc1 $f16, 0xe0($sp)"
+        },
+        {
+          "pc": "0x15160fa0",
+          "word": "c7b200e4",
+          "assembly": "lwc1 $f18, 0xe4($sp)"
+        },
+        {
+          "pc": "0x15160fa4",
+          "word": "44802000",
+          "assembly": "mtc1 $zero, $f4"
+        },
+        {
+          "pc": "0x15160fa8",
+          "word": "27ab0078",
+          "assembly": "addiu $t3, $sp, 0x78"
+        },
+        {
+          "pc": "0x15160fac",
+          "word": "240c0001",
+          "assembly": "addiu $t4, $zero, 1"
+        },
+        {
+          "pc": "0x15160fb0",
+          "word": "240dffff",
+          "assembly": "addiu $t5, $zero, -1"
+        },
+        {
+          "pc": "0x15160fb4",
+          "word": "afad0030",
+          "assembly": "sw $t5, 0x30($sp)"
+        },
+        {
+          "pc": "0x15160fb8",
+          "word": "afac002c",
+          "assembly": "sw $t4, 0x2c($sp)"
+        },
+        {
+          "pc": "0x15160fbc",
+          "word": "afab001c",
+          "assembly": "sw $t3, 0x1c($sp)"
+        },
+        {
+          "pc": "0x15160fc0",
+          "word": "02002025",
+          "assembly": "move $a0, $s0"
+        },
+        {
+          "pc": "0x15160fc4",
+          "word": "8fa500e8",
+          "assembly": "lw $a1, 0xe8($sp)"
+        },
+        {
+          "pc": "0x15160fc8",
+          "word": "8fa600ec",
+          "assembly": "lw $a2, 0xec($sp)"
+        },
+        {
+          "pc": "0x15160fcc",
+          "word": "8fa700f0",
+          "assembly": "lw $a3, 0xf0($sp)"
+        },
+        {
+          "pc": "0x15160fd0",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x15160fd4",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x15160fd8",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x15160fdc",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x15160fe0",
+          "word": "afa30054",
+          "assembly": "sw $v1, 0x54($sp)"
+        },
+        {
+          "pc": "0x15160fe4",
+          "word": "e7aa0010",
+          "assembly": "swc1 $f10, 0x10($sp)"
+        },
+        {
+          "pc": "0x15160fe8",
+          "word": "e7b00014",
+          "assembly": "swc1 $f16, 0x14($sp)"
+        },
+        {
+          "pc": "0x15160fec",
+          "word": "e7b20018",
+          "assembly": "swc1 $f18, 0x18($sp)"
+        },
+        {
+          "pc": "0x15160ff0",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x15160ff4",
+          "word": "e7a40020",
+          "assembly": "swc1 $f4, 0x20($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151c1304",
+      "owner": "func_151C1180",
+      "already_replaced": false,
+      "mask_store": "0x151c1308",
+      "mask_register": 12,
+      "mask_zero": false,
+      "store_is_call_delay": true,
+      "context": [
+        {
+          "pc": "0x151c1244",
+          "word": "26050038",
+          "assembly": "addiu $a1, $s0, 0x38"
+        },
+        {
+          "pc": "0x151c1248",
+          "word": "8e06006c",
+          "assembly": "lw $a2, 0x6c($s0)"
+        },
+        {
+          "pc": "0x151c124c",
+          "word": "92070092",
+          "assembly": "lbu $a3, 0x92($s0)"
+        },
+        {
+          "pc": "0x151c1250",
+          "word": "afa50054",
+          "assembly": "sw $a1, 0x54($sp)"
+        },
+        {
+          "pc": "0x151c1254",
+          "word": "afa00010",
+          "assembly": "sw $zero, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c1258",
+          "word": "0d470595",
+          "assembly": "jal 0x151c1654"
+        },
+        {
+          "pc": "0x151c125c",
+          "word": "27a400c8",
+          "assembly": "addiu $a0, $sp, 0xc8"
+        },
+        {
+          "pc": "0x151c1260",
+          "word": "920200c8",
+          "assembly": "lbu $v0, 0xc8($s0)"
+        },
+        {
+          "pc": "0x151c1264",
+          "word": "92380001",
+          "assembly": "lbu $t8, 1($s1)"
+        },
+        {
+          "pc": "0x151c1268",
+          "word": "9227000c",
+          "assembly": "lbu $a3, 0xc($s1)"
+        },
+        {
+          "pc": "0x151c126c",
+          "word": "304e0001",
+          "assembly": "andi $t6, $v0, 1"
+        },
+        {
+          "pc": "0x151c1270",
+          "word": "2dcf0001",
+          "assembly": "sltiu $t7, $t6, 1"
+        },
+        {
+          "pc": "0x151c1274",
+          "word": "8fa50054",
+          "assembly": "lw $a1, 0x54($sp)"
+        },
+        {
+          "pc": "0x151c1278",
+          "word": "31e600ff",
+          "assembly": "andi $a2, $t7, 0xff"
+        },
+        {
+          "pc": "0x151c127c",
+          "word": "27a400c8",
+          "assembly": "addiu $a0, $sp, 0xc8"
+        },
+        {
+          "pc": "0x151c1280",
+          "word": "0d46ff68",
+          "assembly": "jal 0x151bfda0"
+        },
+        {
+          "pc": "0x151c1284",
+          "word": "afb80010",
+          "assembly": "sw $t8, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c1288",
+          "word": "100000b4",
+          "assembly": "b 0x151c155c"
+        },
+        {
+          "pc": "0x151c128c",
+          "word": "00001025",
+          "assembly": "move $v0, $zero"
+        },
+        {
+          "pc": "0x151c1290",
+          "word": "44808000",
+          "assembly": "mtc1 $zero, $f16"
+        },
+        {
+          "pc": "0x151c1294",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x151c1298",
+          "word": "46100032",
+          "assembly": "c.eq.s $f0, $f16"
+        },
+        {
+          "pc": "0x151c129c",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x151c12a0",
+          "word": "45030038",
+          "assembly": "bc1tl 0x151c1384"
+        },
+        {
+          "pc": "0x151c12a4",
+          "word": "c6280044",
+          "assembly": "lwc1 $f8, 0x44($s1)"
+        },
+        {
+          "pc": "0x151c12a8",
+          "word": "8e04006c",
+          "assembly": "lw $a0, 0x6c($s0)"
+        },
+        {
+          "pc": "0x151c12ac",
+          "word": "8e250038",
+          "assembly": "lw $a1, 0x38($s1)"
+        },
+        {
+          "pc": "0x151c12b0",
+          "word": "8e26003c",
+          "assembly": "lw $a2, 0x3c($s1)"
+        },
+        {
+          "pc": "0x151c12b4",
+          "word": "8e270040",
+          "assembly": "lw $a3, 0x40($s1)"
+        },
+        {
+          "pc": "0x151c12b8",
+          "word": "c7b200d4",
+          "assembly": "lwc1 $f18, 0xd4($sp)"
+        },
+        {
+          "pc": "0x151c12bc",
+          "word": "c7a400d8",
+          "assembly": "lwc1 $f4, 0xd8($sp)"
+        },
+        {
+          "pc": "0x151c12c0",
+          "word": "c7a600dc",
+          "assembly": "lwc1 $f6, 0xdc($sp)"
+        },
+        {
+          "pc": "0x151c12c4",
+          "word": "27b90064",
+          "assembly": "addiu $t9, $sp, 0x64"
+        },
+        {
+          "pc": "0x151c12c8",
+          "word": "24080001",
+          "assembly": "addiu $t0, $zero, 1"
+        },
+        {
+          "pc": "0x151c12cc",
+          "word": "24090001",
+          "assembly": "addiu $t1, $zero, 1"
+        },
+        {
+          "pc": "0x151c12d0",
+          "word": "240a0003",
+          "assembly": "addiu $t2, $zero, 3"
+        },
+        {
+          "pc": "0x151c12d4",
+          "word": "260b0070",
+          "assembly": "addiu $t3, $s0, 0x70"
+        },
+        {
+          "pc": "0x151c12d8",
+          "word": "afab0034",
+          "assembly": "sw $t3, 0x34($sp)"
+        },
+        {
+          "pc": "0x151c12dc",
+          "word": "afaa0030",
+          "assembly": "sw $t2, 0x30($sp)"
+        },
+        {
+          "pc": "0x151c12e0",
+          "word": "afa9002c",
+          "assembly": "sw $t1, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151c12e4",
+          "word": "afa80024",
+          "assembly": "sw $t0, 0x24($sp)"
+        },
+        {
+          "pc": "0x151c12e8",
+          "word": "afb9001c",
+          "assembly": "sw $t9, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151c12ec",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x151c12f0",
+          "word": "e7a00020",
+          "assembly": "swc1 $f0, 0x20($sp)"
+        },
+        {
+          "pc": "0x151c12f4",
+          "word": "e7b20010",
+          "assembly": "swc1 $f18, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c12f8",
+          "word": "e7a40014",
+          "assembly": "swc1 $f4, 0x14($sp)"
+        },
+        {
+          "pc": "0x151c12fc",
+          "word": "e7a60018",
+          "assembly": "swc1 $f6, 0x18($sp)"
+        },
+        {
+          "pc": "0x151c1300",
+          "word": "8e0c00cc",
+          "assembly": "lw $t4, 0xcc($s0)"
+        },
+        {
+          "pc": "0x151c1304",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151c1308",
+          "word": "afac0038",
+          "assembly": "sw $t4, 0x38($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151c1e40",
+      "owner": "func_151C1D5C",
+      "already_replaced": false,
+      "mask_store": "0x151c1e20",
+      "mask_register": 30,
+      "mask_zero": false,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x151c1d80",
+          "word": "afb60078",
+          "assembly": "sw $s6, 0x78($sp)"
+        },
+        {
+          "pc": "0x151c1d84",
+          "word": "afb50074",
+          "assembly": "sw $s5, 0x74($sp)"
+        },
+        {
+          "pc": "0x151c1d88",
+          "word": "afb40070",
+          "assembly": "sw $s4, 0x70($sp)"
+        },
+        {
+          "pc": "0x151c1d8c",
+          "word": "afb3006c",
+          "assembly": "sw $s3, 0x6c($sp)"
+        },
+        {
+          "pc": "0x151c1d90",
+          "word": "afb10064",
+          "assembly": "sw $s1, 0x64($sp)"
+        },
+        {
+          "pc": "0x151c1d94",
+          "word": "f7b80058",
+          "assembly": "sdc1 $f24, 0x58($sp)"
+        },
+        {
+          "pc": "0x151c1d98",
+          "word": "f7b60050",
+          "assembly": "sdc1 $f22, 0x50($sp)"
+        },
+        {
+          "pc": "0x151c1d9c",
+          "word": "f7b40048",
+          "assembly": "sdc1 $f20, 0x48($sp)"
+        },
+        {
+          "pc": "0x151c1da0",
+          "word": "afa500ac",
+          "assembly": "sw $a1, 0xac($sp)"
+        },
+        {
+          "pc": "0x151c1da4",
+          "word": "8fae00d4",
+          "assembly": "lw $t6, 0xd4($sp)"
+        },
+        {
+          "pc": "0x151c1da8",
+          "word": "27af0098",
+          "assembly": "addiu $t7, $sp, 0x98"
+        },
+        {
+          "pc": "0x151c1dac",
+          "word": "46000586",
+          "assembly": "mov.s $f22, $f0"
+        },
+        {
+          "pc": "0x151c1db0",
+          "word": "e5c00000",
+          "assembly": "swc1 $f0, ($t6)"
+        },
+        {
+          "pc": "0x151c1db4",
+          "word": "8fb800ac",
+          "assembly": "lw $t8, 0xac($sp)"
+        },
+        {
+          "pc": "0x151c1db8",
+          "word": "8f010000",
+          "assembly": "lw $at, ($t8)"
+        },
+        {
+          "pc": "0x151c1dbc",
+          "word": "ade10000",
+          "assembly": "sw $at, ($t7)"
+        },
+        {
+          "pc": "0x151c1dc0",
+          "word": "8f080004",
+          "assembly": "lw $t0, 4($t8)"
+        },
+        {
+          "pc": "0x151c1dc4",
+          "word": "ade80004",
+          "assembly": "sw $t0, 4($t7)"
+        },
+        {
+          "pc": "0x151c1dc8",
+          "word": "8f010008",
+          "assembly": "lw $at, 8($t8)"
+        },
+        {
+          "pc": "0x151c1dcc",
+          "word": "ade10008",
+          "assembly": "sw $at, 8($t7)"
+        },
+        {
+          "pc": "0x151c1dd0",
+          "word": "3c01800b",
+          "assembly": "lui $at, 0x800b"
+        },
+        {
+          "pc": "0x151c1dd4",
+          "word": "c434a9c4",
+          "assembly": "lwc1 $f20, -0x563c($at)"
+        },
+        {
+          "pc": "0x151c1dd8",
+          "word": "8fb100d8",
+          "assembly": "lw $s1, 0xd8($sp)"
+        },
+        {
+          "pc": "0x151c1ddc",
+          "word": "8fb300bc",
+          "assembly": "lw $s3, 0xbc($sp)"
+        },
+        {
+          "pc": "0x151c1de0",
+          "word": "8fb400c0",
+          "assembly": "lw $s4, 0xc0($sp)"
+        },
+        {
+          "pc": "0x151c1de4",
+          "word": "8fb500c4",
+          "assembly": "lw $s5, 0xc4($sp)"
+        },
+        {
+          "pc": "0x151c1de8",
+          "word": "83b600cb",
+          "assembly": "lb $s6, 0xcb($sp)"
+        },
+        {
+          "pc": "0x151c1dec",
+          "word": "8fb700cc",
+          "assembly": "lw $s7, 0xcc($sp)"
+        },
+        {
+          "pc": "0x151c1df0",
+          "word": "8fbe00dc",
+          "assembly": "lw $fp, 0xdc($sp)"
+        },
+        {
+          "pc": "0x151c1df4",
+          "word": "c7b800b8",
+          "assembly": "lwc1 $f24, 0xb8($sp)"
+        },
+        {
+          "pc": "0x151c1df8",
+          "word": "afa400a8",
+          "assembly": "sw $a0, 0xa8($sp)"
+        },
+        {
+          "pc": "0x151c1dfc",
+          "word": "c6440000",
+          "assembly": "lwc1 $f4, ($s2)"
+        },
+        {
+          "pc": "0x151c1e00",
+          "word": "8fa400a8",
+          "assembly": "lw $a0, 0xa8($sp)"
+        },
+        {
+          "pc": "0x151c1e04",
+          "word": "8fa50098",
+          "assembly": "lw $a1, 0x98($sp)"
+        },
+        {
+          "pc": "0x151c1e08",
+          "word": "e7a40010",
+          "assembly": "swc1 $f4, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c1e0c",
+          "word": "c6460004",
+          "assembly": "lwc1 $f6, 4($s2)"
+        },
+        {
+          "pc": "0x151c1e10",
+          "word": "8fa6009c",
+          "assembly": "lw $a2, 0x9c($sp)"
+        },
+        {
+          "pc": "0x151c1e14",
+          "word": "8fa700a0",
+          "assembly": "lw $a3, 0xa0($sp)"
+        },
+        {
+          "pc": "0x151c1e18",
+          "word": "e7a60014",
+          "assembly": "swc1 $f6, 0x14($sp)"
+        },
+        {
+          "pc": "0x151c1e1c",
+          "word": "c6480008",
+          "assembly": "lwc1 $f8, 8($s2)"
+        },
+        {
+          "pc": "0x151c1e20",
+          "word": "afbe0038",
+          "assembly": "sw $fp, 0x38($sp)"
+        },
+        {
+          "pc": "0x151c1e24",
+          "word": "afb70034",
+          "assembly": "sw $s7, 0x34($sp)"
+        },
+        {
+          "pc": "0x151c1e28",
+          "word": "afb60030",
+          "assembly": "sw $s6, 0x30($sp)"
+        },
+        {
+          "pc": "0x151c1e2c",
+          "word": "afb5002c",
+          "assembly": "sw $s5, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151c1e30",
+          "word": "afb40028",
+          "assembly": "sw $s4, 0x28($sp)"
+        },
+        {
+          "pc": "0x151c1e34",
+          "word": "afb30024",
+          "assembly": "sw $s3, 0x24($sp)"
+        },
+        {
+          "pc": "0x151c1e38",
+          "word": "e7b80020",
+          "assembly": "swc1 $f24, 0x20($sp)"
+        },
+        {
+          "pc": "0x151c1e3c",
+          "word": "afb0001c",
+          "assembly": "sw $s0, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151c1e40",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151c1e44",
+          "word": "e7a80018",
+          "assembly": "swc1 $f8, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151c44b8",
+      "owner": "func_151C43E0",
+      "already_replaced": false,
+      "mask_store": "0x151c44bc",
+      "mask_register": 12,
+      "mask_zero": false,
+      "store_is_call_delay": true,
+      "context": [
+        {
+          "pc": "0x151c43f8",
+          "word": "8e0e0090",
+          "assembly": "lw $t6, 0x90($s0)"
+        },
+        {
+          "pc": "0x151c43fc",
+          "word": "24080001",
+          "assembly": "addiu $t0, $zero, 1"
+        },
+        {
+          "pc": "0x151c4400",
+          "word": "afae00d8",
+          "assembly": "sw $t6, 0xd8($sp)"
+        },
+        {
+          "pc": "0x151c4404",
+          "word": "92030000",
+          "assembly": "lbu $v1, ($s0)"
+        },
+        {
+          "pc": "0x151c4408",
+          "word": "306f0004",
+          "assembly": "andi $t7, $v1, 4"
+        },
+        {
+          "pc": "0x151c440c",
+          "word": "51e0003b",
+          "assembly": "beql $t7, $zero, 0x151c44fc"
+        },
+        {
+          "pc": "0x151c4410",
+          "word": "01001025",
+          "assembly": "move $v0, $t0"
+        },
+        {
+          "pc": "0x151c4414",
+          "word": "c602008c",
+          "assembly": "lwc1 $f2, 0x8c($s0)"
+        },
+        {
+          "pc": "0x151c4418",
+          "word": "44804000",
+          "assembly": "mtc1 $zero, $f8"
+        },
+        {
+          "pc": "0x151c441c",
+          "word": "30620008",
+          "assembly": "andi $v0, $v1, 8"
+        },
+        {
+          "pc": "0x151c4420",
+          "word": "460c103c",
+          "assembly": "c.lt.s $f2, $f12"
+        },
+        {
+          "pc": "0x151c4424",
+          "word": "8fb900e0",
+          "assembly": "lw $t9, 0xe0($sp)"
+        },
+        {
+          "pc": "0x151c4428",
+          "word": "27a90064",
+          "assembly": "addiu $t1, $sp, 0x64"
+        },
+        {
+          "pc": "0x151c442c",
+          "word": "45020006",
+          "assembly": "bc1fl 0x151c4448"
+        },
+        {
+          "pc": "0x151c4430",
+          "word": "c6060098",
+          "assembly": "lwc1 $f6, 0x98($s0)"
+        },
+        {
+          "pc": "0x151c4434",
+          "word": "c6040098",
+          "assembly": "lwc1 $f4, 0x98($s0)"
+        },
+        {
+          "pc": "0x151c4438",
+          "word": "46022002",
+          "assembly": "mul.s $f0, $f4, $f2"
+        },
+        {
+          "pc": "0x151c443c",
+          "word": "10000005",
+          "assembly": "b 0x151c4454"
+        },
+        {
+          "pc": "0x151c4440",
+          "word": "46080032",
+          "assembly": "c.eq.s $f0, $f8"
+        },
+        {
+          "pc": "0x151c4444",
+          "word": "c6060098",
+          "assembly": "lwc1 $f6, 0x98($s0)"
+        },
+        {
+          "pc": "0x151c4448",
+          "word": "460c3002",
+          "assembly": "mul.s $f0, $f6, $f12"
+        },
+        {
+          "pc": "0x151c444c",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x151c4450",
+          "word": "46080032",
+          "assembly": "c.eq.s $f0, $f8"
+        },
+        {
+          "pc": "0x151c4454",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x151c4458",
+          "word": "45030028",
+          "assembly": "bc1tl 0x151c44fc"
+        },
+        {
+          "pc": "0x151c445c",
+          "word": "01001025",
+          "assembly": "move $v0, $t0"
+        },
+        {
+          "pc": "0x151c4460",
+          "word": "c60a0060",
+          "assembly": "lwc1 $f10, 0x60($s0)"
+        },
+        {
+          "pc": "0x151c4464",
+          "word": "8f250034",
+          "assembly": "lw $a1, 0x34($t9)"
+        },
+        {
+          "pc": "0x151c4468",
+          "word": "8f260038",
+          "assembly": "lw $a2, 0x38($t9)"
+        },
+        {
+          "pc": "0x151c446c",
+          "word": "8f27003c",
+          "assembly": "lw $a3, 0x3c($t9)"
+        },
+        {
+          "pc": "0x151c4470",
+          "word": "e7aa0010",
+          "assembly": "swc1 $f10, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c4474",
+          "word": "c6100064",
+          "assembly": "lwc1 $f16, 0x64($s0)"
+        },
+        {
+          "pc": "0x151c4478",
+          "word": "2c580001",
+          "assembly": "sltiu $t8, $v0, 1"
+        },
+        {
+          "pc": "0x151c447c",
+          "word": "240a0001",
+          "assembly": "addiu $t2, $zero, 1"
+        },
+        {
+          "pc": "0x151c4480",
+          "word": "e7b00014",
+          "assembly": "swc1 $f16, 0x14($sp)"
+        },
+        {
+          "pc": "0x151c4484",
+          "word": "c6120068",
+          "assembly": "lwc1 $f18, 0x68($s0)"
+        },
+        {
+          "pc": "0x151c4488",
+          "word": "afb8002c",
+          "assembly": "sw $t8, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151c448c",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x151c4490",
+          "word": "afaa0024",
+          "assembly": "sw $t2, 0x24($sp)"
+        },
+        {
+          "pc": "0x151c4494",
+          "word": "e7a00020",
+          "assembly": "swc1 $f0, 0x20($sp)"
+        },
+        {
+          "pc": "0x151c4498",
+          "word": "afa9001c",
+          "assembly": "sw $t1, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151c449c",
+          "word": "e7b20018",
+          "assembly": "swc1 $f18, 0x18($sp)"
+        },
+        {
+          "pc": "0x151c44a0",
+          "word": "820b00a8",
+          "assembly": "lb $t3, 0xa8($s0)"
+        },
+        {
+          "pc": "0x151c44a4",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x151c44a8",
+          "word": "8fa400d8",
+          "assembly": "lw $a0, 0xd8($sp)"
+        },
+        {
+          "pc": "0x151c44ac",
+          "word": "afab0030",
+          "assembly": "sw $t3, 0x30($sp)"
+        },
+        {
+          "pc": "0x151c44b0",
+          "word": "8e0c00ac",
+          "assembly": "lw $t4, 0xac($s0)"
+        },
+        {
+          "pc": "0x151c44b4",
+          "word": "a3a800df",
+          "assembly": "sb $t0, 0xdf($sp)"
+        },
+        {
+          "pc": "0x151c44b8",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151c44bc",
+          "word": "afac0038",
+          "assembly": "sw $t4, 0x38($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151c4c98",
+      "owner": "func_151C4B0C",
+      "already_replaced": false,
+      "mask_store": "0x151c4c90",
+      "mask_register": 24,
+      "mask_zero": false,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x151c4bd8",
+          "word": "46083281",
+          "assembly": "sub.s $f10, $f6, $f8"
+        },
+        {
+          "pc": "0x151c4bdc",
+          "word": "e60a003c",
+          "assembly": "swc1 $f10, 0x3c($s0)"
+        },
+        {
+          "pc": "0x151c4be0",
+          "word": "c6320008",
+          "assembly": "lwc1 $f18, 8($s1)"
+        },
+        {
+          "pc": "0x151c4be4",
+          "word": "46128101",
+          "assembly": "sub.s $f4, $f16, $f18"
+        },
+        {
+          "pc": "0x151c4be8",
+          "word": "e6040040",
+          "assembly": "swc1 $f4, 0x40($s0)"
+        },
+        {
+          "pc": "0x151c4bec",
+          "word": "8e210000",
+          "assembly": "lw $at, ($s1)"
+        },
+        {
+          "pc": "0x151c4bf0",
+          "word": "ae01002c",
+          "assembly": "sw $at, 0x2c($s0)"
+        },
+        {
+          "pc": "0x151c4bf4",
+          "word": "8e2b0004",
+          "assembly": "lw $t3, 4($s1)"
+        },
+        {
+          "pc": "0x151c4bf8",
+          "word": "ae0b0030",
+          "assembly": "sw $t3, 0x30($s0)"
+        },
+        {
+          "pc": "0x151c4bfc",
+          "word": "8e210008",
+          "assembly": "lw $at, 8($s1)"
+        },
+        {
+          "pc": "0x151c4c00",
+          "word": "0d45144a",
+          "assembly": "jal 0x15145128"
+        },
+        {
+          "pc": "0x151c4c04",
+          "word": "ae010034",
+          "assembly": "sw $at, 0x34($s0)"
+        },
+        {
+          "pc": "0x151c4c08",
+          "word": "54400004",
+          "assembly": "bnel $v0, $zero, 0x151c4c1c"
+        },
+        {
+          "pc": "0x151c4c0c",
+          "word": "93ac017f",
+          "assembly": "lbu $t4, 0x17f($sp)"
+        },
+        {
+          "pc": "0x151c4c10",
+          "word": "10000195",
+          "assembly": "b 0x151c5268"
+        },
+        {
+          "pc": "0x151c4c14",
+          "word": "00001025",
+          "assembly": "move $v0, $zero"
+        },
+        {
+          "pc": "0x151c4c18",
+          "word": "93ac017f",
+          "assembly": "lbu $t4, 0x17f($sp)"
+        },
+        {
+          "pc": "0x151c4c1c",
+          "word": "51800031",
+          "assembly": "beql $t4, $zero, 0x151c4ce4"
+        },
+        {
+          "pc": "0x151c4c20",
+          "word": "c6120004",
+          "assembly": "lwc1 $f18, 4($s0)"
+        },
+        {
+          "pc": "0x151c4c24",
+          "word": "92020059",
+          "assembly": "lbu $v0, 0x59($s0)"
+        },
+        {
+          "pc": "0x151c4c28",
+          "word": "24010002",
+          "assembly": "addiu $at, $zero, 2"
+        },
+        {
+          "pc": "0x151c4c2c",
+          "word": "27b100d4",
+          "assembly": "addiu $s1, $sp, 0xd4"
+        },
+        {
+          "pc": "0x151c4c30",
+          "word": "10410004",
+          "assembly": "beq $v0, $at, 0x151c4c44"
+        },
+        {
+          "pc": "0x151c4c34",
+          "word": "8fa40168",
+          "assembly": "lw $a0, 0x168($sp)"
+        },
+        {
+          "pc": "0x151c4c38",
+          "word": "24010003",
+          "assembly": "addiu $at, $zero, 3"
+        },
+        {
+          "pc": "0x151c4c3c",
+          "word": "54410029",
+          "assembly": "bnel $v0, $at, 0x151c4ce4"
+        },
+        {
+          "pc": "0x151c4c40",
+          "word": "c6120004",
+          "assembly": "lwc1 $f18, 4($s0)"
+        },
+        {
+          "pc": "0x151c4c44",
+          "word": "c6060038",
+          "assembly": "lwc1 $f6, 0x38($s0)"
+        },
+        {
+          "pc": "0x151c4c48",
+          "word": "8e05002c",
+          "assembly": "lw $a1, 0x2c($s0)"
+        },
+        {
+          "pc": "0x151c4c4c",
+          "word": "8e060030",
+          "assembly": "lw $a2, 0x30($s0)"
+        },
+        {
+          "pc": "0x151c4c50",
+          "word": "8e070034",
+          "assembly": "lw $a3, 0x34($s0)"
+        },
+        {
+          "pc": "0x151c4c54",
+          "word": "e7a60010",
+          "assembly": "swc1 $f6, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c4c58",
+          "word": "c608003c",
+          "assembly": "lwc1 $f8, 0x3c($s0)"
+        },
+        {
+          "pc": "0x151c4c5c",
+          "word": "44808000",
+          "assembly": "mtc1 $zero, $f16"
+        },
+        {
+          "pc": "0x151c4c60",
+          "word": "8fb80178",
+          "assembly": "lw $t8, 0x178($sp)"
+        },
+        {
+          "pc": "0x151c4c64",
+          "word": "e7a80014",
+          "assembly": "swc1 $f8, 0x14($sp)"
+        },
+        {
+          "pc": "0x151c4c68",
+          "word": "c60a0040",
+          "assembly": "lwc1 $f10, 0x40($s0)"
+        },
+        {
+          "pc": "0x151c4c6c",
+          "word": "240d0001",
+          "assembly": "addiu $t5, $zero, 1"
+        },
+        {
+          "pc": "0x151c4c70",
+          "word": "240e0001",
+          "assembly": "addiu $t6, $zero, 1"
+        },
+        {
+          "pc": "0x151c4c74",
+          "word": "240fffff",
+          "assembly": "addiu $t7, $zero, -1"
+        },
+        {
+          "pc": "0x151c4c78",
+          "word": "afaf0030",
+          "assembly": "sw $t7, 0x30($sp)"
+        },
+        {
+          "pc": "0x151c4c7c",
+          "word": "afae002c",
+          "assembly": "sw $t6, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151c4c80",
+          "word": "afad0028",
+          "assembly": "sw $t5, 0x28($sp)"
+        },
+        {
+          "pc": "0x151c4c84",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x151c4c88",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x151c4c8c",
+          "word": "afb1001c",
+          "assembly": "sw $s1, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151c4c90",
+          "word": "afb80038",
+          "assembly": "sw $t8, 0x38($sp)"
+        },
+        {
+          "pc": "0x151c4c94",
+          "word": "e7b00020",
+          "assembly": "swc1 $f16, 0x20($sp)"
+        },
+        {
+          "pc": "0x151c4c98",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151c4c9c",
+          "word": "e7aa0018",
+          "assembly": "swc1 $f10, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151c4e24",
+      "owner": "func_151C4B0C",
+      "already_replaced": false,
+      "mask_store": "0x151c4e20",
+      "mask_register": 10,
+      "mask_zero": false,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x151c4d64",
+          "word": "26020038",
+          "assembly": "addiu $v0, $s0, 0x38"
+        },
+        {
+          "pc": "0x151c4d68",
+          "word": "ad010000",
+          "assembly": "sw $at, ($t0)"
+        },
+        {
+          "pc": "0x151c4d6c",
+          "word": "8e2c0004",
+          "assembly": "lw $t4, 4($s1)"
+        },
+        {
+          "pc": "0x151c4d70",
+          "word": "ad0c0004",
+          "assembly": "sw $t4, 4($t0)"
+        },
+        {
+          "pc": "0x151c4d74",
+          "word": "8e210008",
+          "assembly": "lw $at, 8($s1)"
+        },
+        {
+          "pc": "0x151c4d78",
+          "word": "ad010008",
+          "assembly": "sw $at, 8($t0)"
+        },
+        {
+          "pc": "0x151c4d7c",
+          "word": "8fb80144",
+          "assembly": "lw $t8, 0x144($sp)"
+        },
+        {
+          "pc": "0x151c4d80",
+          "word": "8f010000",
+          "assembly": "lw $at, ($t8)"
+        },
+        {
+          "pc": "0x151c4d84",
+          "word": "ac410000",
+          "assembly": "sw $at, ($v0)"
+        },
+        {
+          "pc": "0x151c4d88",
+          "word": "8f0e0004",
+          "assembly": "lw $t6, 4($t8)"
+        },
+        {
+          "pc": "0x151c4d8c",
+          "word": "ac4e0004",
+          "assembly": "sw $t6, 4($v0)"
+        },
+        {
+          "pc": "0x151c4d90",
+          "word": "8f010008",
+          "assembly": "lw $at, 8($t8)"
+        },
+        {
+          "pc": "0x151c4d94",
+          "word": "ac410008",
+          "assembly": "sw $at, 8($v0)"
+        },
+        {
+          "pc": "0x151c4d98",
+          "word": "afa20050",
+          "assembly": "sw $v0, 0x50($sp)"
+        },
+        {
+          "pc": "0x151c4d9c",
+          "word": "93a20173",
+          "assembly": "lbu $v0, 0x173($sp)"
+        },
+        {
+          "pc": "0x151c4da0",
+          "word": "44809000",
+          "assembly": "mtc1 $zero, $f18"
+        },
+        {
+          "pc": "0x151c4da4",
+          "word": "93b90177",
+          "assembly": "lbu $t9, 0x177($sp)"
+        },
+        {
+          "pc": "0x151c4da8",
+          "word": "10400003",
+          "assembly": "beqz $v0, 0x151c4db8"
+        },
+        {
+          "pc": "0x151c4dac",
+          "word": "8fa40168",
+          "assembly": "lw $a0, 0x168($sp)"
+        },
+        {
+          "pc": "0x151c4db0",
+          "word": "10000002",
+          "assembly": "b 0x151c4dbc"
+        },
+        {
+          "pc": "0x151c4db4",
+          "word": "00001825",
+          "assembly": "move $v1, $zero"
+        },
+        {
+          "pc": "0x151c4db8",
+          "word": "24030001",
+          "assembly": "addiu $v1, $zero, 1"
+        },
+        {
+          "pc": "0x151c4dbc",
+          "word": "53200006",
+          "assembly": "beql $t9, $zero, 0x151c4dd8"
+        },
+        {
+          "pc": "0x151c4dc0",
+          "word": "24020001",
+          "assembly": "addiu $v0, $zero, 1"
+        },
+        {
+          "pc": "0x151c4dc4",
+          "word": "50400004",
+          "assembly": "beql $v0, $zero, 0x151c4dd8"
+        },
+        {
+          "pc": "0x151c4dc8",
+          "word": "24020001",
+          "assembly": "addiu $v0, $zero, 1"
+        },
+        {
+          "pc": "0x151c4dcc",
+          "word": "10000002",
+          "assembly": "b 0x151c4dd8"
+        },
+        {
+          "pc": "0x151c4dd0",
+          "word": "00001025",
+          "assembly": "move $v0, $zero"
+        },
+        {
+          "pc": "0x151c4dd4",
+          "word": "24020001",
+          "assembly": "addiu $v0, $zero, 1"
+        },
+        {
+          "pc": "0x151c4dd8",
+          "word": "c6080038",
+          "assembly": "lwc1 $f8, 0x38($s0)"
+        },
+        {
+          "pc": "0x151c4ddc",
+          "word": "8e05002c",
+          "assembly": "lw $a1, 0x2c($s0)"
+        },
+        {
+          "pc": "0x151c4de0",
+          "word": "8e060030",
+          "assembly": "lw $a2, 0x30($s0)"
+        },
+        {
+          "pc": "0x151c4de4",
+          "word": "8e070034",
+          "assembly": "lw $a3, 0x34($s0)"
+        },
+        {
+          "pc": "0x151c4de8",
+          "word": "e7a80010",
+          "assembly": "swc1 $f8, 0x10($sp)"
+        },
+        {
+          "pc": "0x151c4dec",
+          "word": "c60a003c",
+          "assembly": "lwc1 $f10, 0x3c($s0)"
+        },
+        {
+          "pc": "0x151c4df0",
+          "word": "83ab016f",
+          "assembly": "lb $t3, 0x16f($sp)"
+        },
+        {
+          "pc": "0x151c4df4",
+          "word": "8faa0178",
+          "assembly": "lw $t2, 0x178($sp)"
+        },
+        {
+          "pc": "0x151c4df8",
+          "word": "e7aa0014",
+          "assembly": "swc1 $f10, 0x14($sp)"
+        },
+        {
+          "pc": "0x151c4dfc",
+          "word": "c6100040",
+          "assembly": "lwc1 $f16, 0x40($s0)"
+        },
+        {
+          "pc": "0x151c4e00",
+          "word": "afa80054",
+          "assembly": "sw $t0, 0x54($sp)"
+        },
+        {
+          "pc": "0x151c4e04",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x151c4e08",
+          "word": "afa2002c",
+          "assembly": "sw $v0, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151c4e0c",
+          "word": "afa30028",
+          "assembly": "sw $v1, 0x28($sp)"
+        },
+        {
+          "pc": "0x151c4e10",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x151c4e14",
+          "word": "e7b20020",
+          "assembly": "swc1 $f18, 0x20($sp)"
+        },
+        {
+          "pc": "0x151c4e18",
+          "word": "afb0001c",
+          "assembly": "sw $s0, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151c4e1c",
+          "word": "afab0030",
+          "assembly": "sw $t3, 0x30($sp)"
+        },
+        {
+          "pc": "0x151c4e20",
+          "word": "afaa0038",
+          "assembly": "sw $t2, 0x38($sp)"
+        },
+        {
+          "pc": "0x151c4e24",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151c4e28",
+          "word": "e7b00018",
+          "assembly": "swc1 $f16, 0x18($sp)"
+        }
+      ],
+      "native_customizations": []
+    },
+    {
+      "call": "0x151d59f4",
+      "owner": "func_151D57F8",
+      "already_replaced": false,
+      "mask_store": "0x151d59d4",
+      "mask_register": 0,
+      "mask_zero": true,
+      "store_is_call_delay": false,
+      "context": [
+        {
+          "pc": "0x151d5934",
+          "word": "e51000c0",
+          "assembly": "swc1 $f16, 0xc0($t0)"
+        },
+        {
+          "pc": "0x151d5938",
+          "word": "8e02031c",
+          "assembly": "lw $v0, 0x31c($s0)"
+        },
+        {
+          "pc": "0x151d593c",
+          "word": "c7a400ac",
+          "assembly": "lwc1 $f4, 0xac($sp)"
+        },
+        {
+          "pc": "0x151d5940",
+          "word": "90490109",
+          "assembly": "lbu $t1, 0x109($v0)"
+        },
+        {
+          "pc": "0x151d5944",
+          "word": "1120002d",
+          "assembly": "beqz $t1, 0x151d59fc"
+        },
+        {
+          "pc": "0x151d5948",
+          "word": "00000000",
+          "assembly": "nop "
+        },
+        {
+          "pc": "0x151d594c",
+          "word": "c44600b8",
+          "assembly": "lwc1 $f6, 0xb8($v0)"
+        },
+        {
+          "pc": "0x151d5950",
+          "word": "c7b200b0",
+          "assembly": "lwc1 $f18, 0xb0($sp)"
+        },
+        {
+          "pc": "0x151d5954",
+          "word": "00802825",
+          "assembly": "move $a1, $a0"
+        },
+        {
+          "pc": "0x151d5958",
+          "word": "46043281",
+          "assembly": "sub.s $f10, $f6, $f4"
+        },
+        {
+          "pc": "0x151d595c",
+          "word": "c7a400b4",
+          "assembly": "lwc1 $f4, 0xb4($sp)"
+        },
+        {
+          "pc": "0x151d5960",
+          "word": "27a60058",
+          "assembly": "addiu $a2, $sp, 0x58"
+        },
+        {
+          "pc": "0x151d5964",
+          "word": "00003825",
+          "assembly": "move $a3, $zero"
+        },
+        {
+          "pc": "0x151d5968",
+          "word": "e7aa005c",
+          "assembly": "swc1 $f10, 0x5c($sp)"
+        },
+        {
+          "pc": "0x151d596c",
+          "word": "8e0a031c",
+          "assembly": "lw $t2, 0x31c($s0)"
+        },
+        {
+          "pc": "0x151d5970",
+          "word": "c54800bc",
+          "assembly": "lwc1 $f8, 0xbc($t2)"
+        },
+        {
+          "pc": "0x151d5974",
+          "word": "46124401",
+          "assembly": "sub.s $f16, $f8, $f18"
+        },
+        {
+          "pc": "0x151d5978",
+          "word": "e7b00060",
+          "assembly": "swc1 $f16, 0x60($sp)"
+        },
+        {
+          "pc": "0x151d597c",
+          "word": "8e0b031c",
+          "assembly": "lw $t3, 0x31c($s0)"
+        },
+        {
+          "pc": "0x151d5980",
+          "word": "c56600c0",
+          "assembly": "lwc1 $f6, 0xc0($t3)"
+        },
+        {
+          "pc": "0x151d5984",
+          "word": "46043281",
+          "assembly": "sub.s $f10, $f6, $f4"
+        },
+        {
+          "pc": "0x151d5988",
+          "word": "0d45144a",
+          "assembly": "jal 0x15145128"
+        },
+        {
+          "pc": "0x151d598c",
+          "word": "e7aa0064",
+          "assembly": "swc1 $f10, 0x64($sp)"
+        },
+        {
+          "pc": "0x151d5990",
+          "word": "1040001a",
+          "assembly": "beqz $v0, 0x151d59fc"
+        },
+        {
+          "pc": "0x151d5994",
+          "word": "02002025",
+          "assembly": "move $a0, $s0"
+        },
+        {
+          "pc": "0x151d5998",
+          "word": "c7a8005c",
+          "assembly": "lwc1 $f8, 0x5c($sp)"
+        },
+        {
+          "pc": "0x151d599c",
+          "word": "c7b20060",
+          "assembly": "lwc1 $f18, 0x60($sp)"
+        },
+        {
+          "pc": "0x151d59a0",
+          "word": "c7b00064",
+          "assembly": "lwc1 $f16, 0x64($sp)"
+        },
+        {
+          "pc": "0x151d59a4",
+          "word": "3c01800b",
+          "assembly": "lui $at, 0x800b"
+        },
+        {
+          "pc": "0x151d59a8",
+          "word": "c424b23c",
+          "assembly": "lwc1 $f4, -0x4dc4($at)"
+        },
+        {
+          "pc": "0x151d59ac",
+          "word": "c7a60058",
+          "assembly": "lwc1 $f6, 0x58($sp)"
+        },
+        {
+          "pc": "0x151d59b0",
+          "word": "e7a80010",
+          "assembly": "swc1 $f8, 0x10($sp)"
+        },
+        {
+          "pc": "0x151d59b4",
+          "word": "e7b20014",
+          "assembly": "swc1 $f18, 0x14($sp)"
+        },
+        {
+          "pc": "0x151d59b8",
+          "word": "e7b00018",
+          "assembly": "swc1 $f16, 0x18($sp)"
+        },
+        {
+          "pc": "0x151d59bc",
+          "word": "8e0c031c",
+          "assembly": "lw $t4, 0x31c($s0)"
+        },
+        {
+          "pc": "0x151d59c0",
+          "word": "46043282",
+          "assembly": "mul.s $f10, $f6, $f4"
+        },
+        {
+          "pc": "0x151d59c4",
+          "word": "240effff",
+          "assembly": "addiu $t6, $zero, -1"
+        },
+        {
+          "pc": "0x151d59c8",
+          "word": "258d00b0",
+          "assembly": "addiu $t5, $t4, 0xb0"
+        },
+        {
+          "pc": "0x151d59cc",
+          "word": "afad001c",
+          "assembly": "sw $t5, 0x1c($sp)"
+        },
+        {
+          "pc": "0x151d59d0",
+          "word": "afae0030",
+          "assembly": "sw $t6, 0x30($sp)"
+        },
+        {
+          "pc": "0x151d59d4",
+          "word": "afa00038",
+          "assembly": "sw $zero, 0x38($sp)"
+        },
+        {
+          "pc": "0x151d59d8",
+          "word": "afa00034",
+          "assembly": "sw $zero, 0x34($sp)"
+        },
+        {
+          "pc": "0x151d59dc",
+          "word": "e7aa0020",
+          "assembly": "swc1 $f10, 0x20($sp)"
+        },
+        {
+          "pc": "0x151d59e0",
+          "word": "afa0002c",
+          "assembly": "sw $zero, 0x2c($sp)"
+        },
+        {
+          "pc": "0x151d59e4",
+          "word": "afa00028",
+          "assembly": "sw $zero, 0x28($sp)"
+        },
+        {
+          "pc": "0x151d59e8",
+          "word": "afa00024",
+          "assembly": "sw $zero, 0x24($sp)"
+        },
+        {
+          "pc": "0x151d59ec",
+          "word": "8fa500ac",
+          "assembly": "lw $a1, 0xac($sp)"
+        },
+        {
+          "pc": "0x151d59f0",
+          "word": "8fa600b0",
+          "assembly": "lw $a2, 0xb0($sp)"
+        },
+        {
+          "pc": "0x151d59f4",
+          "word": "0d4205a4",
+          "assembly": "jal 0x15081690"
+        },
+        {
+          "pc": "0x151d59f8",
+          "word": "8fa700b4",
+          "assembly": "lw $a3, 0xb4($sp)"
+        }
+      ],
+      "native_customizations": []
+    }
+  ],
+  "direct_calls": 16,
+  "zero_masks": 11,
+  "nonzero_masks": 5,
+  "exact_pointer_references": [],
+  "raycast_native_customizations": [],
+  "existing_stack_draft_words": 61,
+  "limitations": [
+    "Nonzero masks require writer provenance and expansion beyond32 bits",
+    "Exact pointers do not prove absence of indirect calls",
+    "No caller mask or raycast loop changed; actors25 and participants16 remain"
+  ]
+}

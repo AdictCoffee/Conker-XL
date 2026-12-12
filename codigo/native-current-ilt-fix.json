@@ -1,0 +1,531 @@
+{
+  "status": "Applied",
+  "original_sha256": "b3d894a71b6374d5573cf8ef7f7b5f5d48913f3ca6f76d4833874ba679a49c64",
+  "patched_sha256": "fd100916f26a421315e9345a68232997052c32c639b086835389b64ee8ee1d54",
+  "repairs": [
+    {
+      "guest_pc": "0x1501bbb8",
+      "table_file_offset": "0x1f38c80",
+      "old_pointer": "0x14003e0cc",
+      "new_pointer": "0x14068a420",
+      "body_prefix": "40535741544883ec208b82e8000000488bda83e860488974",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x3e0d1",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x3e0d6",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x15089bc0",
+      "table_file_offset": "0x1f3dfb0",
+      "old_pointer": "0x14001d93f",
+      "new_pointer": "0x140a48370",
+      "body_prefix": "405355565741564883ec208b82e8000000488bda83e82848",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x1d944",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x1d949",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508a6fc",
+      "table_file_offset": "0x1f3dfe0",
+      "old_pointer": "0x1400070f9",
+      "new_pointer": "0x140a4bac0",
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x70fe",
+          "possible_known_guests": [
+            "0x15114f04"
+          ],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x7103",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508b3f8",
+      "table_file_offset": "0x1f3e030",
+      "old_pointer": "0x14000a452",
+      "new_pointer": "0x140a4eec0",
+      "body_prefix": "48895c241855565741544155415641574883ec308b82e800",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0xa457",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0xa45c",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508b9bc",
+      "table_file_offset": "0x1f3e040",
+      "old_pointer": "0x140028e52",
+      "new_pointer": "0x140a506a0",
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x28e57",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x28e5c",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508bc20",
+      "table_file_offset": "0x1f3e050",
+      "old_pointer": "0x14005945d",
+      "new_pointer": "0x140a50f50",
+      "body_prefix": "48895c241048896c241856574154415541564883ec308b82",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x59462",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x59467",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508bf14",
+      "table_file_offset": "0x1f3e060",
+      "old_pointer": "0x140066f6d",
+      "new_pointer": "0x140a51a90",
+      "body_prefix": "405355565741544155415641578b82e80000004c8bd92db0",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x66f72",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x66f77",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508cad8",
+      "table_file_offset": "0x1f3e0c0",
+      "old_pointer": "0x14005a2f4",
+      "new_pointer": "0x140a54cb0",
+      "body_prefix": "405355565741544155415641574883ec688b82e800000048",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x5a2f9",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x5a2fe",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508d850",
+      "table_file_offset": "0x1f3e0d0",
+      "old_pointer": "0x140039716",
+      "new_pointer": "0x140a57cf0",
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x3971b",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x39720",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1508dc24",
+      "table_file_offset": "0x1f3e100",
+      "old_pointer": "0x140023c04",
+      "new_pointer": "0x140a58c20",
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x23c09",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x23c0e",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509b570",
+      "table_file_offset": "0x1f3e4d0",
+      "old_pointer": "0x1400664b9",
+      "new_pointer": "0x1401ee310",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x664be",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x664c3",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509b5ac",
+      "table_file_offset": "0x1f3e4e0",
+      "old_pointer": "0x1400361f6",
+      "new_pointer": "0x1401ee410",
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x361fb",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x36200",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509b704",
+      "table_file_offset": "0x1f3e4f0",
+      "old_pointer": "0x14003e487",
+      "new_pointer": "0x1401ee890",
+      "body_prefix": "405355565741568b422041be000000804c8b82e80000004c",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x3e48c",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x3e491",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509be40",
+      "table_file_offset": "0x1f3e560",
+      "old_pointer": "0x14000d41d",
+      "new_pointer": "0x1401f0510",
+      "body_prefix": "4053555657415441574883ec288b82e8000000488bda488b",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0xd422",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0xd427",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509bfb0",
+      "table_file_offset": "0x1f3e570",
+      "old_pointer": "0x140061f4f",
+      "new_pointer": "0x1401f0c20",
+      "body_prefix": "4053555657415441574883ec288b82e8000000488bda488b",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x61f54",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x61f59",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509ddfc",
+      "table_file_offset": "0x1f3e790",
+      "old_pointer": "0x14001c55d",
+      "new_pointer": "0x1402073f0",
+      "body_prefix": "405355565741564883ec208b82e8000000488bf983e828bd",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x1c562",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x1c567",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509e640",
+      "table_file_offset": "0x1f3e7f0",
+      "old_pointer": "0x1400204c8",
+      "new_pointer": "0x140208f00",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x204cd",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x204d2",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509f284",
+      "table_file_offset": "0x1f3e870",
+      "old_pointer": "0x14001f51e",
+      "new_pointer": "0x14020b6c0",
+      "body_prefix": "40535556574883ec288b82e8000000488bf983e828bd2000",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x1f523",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x1f528",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x1509f818",
+      "table_file_offset": "0x1f3e930",
+      "old_pointer": "0x14002dbd7",
+      "new_pointer": "0x14020cdc0",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bd9",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x2dbdc",
+          "possible_known_guests": [
+            "0x15114050"
+          ],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x2dbe1",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x150a02d0",
+      "table_file_offset": "0x1f3e990",
+      "old_pointer": "0x1400392a7",
+      "new_pointer": "0x14020efc0",
+      "body_prefix": "4c8bc24c8bd9488b52284d8b50204a8d0495000000004c63",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x392ac",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x392b1",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x150aded0",
+      "table_file_offset": "0x1f3fbc0",
+      "old_pointer": "0x140033dde",
+      "new_pointer": "0x1402eff40",
+      "body_prefix": "4c8b42604c8bca49c1e00241ba000000804963c048894260",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x33de3",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x33de8",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x150adee4",
+      "table_file_offset": "0x1f3fbd0",
+      "old_pointer": "0x14000ce19",
+      "new_pointer": "0x1402effa0",
+      "body_prefix": "4c8b426049c1e0024963c0488942608b42384103c04c63c0",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0xce1e",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0xce23",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    },
+    {
+      "guest_pc": "0x151e1744",
+      "table_file_offset": "0x1f4c4e0",
+      "old_pointer": "0x140062490",
+      "new_pointer": "0x1404e0f50",
+      "body_prefix": "48895c2418555657415441574883ec208b82e8000000488b",
+      "short_thunk_neighbors": [
+        {
+          "rva": "0x62495",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        },
+        {
+          "rva": "0x6249a",
+          "possible_known_guests": [],
+          "original_opcode": "0xe9"
+        }
+      ]
+    }
+  ],
+  "changed_bytes": 69,
+  "changed_byte_offsets": [
+    "0x1f38c80",
+    "0x1f38c81",
+    "0x1f38c82",
+    "0x1f3dfb0",
+    "0x1f3dfb1",
+    "0x1f3dfb2",
+    "0x1f3dfe0",
+    "0x1f3dfe1",
+    "0x1f3dfe2",
+    "0x1f3e030",
+    "0x1f3e031",
+    "0x1f3e032",
+    "0x1f3e040",
+    "0x1f3e041",
+    "0x1f3e042",
+    "0x1f3e050",
+    "0x1f3e051",
+    "0x1f3e052",
+    "0x1f3e060",
+    "0x1f3e061",
+    "0x1f3e062",
+    "0x1f3e0c0",
+    "0x1f3e0c1",
+    "0x1f3e0c2",
+    "0x1f3e0d0",
+    "0x1f3e0d1",
+    "0x1f3e0d2",
+    "0x1f3e100",
+    "0x1f3e101",
+    "0x1f3e102",
+    "0x1f3e4d0",
+    "0x1f3e4d1",
+    "0x1f3e4d2",
+    "0x1f3e4e0",
+    "0x1f3e4e1",
+    "0x1f3e4e2",
+    "0x1f3e4f0",
+    "0x1f3e4f1",
+    "0x1f3e4f2",
+    "0x1f3e560",
+    "0x1f3e561",
+    "0x1f3e562",
+    "0x1f3e570",
+    "0x1f3e571",
+    "0x1f3e572",
+    "0x1f3e790",
+    "0x1f3e791",
+    "0x1f3e792",
+    "0x1f3e7f0",
+    "0x1f3e7f1",
+    "0x1f3e7f2",
+    "0x1f3e870",
+    "0x1f3e871",
+    "0x1f3e872",
+    "0x1f3e930",
+    "0x1f3e931",
+    "0x1f3e932",
+    "0x1f3e990",
+    "0x1f3e991",
+    "0x1f3e992",
+    "0x1f3fbc0",
+    "0x1f3fbc1",
+    "0x1f3fbc2",
+    "0x1f3fbd0",
+    "0x1f3fbd1",
+    "0x1f3fbd2",
+    "0x1f4c4e0",
+    "0x1f4c4e1",
+    "0x1f4c4e2"
+  ],
+  "executable_code_bytes_unchanged": true,
+  "crash_proof": {
+    "file": "native-host-hooks-boot-exception.json",
+    "access_kind": 8,
+    "return_rva": "0xaaf815",
+    "direct_call_rva": "0xaaf810",
+    "target_thunk_rva": "0x23c0e",
+    "overwriting_guest": "0x1508dc24"
+  },
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-current-ilt-fix.exe",
+  "original_downloads_untouched": true
+}

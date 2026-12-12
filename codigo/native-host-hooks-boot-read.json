@@ -1,0 +1,208 @@
+{
+  "pid": 32952,
+  "checked_regions": 125,
+  "found": [
+    {
+      "base": "0x1e752400000",
+      "allocation": "0x1e752400000",
+      "region_size": 536870912,
+      "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-32952.bin",
+      "participants": 1,
+      "humans": 1,
+      "resource": "0x0",
+      "paused_snapshot": true,
+      "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-32952.bin",
+      "native_host_hooks": {
+        "magic": 1128417329,
+        "version": 1,
+        "frames": 299,
+        "ready": 1,
+        "object_begin": 0,
+        "object_end": 0,
+        "shadow_begin": 298,
+        "shadow_end": 298,
+        "aim": 0,
+        "refused": 0,
+        "address": "0x810529a8"
+      },
+      "diagnostics": {
+        "magic": 1112424788,
+        "version": 1,
+        "frames": 299,
+        "event_count": 0,
+        "resource": 0,
+        "participants": 1,
+        "humans": 1,
+        "allocation": 2164600448,
+        "allocation_size": 1048576,
+        "allocation_ok": 1,
+        "last_owner": 352960432,
+        "last_hook": 352960432,
+        "depth": 0,
+        "overflow": 0,
+        "address": "0x81001880",
+        "canaries": [
+          "4d454d31",
+          "4d454d32"
+        ]
+      },
+      "raptor_cap": 16,
+      "mode_index": 0,
+      "multiplayer_flag": 0,
+      "score_option18": 20,
+      "score_option18_max": 40,
+      "native_vectors": {
+        "magic": 1447379766,
+        "version": 1,
+        "capacity": 64,
+        "resource": 0,
+        "participants": 0,
+        "initializations": 0,
+        "vm_stores": 0,
+        "vm_reads": 0,
+        "direct_stores": 0,
+        "direct_reads": 0,
+        "comparison_frames": 0,
+        "mismatch_frames": 0,
+        "address": "0x81048a20"
+      },
+      "native_rankings": {
+        "magic": 1380857396,
+        "version": 1,
+        "capacity": 64,
+        "resource": 0,
+        "participants": 0,
+        "initializations": 0,
+        "mirrors": 0,
+        "comparison_frames": 0,
+        "mismatch_frames": 0,
+        "reserved": 0,
+        "address": "0x81048c50"
+      },
+      "native_float_banks": {
+        "magic": 1179406132,
+        "version": 1,
+        "capacity": 64,
+        "resource": 0,
+        "participants": 0,
+        "initializations": 0,
+        "direct_stores": 0,
+        "direct_reads": 0,
+        "comparison_frames": 0,
+        "mismatch_frames": 0,
+        "address": "0x81049c78"
+      },
+      "native_relations": {
+        "magic": 1380273206,
+        "version": 1,
+        "capacity": 64,
+        "resource": 0,
+        "participants": 0,
+        "initializations": 0,
+        "writes": 0,
+        "queries": 0,
+        "comparison_frames": 0,
+        "mismatch_frames": 0,
+        "copies": 0,
+        "reserved": 0,
+        "address": "0x81052578"
+      },
+      "native_candidates": {
+        "magic": 1128353334,
+        "version": 1,
+        "capacity": 64,
+        "resource": 0,
+        "participants": 0,
+        "initializations": 0,
+        "mirrors": 0,
+        "comparison_frames": 0,
+        "mismatch_frames": 0,
+        "float_finalizations": 0,
+        "address": "0x8104a0a0"
+      },
+      "native_candidate_differences": [],
+      "native_candidate_ready": {
+        "magic": 1129464886,
+        "version": 1,
+        "resource": 0,
+        "participants": 0,
+        "preparations": 0,
+        "legacy_first_id": 0,
+        "new_first_id": 0,
+        "frame": 0
+      },
+      "hook_calls": [
+        {
+          "pc": 352894740,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352957808,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352957868,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352958212,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352960064,
+          "entries": 301,
+          "returns": 301
+        },
+        {
+          "pc": 352960432,
+          "entries": 301,
+          "returns": 301
+        },
+        {
+          "pc": 352970304,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352973444,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352968188,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352977616,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352974872,
+          "entries": 0,
+          "returns": 0
+        }
+      ],
+      "last_match_motion": {
+        "magic": 1297045041,
+        "version": 1,
+        "matches": 0,
+        "active": 0,
+        "resource": 0,
+        "participants": 0,
+        "humans": 0,
+        "samples": 0,
+        "moved_mask": 0,
+        "first_frame": 0,
+        "last_frame": 0,
+        "distinct_last_states": 0,
+        "bots_moved": []
+      }
+    }
+  ]
+}

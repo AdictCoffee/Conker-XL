@@ -1,0 +1,18 @@
+{
+  "dll": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-host-hooks-pi\\conker_host_hooks.dll",
+  "sha256": "fb9b3f308f7c9d0014aa1f170992ae41b2bc3291e69151a61141c328cf88b7d1",
+  "exports": [
+    "conker_forward_object_begin",
+    "conker_forward_object_end",
+    "conker_forward_shadow_begin",
+    "conker_forward_shadow_end",
+    "conker_forward_aim",
+    "conker_forward_pi_read_io",
+    "conker_bridge_status",
+    "conker_bridge_pi_status"
+  ],
+  "binding_proof": "native-hook-bindings.json",
+  "pi_binding_proof": "native-pi-binding.json",
+  "status": "Compiled, not runtime-validated",
+  "executable_bytes_changed": false
+}

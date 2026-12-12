@@ -1,0 +1,82 @@
+{
+  "status": "Reviewed plan and standalone helper codec only; no game integration or installation",
+  "new_constructor_owners": [
+    {
+      "name": "func_151C0698",
+      "size": 2676,
+      "local_branches": 48,
+      "indirect_transfers": [],
+      "native_customizations": []
+    },
+    {
+      "name": "func_151C229C",
+      "size": 1176,
+      "local_branches": 38,
+      "indirect_transfers": [],
+      "native_customizations": []
+    }
+  ],
+  "known_object_field_reads": [
+    {
+      "owner": "0x151c1180",
+      "pc": "0x151c1300",
+      "word": "0x8e0c00cc"
+    },
+    {
+      "owner": "0x151c43e0",
+      "pc": "0x151c44b0",
+      "word": "0x8e0c00ac"
+    }
+  ],
+  "descriptor": {
+    "magic": "PP77",
+    "bytes": 16,
+    "words": [
+      "magic",
+      "low32",
+      "upper32",
+      "last13bits"
+    ]
+  },
+  "allocation_paths": [
+    {
+      "constructor": "0x151c0698",
+      "allocation_pc": "0x151c0c88",
+      "old_extra": 208,
+      "new_extra": 224,
+      "original_copy": 208,
+      "original_mask_field": 204,
+      "descriptor_offset": 208
+    },
+    {
+      "constructor": "0x151c229c",
+      "allocation_pc": "0x151c2624",
+      "old_extra": "176 + arg24",
+      "new_extra": "192 + arg24",
+      "original_copy": 176,
+      "original_mask_field": 172,
+      "descriptor_offset": "176 + arg24",
+      "extra_argument_load": "0x151c2614"
+    }
+  ],
+  "forwarding": [
+    "151C196C ->151C1D5C forwards a u32 unchanged",
+    "151C4B0C forwards a u32 unchanged; the other direct caller passes zero"
+  ],
+  "proposal": [
+    "Capture the full published producer mask immediately after its call, into caller-owned locals",
+    "Retain original payload copies and all caller-provided extra bytes",
+    "Append a16-byte descriptor after the complete original payload, including extras",
+    "Store its pointer into the existing CC/AC mask field after checking the copied low word",
+    "Pass a local descriptor to the first pre-allocation raycast; copied fields then own a tail descriptor",
+    "Replace the actual81910 exclusion AND with a descriptor query, preserving the surrounding branch and registers",
+    "Reject unrecognized descriptor pointers visibly; keep zero and all-excluded constants explicit",
+    "Before77 scans, replace the independent retail producer AND so high indices cannot alias low32"
+  ],
+  "limitations": [
+    "All object-copy aliases and destructor callback paths still need a final integration review",
+    "Original-field type changes require converting every nonzero path together",
+    "Standalone helper proof is not a native package or gameplay proof",
+    "The currently installed producer pilot still returns scalar32; participants remain16"
+  ]
+}

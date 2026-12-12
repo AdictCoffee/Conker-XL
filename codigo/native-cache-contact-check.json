@@ -1,0 +1,16 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "3602b50180c4afbbf85d48f78dd6a5c032cfab4e841e5cf47fc24520eb9d8ac1",
+  "single_bit_cases": 79,
+  "aggregate_cases": 120,
+  "wrapper_cases": 140,
+  "filtered64_cases": 64,
+  "branch_delay_cases": 110,
+  "actor_initialization_reset_cases": 4,
+  "low32_mirror_and_canaries_checked": true,
+  "other_dest_preserves_original32_operation": true,
+  "capacity": 77,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "status_filter": "Native eliminated64"
+}

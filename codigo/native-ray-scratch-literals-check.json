@@ -1,0 +1,15 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "4d0b0b749e4c7dc9a80ad9bbf07d6f2d0d6ad32f3b1729b0f2718fcd95054b95",
+  "literal_pairs": 23,
+  "literal_sites": 46,
+  "single_instruction_pairs": true,
+  "allocated_records": 77,
+  "cleared_records": 25,
+  "clear_instructions": 115,
+  "clear_field_padding_and_extra_records_preserved": true,
+  "canaries": true,
+  "participants": 16,
+  "high_count_tested": false,
+  "limitation": "Compiled effect clear loop and literal fixtures; runtime still required."
+}

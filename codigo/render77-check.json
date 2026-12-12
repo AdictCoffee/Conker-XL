@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "set_query_cases": 738,
+  "retail_comparisons": 100,
+  "live_at_loop_flag_preserved": true,
+  "canaries_intact": true,
+  "guards_and_cic_valid": true,
+  "limitations": [
+    "No rendering geometry or77 live actors",
+    "Runtime verification pending"
+  ]
+}

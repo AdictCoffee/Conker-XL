@@ -1,0 +1,435 @@
+{
+  "description": "Two-word64-bit participant activation mask;16 live participants retained",
+  "source": "raptor16-tables64-v1",
+  "source_sha256": "8cf14df3c04b1871eed1f2a90253e228839729ab80ced135af60437579db052c",
+  "output_sha256": "386a5e2bd715965dd46bdb9a1777d6f3094e65fcef354cdb061a3e045043420d",
+  "crc1_crc2": "32f3b44820044335",
+  "mask_base": "0x80431800",
+  "patches": [
+    {
+      "offset": "0x17300",
+      "old": "27bdffc0",
+      "new": "0947e88c",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x17304",
+      "old": "afb30024",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x17498",
+      "old": "27bdffe8",
+      "new": "0947e8ad",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x1749c",
+      "old": "afbf0014",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x16b68",
+      "old": "95ce1748",
+      "new": "0947e8b5",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x16b6c",
+      "old": "24180001",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x16b70",
+      "old": "00d8c804",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x16b74",
+      "old": "032e7824",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x17398",
+      "old": "0238c804",
+      "new": "0947e8c5",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x1739c",
+      "old": "03334024",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x2e58c",
+      "old": "958c1748",
+      "new": "0947e8d5",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x2e590",
+      "old": "240d0001",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x2e594",
+      "old": "004d7004",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x2e598",
+      "old": "018e7824",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0xa2a10",
+      "old": "97391748",
+      "new": "0947e8e5",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0xa2a14",
+      "old": "24090001",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0xa2a18",
+      "old": "01095004",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0xa2a1c",
+      "old": "032a5824",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0xa2b2c",
+      "old": "95ce1748",
+      "new": "0947e8f5",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0xa2b30",
+      "old": "240f0001",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0xa2b34",
+      "old": "03cfc004",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0xa2b38",
+      "old": "01d8c824",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0xa2d04",
+      "old": "02194004",
+      "new": "0947e905",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0xa2d08",
+      "old": "03084824",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x859f8",
+      "old": "3c098043",
+      "new": "0947e915",
+      "reason": "Jump to widened participant-mask helper"
+    },
+    {
+      "offset": "0x859fc",
+      "old": "95291748",
+      "new": "00000000",
+      "reason": "Helper handles the replaced two instructions"
+    },
+    {
+      "offset": "0x85a00",
+      "old": "240a0001",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x85a04",
+      "old": "008a5804",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x85a08",
+      "old": "03e00008",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x85a0c",
+      "old": "012b1024",
+      "new": "00000000",
+      "reason": "Mask query moved completely into its helper"
+    },
+    {
+      "offset": "0x17440",
+      "old": "24010010",
+      "new": "24010040",
+      "reason": "Initialize event records for up to64 active participants"
+    },
+    {
+      "offset": "0xa2cfc",
+      "old": "96580748",
+      "new": "00000000",
+      "reason": "Widened sound query loads the appropriate mask word itself"
+    },
+    {
+      "offset": "0xa2d5c",
+      "old": "96580748",
+      "new": "00000000",
+      "reason": "Widened sound query loads the appropriate mask word itself"
+    },
+    {
+      "offset": "0x1e7f38",
+      "old": "3c01bfc8",
+      "new": "3c01bfc8",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0x1e7f3c",
+      "old": "34217093",
+      "new": "34217093",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0x193d18",
+      "old": "3c01a3c3",
+      "new": "3c01a3c3",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0x193d1c",
+      "old": "34211fcd",
+      "new": "34211fcd",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0xca258",
+      "old": "3c017984",
+      "new": "3c017984",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0xca25c",
+      "old": "34210ef4",
+      "new": "34210ef4",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0xb9f24",
+      "old": "3c013842",
+      "new": "3c013842",
+      "reason": "Preserve integrity checks after mask helper changes"
+    },
+    {
+      "offset": "0xb9f28",
+      "old": "3421bdaf",
+      "new": "3421bdaf",
+      "reason": "Preserve integrity checks after mask helper changes"
+    }
+  ],
+  "extension": {
+    "offset": "0x1fa230",
+    "new": "30a8ffff24090000240a00103c0b8008356bfd8c916b00002d6100411420000200000000240b0040014b082b1020000d00000000240c0001014c60042d4100201020000400000000010c40251000000200000000012c4825254a00011000fff2000000003c0d804335ad1800ada80000ada9000427bdffc0afb3002409405cc2000000003c08804335081800ad000000ad00000427bdffe8afbf001409405d28000000002cc100401020000b000000000006c9420019c8803c018043003908218c2e18002418000100d8c80401d9782409405ade00000000240f000009405ade000000002e2100401020000b0000000000114142000840803c018043002808218c38180024190001023940040308402409405ce8000000002408000009405ce8000000002c4100401020000b0000000000027142000e70803c018043002e08218c2c1800240d0001004d7004018e78240940b96700000000240f00000940b967000000002d0100401020000b0000000000085142000a50803c018043002a08218c3918002409000101095004032a582409428a8800000000240b000009428a88000000002fc100401020000b00000000001ec1420018c0803c018043003808218c2e1800240f000103cfc00401d8c82409428acf000000002419000009428acf000000002e0100401020000b0000000000104142000840803c018043002808218c38180024190001021940040308482409428b43000000002409000009428b43000000002c8100401020000b0000000000045942000b58803c018043002b08218c291800240a0001008a5804012b102403e00008000000002402000003e0000800000000",
+    "labels": {
+      "initialize_mask": "0x151fa230",
+      "init_check": "0x151fa258",
+      "init_upper": "0x151fa284",
+      "init_next": "0x151fa288",
+      "init_store": "0x151fa294",
+      "clear_mask": "0x151fa2b4",
+      "query_startup": "0x151fa2d4",
+      "query_startup_inactive": "0x151fa308",
+      "query_event_init": "0x151fa314",
+      "query_event_init_inactive": "0x151fa348",
+      "query_actor_event": "0x151fa354",
+      "query_actor_event_inactive": "0x151fa388",
+      "query_sound_query": "0x151fa394",
+      "query_sound_query_inactive": "0x151fa3c8",
+      "query_sound_lookup": "0x151fa3d4",
+      "query_sound_lookup_inactive": "0x151fa408",
+      "query_sound_scan": "0x151fa414",
+      "query_sound_scan_inactive": "0x151fa448",
+      "query_getter": "0x151fa454",
+      "query_getter_inactive": "0x151fa488"
+    }
+  },
+  "queries": [
+    {
+      "name": "startup",
+      "pc": "0x15016b68",
+      "helper": "0x151fa2d4",
+      "resume": "0x15016b78",
+      "index_register": 6,
+      "result_register": 15,
+      "temporary_registers": [
+        1,
+        14,
+        15,
+        24,
+        25
+      ]
+    },
+    {
+      "name": "event_init",
+      "pc": "0x15017398",
+      "helper": "0x151fa314",
+      "resume": "0x150173a0",
+      "index_register": 17,
+      "result_register": 8,
+      "temporary_registers": [
+        1,
+        8,
+        24,
+        25
+      ]
+    },
+    {
+      "name": "actor_event",
+      "pc": "0x1502e58c",
+      "helper": "0x151fa354",
+      "resume": "0x1502e59c",
+      "index_register": 2,
+      "result_register": 15,
+      "temporary_registers": [
+        1,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "sound_query",
+      "pc": "0x150a2a10",
+      "helper": "0x151fa394",
+      "resume": "0x150a2a20",
+      "index_register": 8,
+      "result_register": 11,
+      "temporary_registers": [
+        1,
+        9,
+        10,
+        11,
+        25
+      ]
+    },
+    {
+      "name": "sound_lookup",
+      "pc": "0x150a2b2c",
+      "helper": "0x151fa3d4",
+      "resume": "0x150a2b3c",
+      "index_register": 30,
+      "result_register": 25,
+      "temporary_registers": [
+        1,
+        14,
+        15,
+        24,
+        25
+      ]
+    },
+    {
+      "name": "sound_scan",
+      "pc": "0x150a2d04",
+      "helper": "0x151fa414",
+      "resume": "0x150a2d0c",
+      "index_register": 16,
+      "result_register": 9,
+      "temporary_registers": [
+        1,
+        8,
+        9,
+        24,
+        25
+      ]
+    },
+    {
+      "name": "getter",
+      "pc": "0x150859f8",
+      "helper": "0x151fa454",
+      "resume": null,
+      "index_register": 4,
+      "result_register": 2,
+      "temporary_registers": [
+        1,
+        2,
+        9,
+        10,
+        11
+      ]
+    }
+  ],
+  "guards": [
+    {
+      "name": "Graphics task integrity",
+      "start": 1956896,
+      "end": 1959892,
+      "constant": 1998648,
+      "operation": "sum",
+      "original": 3217630435,
+      "modified": "0xbfc87093"
+    },
+    {
+      "name": "Code page table integrity",
+      "start": 659908,
+      "end": 662944,
+      "constant": 1654040,
+      "operation": "xor",
+      "original": 2747489618,
+      "modified": "0xa3c31fcd"
+    },
+    {
+      "name": "Page checker integrity",
+      "start": 1653920,
+      "end": 1655472,
+      "constant": 827992,
+      "operation": "not_xor",
+      "original": 2038713451,
+      "modified": "0x79840ef4"
+    },
+    {
+      "name": "Graphics checker integrity",
+      "start": 1998584,
+      "end": 1998688,
+      "constant": 761636,
+      "operation": "not_sum",
+      "original": 943917406,
+      "modified": "0x3842bdaf"
+    }
+  ],
+  "actual_participant_limit": 16,
+  "limitations": [
+    "64-person menu and balance not enabled",
+    "Sound caches still have16 entries; corresponding lookup limits remain16",
+    "Other participant masks and raycast exclusions pending",
+    "Extended activation is based on already constructed participant count",
+    "Human-only routines still consume the original low16 mask",
+    "Runtime verification pending"
+  ]
+}

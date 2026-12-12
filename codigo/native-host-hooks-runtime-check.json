@@ -1,0 +1,1507 @@
+{
+  "status": "PASSED low16 render bridge pilot",
+  "pid": 32952,
+  "rdram_base": "0x1e752400000",
+  "build": {
+    "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\participant_vectors_host_hooks\\build\\conker_participant_vectors.nrm",
+    "sha256": "d0a845d49181e63a0e84895f86c29638af62edae38287ad6471d5406e539b775",
+    "compiler_cpu": "mips2",
+    "replacements": [
+      "func_1508A6FC",
+      "func_1508B3F8",
+      "func_1508B9BC",
+      "func_1508D850",
+      "func_1508DC24",
+      "func_1508BC20",
+      "func_1508BF14",
+      "func_1508A1BC",
+      "func_15089F9C",
+      "func_1508C1A4",
+      "func_1508C5B8",
+      "func_1508CAD8",
+      "func_1508E89C",
+      "func_1502CCFC",
+      "func_15126378",
+      "func_15186794",
+      "func_15089BC0",
+      "func_150ADED0",
+      "func_150ADEE4"
+    ],
+    "direct_memory_sites": [
+      "0x1508aaa4",
+      "0x1508aab0",
+      "0x1508b8cc",
+      "0x1508e594",
+      "0x1508bb20",
+      "0x1508d884",
+      "0x1508d8a0"
+    ],
+    "interpreter_store_pc": "0x150ADEF0",
+    "interpreter_load_pc": "0x150ADED8",
+    "capacity": 64,
+    "participants": 16,
+    "ranking_capacity": 64,
+    "runtime_verified": false,
+    "limitations": [
+      "Flags, targets, ranking, float banks and candidate lists expanded",
+      "Legacy low16 mirrors retained",
+      "Actor capacity and other tables unchanged",
+      "Other participant arrays, actors, masks and relationships still require conversion before raising the count",
+      "Script-facing packed relationship aggregate and unused high-row retail loads remain"
+    ],
+    "float_memory_sites": [
+      "0x15089d20",
+      "0x15089d30",
+      "0x15089d3c",
+      "0x15089d48",
+      "0x15089d70",
+      "0x15089d7c",
+      "0x15089d88",
+      "0x15089d94",
+      "0x15089dbc",
+      "0x15089dc8",
+      "0x15089dd4",
+      "0x15089de0",
+      "0x15089e08",
+      "0x15089e14",
+      "0x15089e20",
+      "0x15089e2c",
+      "0x15089e58",
+      "0x15089e68",
+      "0x15089e78",
+      "0x15089e84",
+      "0x15089eac",
+      "0x15089eb8",
+      "0x15089ec4",
+      "0x15089ed0",
+      "0x15089ef8",
+      "0x15089f04",
+      "0x15089f10",
+      "0x15089f1c",
+      "0x15089f44",
+      "0x15089f50",
+      "0x15089f5c",
+      "0x15089f68",
+      "0x1508ac00",
+      "0x1508ac28",
+      "0x1508ac40",
+      "0x1508ac68",
+      "0x1508acc0",
+      "0x1508accc",
+      "0x1508ace4",
+      "0x1508acf0",
+      "0x1508ce20",
+      "0x1508ce38",
+      "0x1508ce54",
+      "0x1508ceb4",
+      "0x1508cec0",
+      "0x1508cec8",
+      "0x1508ced8",
+      "0x1508cee8",
+      "0x1508d11c",
+      "0x1508d150",
+      "0x1508d170",
+      "0x1508d184"
+    ],
+    "float_initializer_legacy_sites": [],
+    "float_initializer_converted": true,
+    "candidate_rows": 64,
+    "candidate_columns": 64,
+    "candidate_retail_sites": [
+      "0x1508a220",
+      "0x1508a224",
+      "0x1508b9f8",
+      "0x1508b9fc",
+      "0x1508bf88",
+      "0x1508bf8c",
+      "0x1508bf90",
+      "0x1508a264",
+      "0x1508ba84",
+      "0x1508c088",
+      "0x1508ba88",
+      "0x1508c094",
+      "0x1508a280",
+      "0x1508a63c",
+      "0x1508a64c",
+      "0x1508a690"
+    ],
+    "float_extra_slots_seeded_after_final_constructor_writes": true,
+    "relationship_rows": 64,
+    "relationship_bits_per_channel": 64,
+    "relationship_retail_sites": [
+      "0x1508c538",
+      "0x1508c554",
+      "0x1508c58c",
+      "0x1508c5a4",
+      "0x1508c7b4",
+      "0x1508c7dc",
+      "0x1508c8e0",
+      "0x1508c918",
+      "0x1508a098",
+      "0x1508a3b4",
+      "0x1508c6d0",
+      "0x1508d4f8",
+      "0x1508d988",
+      "0x1508ea5c"
+    ],
+    "relationship_added_replacements": [
+      "func_15089F9C",
+      "func_1508C1A4",
+      "func_1508C5B8",
+      "func_1508E89C",
+      "func_1502CCFC",
+      "func_15126378",
+      "func_15186794"
+    ],
+    "host_bridge": {
+      "dll": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-host-hooks\\conker_host_hooks.dll",
+      "sha256": "d87b21504522369ff5253e7fb518b8c42a1830ea04f5cf676a165ce85b23c6e7",
+      "exports": [
+        "conker_forward_object_begin",
+        "conker_forward_object_end",
+        "conker_forward_shadow_begin",
+        "conker_forward_shadow_end",
+        "conker_forward_aim",
+        "conker_bridge_status"
+      ],
+      "binding_proof": "native-hook-bindings.json",
+      "status": "Compiled, not runtime-validated",
+      "executable_bytes_changed": false
+    },
+    "host_hook_pcs": [
+      "0x1502cd00",
+      "0x1502d544",
+      "0x15186798",
+      "0x151872a8",
+      "0x15126ea0"
+    ]
+  },
+  "code_check": {
+    "result": "PASSED",
+    "bank_access_cases": 29,
+    "interpreter_register_preservation_cases": 12,
+    "comparison_detects_unmirrored_write": true,
+    "capacity": 64,
+    "live_participants_unchanged": 16,
+    "limitation": "Integer fixtures execute compiled code; no gameplay or host tail-dispatch emulation.",
+    "ranking_cell_cases": 36,
+    "ranking_row_instruction_cases": 6,
+    "ranking_clear_and_mirror_canaries": true,
+    "ranking_mismatch_detected": true,
+    "ranking_capacity": 64,
+    "float_bank_cases": 24,
+    "float_high_slot_does_not_corrupt_next_legacy_bank": true,
+    "float_mismatch_detected": true,
+    "float_extra_slots_seeded_from_first_entry": true,
+    "float_transfer_wrapper_patterns": 34,
+    "float_wrappers_preserve_other_fprs_gprs_hi_lo": true,
+    "initializer_jump_table_routes_executed": 8,
+    "initializer_dispatch_preserves_registers": true,
+    "candidate_initializer_cells_checked": 8192,
+    "candidate_actual_clear_paths": 64,
+    "candidate_actual_pointer_and_branch_paths": 5,
+    "candidate_clear_preserves_neighbor_rows_weights_and_callee_registers": true,
+    "candidate_missed_write_detected": true,
+    "final_float_defaults_checked": 192,
+    "candidate_first_difference_log_values_and_bounds_checked": true,
+    "candidate_preparation_requires_constructed_allocation_and_runs_once": true,
+    "candidate_high_count_gameplay_tested": false,
+    "relation_coordinate_write_cases": 24576,
+    "relation_coordinate_query_cases": 24576,
+    "relation_assembled_wrapper_cases": 70,
+    "relation_row_copies": 64,
+    "relation_canary_and_missed_write_checked": true,
+    "relation_high_count_gameplay_tested": false,
+    "host_hook_actual_wrapper_cases": 5,
+    "host_hook_runtime_forwarding_tested": false
+  },
+  "branch_check": {
+    "result": "PASSED",
+    "real_query_and_branch_delay_cases": 80,
+    "tested_mod_sha256": "d0a845d49181e63a0e84895f86c29638af62edae38287ad6471d5406e539b775",
+    "branch_likely_taken_and_annulled_paths_checked": true,
+    "live_participants": 16,
+    "limitation": "Compiled query and branch fixtures; not full gameplay."
+  },
+  "bridge_check": {
+    "result": "PASSED",
+    "dll_sha256": "d87b21504522369ff5253e7fb518b8c42a1830ea04f5cf676a165ce85b23c6e7",
+    "api_version": 1,
+    "all_six_native_exports_loaded": true,
+    "different_host_refused_before_address_calls": true,
+    "context_preserved_on_refusal": true,
+    "runtime_forwarding_into_conker_tested": false
+  },
+  "boot_check": {
+    "base": "0x1e752400000",
+    "allocation": "0x1e752400000",
+    "region_size": 536870912,
+    "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-32952.bin",
+    "participants": 1,
+    "humans": 1,
+    "resource": "0x0",
+    "paused_snapshot": true,
+    "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-32952.bin",
+    "native_host_hooks": {
+      "magic": 1128417329,
+      "version": 1,
+      "frames": 299,
+      "ready": 1,
+      "object_begin": 0,
+      "object_end": 0,
+      "shadow_begin": 298,
+      "shadow_end": 298,
+      "aim": 0,
+      "refused": 0,
+      "address": "0x810529a8"
+    },
+    "diagnostics": {
+      "magic": 1112424788,
+      "version": 1,
+      "frames": 299,
+      "event_count": 0,
+      "resource": 0,
+      "participants": 1,
+      "humans": 1,
+      "allocation": 2164600448,
+      "allocation_size": 1048576,
+      "allocation_ok": 1,
+      "last_owner": 352960432,
+      "last_hook": 352960432,
+      "depth": 0,
+      "overflow": 0,
+      "address": "0x81001880",
+      "canaries": [
+        "4d454d31",
+        "4d454d32"
+      ]
+    },
+    "raptor_cap": 16,
+    "mode_index": 0,
+    "multiplayer_flag": 0,
+    "score_option18": 20,
+    "score_option18_max": 40,
+    "native_vectors": {
+      "magic": 1447379766,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "vm_stores": 0,
+      "vm_reads": 0,
+      "direct_stores": 0,
+      "direct_reads": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "address": "0x81048a20"
+    },
+    "native_rankings": {
+      "magic": 1380857396,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "mirrors": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "reserved": 0,
+      "address": "0x81048c50"
+    },
+    "native_float_banks": {
+      "magic": 1179406132,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "direct_stores": 0,
+      "direct_reads": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "address": "0x81049c78"
+    },
+    "native_relations": {
+      "magic": 1380273206,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "writes": 0,
+      "queries": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "copies": 0,
+      "reserved": 0,
+      "address": "0x81052578"
+    },
+    "native_candidates": {
+      "magic": 1128353334,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "mirrors": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "float_finalizations": 0,
+      "address": "0x8104a0a0"
+    },
+    "native_candidate_differences": [],
+    "native_candidate_ready": {
+      "magic": 1129464886,
+      "version": 1,
+      "resource": 0,
+      "participants": 0,
+      "preparations": 0,
+      "legacy_first_id": 0,
+      "new_first_id": 0,
+      "frame": 0
+    },
+    "hook_calls": [
+      {
+        "pc": 352894740,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352957808,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352957868,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352958212,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352960064,
+        "entries": 301,
+        "returns": 301
+      },
+      {
+        "pc": 352960432,
+        "entries": 301,
+        "returns": 301
+      },
+      {
+        "pc": 352970304,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352973444,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352968188,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352977616,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352974872,
+        "entries": 0,
+        "returns": 0
+      }
+    ],
+    "last_match_motion": {
+      "magic": 1297045041,
+      "version": 1,
+      "matches": 0,
+      "active": 0,
+      "resource": 0,
+      "participants": 0,
+      "humans": 0,
+      "samples": 0,
+      "moved_mask": 0,
+      "first_frame": 0,
+      "last_frame": 0,
+      "distinct_last_states": 0,
+      "bots_moved": []
+    }
+  },
+  "snapshots": [
+    {
+      "file": "native-host-hooks-match-a-read.json",
+      "data": {
+        "base": "0x1e752400000",
+        "allocation": "0x1e752400000",
+        "region_size": 536870912,
+        "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-32952.bin",
+        "participants": 16,
+        "humans": 1,
+        "resource": "0x80153060",
+        "paused_snapshot": true,
+        "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-32952.bin",
+        "native_host_hooks": {
+          "magic": 1128417329,
+          "version": 1,
+          "frames": 4102,
+          "ready": 1,
+          "object_begin": 18668,
+          "object_end": 18668,
+          "shadow_begin": 4087,
+          "shadow_end": 4087,
+          "aim": 0,
+          "refused": 0,
+          "address": "0x810529a8"
+        },
+        "diagnostics": {
+          "magic": 1112424788,
+          "version": 1,
+          "frames": 4102,
+          "event_count": 849,
+          "resource": 2148872288,
+          "participants": 16,
+          "humans": 1,
+          "allocation": 2164600448,
+          "allocation_size": 1048576,
+          "allocation_ok": 1,
+          "last_owner": 352960064,
+          "last_hook": 352960064,
+          "depth": 0,
+          "overflow": 0,
+          "address": "0x81001880",
+          "canaries": [
+            "4d454d31",
+            "4d454d32"
+          ]
+        },
+        "raptor_cap": 16,
+        "mode_index": 2,
+        "multiplayer_flag": 1,
+        "score_option18": 40,
+        "score_option18_max": 40,
+        "native_vectors": {
+          "magic": 1447379766,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 1,
+          "vm_stores": 33449,
+          "vm_reads": 81877,
+          "direct_stores": 51,
+          "direct_reads": 0,
+          "comparison_frames": 2111,
+          "mismatch_frames": 0,
+          "address": "0x81048a20",
+          "low16_matches": {
+            "0x5c": true,
+            "0x11c": true
+          }
+        },
+        "native_rankings": {
+          "magic": 1380857396,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2,
+          "comparison_frames": 2111,
+          "mismatch_frames": 0,
+          "reserved": 0,
+          "address": "0x81048c50",
+          "low16_matches": true,
+          "low16_nonzero_cells": 256
+        },
+        "native_float_banks": {
+          "magic": 1179406132,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "direct_stores": 1967,
+          "direct_reads": 3478,
+          "comparison_frames": 2111,
+          "mismatch_frames": 0,
+          "address": "0x81049c78",
+          "low16_matches": {
+            "0x17a8": true,
+            "0x17e8": true,
+            "0x1828": true,
+            "0x1868": true
+          }
+        },
+        "native_relations": {
+          "magic": 1380273206,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "writes": 51804,
+          "queries": 32531,
+          "comparison_frames": 2111,
+          "mismatch_frames": 0,
+          "copies": 0,
+          "reserved": 0,
+          "address": "0x81052578",
+          "low16_matches": true,
+          "different_rows": [],
+          "nonzero_low16_rows": 13
+        },
+        "native_candidates": {
+          "magic": 1128353334,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2112,
+          "comparison_frames": 2111,
+          "mismatch_frames": 0,
+          "float_finalizations": 2,
+          "address": "0x8104a0a0",
+          "low16_matches": {
+            "0x5dc": true,
+            "0x9dc": true
+          },
+          "valid_low16_ids": 104
+        },
+        "native_candidate_differences": [],
+        "native_candidate_ready": {
+          "magic": 1129464886,
+          "version": 1,
+          "resource": 2148872288,
+          "participants": 16,
+          "preparations": 1,
+          "legacy_first_id": 4294967295,
+          "new_first_id": 0,
+          "frame": 3984
+        },
+        "hook_calls": [
+          {
+            "pc": 352894740,
+            "entries": 2112,
+            "returns": 2112
+          },
+          {
+            "pc": 352957808,
+            "entries": 2,
+            "returns": 2
+          },
+          {
+            "pc": 352957868,
+            "entries": 4,
+            "returns": 4
+          },
+          {
+            "pc": 352958212,
+            "entries": 11,
+            "returns": 11
+          },
+          {
+            "pc": 352960064,
+            "entries": 6218,
+            "returns": 6218
+          },
+          {
+            "pc": 352960432,
+            "entries": 4150,
+            "returns": 4150
+          },
+          {
+            "pc": 352970304,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352973444,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352968188,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352977616,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352974872,
+            "entries": 0,
+            "returns": 0
+          }
+        ],
+        "last_match_motion": {
+          "magic": 1297045041,
+          "version": 1,
+          "matches": 1,
+          "active": 1,
+          "resource": 2148872288,
+          "participants": 16,
+          "humans": 1,
+          "samples": 2111,
+          "moved_mask": 65535,
+          "first_frame": 1992,
+          "last_frame": 4102,
+          "distinct_last_states": 16,
+          "bots_moved": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "file": "native-host-hooks-match-b-read.json",
+      "data": {
+        "base": "0x1e752400000",
+        "allocation": "0x1e752400000",
+        "region_size": 536870912,
+        "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-32952.bin",
+        "participants": 16,
+        "humans": 1,
+        "resource": "0x80153060",
+        "paused_snapshot": true,
+        "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-32952.bin",
+        "native_host_hooks": {
+          "magic": 1128417329,
+          "version": 1,
+          "frames": 4506,
+          "ready": 1,
+          "object_begin": 21311,
+          "object_end": 21311,
+          "shadow_begin": 4491,
+          "shadow_end": 4491,
+          "aim": 0,
+          "refused": 0,
+          "address": "0x810529a8"
+        },
+        "diagnostics": {
+          "magic": 1112424788,
+          "version": 1,
+          "frames": 4506,
+          "event_count": 1023,
+          "resource": 2148872288,
+          "participants": 16,
+          "humans": 1,
+          "allocation": 2164600448,
+          "allocation_size": 1048576,
+          "allocation_ok": 1,
+          "last_owner": 352960064,
+          "last_hook": 352960064,
+          "depth": 0,
+          "overflow": 0,
+          "address": "0x81001880",
+          "canaries": [
+            "4d454d31",
+            "4d454d32"
+          ]
+        },
+        "raptor_cap": 16,
+        "mode_index": 2,
+        "multiplayer_flag": 1,
+        "score_option18": 40,
+        "score_option18_max": 40,
+        "native_vectors": {
+          "magic": 1447379766,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 1,
+          "vm_stores": 39556,
+          "vm_reads": 96683,
+          "direct_stores": 61,
+          "direct_reads": 0,
+          "comparison_frames": 2515,
+          "mismatch_frames": 0,
+          "address": "0x81048a20",
+          "low16_matches": {
+            "0x5c": true,
+            "0x11c": true
+          }
+        },
+        "native_rankings": {
+          "magic": 1380857396,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2,
+          "comparison_frames": 2515,
+          "mismatch_frames": 0,
+          "reserved": 0,
+          "address": "0x81048c50",
+          "low16_matches": true,
+          "low16_nonzero_cells": 256
+        },
+        "native_float_banks": {
+          "magic": 1179406132,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "direct_stores": 1967,
+          "direct_reads": 3478,
+          "comparison_frames": 2515,
+          "mismatch_frames": 0,
+          "address": "0x81049c78",
+          "low16_matches": {
+            "0x17a8": true,
+            "0x17e8": true,
+            "0x1828": true,
+            "0x1868": true
+          }
+        },
+        "native_relations": {
+          "magic": 1380273206,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "writes": 62464,
+          "queries": 38657,
+          "comparison_frames": 2515,
+          "mismatch_frames": 0,
+          "copies": 0,
+          "reserved": 0,
+          "address": "0x81052578",
+          "low16_matches": true,
+          "different_rows": [],
+          "nonzero_low16_rows": 13
+        },
+        "native_candidates": {
+          "magic": 1128353334,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2148872288,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2516,
+          "comparison_frames": 2515,
+          "mismatch_frames": 0,
+          "float_finalizations": 2,
+          "address": "0x8104a0a0",
+          "low16_matches": {
+            "0x5dc": true,
+            "0x9dc": true
+          },
+          "valid_low16_ids": 104
+        },
+        "native_candidate_differences": [],
+        "native_candidate_ready": {
+          "magic": 1129464886,
+          "version": 1,
+          "resource": 2148872288,
+          "participants": 16,
+          "preparations": 1,
+          "legacy_first_id": 4294967295,
+          "new_first_id": 0,
+          "frame": 3984
+        },
+        "hook_calls": [
+          {
+            "pc": 352894740,
+            "entries": 2516,
+            "returns": 2516
+          },
+          {
+            "pc": 352957808,
+            "entries": 2,
+            "returns": 2
+          },
+          {
+            "pc": 352957868,
+            "entries": 4,
+            "returns": 4
+          },
+          {
+            "pc": 352958212,
+            "entries": 11,
+            "returns": 11
+          },
+          {
+            "pc": 352960064,
+            "entries": 7026,
+            "returns": 7026
+          },
+          {
+            "pc": 352960432,
+            "entries": 4558,
+            "returns": 4558
+          },
+          {
+            "pc": 352970304,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352973444,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352968188,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352977616,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352974872,
+            "entries": 0,
+            "returns": 0
+          }
+        ],
+        "last_match_motion": {
+          "magic": 1297045041,
+          "version": 1,
+          "matches": 1,
+          "active": 1,
+          "resource": 2148872288,
+          "participants": 16,
+          "humans": 1,
+          "samples": 2515,
+          "moved_mask": 65535,
+          "first_frame": 1992,
+          "last_frame": 4506,
+          "distinct_last_states": 16,
+          "bots_moved": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      }
+    }
+  ],
+  "packages": {
+    "conker_bot_diagnostics.nrm": "20401d0345b06b81b75b69c9eda03b3363707bf826c1631957113ab71fd87ef3",
+    "conker_numeric_pilot.nrm": "04bc9f2cbcde615168fee53ac69288e303cc910705c8b3a0470b8617be1dc8c8",
+    "conker_participant_vectors.nrm": "d0a845d49181e63a0e84895f86c29638af62edae38287ad6471d5406e539b775"
+  },
+  "dll_sha256": "d87b21504522369ff5253e7fb518b8c42a1830ea04f5cf676a165ce85b23c6e7",
+  "executable_ilt_repair": {
+    "status": "Applied",
+    "original_sha256": "8929559f5291e4df67e71536138eedb476c87193b7b45f34a1ae9bd84e1b514b",
+    "patched_sha256": "b3d894a71b6374d5573cf8ef7f7b5f5d48913f3ca6f76d4833874ba679a49c64",
+    "repairs": [
+      {
+        "guest_pc": "0x1502ccfc",
+        "table_file_offset": "0x1f39310",
+        "old_pointer": "0x14003f567",
+        "new_pointer": "0x14070da10",
+        "body_prefix": "48895c241855574154415641574883ec208b82e800000048",
+        "binding_proof": "native-hook-bindings.json"
+      },
+      {
+        "guest_pc": "0x15126378",
+        "table_file_offset": "0x1f44560",
+        "old_pointer": "0x14000fb0f",
+        "new_pointer": "0x14078a8f0",
+        "body_prefix": "405355565741544155415641574883ec588b82e800000048",
+        "binding_proof": "native-hook-bindings.json"
+      },
+      {
+        "guest_pc": "0x15186794",
+        "table_file_offset": "0x1f48850",
+        "old_pointer": "0x140020e37",
+        "new_pointer": "0x140a35170",
+        "body_prefix": "40535556415541564883ec208b82e8000000488bda2d3801",
+        "binding_proof": "native-hook-bindings.json"
+      }
+    ],
+    "changed_byte_offsets": [
+      "0x1f39310",
+      "0x1f39311",
+      "0x1f39312",
+      "0x1f44560",
+      "0x1f44561",
+      "0x1f44562",
+      "0x1f48850",
+      "0x1f48851",
+      "0x1f48852"
+    ],
+    "executable_code_bytes_unchanged": true,
+    "original_downloads_untouched": true,
+    "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-host-hooks-ilt-fix.exe"
+  },
+  "current_entry_repair": {
+    "status": "Applied",
+    "original_sha256": "b3d894a71b6374d5573cf8ef7f7b5f5d48913f3ca6f76d4833874ba679a49c64",
+    "patched_sha256": "fd100916f26a421315e9345a68232997052c32c639b086835389b64ee8ee1d54",
+    "repairs": [
+      {
+        "guest_pc": "0x1501bbb8",
+        "table_file_offset": "0x1f38c80",
+        "old_pointer": "0x14003e0cc",
+        "new_pointer": "0x14068a420",
+        "body_prefix": "40535741544883ec208b82e8000000488bda83e860488974",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x3e0d1",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x3e0d6",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x15089bc0",
+        "table_file_offset": "0x1f3dfb0",
+        "old_pointer": "0x14001d93f",
+        "new_pointer": "0x140a48370",
+        "body_prefix": "405355565741564883ec208b82e8000000488bda83e82848",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x1d944",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x1d949",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508a6fc",
+        "table_file_offset": "0x1f3dfe0",
+        "old_pointer": "0x1400070f9",
+        "new_pointer": "0x140a4bac0",
+        "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x70fe",
+            "possible_known_guests": [
+              "0x15114f04"
+            ],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x7103",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508b3f8",
+        "table_file_offset": "0x1f3e030",
+        "old_pointer": "0x14000a452",
+        "new_pointer": "0x140a4eec0",
+        "body_prefix": "48895c241855565741544155415641574883ec308b82e800",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0xa457",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0xa45c",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508b9bc",
+        "table_file_offset": "0x1f3e040",
+        "old_pointer": "0x140028e52",
+        "new_pointer": "0x140a506a0",
+        "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x28e57",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x28e5c",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508bc20",
+        "table_file_offset": "0x1f3e050",
+        "old_pointer": "0x14005945d",
+        "new_pointer": "0x140a50f50",
+        "body_prefix": "48895c241048896c241856574154415541564883ec308b82",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x59462",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x59467",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508bf14",
+        "table_file_offset": "0x1f3e060",
+        "old_pointer": "0x140066f6d",
+        "new_pointer": "0x140a51a90",
+        "body_prefix": "405355565741544155415641578b82e80000004c8bd92db0",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x66f72",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x66f77",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508cad8",
+        "table_file_offset": "0x1f3e0c0",
+        "old_pointer": "0x14005a2f4",
+        "new_pointer": "0x140a54cb0",
+        "body_prefix": "405355565741544155415641574883ec688b82e800000048",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x5a2f9",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x5a2fe",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508d850",
+        "table_file_offset": "0x1f3e0d0",
+        "old_pointer": "0x140039716",
+        "new_pointer": "0x140a57cf0",
+        "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x3971b",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x39720",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1508dc24",
+        "table_file_offset": "0x1f3e100",
+        "old_pointer": "0x140023c04",
+        "new_pointer": "0x140a58c20",
+        "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x23c09",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x23c0e",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509b570",
+        "table_file_offset": "0x1f3e4d0",
+        "old_pointer": "0x1400664b9",
+        "new_pointer": "0x1401ee310",
+        "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x664be",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x664c3",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509b5ac",
+        "table_file_offset": "0x1f3e4e0",
+        "old_pointer": "0x1400361f6",
+        "new_pointer": "0x1401ee410",
+        "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x361fb",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x36200",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509b704",
+        "table_file_offset": "0x1f3e4f0",
+        "old_pointer": "0x14003e487",
+        "new_pointer": "0x1401ee890",
+        "body_prefix": "405355565741568b422041be000000804c8b82e80000004c",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x3e48c",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x3e491",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509be40",
+        "table_file_offset": "0x1f3e560",
+        "old_pointer": "0x14000d41d",
+        "new_pointer": "0x1401f0510",
+        "body_prefix": "4053555657415441574883ec288b82e8000000488bda488b",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0xd422",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0xd427",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509bfb0",
+        "table_file_offset": "0x1f3e570",
+        "old_pointer": "0x140061f4f",
+        "new_pointer": "0x1401f0c20",
+        "body_prefix": "4053555657415441574883ec288b82e8000000488bda488b",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x61f54",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x61f59",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509ddfc",
+        "table_file_offset": "0x1f3e790",
+        "old_pointer": "0x14001c55d",
+        "new_pointer": "0x1402073f0",
+        "body_prefix": "405355565741564883ec208b82e8000000488bf983e828bd",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x1c562",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x1c567",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509e640",
+        "table_file_offset": "0x1f3e7f0",
+        "old_pointer": "0x1400204c8",
+        "new_pointer": "0x140208f00",
+        "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x204cd",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x204d2",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509f284",
+        "table_file_offset": "0x1f3e870",
+        "old_pointer": "0x14001f51e",
+        "new_pointer": "0x14020b6c0",
+        "body_prefix": "40535556574883ec288b82e8000000488bf983e828bd2000",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x1f523",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x1f528",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x1509f818",
+        "table_file_offset": "0x1f3e930",
+        "old_pointer": "0x14002dbd7",
+        "new_pointer": "0x14020cdc0",
+        "body_prefix": "48895c24084889742410574883ec208b82e8000000488bd9",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x2dbdc",
+            "possible_known_guests": [
+              "0x15114050"
+            ],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x2dbe1",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x150a02d0",
+        "table_file_offset": "0x1f3e990",
+        "old_pointer": "0x1400392a7",
+        "new_pointer": "0x14020efc0",
+        "body_prefix": "4c8bc24c8bd9488b52284d8b50204a8d0495000000004c63",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x392ac",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x392b1",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x150aded0",
+        "table_file_offset": "0x1f3fbc0",
+        "old_pointer": "0x140033dde",
+        "new_pointer": "0x1402eff40",
+        "body_prefix": "4c8b42604c8bca49c1e00241ba000000804963c048894260",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x33de3",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x33de8",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x150adee4",
+        "table_file_offset": "0x1f3fbd0",
+        "old_pointer": "0x14000ce19",
+        "new_pointer": "0x1402effa0",
+        "body_prefix": "4c8b426049c1e0024963c0488942608b42384103c04c63c0",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0xce1e",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0xce23",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      },
+      {
+        "guest_pc": "0x151e1744",
+        "table_file_offset": "0x1f4c4e0",
+        "old_pointer": "0x140062490",
+        "new_pointer": "0x1404e0f50",
+        "body_prefix": "48895c2418555657415441574883ec208b82e8000000488b",
+        "short_thunk_neighbors": [
+          {
+            "rva": "0x62495",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          },
+          {
+            "rva": "0x6249a",
+            "possible_known_guests": [],
+            "original_opcode": "0xe9"
+          }
+        ]
+      }
+    ],
+    "changed_bytes": 69,
+    "changed_byte_offsets": [
+      "0x1f38c80",
+      "0x1f38c81",
+      "0x1f38c82",
+      "0x1f3dfb0",
+      "0x1f3dfb1",
+      "0x1f3dfb2",
+      "0x1f3dfe0",
+      "0x1f3dfe1",
+      "0x1f3dfe2",
+      "0x1f3e030",
+      "0x1f3e031",
+      "0x1f3e032",
+      "0x1f3e040",
+      "0x1f3e041",
+      "0x1f3e042",
+      "0x1f3e050",
+      "0x1f3e051",
+      "0x1f3e052",
+      "0x1f3e060",
+      "0x1f3e061",
+      "0x1f3e062",
+      "0x1f3e0c0",
+      "0x1f3e0c1",
+      "0x1f3e0c2",
+      "0x1f3e0d0",
+      "0x1f3e0d1",
+      "0x1f3e0d2",
+      "0x1f3e100",
+      "0x1f3e101",
+      "0x1f3e102",
+      "0x1f3e4d0",
+      "0x1f3e4d1",
+      "0x1f3e4d2",
+      "0x1f3e4e0",
+      "0x1f3e4e1",
+      "0x1f3e4e2",
+      "0x1f3e4f0",
+      "0x1f3e4f1",
+      "0x1f3e4f2",
+      "0x1f3e560",
+      "0x1f3e561",
+      "0x1f3e562",
+      "0x1f3e570",
+      "0x1f3e571",
+      "0x1f3e572",
+      "0x1f3e790",
+      "0x1f3e791",
+      "0x1f3e792",
+      "0x1f3e7f0",
+      "0x1f3e7f1",
+      "0x1f3e7f2",
+      "0x1f3e870",
+      "0x1f3e871",
+      "0x1f3e872",
+      "0x1f3e930",
+      "0x1f3e931",
+      "0x1f3e932",
+      "0x1f3e990",
+      "0x1f3e991",
+      "0x1f3e992",
+      "0x1f3fbc0",
+      "0x1f3fbc1",
+      "0x1f3fbc2",
+      "0x1f3fbd0",
+      "0x1f3fbd1",
+      "0x1f3fbd2",
+      "0x1f4c4e0",
+      "0x1f4c4e1",
+      "0x1f4c4e2"
+    ],
+    "executable_code_bytes_unchanged": true,
+    "crash_proof": {
+      "file": "native-host-hooks-boot-exception.json",
+      "access_kind": 8,
+      "return_rva": "0xaaf815",
+      "direct_call_rva": "0xaaf810",
+      "target_thunk_rva": "0x23c0e",
+      "overwriting_guest": "0x1508dc24"
+    },
+    "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-current-ilt-fix.exe",
+    "original_downloads_untouched": true
+  },
+  "participants_target": 16,
+  "participants64_enabled": false,
+  "aim_runtime_exercised": false,
+  "question_pending": false
+}

@@ -1,0 +1,11 @@
+{
+  "description": "Diagnostic RAPTOR pilot: up to 8 cavemen + 2 raptors, including 1 human player. Target 64 remains unimplemented.",
+  "patches": [
+    {
+      "offset": "0x222d52",
+      "old": "0c",
+      "new": "10",
+      "reason": "Allow common team size up to 8 while preserving original separate 2-raptor limit"
+    }
+  ]
+}

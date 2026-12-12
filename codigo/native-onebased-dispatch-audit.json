@@ -1,0 +1,136 @@
+{
+  "status": "Read-only prepared-code dispatch inventory; not gameplay proof",
+  "prepared_rewrites": 27,
+  "prepared_image_sha256": "bf99a0b1194ae48d50fc01f3dd1fcc57f19e77bbd2724ad7b0f7f9c428243752",
+  "counts": {
+    "local jump table": 1
+  },
+  "rewritten_original_indirect_sites": [],
+  "indirect_sites": [
+    {
+      "function": "func_151C9BA0",
+      "vram": "0x151c9ba0",
+      "size": 584,
+      "pc": "0x151c9c30",
+      "word": "03000008",
+      "register": 24,
+      "delay_word": "00000000",
+      "context": [
+        {
+          "pc": "0x151c9c08",
+          "assembly": "bnel $v1, $at, 0x151c9c18"
+        },
+        {
+          "pc": "0x151c9c0c",
+          "assembly": "addiu $t8, $a0, -9"
+        },
+        {
+          "pc": "0x151c9c10",
+          "assembly": "addiu $a0, $zero, 0x1b"
+        },
+        {
+          "pc": "0x151c9c14",
+          "assembly": "addiu $t8, $a0, -9"
+        },
+        {
+          "pc": "0x151c9c18",
+          "assembly": "sltiu $at, $t8, 0x33"
+        },
+        {
+          "pc": "0x151c9c1c",
+          "assembly": "beqz $at, 0x151c9dc8"
+        },
+        {
+          "pc": "0x151c9c20",
+          "assembly": "sll $t8, $t8, 2"
+        },
+        {
+          "pc": "0x151c9c24",
+          "assembly": "lui $at, 0x800b"
+        },
+        {
+          "pc": "0x151c9c28",
+          "assembly": "addu $at, $at, $t8"
+        },
+        {
+          "pc": "0x151c9c2c",
+          "assembly": "lw $t8, -0x5244($at)"
+        },
+        {
+          "pc": "0x151c9c30",
+          "assembly": "jr $t8"
+        },
+        {
+          "pc": "0x151c9c34",
+          "assembly": "nop "
+        }
+      ],
+      "table_address": "0x800aadbc",
+      "load_pc": "0x151c9c2c",
+      "entries": [
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9c98",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dd4",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9c98",
+        "0x151c9dc8",
+        "0x151c9dd4",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9cb4",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9c68",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9c38",
+        "0x151c9d98",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9c68",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dd4",
+        "0x151c9dc8",
+        "0x151c9dc8",
+        "0x151c9dd4"
+      ],
+      "kind": "local jump table",
+      "unique_targets": [
+        "0x151c9c38",
+        "0x151c9c68",
+        "0x151c9c98",
+        "0x151c9cb4",
+        "0x151c9d98",
+        "0x151c9dc8",
+        "0x151c9dd4"
+      ]
+    }
+  ],
+  "external_branches": []
+}

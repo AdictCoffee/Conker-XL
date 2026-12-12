@@ -1,0 +1,685 @@
+{
+  "passed": true,
+  "ownership_cases": 40,
+  "cases": [
+    {
+      "owner": null,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 101
+      }
+    },
+    {
+      "owner": null,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 101
+      }
+    },
+    {
+      "owner": null,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 101
+      }
+    },
+    {
+      "owner": null,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 101
+      }
+    },
+    {
+      "owner": 0,
+      "variant": "same",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 53
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 0,
+      "variant": "alias",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 56
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 0,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 59
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 0,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 51
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 15,
+      "variant": "same",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 53
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 15,
+      "variant": "alias",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 56
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 15,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 59
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 15,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 51
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 24,
+      "variant": "same",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 53
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 24,
+      "variant": "alias",
+      "parent": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 56
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 24,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 59
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 24,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 51
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 25,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 25,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 25,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 25,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 31,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 31,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 31,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 31,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 32,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 32,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 32,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 32,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 63,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 63,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 63,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 63,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 64,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 64,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 64,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 64,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    },
+    {
+      "owner": 76,
+      "variant": "same",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 105
+      }
+    },
+    {
+      "owner": 76,
+      "variant": "alias",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 2149842960,
+        "frees": [],
+        "scan_reads": 108
+      }
+    },
+    {
+      "owner": 76,
+      "variant": "different",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 111
+      }
+    },
+    {
+      "owner": 76,
+      "variant": "excluded_class",
+      "parent": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 49
+      },
+      "fixed": {
+        "pointer": 0,
+        "frees": [
+          2149842944
+        ],
+        "scan_reads": 103
+      }
+    }
+  ],
+  "original_25_slot_scan_releases_live_high_slot_model": true,
+  "fixed_scan_preserves_live_high_slot_model": true,
+  "guards_and_cic_valid": true,
+  "limitations": [
+    "Private cleanup and freeing calls modeled",
+    "Not proof of actual crash causal chain or runtime stability"
+  ]
+}

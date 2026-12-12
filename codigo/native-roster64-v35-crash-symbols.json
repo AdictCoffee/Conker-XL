@@ -1,0 +1,93 @@
+[
+  {
+    "rip": "0x7ff62918073e",
+    "rva": "0x45073e",
+    "nearest": {
+      "guest_pc": "0x151d5648",
+      "name": "func_151D5648",
+      "guest_size": 204,
+      "entry_thunk_rva": 10566,
+      "native_end_rva": 4488895
+    },
+    "distance": "0x8b0e",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff6291888da",
+    "rva": "0x4588da",
+    "nearest": {
+      "guest_pc": "0x151d5648",
+      "name": "func_151D5648",
+      "guest_size": 204,
+      "entry_thunk_rva": 10566,
+      "native_end_rva": 4488895
+    },
+    "distance": "0x10caa",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff6291b219a",
+    "rva": "0x48219a",
+    "nearest": {
+      "guest_pc": "0x151d8d5c",
+      "name": "func_151D8D5C",
+      "guest_size": 88,
+      "entry_thunk_rva": 327971,
+      "native_end_rva": 4698031
+    },
+    "distance": "0x72ca",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff6290da05e",
+    "rva": "0x3aa05e",
+    "nearest": {
+      "guest_pc": "0x151c62d0",
+      "name": "func_151C62D0",
+      "guest_size": 1700,
+      "entry_thunk_rva": 313406,
+      "native_end_rva": 3813657
+    },
+    "distance": "0x712e",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff6290d9ae0",
+    "rva": "0x3a9ae0",
+    "nearest": {
+      "guest_pc": "0x151c62d0",
+      "name": "func_151C62D0",
+      "guest_size": 1700,
+      "entry_thunk_rva": 313406,
+      "native_end_rva": 3813657
+    },
+    "distance": "0x6bb0",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff6297ae0e4",
+    "rva": "0xa7e0e4",
+    "nearest": {
+      "guest_pc": "0x1518e5d8",
+      "name": "func_1518E5D8",
+      "guest_size": 148,
+      "entry_thunk_rva": 13016,
+      "native_end_rva": 10950671
+    },
+    "distance": "0xcac4",
+    "within_unwind": false
+  },
+  {
+    "rip": "0x7ff629896cfe",
+    "rva": "0xb66cfe",
+    "nearest": {
+      "guest_pc": "0x1518e5d8",
+      "name": "func_1518E5D8",
+      "guest_size": 148,
+      "entry_thunk_rva": 13016,
+      "native_end_rva": 10950671
+    },
+    "distance": "0xf56de",
+    "within_unwind": false
+  }
+]

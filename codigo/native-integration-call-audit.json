@@ -1,0 +1,34 @@
+[
+  {
+    "guest": "0x1502ccfc",
+    "native_begin_rva": "0x70da10",
+    "native_end_rva": "0x70dcc3",
+    "calls": [
+      "14070da3b:     \tcallq\t0x14000961f <.text+0x861f>",
+      "14070dc37:     \tcallq\t0x14001bea0 <.text+0x1aea0>",
+      "14070dca9:     \tcallq\t0x140065c76 <.text+0x64c76>",
+      "14070ddf6:     \tcallq\t0x140002d74 <.text+0x1d74>",
+      "14070da3b:     \tcallq\t0x14000961f <.text+0x861f>",
+      "14070dc37:     \tcallq\t0x14001bea0 <.text+0x1aea0>",
+      "14070dca9:     \tcallq\t0x140065c76 <.text+0x64c76>"
+    ]
+  },
+  {
+    "guest": "0x15126378",
+    "native_begin_rva": "0x78a8f0",
+    "native_end_rva": "0x78ad60",
+    "calls": []
+  },
+  {
+    "guest": "0x15186794",
+    "native_begin_rva": "0xa35170",
+    "native_end_rva": "0xa355da",
+    "calls": [
+      "140a35196:     \tcallq\t0x14002d8da <.text+0x2c8da>",
+      "140a35551:     \tcallq\t0x140065d70 <.text+0x64d70>",
+      "140a35206:     \tcallq\t0xcba3520b",
+      "140a35551:     \tcallq\t0x140065d70 <.text+0x64d70>",
+      "140a355b5:     \tcallq\t0x140065d70 <.text+0x64d70>"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "result": "PASSED",
+  "bank_access_cases": 29,
+  "interpreter_register_preservation_cases": 12,
+  "comparison_detects_unmirrored_write": true,
+  "capacity": 64,
+  "live_participants_unchanged": 16,
+  "limitation": "Integer fixtures execute compiled code; no gameplay or host tail-dispatch emulation.",
+  "ranking_cell_cases": 36,
+  "ranking_row_instruction_cases": 6,
+  "ranking_clear_and_mirror_canaries": true,
+  "ranking_mismatch_detected": true,
+  "ranking_capacity": 64
+}

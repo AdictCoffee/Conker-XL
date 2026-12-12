@@ -1,0 +1,1180 @@
+{
+  "description": "Widened per-index status masks with low16 compatibility mirrors;16 live participants",
+  "source": "raptor16-raycast77-v1",
+  "source_sha256": "730c4cbe62070888c897f8bf2b659e2ad98fb88bb3e77259b8181498ce51d894",
+  "output_sha256": "427a21faf435d6b9da3230261450af489bdfde5437ace93dad91abf1de2c577b",
+  "crc1_crc2": "d70d5163b6057355",
+  "banks": {
+    "eliminated": "0x80433000",
+    "transition": "0x80433008",
+    "hud": "0x80433010"
+  },
+  "legacy": {
+    "eliminated": "0x800d18a0",
+    "transition": "0x800d18a2",
+    "hud": "0x800e0bcc"
+  },
+  "patches": [
+    {
+      "offset": "0x19550",
+      "old": "971818a0",
+      "new": "0947e93b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x19554",
+      "old": "24190001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x19558",
+      "old": "02394804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1955c",
+      "old": "03094024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1962c",
+      "old": "954a18a0",
+      "new": "0947e94b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x19630",
+      "old": "240b0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x19634",
+      "old": "022b6004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x19638",
+      "old": "014c6824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x19c58",
+      "old": "95ce18a0",
+      "new": "0947e95b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x19c5c",
+      "old": "240d0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x19c60",
+      "old": "020d1804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x19c64",
+      "old": "01c37824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x19c74",
+      "old": "971818a2",
+      "new": "0947e96b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x19c78",
+      "old": "03034024",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x7c9c0",
+      "old": "973918a2",
+      "new": "0947e97b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x7c9c4",
+      "old": "24080001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x7c9c8",
+      "old": "02484804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7c9cc",
+      "old": "03295024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7dc90",
+      "old": "95260000",
+      "new": "0947e98b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x7dc94",
+      "old": "240d0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x7dc98",
+      "old": "022d4004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7dc9c",
+      "old": "00c87024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8e8cc",
+      "old": "95460000",
+      "new": "0947e99b",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x8e8d0",
+      "old": "240f0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x8e8d4",
+      "old": "00ef1804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8e8d8",
+      "old": "00c3c024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x87a9c",
+      "old": "95ce18a0",
+      "new": "0947e9ab",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x87aa0",
+      "old": "24190001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x87aa4",
+      "old": "01f9c004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x87aa8",
+      "old": "01d8c824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x87ba8",
+      "old": "006ec804",
+      "new": "0947e9bb",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x87bac",
+      "old": "0139c024",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x88068",
+      "old": "95ef18a0",
+      "new": "0947e9cc",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x8806c",
+      "old": "00004012",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x88070",
+      "old": "24090001",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x88074",
+      "old": "01095004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x88078",
+      "old": "01ea5824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8ca48",
+      "old": "956d0000",
+      "new": "0947e9dd",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x8ca4c",
+      "old": "240e0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x8ca50",
+      "old": "008e7804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8ca54",
+      "old": "01afc024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x10ba50",
+      "old": "95ad18a0",
+      "new": "0947e9ed",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x10ba54",
+      "old": "240c0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x10ba58",
+      "old": "00ac3004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x10ba5c",
+      "old": "01a67024",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1ddd80",
+      "old": "94ae0000",
+      "new": "0947e9fd",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1ddd84",
+      "old": "240f0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1ddd88",
+      "old": "004fc004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1ddd8c",
+      "old": "01d8c824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1e5760",
+      "old": "0238c804",
+      "new": "0947ea0d",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e5764",
+      "old": "00b97024",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e5da0",
+      "old": "0238c804",
+      "new": "0947ea1d",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e5da4",
+      "old": "01d97824",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x94314",
+      "old": "95ce0bcc",
+      "new": "0947ea2d",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x94318",
+      "old": "24180001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x9431c",
+      "old": "02f8c804",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x94320",
+      "old": "01d97824",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8c928",
+      "old": "956c0000",
+      "new": "0947ea3d",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x8c92c",
+      "old": "01886824",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e5d8c",
+      "old": "944e0000",
+      "new": "00000000",
+      "reason": "Per-index helper now loads the correct status word"
+    },
+    {
+      "offset": "0x18700",
+      "old": "a42018a0",
+      "new": "0947ea5c",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x18704",
+      "old": "3c01800d",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x18708",
+      "old": "a42018a2",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7d6b8",
+      "old": "944b0000",
+      "new": "0947ea66",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x7d6bc",
+      "old": "240d0001",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x7d6c0",
+      "old": "018d7004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7d6c4",
+      "old": "016e7825",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7d6c8",
+      "old": "a44f0000",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x55d98",
+      "old": "94490000",
+      "new": "0947ea77",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x55d9c",
+      "old": "00006012",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x55da0",
+      "old": "018d7004",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x55da4",
+      "old": "012e7825",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x55da8",
+      "old": "31f8ffff",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x55dac",
+      "old": "13000013",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x55db0",
+      "old": "a44f0000",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7dcd8",
+      "old": "a52a0000",
+      "new": "0947ea91",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x7dcdc",
+      "old": "0d460772",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x7dce0",
+      "old": "02202025",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8e908",
+      "old": "a44f0000",
+      "new": "0947eaa6",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x8e90c",
+      "old": "01e9c025",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x8e910",
+      "old": "a5590000",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8e914",
+      "old": "a4580000",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x8e918",
+      "old": "afa90020",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1e8aac",
+      "old": "a6600000",
+      "new": "0947ead8",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e8ab0",
+      "old": "8084fd8c",
+      "new": "8084fd8c",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e8c78",
+      "old": "a6600000",
+      "new": "0947eade",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e8c7c",
+      "old": "a3a0011b",
+      "new": "a3a0011b",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e8b10",
+      "old": "96780000",
+      "new": "0947eae4",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e8b14",
+      "old": "00b96004",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e8b18",
+      "old": "92090128",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1e8b1c",
+      "old": "030c6825",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1e8b20",
+      "old": "a42d0bcc",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x1e8c30",
+      "old": "8fa9012c",
+      "new": "0947eaf6",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x1e8c34",
+      "old": "01916825",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e8c38",
+      "old": "a42d0bcc",
+      "new": "00000000",
+      "reason": "Operation moved into widened helper"
+    },
+    {
+      "offset": "0x7830",
+      "old": "0947e925",
+      "new": "0947eb09",
+      "reason": "Widen status operation through reviewed helper"
+    },
+    {
+      "offset": "0x7834",
+      "old": "00000000",
+      "new": "00000000",
+      "reason": "Preserve reviewed hook delay instruction"
+    },
+    {
+      "offset": "0x1e7f38",
+      "old": "3c01bfc8",
+      "new": "3c010e2a",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0x1e7f3c",
+      "old": "34217093",
+      "new": "3421d267",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0x193d18",
+      "old": "3c01a3c3",
+      "new": "3c01a3c3",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0x193d1c",
+      "old": "34210f23",
+      "new": "34210f23",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0xca258",
+      "old": "3c017984",
+      "new": "3c017984",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0xca25c",
+      "old": "34211e1a",
+      "new": "34211e1a",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0xb9f24",
+      "old": "3c013842",
+      "new": "3c013843",
+      "reason": "Preserve integrity checks after status-mask changes"
+    },
+    {
+      "offset": "0xb9f28",
+      "old": "3421bdaf",
+      "new": "34210d79",
+      "reason": "Preserve integrity checks after status-mask changes"
+    }
+  ],
+  "queries": [
+    {
+      "name": "render_a",
+      "bank": "eliminated",
+      "pc": "0x15019550",
+      "resume": "0x15019560",
+      "index": 17,
+      "result": 8,
+      "clobbers": [
+        1,
+        8,
+        9,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "render_b",
+      "bank": "eliminated",
+      "pc": "0x1501962c",
+      "resume": "0x1501963c",
+      "index": 17,
+      "result": 13,
+      "clobbers": [
+        1,
+        10,
+        11,
+        12,
+        13
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "render_status_a",
+      "bank": "eliminated",
+      "pc": "0x15019c58",
+      "resume": "0x15019c68",
+      "index": 16,
+      "result": 15,
+      "clobbers": [
+        1,
+        3,
+        13,
+        14,
+        15
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "render_status_b",
+      "bank": "transition",
+      "pc": "0x15019c74",
+      "resume": "0x15019c7c",
+      "index": 16,
+      "result": 8,
+      "clobbers": [
+        1,
+        3,
+        8,
+        24
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "actor_transition",
+      "bank": "transition",
+      "pc": "0x1507c9c0",
+      "resume": "0x1507c9d0",
+      "index": 18,
+      "result": 10,
+      "clobbers": [
+        1,
+        8,
+        9,
+        10,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "transition_ui",
+      "bank": "transition",
+      "pc": "0x1507dc90",
+      "resume": "0x1507dca0",
+      "index": 17,
+      "result": 14,
+      "clobbers": [
+        1,
+        6,
+        8,
+        13,
+        14
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "controller_transition",
+      "bank": "transition",
+      "pc": "0x1508e8cc",
+      "resume": "0x1508e8dc",
+      "index": 7,
+      "result": 24,
+      "clobbers": [
+        1,
+        3,
+        6,
+        15,
+        24
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "rank_a",
+      "bank": "eliminated",
+      "pc": "0x15087a9c",
+      "resume": "0x15087aac",
+      "index": 15,
+      "result": 25,
+      "clobbers": [
+        1,
+        14,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "rank_loop",
+      "bank": "eliminated",
+      "pc": "0x15087ba8",
+      "resume": "0x15087bb0",
+      "index": 3,
+      "result": 24,
+      "clobbers": [
+        1,
+        9,
+        14,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": 2148139008
+    },
+    {
+      "name": "actor_check",
+      "bank": "eliminated",
+      "pc": "0x15088068",
+      "resume": "0x1508807c",
+      "index": 8,
+      "result": 11,
+      "clobbers": [
+        1,
+        9,
+        10,
+        11,
+        15
+      ],
+      "prefix_mflo": true,
+      "restored_at": null
+    },
+    {
+      "name": "next_actor",
+      "bank": "eliminated",
+      "pc": "0x1508ca48",
+      "resume": "0x1508ca58",
+      "index": 4,
+      "result": 24,
+      "clobbers": [
+        1,
+        13,
+        14,
+        15,
+        24
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "view_status",
+      "bank": "eliminated",
+      "pc": "0x1510ba50",
+      "resume": "0x1510ba60",
+      "index": 5,
+      "result": 14,
+      "clobbers": [
+        1,
+        6,
+        12,
+        13,
+        14
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "menu_controller",
+      "bank": "eliminated",
+      "pc": "0x151ddd80",
+      "resume": "0x151ddd90",
+      "index": 2,
+      "result": 25,
+      "clobbers": [
+        1,
+        14,
+        15,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "score_status",
+      "bank": "eliminated",
+      "pc": "0x151e5760",
+      "resume": "0x151e5768",
+      "index": 17,
+      "result": 14,
+      "clobbers": [
+        1,
+        14,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "surviving_teams",
+      "bank": "eliminated",
+      "pc": "0x151e5da0",
+      "resume": "0x151e5da8",
+      "index": 17,
+      "result": 15,
+      "clobbers": [
+        1,
+        14,
+        15,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "hud_query",
+      "bank": "hud",
+      "pc": "0x15094314",
+      "resume": "0x15094324",
+      "index": 23,
+      "result": 15,
+      "clobbers": [
+        1,
+        14,
+        15,
+        24,
+        25
+      ],
+      "prefix_mflo": false,
+      "restored_at": null
+    },
+    {
+      "name": "pair",
+      "bank": "eliminated",
+      "pc": "0x1508c928",
+      "resume": "0x1508c930",
+      "indices": [
+        19,
+        5
+      ],
+      "result": 13,
+      "clobbers": [
+        1,
+        12,
+        13,
+        15,
+        24,
+        25
+      ]
+    }
+  ],
+  "writers": [
+    {
+      "name": "set_eliminated",
+      "pc": "0x1507d6b8",
+      "resume": "0x1507d6cc",
+      "index": 12,
+      "clobbers": [
+        1,
+        11,
+        14,
+        15
+      ],
+      "bank": "eliminated",
+      "operation": "set"
+    },
+    {
+      "name": "freeze_eliminated",
+      "pc": "0x15055d98",
+      "resume": "0x15055db4",
+      "alternate_resume": "0x15055dfc",
+      "index": 12,
+      "prefix_mflo": true,
+      "clobbers": [
+        1,
+        9,
+        12,
+        14,
+        15,
+        24
+      ],
+      "bank": "eliminated",
+      "operation": "set"
+    },
+    {
+      "name": "clear_transition",
+      "pc": "0x1507dcd8",
+      "resume": "0x15181dc8",
+      "index": 17,
+      "clobbers": [
+        1,
+        4,
+        8,
+        10,
+        25,
+        31
+      ],
+      "bank": "transition",
+      "operation": "clear",
+      "original_call_return": "0x1507dce4"
+    },
+    {
+      "name": "transfer_controller",
+      "pc": "0x1508e908",
+      "resume": "0x1508e91c",
+      "indices": [
+        7,
+        13
+      ],
+      "clobbers": [
+        1,
+        12,
+        14,
+        24
+      ]
+    },
+    {
+      "name": "hud_set_status",
+      "pc": "0x151e8b10",
+      "resume": "0x151e8b24",
+      "index": 5,
+      "clobbers": [
+        1,
+        9,
+        12,
+        13,
+        24
+      ],
+      "bank": "hud",
+      "operation": "set"
+    },
+    {
+      "name": "hud_set_target",
+      "pc": "0x151e8c30",
+      "resume": "0x151e8c3c",
+      "index": 25,
+      "index_stack_offset": 328,
+      "clobbers": [
+        1,
+        9,
+        12,
+        13,
+        14,
+        25
+      ],
+      "bank": "hud",
+      "operation": "set"
+    }
+  ],
+  "extension": {
+    "offset": "0x1fa4ec",
+    "new": "2e2100401020000b000000000011c1420018c0803c0180430038c0218f18300024190001023948040309402410000002000000002408000009406558000000002e2100401020000b0000000000115142000a50803c018043002a50218d4a3000240b0001022b6004014c68241000000200000000240d00000940658f000000002e0100401020000b0000000000107142000e70803c018043002e70218dce3000240d0001020d180401c378241000000200000000240f00000940671a000000002e0100401020000b000000000010c1420018c0803c0180430038c0218f1830082408000102081804030340241000000200000000240800000940671f000000002e4100401020000b000000000012c9420019c8803c0180430039c8218f3930082408000102484804032950241000000200000000240a00000941f274000000002e2100401020000b0000000000113142000630803c018043002630218cc63008240d0001022d400400c870241000000200000000240e00000941f728000000002ce100401020000b0000000000073142000630803c018043002630218cc63008240f000100ef180400c3c02410000002000000002418000009423a37000000002de100401020000b00000000000f7142000e70803c018043002e70218dce30002419000101f9c00401d8c82410000002000000002419000009421eab000000002c6100401020000b0000000000034942000948803c018043002948218d293000240e0001006ec8040139c0241000000200000000241800003c01800a09421eec00000000000040122d0100401020000b0000000000087942000f78803c018043002f78218def3000240900010109500401ea58241000000200000000240b00000942201f000000002c8100401020000b0000000000046942000d68803c018043002d68218dad3000240e0001008e780401afc02410000002000000002418000009423296000000002ca100401020000b0000000000056942000d68803c018043002d68218dad3000240c000100ac300401a670241000000200000000240e000009442e98000000002c4100401020000b0000000000027142000e70803c018043002e70218dce3000240f0001004fc00401d8c82410000002000000002419000009477764000000002e2100401020000b0000000000117142000e70803c018043002e70218dce3000241800010238c80401d970241000000200000000240e0000094795da000000002e2100401020000b0000000000117142000e70803c018043002e70218dce3000241800010238c80401d978241000000200000000240f00000947976a000000002ee100401020000b0000000000177142000e70803c018043002e70218dce30102418000102f8c80401d978241000000200000000240f0000094250c9000000002e6100401020000b0000000000136142000c60803c018043002c60218d8c30002419000102797804018fc0241000000200000000241800002ca100401020000b0000000000056142000c60803c018043002c60218d8c30002419000100b97804018f68241000000200000000240d0000030d68250942324c000000003c018043ac203000ac203004ac203008ac20300c3c01800da42018a0a42018a2094061c3000000002d8100401020000a00000000000c5942000b58803c018043002b58218d6f3000240e0001018e700401ee7825ad6f30003c0180438c213000a44100000941f5b300000000000060122d8100401020000a00000000000c4942000948803c018043002948218d2f3000240e0001018e700401ee7825ad2f30003c0180438c213000a44100003c0180438c3830008c2930040309c02513000003000000000941576d000000000941577f000000002e2100401020000b0000000000115142000a50803c018043002a50218d5930082408000102284004010040270328c824ad5930083c0180438c213008a52100003c1f150737ffdce402202025094607720000000001e9c0252ce100401020000b0000000000076142000c60803c018043002c60218d813000240e000100ee700401c07027002e0824ad8130003c0180438c213000a44100002ce100401020000a0000000000076142000c60803c018043002c60218d813008240e000100ee7004002e0825ad8130083c0180438c213008a54100002da100401020000a00000000000d6142000c60803c018043002c60218d813000240e000101ae7004002e0825ad8130003c0180438c213000a4410000afa9002009423a47000000003c018043ac203010ac203014a66000000947a2ad000000003c018043ac203010ac203014a66000000947a320000000002ca100401020000a000000000005c1420018c0803c0180430038c0218f0d3010240c000100ac600401ac6825af0d30103c0180438c213010a6610000920901280947a2c9000000008fb901482f2100401020000a0000000000196142000c60803c018043002c60218d8d3010240e0001032e700401ae6825ad8d30103c0180438c213010a66100008fa9012c0947a30f000000003c018043ac203000ac203004ac203008ac20300cac203010ac2030140947e92500000000",
+    "labels": {
+      "query_render_a": "0x151fa4ec",
+      "query_render_a_invalid": "0x151fa520",
+      "query_render_a_done": "0x151fa524",
+      "query_render_b": "0x151fa52c",
+      "query_render_b_invalid": "0x151fa560",
+      "query_render_b_done": "0x151fa564",
+      "query_render_status_a": "0x151fa56c",
+      "query_render_status_a_invalid": "0x151fa5a0",
+      "query_render_status_a_done": "0x151fa5a4",
+      "query_render_status_b": "0x151fa5ac",
+      "query_render_status_b_invalid": "0x151fa5e0",
+      "query_render_status_b_done": "0x151fa5e4",
+      "query_actor_transition": "0x151fa5ec",
+      "query_actor_transition_invalid": "0x151fa620",
+      "query_actor_transition_done": "0x151fa624",
+      "query_transition_ui": "0x151fa62c",
+      "query_transition_ui_invalid": "0x151fa660",
+      "query_transition_ui_done": "0x151fa664",
+      "query_controller_transition": "0x151fa66c",
+      "query_controller_transition_invalid": "0x151fa6a0",
+      "query_controller_transition_done": "0x151fa6a4",
+      "query_rank_a": "0x151fa6ac",
+      "query_rank_a_invalid": "0x151fa6e0",
+      "query_rank_a_done": "0x151fa6e4",
+      "query_rank_loop": "0x151fa6ec",
+      "query_rank_loop_invalid": "0x151fa720",
+      "query_rank_loop_done": "0x151fa724",
+      "query_actor_check": "0x151fa730",
+      "query_actor_check_invalid": "0x151fa768",
+      "query_actor_check_done": "0x151fa76c",
+      "query_next_actor": "0x151fa774",
+      "query_next_actor_invalid": "0x151fa7a8",
+      "query_next_actor_done": "0x151fa7ac",
+      "query_view_status": "0x151fa7b4",
+      "query_view_status_invalid": "0x151fa7e8",
+      "query_view_status_done": "0x151fa7ec",
+      "query_menu_controller": "0x151fa7f4",
+      "query_menu_controller_invalid": "0x151fa828",
+      "query_menu_controller_done": "0x151fa82c",
+      "query_score_status": "0x151fa834",
+      "query_score_status_invalid": "0x151fa868",
+      "query_score_status_done": "0x151fa86c",
+      "query_surviving_teams": "0x151fa874",
+      "query_surviving_teams_invalid": "0x151fa8a8",
+      "query_surviving_teams_done": "0x151fa8ac",
+      "query_hud_query": "0x151fa8b4",
+      "query_hud_query_invalid": "0x151fa8e8",
+      "query_hud_query_done": "0x151fa8ec",
+      "query_pair": "0x151fa8f4",
+      "pair_first_invalid": "0x151fa928",
+      "pair_first_done": "0x151fa92c",
+      "pair_second_invalid": "0x151fa960",
+      "pair_second_done": "0x151fa964",
+      "reset_status": "0x151fa970",
+      "set_eliminated": "0x151fa998",
+      "eliminated_set_done": "0x151fa9c8",
+      "freeze_eliminated": "0x151fa9dc",
+      "freeze_set_done": "0x151faa10",
+      "freeze_none": "0x151faa3c",
+      "clear_transition": "0x151faa44",
+      "transition_clear_done": "0x151faa78",
+      "transfer_controller": "0x151faa98",
+      "transfer_clear_done": "0x151faad0",
+      "transfer_transition_done": "0x151fab0c",
+      "transfer_set_done": "0x151fab48",
+      "hud_start": "0x151fab60",
+      "hud_reset": "0x151fab78",
+      "hud_set_status": "0x151fab90",
+      "hud_status_set_done": "0x151fabc0",
+      "hud_set_target": "0x151fabd8",
+      "hud_target_set_done": "0x151fac0c",
+      "boot_status": "0x151fac24"
+    }
+  },
+  "guards": [
+    {
+      "name": "Graphics task integrity",
+      "start": 1956896,
+      "end": 1959892,
+      "constant": 1998648,
+      "operation": "sum",
+      "original": 3217630435,
+      "modified": "0xe2ad267"
+    },
+    {
+      "name": "Code page table integrity",
+      "start": 659908,
+      "end": 662944,
+      "constant": 1654040,
+      "operation": "xor",
+      "original": 2747489618,
+      "modified": "0xa3c30f23"
+    },
+    {
+      "name": "Page checker integrity",
+      "start": 1653920,
+      "end": 1655472,
+      "constant": 827992,
+      "operation": "not_xor",
+      "original": 2038713451,
+      "modified": "0x79841e1a"
+    },
+    {
+      "name": "Graphics checker integrity",
+      "start": 1998584,
+      "end": 1998688,
+      "constant": 761636,
+      "operation": "not_sum",
+      "original": 943917406,
+      "modified": "0x38430d79"
+    }
+  ],
+  "compressed_blocks_changed": [
+    7,
+    24,
+    25,
+    85,
+    124,
+    125,
+    135,
+    136,
+    140,
+    142,
+    148,
+    185,
+    267,
+    477,
+    485,
+    487,
+    488,
+    506
+  ],
+  "actual_participant_limit": 16,
+  "limitations": [
+    "Legacy aggregate-return API1509FE8C and actor-active scalar mask800CC268 still require conversion",
+    "Controller transfer also copies per-participant resource arrays and a resource mask; those remain pending",
+    "Pair relations, full projectile filters and64-person constructor remain pending",
+    "Runtime verification pending"
+  ]
+}

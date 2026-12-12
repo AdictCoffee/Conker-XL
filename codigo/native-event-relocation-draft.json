@@ -1,0 +1,238 @@
+{
+  "status": "Draft event relocation; not built or installed",
+  "groups": [
+    {
+      "high": "0x15007ad4",
+      "low": "0x15007ad8",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x15007ff4",
+      "low": "0x15007ffc",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x150162c8",
+      "low": "0x150162cc",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x15016b64",
+      "low": "0x15016b68",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x1501734c",
+      "low": "0x15017350",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x1501735c",
+      "low": "0x15017374",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x1501744c",
+      "low": "0x15017450",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x150174a0",
+      "low": "0x150174a4",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x15018e5c",
+      "low": "0x15018e64",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x1502e580",
+      "low": "0x1502e58c",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x15082708",
+      "low": "0x1508270c",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x1508575c",
+      "low": "0x15085768",
+      "old_address": "0x800d213c",
+      "offset": 4
+    },
+    {
+      "high": "0x15085778",
+      "low": "0x15085784",
+      "old_address": "0x800d2140",
+      "offset": 8
+    },
+    {
+      "high": "0x150857a8",
+      "low": "0x150857b4",
+      "old_address": "0x800d2144",
+      "offset": 12
+    },
+    {
+      "high": "0x150857c4",
+      "low": "0x150857c8",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x15085820",
+      "low": "0x15085824",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x1508584c",
+      "low": "0x15085858",
+      "old_address": "0x800d2145",
+      "offset": 13
+    },
+    {
+      "high": "0x15085868",
+      "low": "0x1508586c",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x150858b4",
+      "low": "0x150858b8",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x150858f8",
+      "low": "0x15085904",
+      "old_address": "0x800d2146",
+      "offset": 14
+    },
+    {
+      "high": "0x15085914",
+      "low": "0x15085920",
+      "old_address": "0x800d2148",
+      "offset": 16
+    },
+    {
+      "high": "0x15085948",
+      "low": "0x1508594c",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x15085978",
+      "low": "0x1508597c",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x150859f8",
+      "low": "0x150859fc",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x15085a1c",
+      "low": "0x15085a28",
+      "old_address": "0x800d213c",
+      "offset": 4
+    },
+    {
+      "high": "0x15085a38",
+      "low": "0x15085a44",
+      "old_address": "0x800d2140",
+      "offset": 8
+    },
+    {
+      "high": "0x15085a54",
+      "low": "0x15085a60",
+      "old_address": "0x800d2144",
+      "offset": 12
+    },
+    {
+      "high": "0x15085a70",
+      "low": "0x15085a7c",
+      "old_address": "0x800d2145",
+      "offset": 13
+    },
+    {
+      "high": "0x15085a8c",
+      "low": "0x15085a98",
+      "old_address": "0x800d2146",
+      "offset": 14
+    },
+    {
+      "high": "0x15085aa8",
+      "low": "0x15085ab0",
+      "old_address": "0x800d2148",
+      "offset": 16
+    },
+    {
+      "high": "0x150a2a08",
+      "low": "0x150a2a10",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x150a2b28",
+      "low": "0x150a2b2c",
+      "old_address": "0x800d2340",
+      "offset": 1864
+    },
+    {
+      "high": "0x150a2cec",
+      "low": "0x150a2cf0",
+      "old_address": "0x800d2138",
+      "offset": 0
+    },
+    {
+      "high": "0x151767d8",
+      "low": "0x151767dc",
+      "old_address": "0x800d2138",
+      "offset": 0
+    }
+  ],
+  "literal_sites": 68,
+  "helper_covered": [
+    "0x150859f8",
+    "0x150859fc"
+  ],
+  "new_functions": [
+    "func_15007A70",
+    "func_15018DFC",
+    "func_15085710",
+    "func_15175958"
+  ],
+  "block_bytes": 1868,
+  "record_stride": 28,
+  "records_reserved": 64,
+  "initialization_count": 16,
+  "mask_offset": 1864,
+  "computed_offset_changes": {
+    "0x150a2cfc": "0x96580748",
+    "0x150a2d5c": "0x96580748",
+    "0x15017358": "0x2405074c",
+    "0x150174ac": "0x2405074c"
+  },
+  "local_switch_routes": 12,
+  "required_integration": [
+    "Replay relocated literals inside active-query wrappers",
+    "Read active comparison from the relocated mask",
+    "Parser must use the relocated mask for its comparison",
+    "Execute real event setters and initialization before installation"
+  ]
+}

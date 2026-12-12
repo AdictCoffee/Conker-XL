@@ -1,0 +1,25 @@
+{
+  "status": "Full candidate mod passed boot and low16 gameplay after repair; candidate data had 15 initial differences under investigation",
+  "guest_pc": "0x1508a1bc",
+  "file_offset": "0x1f3dfd0",
+  "old_table_pointer": "0x140042b8b",
+  "new_table_pointer": "0x140a4a290",
+  "old_thunk_rva": "0x42b8b",
+  "new_body_rva": "0xa4a290",
+  "runtime_patch_bytes": 12,
+  "ilt_slot_bytes": 5,
+  "original_sha256": "58b5348af48e855ac3a1bbb834169c1f60ad689c9f4c123a38ebcb906dec905e",
+  "patched_sha256": "47fdda239e0be6aa22c8ce0b76730dc24b6c354bef084ca4b7423df563e8aef2",
+  "changed_byte_offsets": [
+    "0x1f3dfd0",
+    "0x1f3dfd1",
+    "0x1f3dfd2"
+  ],
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-candidate-ilt-fix.exe",
+  "executable_code_bytes_unchanged": true,
+  "original_downloads_untouched": true,
+  "boot_verified_pids": [
+    31344,
+    29968
+  ]
+}

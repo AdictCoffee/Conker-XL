@@ -1,0 +1,26 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "db1b95d8673eb0f640cf2a618359317b975b06ff8716a57885bd4519e6f3bf0b",
+  "cache_bound": 64,
+  "participant_indices": [
+    0,
+    15,
+    16,
+    31,
+    32,
+    63
+  ],
+  "asset_indices": [
+    5,
+    64,
+    128,
+    191
+  ],
+  "compiled_path_cases": 91,
+  "actual_active_queries_and_u64_shifts": true,
+  "callbacks_used": false,
+  "registers_stack_and_canaries_preserved": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitation": "Whole cache-hit functions and row save/clear segment executed. Geometry fallback and full gameplay remain separate."
+}

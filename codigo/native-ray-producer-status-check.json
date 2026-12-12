@@ -1,0 +1,16 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "e6e40ee16cf17fa152af8d74663440420a221428541e9a871cc720583b82f22c",
+  "helper_cases": 201,
+  "retail_low16_wrapper_cases": 1392,
+  "high_and_invalid_wrapper_cases": 232,
+  "native_dispatch_routes": 6,
+  "actor_initialization_wrapper_preserves_registers": true,
+  "status_bits": 64,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitations": [
+    "Aggregate script API1509FE8C still pending",
+    "Native camera forwarding not gameplay-validated"
+  ]
+}

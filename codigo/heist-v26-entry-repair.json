@@ -1,0 +1,28 @@
+{
+  "result": "PASSED",
+  "original_sha256": "c0712ef6b9fb29f95ffe9bbfa350ab8860fd333b805c43a1ee81289bbae34fd3",
+  "patched_sha256": "5ab3ff808cd7716479801533d9ef020bb7b06e50b9f07a68150dc45e11dcb768",
+  "repair": {
+    "name": "func_151674F8",
+    "pc": "0x151674f8",
+    "table_offset": "0x1f47810",
+    "entry_rva": "0x34bd",
+    "body_rva": "0x97c350",
+    "chain": [
+      [
+        "0x34bd",
+        "0x97c350"
+      ]
+    ],
+    "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+    "guest_size": 1392
+  },
+  "verified_prologue_bytes": 13,
+  "unwind_extent": [
+    "0x97c350",
+    "0x97d2a3"
+  ],
+  "changed_bytes": 3,
+  "code_bytes_unchanged": true,
+  "scope": "Only CONKER 224 1.22 copy (also keeps the earlier entry repairs)"
+}

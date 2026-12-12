@@ -1,0 +1,440 @@
+{
+  "status": "offline instruction checks passed; visual and gameplay verification pending",
+  "cases": [
+    {
+      "team_counts": [
+        1,
+        1
+      ],
+      "controllers": [
+        0
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "1"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "1"
+        },
+        {
+          "x": 74,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 2"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        6,
+        2
+      ],
+      "controllers": [
+        1
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "6"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "2"
+        },
+        {
+          "x": 222,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 8"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        8,
+        8
+      ],
+      "controllers": [
+        0
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 74,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 16"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        8,
+        8
+      ],
+      "controllers": [
+        1
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 222,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 16"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        8,
+        2
+      ],
+      "controllers": [
+        0
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "2"
+        },
+        {
+          "x": 74,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 10"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        1,
+        7
+      ],
+      "controllers": [
+        1
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "1"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "7"
+        },
+        {
+          "x": 222,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 8"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        7,
+        1
+      ],
+      "controllers": [
+        0
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "7"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "1"
+        },
+        {
+          "x": 74,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 8"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "controllers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "draw_calls": [
+        {
+          "x": 37,
+          "y": 110,
+          "flags": 129,
+          "text": "4"
+        },
+        {
+          "x": 111,
+          "y": 110,
+          "flags": 129,
+          "text": "4"
+        },
+        {
+          "x": 185,
+          "y": 110,
+          "flags": 129,
+          "text": "4"
+        },
+        {
+          "x": 259,
+          "y": 110,
+          "flags": 129,
+          "text": "4"
+        },
+        {
+          "x": 37,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 111,
+          "y": 146,
+          "flags": 129,
+          "text": "P2"
+        },
+        {
+          "x": 185,
+          "y": 162,
+          "flags": 129,
+          "text": "P3"
+        },
+        {
+          "x": 259,
+          "y": 178,
+          "flags": 129,
+          "text": "P4"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 16"
+        }
+      ]
+    },
+    {
+      "team_counts": [
+        8,
+        8
+      ],
+      "controllers": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "draw_calls": [
+        {
+          "x": 74,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 222,
+          "y": 110,
+          "flags": 129,
+          "text": "8"
+        },
+        {
+          "x": 74,
+          "y": 130,
+          "flags": 129,
+          "text": "P1"
+        },
+        {
+          "x": 74,
+          "y": 146,
+          "flags": 129,
+          "text": "P2"
+        },
+        {
+          "x": 74,
+          "y": 162,
+          "flags": 129,
+          "text": "P3"
+        },
+        {
+          "x": 74,
+          "y": 178,
+          "flags": 129,
+          "text": "P4"
+        },
+        {
+          "x": 148,
+          "y": 150,
+          "flags": 129,
+          "text": "TOTAL 16"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Counts still use existing byte-sized roster data; capacity64 is not implemented.",
+    "Synthetic cases exercise rendering arguments and do not prove those gameplay configurations."
+  ],
+  "noncontiguous_controller_cases": [
+    [
+      {
+        "x": 74,
+        "y": 110,
+        "flags": 129,
+        "text": "8"
+      },
+      {
+        "x": 222,
+        "y": 110,
+        "flags": 129,
+        "text": "8"
+      },
+      {
+        "x": 222,
+        "y": 130,
+        "flags": 129,
+        "text": "P4"
+      },
+      {
+        "x": 148,
+        "y": 150,
+        "flags": 129,
+        "text": "TOTAL 16"
+      }
+    ],
+    [
+      {
+        "x": 74,
+        "y": 110,
+        "flags": 129,
+        "text": "8"
+      },
+      {
+        "x": 222,
+        "y": 110,
+        "flags": 129,
+        "text": "8"
+      },
+      {
+        "x": 74,
+        "y": 130,
+        "flags": 129,
+        "text": "P2"
+      },
+      {
+        "x": 222,
+        "y": 146,
+        "flags": 129,
+        "text": "P4"
+      },
+      {
+        "x": 148,
+        "y": 150,
+        "flags": 129,
+        "text": "TOTAL 16"
+      }
+    ]
+  ]
+}

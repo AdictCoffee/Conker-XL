@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "code_pages": 510,
+  "decoded_offsets": 511,
+  "table_clear_word_writes": 1022,
+  "eviction_entries_checked": 511,
+  "new_page_probe_sequence": [
+    "0x151fb000",
+    "0x151fc000",
+    "0x151fd000"
+  ],
+  "stack_and_t0_preserved": true,
+  "audio_start_size_calls_verified": true,
+  "four_guards_and_cic6105_valid": true,
+  "limitations": [
+    "DMA and audio calls modeled",
+    "COP0/TLB not simulated",
+    "No live64-participant test"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "rom": "raptor16-candidates64-v1",
+  "result": "PASSED",
+  "actual_insertions": 12096,
+  "retail_insertions_compared": 720,
+  "actual_row_clears": 4160,
+  "actual_scans": 8192,
+  "helper_cases": 15,
+  "guards_cic_probes_valid": true,
+  "limitations": [
+    "No geometry or full AI validation",
+    "Only16 actual participants remain",
+    "Packed pair masks still require widening"
+  ]
+}

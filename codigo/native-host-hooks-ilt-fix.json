@@ -1,0 +1,45 @@
+{
+  "status": "Applied",
+  "original_sha256": "8929559f5291e4df67e71536138eedb476c87193b7b45f34a1ae9bd84e1b514b",
+  "patched_sha256": "b3d894a71b6374d5573cf8ef7f7b5f5d48913f3ca6f76d4833874ba679a49c64",
+  "repairs": [
+    {
+      "guest_pc": "0x1502ccfc",
+      "table_file_offset": "0x1f39310",
+      "old_pointer": "0x14003f567",
+      "new_pointer": "0x14070da10",
+      "body_prefix": "48895c241855574154415641574883ec208b82e800000048",
+      "binding_proof": "native-hook-bindings.json"
+    },
+    {
+      "guest_pc": "0x15126378",
+      "table_file_offset": "0x1f44560",
+      "old_pointer": "0x14000fb0f",
+      "new_pointer": "0x14078a8f0",
+      "body_prefix": "405355565741544155415641574883ec588b82e800000048",
+      "binding_proof": "native-hook-bindings.json"
+    },
+    {
+      "guest_pc": "0x15186794",
+      "table_file_offset": "0x1f48850",
+      "old_pointer": "0x140020e37",
+      "new_pointer": "0x140a35170",
+      "body_prefix": "40535556415541564883ec208b82e8000000488bda2d3801",
+      "binding_proof": "native-hook-bindings.json"
+    }
+  ],
+  "changed_byte_offsets": [
+    "0x1f39310",
+    "0x1f39311",
+    "0x1f39312",
+    "0x1f44560",
+    "0x1f44561",
+    "0x1f44562",
+    "0x1f48850",
+    "0x1f48851",
+    "0x1f48852"
+  ],
+  "executable_code_bytes_unchanged": true,
+  "original_downloads_untouched": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-host-hooks-ilt-fix.exe"
+}

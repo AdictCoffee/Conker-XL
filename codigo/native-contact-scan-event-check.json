@@ -1,0 +1,42 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "5334dd19502556e775f19a3e732dd3c270076285bd05f2f8053b9d7eaaaf7946",
+  "relocated_literal_pairs": 33,
+  "relocated_literal_sites": 66,
+  "helper_covered_sites": 2,
+  "boundary_accesses": 108,
+  "setter_cases": 144,
+  "setter_indices": [
+    0,
+    15,
+    16,
+    31,
+    32,
+    63
+  ],
+  "event_types": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "retail_memory_equivalence": true,
+  "initialization_cases": 4,
+  "initialization_count": 16,
+  "block_bytes": 1868,
+  "high_records_cleared": true,
+  "mask_offset": 1864,
+  "clear_and_activation_checked": true,
+  "dispatch_routes": 12,
+  "kernel_bzero_and_exact_parameter_stub_callbacks": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false
+}

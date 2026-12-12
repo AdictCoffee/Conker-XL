@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "hook_cases": 384,
+  "retail_comparisons": 96,
+  "invalid_indices": 30,
+  "stable_base_cases": 66,
+  "initializations": 2,
+  "guards_and_cic_valid": true,
+  "limitations": [
+    "No64 participants",
+    "Stable-base check stops before AI calls",
+    "Other resource vectors and indirect aliases pending"
+  ]
+}

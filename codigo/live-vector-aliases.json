@@ -1,0 +1,57 @@
+{
+  "sample": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\vectors64-v1-paused-c-ram.bin",
+  "resource": "0x8017ecb0",
+  "aliases": [
+    {
+      "stored_at": "0x801647cc",
+      "value": "0x8017edd0",
+      "bank": "0x11c",
+      "index": 1
+    }
+  ],
+  "alias_contexts": [
+    {
+      "address": "0x801647cc",
+      "words": [
+        "0x0",
+        "0xe7000000",
+        "0x0",
+        "0xfd500000",
+        "0x8017e5d0",
+        "0xf3000000",
+        "0x73ff000",
+        "0xfd100000",
+        "0x8017edd0",
+        "0xe6000000",
+        "0x0",
+        "0xf0000000",
+        "0x63fc000",
+        "0x53a3c3e",
+        "0x0",
+        "0x101f03e"
+      ]
+    }
+  ],
+  "property_dispatch": [
+    "0x1509c7c8",
+    "0x15099c14",
+    "0x1509ed74",
+    "0x150a04d8",
+    "0x1509fe0c",
+    "0x1509e6f0",
+    "0x1509f33c",
+    "0x1509dec4",
+    "0x1509759c",
+    "0x1509e8a0",
+    "0x150a0374",
+    "0x1509f800",
+    "0x0",
+    "0x1509dbbc",
+    "0x1509e3dc",
+    "0x1509c440"
+  ],
+  "limitations": [
+    "Pointers may be stale or coincidental",
+    "Pause sample does not record the writer instruction"
+  ]
+}

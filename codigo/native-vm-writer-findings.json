@@ -1,0 +1,26 @@
+{
+  "result": "WRITER_IDENTIFIED",
+  "retail_function": "0x150ADEE4",
+  "retail_store_pc": "0x150ADEF0",
+  "instruction": "sw t2,0(a3)",
+  "native_rva": "0x2EFFCB (RIP after store)",
+  "hardware_hits": 24,
+  "watched_flag_offset": "resource+0x60",
+  "watched_target_offset": "resource+0x120",
+  "watch_kinds": {
+    "1": 20,
+    "2": 4
+  },
+  "selected_target_writes": [
+    10,
+    12
+  ],
+  "resource_header_observed": [
+    "0x2001"
+  ],
+  "header_finding": "The low resource-ID bits vary with the current participant; exact200F guards miss intermediate script writes.",
+  "mapping_method": "Resolved PE FuncEntry incremental-link thunks plus verified native instruction pattern.",
+  "limitation": "Leaf handler lacks unwind entry; nearest-function mapping alone is not sufficient. Native store bytes and original handler agree.",
+  "debugger_detached": true,
+  "guest_memory_modified_by_debugger": false
+}

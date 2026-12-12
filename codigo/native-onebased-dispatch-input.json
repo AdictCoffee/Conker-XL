@@ -1,0 +1,17 @@
+{
+  "functions": [
+    {
+      "function": "func_151C9BA0",
+      "vram": "0x151c9ba0",
+      "size": 584,
+      "indirect_jumps": [
+        {
+          "pc": "0x151c9c30",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": []
+    }
+  ]
+}

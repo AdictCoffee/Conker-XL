@@ -1,0 +1,28 @@
+{
+  "result": "PASSED",
+  "original_sha256": "eb5f108e7bf5cb0dbd3175e099c973875104997ab9022bf1a53befdab3c6db52",
+  "patched_sha256": "fcad149d89590cfe1f0d87a35fb3db20c8fe5025c37d53bbe46a963270734e08",
+  "repair": {
+    "name": "func_151E3344",
+    "pc": "0x151e3344",
+    "table_offset": "0x1f4c560",
+    "entry_rva": "0x7b35",
+    "body_rva": "0x4e7a40",
+    "chain": [
+      [
+        "0x7b35",
+        "0x4e7a40"
+      ]
+    ],
+    "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+    "guest_size": 3872
+  },
+  "verified_prologue_bytes": 13,
+  "unwind_extent": [
+    "0x4e7a40",
+    "0x4ea28c"
+  ],
+  "changed_bytes": 3,
+  "code_bytes_unchanged": true,
+  "scope": "Only experimental224 v13n copy"
+}

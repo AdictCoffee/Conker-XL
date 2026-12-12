@@ -1,0 +1,7784 @@
+{
+  "status": "PASSED",
+  "mod_sha256": "24e069962b15c4d998ceeb3d7404dd5929227b301ffc15d6bcc74f66d0b80f0b",
+  "executable_sha256": "77578f0250caa9e2c20bc47257ed1da6bd8287acf0191112d5de1108a77a4833",
+  "resolved_imports": [
+    {
+      "name": "allocate_memory",
+      "guest_pc": "0x10003c40",
+      "section": ".init",
+      "offset": "0x2c40",
+      "entries": [
+        "0x1f35660"
+      ]
+    },
+    {
+      "name": "bcopy",
+      "guest_pc": "0x10023a10",
+      "section": ".init",
+      "offset": "0x22a10",
+      "entries": [
+        "0x1f37170"
+      ]
+    },
+    {
+      "name": "bzero",
+      "guest_pc": "0x100226f0",
+      "section": ".init",
+      "offset": "0x216f0",
+      "entries": [
+        "0x1f37000"
+      ]
+    },
+    {
+      "name": "cosf",
+      "guest_pc": "0x15047c00",
+      "section": ".game",
+      "offset": "0x47c00",
+      "entries": [
+        "0x1f3a620"
+      ]
+    },
+    {
+      "name": "func_100014C4",
+      "guest_pc": "0x100014c4",
+      "section": ".init",
+      "offset": "0x4c4",
+      "entries": [
+        "0x1f354d0"
+      ]
+    },
+    {
+      "name": "func_10003ACC",
+      "guest_pc": "0x10003acc",
+      "section": ".init",
+      "offset": "0x2acc",
+      "entries": [
+        "0x1f35640"
+      ]
+    },
+    {
+      "name": "func_10004074",
+      "guest_pc": "0x10004074",
+      "section": ".init",
+      "offset": "0x3074",
+      "entries": [
+        "0x1f35680"
+      ]
+    },
+    {
+      "name": "func_10004308",
+      "guest_pc": "0x10004308",
+      "section": ".init",
+      "offset": "0x3308",
+      "entries": [
+        "0x1f356a0"
+      ]
+    },
+    {
+      "name": "func_100043B4",
+      "guest_pc": "0x100043b4",
+      "section": ".init",
+      "offset": "0x33b4",
+      "entries": [
+        "0x1f356b0"
+      ]
+    },
+    {
+      "name": "func_10004514",
+      "guest_pc": "0x10004514",
+      "section": ".init",
+      "offset": "0x3514",
+      "entries": [
+        "0x1f356e0"
+      ]
+    },
+    {
+      "name": "func_1000480C",
+      "guest_pc": "0x1000480c",
+      "section": ".init",
+      "offset": "0x380c",
+      "entries": [
+        "0x1f35710"
+      ]
+    },
+    {
+      "name": "func_100084D8",
+      "guest_pc": "0x100084d8",
+      "section": ".init",
+      "offset": "0x74d8",
+      "entries": [
+        "0x1f35b70"
+      ]
+    },
+    {
+      "name": "func_10008F58",
+      "guest_pc": "0x10008f58",
+      "section": ".init",
+      "offset": "0x7f58",
+      "entries": [
+        "0x1f35d00"
+      ]
+    },
+    {
+      "name": "func_1000D96C",
+      "guest_pc": "0x1000d96c",
+      "section": ".init",
+      "offset": "0xc96c",
+      "entries": [
+        "0x1f36000"
+      ]
+    },
+    {
+      "name": "func_1000DE1C",
+      "guest_pc": "0x1000de1c",
+      "section": ".init",
+      "offset": "0xce1c",
+      "entries": [
+        "0x1f36010"
+      ]
+    },
+    {
+      "name": "func_1000E17C",
+      "guest_pc": "0x1000e17c",
+      "section": ".init",
+      "offset": "0xd17c",
+      "entries": [
+        "0x1f36070"
+      ]
+    },
+    {
+      "name": "func_1000E46C",
+      "guest_pc": "0x1000e46c",
+      "section": ".init",
+      "offset": "0xd46c",
+      "entries": [
+        "0x1f360a0"
+      ]
+    },
+    {
+      "name": "func_1000E7A0",
+      "guest_pc": "0x1000e7a0",
+      "section": ".init",
+      "offset": "0xd7a0",
+      "entries": [
+        "0x1f36100"
+      ]
+    },
+    {
+      "name": "func_1000EA94",
+      "guest_pc": "0x1000ea94",
+      "section": ".init",
+      "offset": "0xda94",
+      "entries": [
+        "0x1f36140"
+      ]
+    },
+    {
+      "name": "func_1000F248",
+      "guest_pc": "0x1000f248",
+      "section": ".init",
+      "offset": "0xe248",
+      "entries": [
+        "0x1f361e0"
+      ]
+    },
+    {
+      "name": "func_1000F568",
+      "guest_pc": "0x1000f568",
+      "section": ".init",
+      "offset": "0xe568",
+      "entries": [
+        "0x1f36220"
+      ]
+    },
+    {
+      "name": "func_1000F91C",
+      "guest_pc": "0x1000f91c",
+      "section": ".init",
+      "offset": "0xe91c",
+      "entries": [
+        "0x1f36250"
+      ]
+    },
+    {
+      "name": "func_1000FA64",
+      "guest_pc": "0x1000fa64",
+      "section": ".init",
+      "offset": "0xea64",
+      "entries": [
+        "0x1f36270"
+      ]
+    },
+    {
+      "name": "func_1000FC18",
+      "guest_pc": "0x1000fc18",
+      "section": ".init",
+      "offset": "0xec18",
+      "entries": [
+        "0x1f36280"
+      ]
+    },
+    {
+      "name": "func_1000FD38",
+      "guest_pc": "0x1000fd38",
+      "section": ".init",
+      "offset": "0xed38",
+      "entries": [
+        "0x1f36290"
+      ]
+    },
+    {
+      "name": "func_1000FF90",
+      "guest_pc": "0x1000ff90",
+      "section": ".init",
+      "offset": "0xef90",
+      "entries": [
+        "0x1f362d0"
+      ]
+    },
+    {
+      "name": "func_100100E0",
+      "guest_pc": "0x100100e0",
+      "section": ".init",
+      "offset": "0xf0e0",
+      "entries": [
+        "0x1f362f0"
+      ]
+    },
+    {
+      "name": "func_10010154",
+      "guest_pc": "0x10010154",
+      "section": ".init",
+      "offset": "0xf154",
+      "entries": [
+        "0x1f36300"
+      ]
+    },
+    {
+      "name": "func_10010344",
+      "guest_pc": "0x10010344",
+      "section": ".init",
+      "offset": "0xf344",
+      "entries": [
+        "0x1f36310"
+      ]
+    },
+    {
+      "name": "func_10010558",
+      "guest_pc": "0x10010558",
+      "section": ".init",
+      "offset": "0xf558",
+      "entries": [
+        "0x1f36320"
+      ]
+    },
+    {
+      "name": "func_10010630",
+      "guest_pc": "0x10010630",
+      "section": ".init",
+      "offset": "0xf630",
+      "entries": [
+        "0x1f36330"
+      ]
+    },
+    {
+      "name": "func_10010720",
+      "guest_pc": "0x10010720",
+      "section": ".init",
+      "offset": "0xf720",
+      "entries": [
+        "0x1f36340"
+      ]
+    },
+    {
+      "name": "func_100107F8",
+      "guest_pc": "0x100107f8",
+      "section": ".init",
+      "offset": "0xf7f8",
+      "entries": [
+        "0x1f36350"
+      ]
+    },
+    {
+      "name": "func_10010894",
+      "guest_pc": "0x10010894",
+      "section": ".init",
+      "offset": "0xf894",
+      "entries": [
+        "0x1f36360"
+      ]
+    },
+    {
+      "name": "func_1001091C",
+      "guest_pc": "0x1001091c",
+      "section": ".init",
+      "offset": "0xf91c",
+      "entries": [
+        "0x1f36370"
+      ]
+    },
+    {
+      "name": "func_100109D0",
+      "guest_pc": "0x100109d0",
+      "section": ".init",
+      "offset": "0xf9d0",
+      "entries": [
+        "0x1f36380"
+      ]
+    },
+    {
+      "name": "func_10010A3C",
+      "guest_pc": "0x10010a3c",
+      "section": ".init",
+      "offset": "0xfa3c",
+      "entries": [
+        "0x1f36390"
+      ]
+    },
+    {
+      "name": "func_10010AA8",
+      "guest_pc": "0x10010aa8",
+      "section": ".init",
+      "offset": "0xfaa8",
+      "entries": [
+        "0x1f363a0"
+      ]
+    },
+    {
+      "name": "func_10010F30",
+      "guest_pc": "0x10010f30",
+      "section": ".init",
+      "offset": "0xff30",
+      "entries": [
+        "0x1f363d0"
+      ]
+    },
+    {
+      "name": "func_10010F88",
+      "guest_pc": "0x10010f88",
+      "section": ".init",
+      "offset": "0xff88",
+      "entries": [
+        "0x1f363e0"
+      ]
+    },
+    {
+      "name": "func_10010FFC",
+      "guest_pc": "0x10010ffc",
+      "section": ".init",
+      "offset": "0xfffc",
+      "entries": [
+        "0x1f363f0"
+      ]
+    },
+    {
+      "name": "func_100111C8",
+      "guest_pc": "0x100111c8",
+      "section": ".init",
+      "offset": "0x101c8",
+      "entries": [
+        "0x1f36400"
+      ]
+    },
+    {
+      "name": "func_100114D0",
+      "guest_pc": "0x100114d0",
+      "section": ".init",
+      "offset": "0x104d0",
+      "entries": [
+        "0x1f36450"
+      ]
+    },
+    {
+      "name": "func_10011FB0",
+      "guest_pc": "0x10011fb0",
+      "section": ".init",
+      "offset": "0x10fb0",
+      "entries": [
+        "0x1f364c0"
+      ]
+    },
+    {
+      "name": "func_10011FEC",
+      "guest_pc": "0x10011fec",
+      "section": ".init",
+      "offset": "0x10fec",
+      "entries": [
+        "0x1f364e0"
+      ]
+    },
+    {
+      "name": "func_100125CC",
+      "guest_pc": "0x100125cc",
+      "section": ".init",
+      "offset": "0x115cc",
+      "entries": [
+        "0x1f36520"
+      ]
+    },
+    {
+      "name": "func_1001263C",
+      "guest_pc": "0x1001263c",
+      "section": ".init",
+      "offset": "0x1163c",
+      "entries": [
+        "0x1f36530"
+      ]
+    },
+    {
+      "name": "func_100126E8",
+      "guest_pc": "0x100126e8",
+      "section": ".init",
+      "offset": "0x116e8",
+      "entries": [
+        "0x1f36540"
+      ]
+    },
+    {
+      "name": "func_100127D0",
+      "guest_pc": "0x100127d0",
+      "section": ".init",
+      "offset": "0x117d0",
+      "entries": [
+        "0x1f36560"
+      ]
+    },
+    {
+      "name": "func_150000B0",
+      "guest_pc": "0x150000b0",
+      "section": ".game",
+      "offset": "0xb0",
+      "entries": [
+        "0x1f373c0"
+      ]
+    },
+    {
+      "name": "func_150006E0",
+      "guest_pc": "0x150006e0",
+      "section": ".game",
+      "offset": "0x6e0",
+      "entries": [
+        "0x1f373d0"
+      ]
+    },
+    {
+      "name": "func_15000AC0",
+      "guest_pc": "0x15000ac0",
+      "section": ".game",
+      "offset": "0xac0",
+      "entries": [
+        "0x1f373f0"
+      ]
+    },
+    {
+      "name": "func_15000AD0",
+      "guest_pc": "0x15000ad0",
+      "section": ".game",
+      "offset": "0xad0",
+      "entries": [
+        "0x1f37400"
+      ]
+    },
+    {
+      "name": "func_15002F40",
+      "guest_pc": "0x15002f40",
+      "section": ".game",
+      "offset": "0x2f40",
+      "entries": [
+        "0x1f37560"
+      ]
+    },
+    {
+      "name": "func_15002FB4",
+      "guest_pc": "0x15002fb4",
+      "section": ".game",
+      "offset": "0x2fb4",
+      "entries": [
+        "0x1f37580"
+      ]
+    },
+    {
+      "name": "func_150031EC",
+      "guest_pc": "0x150031ec",
+      "section": ".game",
+      "offset": "0x31ec",
+      "entries": [
+        "0x1f375b0"
+      ]
+    },
+    {
+      "name": "func_15003668",
+      "guest_pc": "0x15003668",
+      "section": ".game",
+      "offset": "0x3668",
+      "entries": [
+        "0x1f375e0"
+      ]
+    },
+    {
+      "name": "func_150038A0",
+      "guest_pc": "0x150038a0",
+      "section": ".game",
+      "offset": "0x38a0",
+      "entries": [
+        "0x1f375f0"
+      ]
+    },
+    {
+      "name": "func_150039B0",
+      "guest_pc": "0x150039b0",
+      "section": ".game",
+      "offset": "0x39b0",
+      "entries": [
+        "0x1f37610"
+      ]
+    },
+    {
+      "name": "func_150039E0",
+      "guest_pc": "0x150039e0",
+      "section": ".game",
+      "offset": "0x39e0",
+      "entries": [
+        "0x1f37630"
+      ]
+    },
+    {
+      "name": "func_15004574",
+      "guest_pc": "0x15004574",
+      "section": ".game",
+      "offset": "0x4574",
+      "entries": [
+        "0x1f37640"
+      ]
+    },
+    {
+      "name": "func_150045C4",
+      "guest_pc": "0x150045c4",
+      "section": ".game",
+      "offset": "0x45c4",
+      "entries": [
+        "0x1f37660"
+      ]
+    },
+    {
+      "name": "func_15004D50",
+      "guest_pc": "0x15004d50",
+      "section": ".game",
+      "offset": "0x4d50",
+      "entries": [
+        "0x1f376c0"
+      ]
+    },
+    {
+      "name": "func_15004E80",
+      "guest_pc": "0x15004e80",
+      "section": ".game",
+      "offset": "0x4e80",
+      "entries": [
+        "0x1f376e0"
+      ]
+    },
+    {
+      "name": "func_15004F00",
+      "guest_pc": "0x15004f00",
+      "section": ".game",
+      "offset": "0x4f00",
+      "entries": [
+        "0x1f376f0"
+      ]
+    },
+    {
+      "name": "func_15004F10",
+      "guest_pc": "0x15004f10",
+      "section": ".game",
+      "offset": "0x4f10",
+      "entries": [
+        "0x1f37700"
+      ]
+    },
+    {
+      "name": "func_15004F30",
+      "guest_pc": "0x15004f30",
+      "section": ".game",
+      "offset": "0x4f30",
+      "entries": [
+        "0x1f37710"
+      ]
+    },
+    {
+      "name": "func_15005290",
+      "guest_pc": "0x15005290",
+      "section": ".game",
+      "offset": "0x5290",
+      "entries": [
+        "0x1f37740"
+      ]
+    },
+    {
+      "name": "func_15005818",
+      "guest_pc": "0x15005818",
+      "section": ".game",
+      "offset": "0x5818",
+      "entries": [
+        "0x1f37760"
+      ]
+    },
+    {
+      "name": "func_15005A60",
+      "guest_pc": "0x15005a60",
+      "section": ".game",
+      "offset": "0x5a60",
+      "entries": [
+        "0x1f37770"
+      ]
+    },
+    {
+      "name": "func_15007668",
+      "guest_pc": "0x15007668",
+      "section": ".game",
+      "offset": "0x7668",
+      "entries": [
+        "0x1f379f0"
+      ]
+    },
+    {
+      "name": "func_150081E4",
+      "guest_pc": "0x150081e4",
+      "section": ".game",
+      "offset": "0x81e4",
+      "entries": [
+        "0x1f37aa0"
+      ]
+    },
+    {
+      "name": "func_15008248",
+      "guest_pc": "0x15008248",
+      "section": ".game",
+      "offset": "0x8248",
+      "entries": [
+        "0x1f37ac0"
+      ]
+    },
+    {
+      "name": "func_150082CC",
+      "guest_pc": "0x150082cc",
+      "section": ".game",
+      "offset": "0x82cc",
+      "entries": [
+        "0x1f37ad0"
+      ]
+    },
+    {
+      "name": "func_15008840",
+      "guest_pc": "0x15008840",
+      "section": ".game",
+      "offset": "0x8840",
+      "entries": [
+        "0x1f37af0"
+      ]
+    },
+    {
+      "name": "func_15008870",
+      "guest_pc": "0x15008870",
+      "section": ".game",
+      "offset": "0x8870",
+      "entries": [
+        "0x1f37b00"
+      ]
+    },
+    {
+      "name": "func_15008930",
+      "guest_pc": "0x15008930",
+      "section": ".game",
+      "offset": "0x8930",
+      "entries": [
+        "0x1f37b10"
+      ]
+    },
+    {
+      "name": "func_15008A60",
+      "guest_pc": "0x15008a60",
+      "section": ".game",
+      "offset": "0x8a60",
+      "entries": [
+        "0x1f37b40"
+      ]
+    },
+    {
+      "name": "func_15008DD0",
+      "guest_pc": "0x15008dd0",
+      "section": ".game",
+      "offset": "0x8dd0",
+      "entries": [
+        "0x1f37b90"
+      ]
+    },
+    {
+      "name": "func_15009150",
+      "guest_pc": "0x15009150",
+      "section": ".game",
+      "offset": "0x9150",
+      "entries": [
+        "0x1f37bc0"
+      ]
+    },
+    {
+      "name": "func_150091D0",
+      "guest_pc": "0x150091d0",
+      "section": ".game",
+      "offset": "0x91d0",
+      "entries": [
+        "0x1f37bd0"
+      ]
+    },
+    {
+      "name": "func_150092DC",
+      "guest_pc": "0x150092dc",
+      "section": ".game",
+      "offset": "0x92dc",
+      "entries": [
+        "0x1f37be0"
+      ]
+    },
+    {
+      "name": "func_1500BE68",
+      "guest_pc": "0x1500be68",
+      "section": ".game",
+      "offset": "0xbe68",
+      "entries": [
+        "0x1f380d0"
+      ]
+    },
+    {
+      "name": "func_1500C1E0",
+      "guest_pc": "0x1500c1e0",
+      "section": ".game",
+      "offset": "0xc1e0",
+      "entries": [
+        "0x1f380f0"
+      ]
+    },
+    {
+      "name": "func_1500C2A0",
+      "guest_pc": "0x1500c2a0",
+      "section": ".game",
+      "offset": "0xc2a0",
+      "entries": [
+        "0x1f38100"
+      ]
+    },
+    {
+      "name": "func_1500E470",
+      "guest_pc": "0x1500e470",
+      "section": ".game",
+      "offset": "0xe470",
+      "entries": [
+        "0x1f38170"
+      ]
+    },
+    {
+      "name": "func_1500E70C",
+      "guest_pc": "0x1500e70c",
+      "section": ".game",
+      "offset": "0xe70c",
+      "entries": [
+        "0x1f38190"
+      ]
+    },
+    {
+      "name": "func_1500E738",
+      "guest_pc": "0x1500e738",
+      "section": ".game",
+      "offset": "0xe738",
+      "entries": [
+        "0x1f381a0"
+      ]
+    },
+    {
+      "name": "func_15012780",
+      "guest_pc": "0x15012780",
+      "section": ".game",
+      "offset": "0x12780",
+      "entries": [
+        "0x1f38590"
+      ]
+    },
+    {
+      "name": "func_15012F90",
+      "guest_pc": "0x15012f90",
+      "section": ".game",
+      "offset": "0x12f90",
+      "entries": [
+        "0x1f385d0"
+      ]
+    },
+    {
+      "name": "func_15013000",
+      "guest_pc": "0x15013000",
+      "section": ".game",
+      "offset": "0x13000",
+      "entries": [
+        "0x1f385f0"
+      ]
+    },
+    {
+      "name": "func_15015910",
+      "guest_pc": "0x15015910",
+      "section": ".game",
+      "offset": "0x15910",
+      "entries": [
+        "0x1f387e0"
+      ]
+    },
+    {
+      "name": "func_15015E80",
+      "guest_pc": "0x15015e80",
+      "section": ".game",
+      "offset": "0x15e80",
+      "entries": [
+        "0x1f38810"
+      ]
+    },
+    {
+      "name": "func_150163D0",
+      "guest_pc": "0x150163d0",
+      "section": ".game",
+      "offset": "0x163d0",
+      "entries": [
+        "0x1f38870"
+      ]
+    },
+    {
+      "name": "func_15016500",
+      "guest_pc": "0x15016500",
+      "section": ".game",
+      "offset": "0x16500",
+      "entries": [
+        "0x1f38880"
+      ]
+    },
+    {
+      "name": "func_15016670",
+      "guest_pc": "0x15016670",
+      "section": ".game",
+      "offset": "0x16670",
+      "entries": [
+        "0x1f388a0"
+      ]
+    },
+    {
+      "name": "func_15016680",
+      "guest_pc": "0x15016680",
+      "section": ".game",
+      "offset": "0x16680",
+      "entries": [
+        "0x1f388b0"
+      ]
+    },
+    {
+      "name": "func_15016690",
+      "guest_pc": "0x15016690",
+      "section": ".game",
+      "offset": "0x16690",
+      "entries": [
+        "0x1f388c0"
+      ]
+    },
+    {
+      "name": "func_15016850",
+      "guest_pc": "0x15016850",
+      "section": ".game",
+      "offset": "0x16850",
+      "entries": [
+        "0x1f388d0"
+      ]
+    },
+    {
+      "name": "func_15017114",
+      "guest_pc": "0x15017114",
+      "section": ".game",
+      "offset": "0x17114",
+      "entries": [
+        "0x1f388f0"
+      ]
+    },
+    {
+      "name": "func_1501748C",
+      "guest_pc": "0x1501748c",
+      "section": ".game",
+      "offset": "0x1748c",
+      "entries": [
+        "0x1f38910"
+      ]
+    },
+    {
+      "name": "func_15017578",
+      "guest_pc": "0x15017578",
+      "section": ".game",
+      "offset": "0x17578",
+      "entries": [
+        "0x1f38940"
+      ]
+    },
+    {
+      "name": "func_15017640",
+      "guest_pc": "0x15017640",
+      "section": ".game",
+      "offset": "0x17640",
+      "entries": [
+        "0x1f38960"
+      ]
+    },
+    {
+      "name": "func_15017868",
+      "guest_pc": "0x15017868",
+      "section": ".game",
+      "offset": "0x17868",
+      "entries": [
+        "0x1f38990"
+      ]
+    },
+    {
+      "name": "func_15017930",
+      "guest_pc": "0x15017930",
+      "section": ".game",
+      "offset": "0x17930",
+      "entries": [
+        "0x1f389a0"
+      ]
+    },
+    {
+      "name": "func_1501A220",
+      "guest_pc": "0x1501a220",
+      "section": ".game",
+      "offset": "0x1a220",
+      "entries": [
+        "0x1f38b90"
+      ]
+    },
+    {
+      "name": "func_1501A490",
+      "guest_pc": "0x1501a490",
+      "section": ".game",
+      "offset": "0x1a490",
+      "entries": [
+        "0x1f38bb0"
+      ]
+    },
+    {
+      "name": "func_1501A680",
+      "guest_pc": "0x1501a680",
+      "section": ".game",
+      "offset": "0x1a680",
+      "entries": [
+        "0x1f38bc0"
+      ]
+    },
+    {
+      "name": "func_1501A764",
+      "guest_pc": "0x1501a764",
+      "section": ".game",
+      "offset": "0x1a764",
+      "entries": [
+        "0x1f38be0"
+      ]
+    },
+    {
+      "name": "func_1501B320",
+      "guest_pc": "0x1501b320",
+      "section": ".game",
+      "offset": "0x1b320",
+      "entries": [
+        "0x1f38c40"
+      ]
+    },
+    {
+      "name": "func_1501B640",
+      "guest_pc": "0x1501b640",
+      "section": ".game",
+      "offset": "0x1b640",
+      "entries": [
+        "0x1f38c50"
+      ]
+    },
+    {
+      "name": "func_1501B660",
+      "guest_pc": "0x1501b660",
+      "section": ".game",
+      "offset": "0x1b660",
+      "entries": [
+        "0x1f38c60"
+      ]
+    },
+    {
+      "name": "func_1501BB20",
+      "guest_pc": "0x1501bb20",
+      "section": ".game",
+      "offset": "0x1bb20",
+      "entries": [
+        "0x1f38c70"
+      ]
+    },
+    {
+      "name": "func_1501C53C",
+      "guest_pc": "0x1501c53c",
+      "section": ".game",
+      "offset": "0x1c53c",
+      "entries": [
+        "0x1f38cd0"
+      ]
+    },
+    {
+      "name": "func_1501CC3C",
+      "guest_pc": "0x1501cc3c",
+      "section": ".game",
+      "offset": "0x1cc3c",
+      "entries": [
+        "0x1f38d30"
+      ]
+    },
+    {
+      "name": "func_1501D348",
+      "guest_pc": "0x1501d348",
+      "section": ".game",
+      "offset": "0x1d348",
+      "entries": [
+        "0x1f38db0"
+      ]
+    },
+    {
+      "name": "func_1501E81C",
+      "guest_pc": "0x1501e81c",
+      "section": ".game",
+      "offset": "0x1e81c",
+      "entries": [
+        "0x1f38e50"
+      ]
+    },
+    {
+      "name": "func_1501EC38",
+      "guest_pc": "0x1501ec38",
+      "section": ".game",
+      "offset": "0x1ec38",
+      "entries": [
+        "0x1f38e70"
+      ]
+    },
+    {
+      "name": "func_15020EC4",
+      "guest_pc": "0x15020ec4",
+      "section": ".game",
+      "offset": "0x20ec4",
+      "entries": [
+        "0x1f38ee0"
+      ]
+    },
+    {
+      "name": "func_1502225C",
+      "guest_pc": "0x1502225c",
+      "section": ".game",
+      "offset": "0x2225c",
+      "entries": [
+        "0x1f38f60"
+      ]
+    },
+    {
+      "name": "func_150227BC",
+      "guest_pc": "0x150227bc",
+      "section": ".game",
+      "offset": "0x227bc",
+      "entries": [
+        "0x1f38fd0"
+      ]
+    },
+    {
+      "name": "func_15022998",
+      "guest_pc": "0x15022998",
+      "section": ".game",
+      "offset": "0x22998",
+      "entries": [
+        "0x1f39000"
+      ]
+    },
+    {
+      "name": "func_150229E4",
+      "guest_pc": "0x150229e4",
+      "section": ".game",
+      "offset": "0x229e4",
+      "entries": [
+        "0x1f39010"
+      ]
+    },
+    {
+      "name": "func_15023440",
+      "guest_pc": "0x15023440",
+      "section": ".game",
+      "offset": "0x23440",
+      "entries": [
+        "0x1f39070"
+      ]
+    },
+    {
+      "name": "func_150234A4",
+      "guest_pc": "0x150234a4",
+      "section": ".game",
+      "offset": "0x234a4",
+      "entries": [
+        "0x1f39080"
+      ]
+    },
+    {
+      "name": "func_15023BB0",
+      "guest_pc": "0x15023bb0",
+      "section": ".game",
+      "offset": "0x23bb0",
+      "entries": [
+        "0x1f390e0"
+      ]
+    },
+    {
+      "name": "func_150242F8",
+      "guest_pc": "0x150242f8",
+      "section": ".game",
+      "offset": "0x242f8",
+      "entries": [
+        "0x1f39120"
+      ]
+    },
+    {
+      "name": "func_1502AAF0",
+      "guest_pc": "0x1502aaf0",
+      "section": ".game",
+      "offset": "0x2aaf0",
+      "entries": [
+        "0x1f39170"
+      ]
+    },
+    {
+      "name": "func_1502AAF8",
+      "guest_pc": "0x1502aaf8",
+      "section": ".game",
+      "offset": "0x2aaf8",
+      "entries": [
+        "0x1f39180"
+      ]
+    },
+    {
+      "name": "func_1502AF04",
+      "guest_pc": "0x1502af04",
+      "section": ".game",
+      "offset": "0x2af04",
+      "entries": [
+        "0x1f391b0"
+      ]
+    },
+    {
+      "name": "func_1502B020",
+      "guest_pc": "0x1502b020",
+      "section": ".game",
+      "offset": "0x2b020",
+      "entries": [
+        "0x1f391c0"
+      ]
+    },
+    {
+      "name": "func_1502B110",
+      "guest_pc": "0x1502b110",
+      "section": ".game",
+      "offset": "0x2b110",
+      "entries": [
+        "0x1f391d0"
+      ]
+    },
+    {
+      "name": "func_1502B5C8",
+      "guest_pc": "0x1502b5c8",
+      "section": ".game",
+      "offset": "0x2b5c8",
+      "entries": [
+        "0x1f39210"
+      ]
+    },
+    {
+      "name": "func_1502B7F0",
+      "guest_pc": "0x1502b7f0",
+      "section": ".game",
+      "offset": "0x2b7f0",
+      "entries": [
+        "0x1f39230"
+      ]
+    },
+    {
+      "name": "func_1502B8E0",
+      "guest_pc": "0x1502b8e0",
+      "section": ".game",
+      "offset": "0x2b8e0",
+      "entries": [
+        "0x1f39240"
+      ]
+    },
+    {
+      "name": "func_1502B9B4",
+      "guest_pc": "0x1502b9b4",
+      "section": ".game",
+      "offset": "0x2b9b4",
+      "entries": [
+        "0x1f39250"
+      ]
+    },
+    {
+      "name": "func_1502CC34",
+      "guest_pc": "0x1502cc34",
+      "section": ".game",
+      "offset": "0x2cc34",
+      "entries": [
+        "0x1f39300"
+      ]
+    },
+    {
+      "name": "func_1502D630",
+      "guest_pc": "0x1502d630",
+      "section": ".game",
+      "offset": "0x2d630",
+      "entries": [
+        "0x1f39330"
+      ]
+    },
+    {
+      "name": "func_1502D824",
+      "guest_pc": "0x1502d824",
+      "section": ".game",
+      "offset": "0x2d824",
+      "entries": [
+        "0x1f39340"
+      ]
+    },
+    {
+      "name": "func_1502DB20",
+      "guest_pc": "0x1502db20",
+      "section": ".game",
+      "offset": "0x2db20",
+      "entries": [
+        "0x1f39350"
+      ]
+    },
+    {
+      "name": "func_1502E9FC",
+      "guest_pc": "0x1502e9fc",
+      "section": ".game",
+      "offset": "0x2e9fc",
+      "entries": [
+        "0x1f393a0"
+      ]
+    },
+    {
+      "name": "func_1502EA0C",
+      "guest_pc": "0x1502ea0c",
+      "section": ".game",
+      "offset": "0x2ea0c",
+      "entries": [
+        "0x1f393b0"
+      ]
+    },
+    {
+      "name": "func_1502EA50",
+      "guest_pc": "0x1502ea50",
+      "section": ".game",
+      "offset": "0x2ea50",
+      "entries": [
+        "0x1f393c0"
+      ]
+    },
+    {
+      "name": "func_1502EA98",
+      "guest_pc": "0x1502ea98",
+      "section": ".game",
+      "offset": "0x2ea98",
+      "entries": [
+        "0x1f393f0"
+      ]
+    },
+    {
+      "name": "func_1502EAFC",
+      "guest_pc": "0x1502eafc",
+      "section": ".game",
+      "offset": "0x2eafc",
+      "entries": [
+        "0x1f39400"
+      ]
+    },
+    {
+      "name": "func_1502F490",
+      "guest_pc": "0x1502f490",
+      "section": ".game",
+      "offset": "0x2f490",
+      "entries": [
+        "0x1f39470"
+      ]
+    },
+    {
+      "name": "func_1502F948",
+      "guest_pc": "0x1502f948",
+      "section": ".game",
+      "offset": "0x2f948",
+      "entries": [
+        "0x1f39480"
+      ]
+    },
+    {
+      "name": "func_1502FD70",
+      "guest_pc": "0x1502fd70",
+      "section": ".game",
+      "offset": "0x2fd70",
+      "entries": [
+        "0x1f394b0"
+      ]
+    },
+    {
+      "name": "func_1502FE10",
+      "guest_pc": "0x1502fe10",
+      "section": ".game",
+      "offset": "0x2fe10",
+      "entries": [
+        "0x1f394c0"
+      ]
+    },
+    {
+      "name": "func_15030158",
+      "guest_pc": "0x15030158",
+      "section": ".game",
+      "offset": "0x30158",
+      "entries": [
+        "0x1f394e0"
+      ]
+    },
+    {
+      "name": "func_150302F0",
+      "guest_pc": "0x150302f0",
+      "section": ".game",
+      "offset": "0x302f0",
+      "entries": [
+        "0x1f394f0"
+      ]
+    },
+    {
+      "name": "func_150303E4",
+      "guest_pc": "0x150303e4",
+      "section": ".game",
+      "offset": "0x303e4",
+      "entries": [
+        "0x1f39510"
+      ]
+    },
+    {
+      "name": "func_15030468",
+      "guest_pc": "0x15030468",
+      "section": ".game",
+      "offset": "0x30468",
+      "entries": [
+        "0x1f39520"
+      ]
+    },
+    {
+      "name": "func_15030E08",
+      "guest_pc": "0x15030e08",
+      "section": ".game",
+      "offset": "0x30e08",
+      "entries": [
+        "0x1f39550"
+      ]
+    },
+    {
+      "name": "func_15030F94",
+      "guest_pc": "0x15030f94",
+      "section": ".game",
+      "offset": "0x30f94",
+      "entries": [
+        "0x1f39560"
+      ]
+    },
+    {
+      "name": "func_15031070",
+      "guest_pc": "0x15031070",
+      "section": ".game",
+      "offset": "0x31070",
+      "entries": [
+        "0x1f39570"
+      ]
+    },
+    {
+      "name": "func_1503195C",
+      "guest_pc": "0x1503195c",
+      "section": ".game",
+      "offset": "0x3195c",
+      "entries": [
+        "0x1f395a0"
+      ]
+    },
+    {
+      "name": "func_150319CC",
+      "guest_pc": "0x150319cc",
+      "section": ".game",
+      "offset": "0x319cc",
+      "entries": [
+        "0x1f395b0"
+      ]
+    },
+    {
+      "name": "func_150335C8",
+      "guest_pc": "0x150335c8",
+      "section": ".game",
+      "offset": "0x335c8",
+      "entries": [
+        "0x1f39670"
+      ]
+    },
+    {
+      "name": "func_15033E28",
+      "guest_pc": "0x15033e28",
+      "section": ".game",
+      "offset": "0x33e28",
+      "entries": [
+        "0x1f396f0"
+      ]
+    },
+    {
+      "name": "func_15033E84",
+      "guest_pc": "0x15033e84",
+      "section": ".game",
+      "offset": "0x33e84",
+      "entries": [
+        "0x1f39700"
+      ]
+    },
+    {
+      "name": "func_15033EC4",
+      "guest_pc": "0x15033ec4",
+      "section": ".game",
+      "offset": "0x33ec4",
+      "entries": [
+        "0x1f39710"
+      ]
+    },
+    {
+      "name": "func_15034728",
+      "guest_pc": "0x15034728",
+      "section": ".game",
+      "offset": "0x34728",
+      "entries": [
+        "0x1f397c0"
+      ]
+    },
+    {
+      "name": "func_15034860",
+      "guest_pc": "0x15034860",
+      "section": ".game",
+      "offset": "0x34860",
+      "entries": [
+        "0x1f397e0"
+      ]
+    },
+    {
+      "name": "func_15034EB4",
+      "guest_pc": "0x15034eb4",
+      "section": ".game",
+      "offset": "0x34eb4",
+      "entries": [
+        "0x1f397f0"
+      ]
+    },
+    {
+      "name": "func_15034F30",
+      "guest_pc": "0x15034f30",
+      "section": ".game",
+      "offset": "0x34f30",
+      "entries": [
+        "0x1f39810"
+      ]
+    },
+    {
+      "name": "func_150356C8",
+      "guest_pc": "0x150356c8",
+      "section": ".game",
+      "offset": "0x356c8",
+      "entries": [
+        "0x1f39820"
+      ]
+    },
+    {
+      "name": "func_15035714",
+      "guest_pc": "0x15035714",
+      "section": ".game",
+      "offset": "0x35714",
+      "entries": [
+        "0x1f39830"
+      ]
+    },
+    {
+      "name": "func_15035D6C",
+      "guest_pc": "0x15035d6c",
+      "section": ".game",
+      "offset": "0x35d6c",
+      "entries": [
+        "0x1f39850"
+      ]
+    },
+    {
+      "name": "func_15038468",
+      "guest_pc": "0x15038468",
+      "section": ".game",
+      "offset": "0x38468",
+      "entries": [
+        "0x1f39920"
+      ]
+    },
+    {
+      "name": "func_15039A54",
+      "guest_pc": "0x15039a54",
+      "section": ".game",
+      "offset": "0x39a54",
+      "entries": [
+        "0x1f39940"
+      ]
+    },
+    {
+      "name": "func_15039ED0",
+      "guest_pc": "0x15039ed0",
+      "section": ".game",
+      "offset": "0x39ed0",
+      "entries": [
+        "0x1f39970"
+      ]
+    },
+    {
+      "name": "func_1503A08C",
+      "guest_pc": "0x1503a08c",
+      "section": ".game",
+      "offset": "0x3a08c",
+      "entries": [
+        "0x1f39980"
+      ]
+    },
+    {
+      "name": "func_1503B708",
+      "guest_pc": "0x1503b708",
+      "section": ".game",
+      "offset": "0x3b708",
+      "entries": [
+        "0x1f399d0"
+      ]
+    },
+    {
+      "name": "func_1503B7C0",
+      "guest_pc": "0x1503b7c0",
+      "section": ".game",
+      "offset": "0x3b7c0",
+      "entries": [
+        "0x1f399e0"
+      ]
+    },
+    {
+      "name": "func_1503CF20",
+      "guest_pc": "0x1503cf20",
+      "section": ".game",
+      "offset": "0x3cf20",
+      "entries": [
+        "0x1f39a30"
+      ]
+    },
+    {
+      "name": "func_1503D660",
+      "guest_pc": "0x1503d660",
+      "section": ".game",
+      "offset": "0x3d660",
+      "entries": [
+        "0x1f39aa0"
+      ]
+    },
+    {
+      "name": "func_1503D774",
+      "guest_pc": "0x1503d774",
+      "section": ".game",
+      "offset": "0x3d774",
+      "entries": [
+        "0x1f39ab0"
+      ]
+    },
+    {
+      "name": "func_1503DA3C",
+      "guest_pc": "0x1503da3c",
+      "section": ".game",
+      "offset": "0x3da3c",
+      "entries": [
+        "0x1f39ae0"
+      ]
+    },
+    {
+      "name": "func_1503DA9C",
+      "guest_pc": "0x1503da9c",
+      "section": ".game",
+      "offset": "0x3da9c",
+      "entries": [
+        "0x1f39af0"
+      ]
+    },
+    {
+      "name": "func_1503E5F8",
+      "guest_pc": "0x1503e5f8",
+      "section": ".game",
+      "offset": "0x3e5f8",
+      "entries": [
+        "0x1f39b90"
+      ]
+    },
+    {
+      "name": "func_1503F904",
+      "guest_pc": "0x1503f904",
+      "section": ".game",
+      "offset": "0x3f904",
+      "entries": [
+        "0x1f39ce0"
+      ]
+    },
+    {
+      "name": "func_150428D4",
+      "guest_pc": "0x150428d4",
+      "section": ".game",
+      "offset": "0x428d4",
+      "entries": [
+        "0x1f3a1e0"
+      ]
+    },
+    {
+      "name": "func_15042D78",
+      "guest_pc": "0x15042d78",
+      "section": ".game",
+      "offset": "0x42d78",
+      "entries": [
+        "0x1f3a210"
+      ]
+    },
+    {
+      "name": "func_15042D94",
+      "guest_pc": "0x15042d94",
+      "section": ".game",
+      "offset": "0x42d94",
+      "entries": [
+        "0x1f3a220"
+      ]
+    },
+    {
+      "name": "func_15042E3C",
+      "guest_pc": "0x15042e3c",
+      "section": ".game",
+      "offset": "0x42e3c",
+      "entries": [
+        "0x1f3a230"
+      ]
+    },
+    {
+      "name": "func_150432CC",
+      "guest_pc": "0x150432cc",
+      "section": ".game",
+      "offset": "0x432cc",
+      "entries": [
+        "0x1f3a260"
+      ]
+    },
+    {
+      "name": "func_150432FC",
+      "guest_pc": "0x150432fc",
+      "section": ".game",
+      "offset": "0x432fc",
+      "entries": [
+        "0x1f3a270"
+      ]
+    },
+    {
+      "name": "func_1504332C",
+      "guest_pc": "0x1504332c",
+      "section": ".game",
+      "offset": "0x4332c",
+      "entries": [
+        "0x1f3a280"
+      ]
+    },
+    {
+      "name": "func_15043D90",
+      "guest_pc": "0x15043d90",
+      "section": ".game",
+      "offset": "0x43d90",
+      "entries": [
+        "0x1f3a300"
+      ]
+    },
+    {
+      "name": "func_15043E68",
+      "guest_pc": "0x15043e68",
+      "section": ".game",
+      "offset": "0x43e68",
+      "entries": [
+        "0x1f3a310"
+      ]
+    },
+    {
+      "name": "func_15043EC8",
+      "guest_pc": "0x15043ec8",
+      "section": ".game",
+      "offset": "0x43ec8",
+      "entries": [
+        "0x1f3a320"
+      ]
+    },
+    {
+      "name": "func_15043FF0",
+      "guest_pc": "0x15043ff0",
+      "section": ".game",
+      "offset": "0x43ff0",
+      "entries": [
+        "0x1f3a340"
+      ]
+    },
+    {
+      "name": "func_150440A0",
+      "guest_pc": "0x150440a0",
+      "section": ".game",
+      "offset": "0x440a0",
+      "entries": [
+        "0x1f3a350"
+      ]
+    },
+    {
+      "name": "func_150442C0",
+      "guest_pc": "0x150442c0",
+      "section": ".game",
+      "offset": "0x442c0",
+      "entries": [
+        "0x1f3a360"
+      ]
+    },
+    {
+      "name": "func_15044370",
+      "guest_pc": "0x15044370",
+      "section": ".game",
+      "offset": "0x44370",
+      "entries": [
+        "0x1f3a370"
+      ]
+    },
+    {
+      "name": "func_15044380",
+      "guest_pc": "0x15044380",
+      "section": ".game",
+      "offset": "0x44380",
+      "entries": [
+        "0x1f3a380"
+      ]
+    },
+    {
+      "name": "func_15046C80",
+      "guest_pc": "0x15046c80",
+      "section": ".game",
+      "offset": "0x46c80",
+      "entries": [
+        "0x1f3a570"
+      ]
+    },
+    {
+      "name": "func_1504715C",
+      "guest_pc": "0x1504715c",
+      "section": ".game",
+      "offset": "0x4715c",
+      "entries": [
+        "0x1f3a5c0"
+      ]
+    },
+    {
+      "name": "func_15047390",
+      "guest_pc": "0x15047390",
+      "section": ".game",
+      "offset": "0x47390",
+      "entries": [
+        "0x1f3a5e0"
+      ]
+    },
+    {
+      "name": "func_15048360",
+      "guest_pc": "0x15048360",
+      "section": ".game",
+      "offset": "0x48360",
+      "entries": [
+        "0x1f3a680"
+      ]
+    },
+    {
+      "name": "func_150484A0",
+      "guest_pc": "0x150484a0",
+      "section": ".game",
+      "offset": "0x484a0",
+      "entries": [
+        "0x1f3a6a0"
+      ]
+    },
+    {
+      "name": "func_15048758",
+      "guest_pc": "0x15048758",
+      "section": ".game",
+      "offset": "0x48758",
+      "entries": [
+        "0x1f3a6f0"
+      ]
+    },
+    {
+      "name": "func_150489B0",
+      "guest_pc": "0x150489b0",
+      "section": ".game",
+      "offset": "0x489b0",
+      "entries": [
+        "0x1f3a730"
+      ]
+    },
+    {
+      "name": "func_15048A40",
+      "guest_pc": "0x15048a40",
+      "section": ".game",
+      "offset": "0x48a40",
+      "entries": [
+        "0x1f3a740"
+      ]
+    },
+    {
+      "name": "func_15048A70",
+      "guest_pc": "0x15048a70",
+      "section": ".game",
+      "offset": "0x48a70",
+      "entries": [
+        "0x1f3a750"
+      ]
+    },
+    {
+      "name": "func_15048AD0",
+      "guest_pc": "0x15048ad0",
+      "section": ".game",
+      "offset": "0x48ad0",
+      "entries": [
+        "0x1f3a760"
+      ]
+    },
+    {
+      "name": "func_15048F20",
+      "guest_pc": "0x15048f20",
+      "section": ".game",
+      "offset": "0x48f20",
+      "entries": [
+        "0x1f3a790"
+      ]
+    },
+    {
+      "name": "func_15048F58",
+      "guest_pc": "0x15048f58",
+      "section": ".game",
+      "offset": "0x48f58",
+      "entries": [
+        "0x1f3a7a0"
+      ]
+    },
+    {
+      "name": "func_15048F90",
+      "guest_pc": "0x15048f90",
+      "section": ".game",
+      "offset": "0x48f90",
+      "entries": [
+        "0x1f3a7b0"
+      ]
+    },
+    {
+      "name": "func_15049148",
+      "guest_pc": "0x15049148",
+      "section": ".game",
+      "offset": "0x49148",
+      "entries": [
+        "0x1f3a7e0"
+      ]
+    },
+    {
+      "name": "func_150491EC",
+      "guest_pc": "0x150491ec",
+      "section": ".game",
+      "offset": "0x491ec",
+      "entries": [
+        "0x1f3a800"
+      ]
+    },
+    {
+      "name": "func_15049440",
+      "guest_pc": "0x15049440",
+      "section": ".game",
+      "offset": "0x49440",
+      "entries": [
+        "0x1f3a840"
+      ]
+    },
+    {
+      "name": "func_150495B0",
+      "guest_pc": "0x150495b0",
+      "section": ".game",
+      "offset": "0x495b0",
+      "entries": [
+        "0x1f3a850"
+      ]
+    },
+    {
+      "name": "func_15049688",
+      "guest_pc": "0x15049688",
+      "section": ".game",
+      "offset": "0x49688",
+      "entries": [
+        "0x1f3a860"
+      ]
+    },
+    {
+      "name": "func_150497E0",
+      "guest_pc": "0x150497e0",
+      "section": ".game",
+      "offset": "0x497e0",
+      "entries": [
+        "0x1f3a870"
+      ]
+    },
+    {
+      "name": "func_150498A4",
+      "guest_pc": "0x150498a4",
+      "section": ".game",
+      "offset": "0x498a4",
+      "entries": [
+        "0x1f3a880"
+      ]
+    },
+    {
+      "name": "func_150499A0",
+      "guest_pc": "0x150499a0",
+      "section": ".game",
+      "offset": "0x499a0",
+      "entries": [
+        "0x1f3a890"
+      ]
+    },
+    {
+      "name": "func_15049C40",
+      "guest_pc": "0x15049c40",
+      "section": ".game",
+      "offset": "0x49c40",
+      "entries": [
+        "0x1f3a8a0"
+      ]
+    },
+    {
+      "name": "func_15049CB8",
+      "guest_pc": "0x15049cb8",
+      "section": ".game",
+      "offset": "0x49cb8",
+      "entries": [
+        "0x1f3a8b0"
+      ]
+    },
+    {
+      "name": "func_15049EDC",
+      "guest_pc": "0x15049edc",
+      "section": ".game",
+      "offset": "0x49edc",
+      "entries": [
+        "0x1f3a8c0"
+      ]
+    },
+    {
+      "name": "func_1504A140",
+      "guest_pc": "0x1504a140",
+      "section": ".game",
+      "offset": "0x4a140",
+      "entries": [
+        "0x1f3a8d0"
+      ]
+    },
+    {
+      "name": "func_1504AEF4",
+      "guest_pc": "0x1504aef4",
+      "section": ".game",
+      "offset": "0x4aef4",
+      "entries": [
+        "0x1f3a940"
+      ]
+    },
+    {
+      "name": "func_1504B0FC",
+      "guest_pc": "0x1504b0fc",
+      "section": ".game",
+      "offset": "0x4b0fc",
+      "entries": [
+        "0x1f3a960"
+      ]
+    },
+    {
+      "name": "func_1504BA38",
+      "guest_pc": "0x1504ba38",
+      "section": ".game",
+      "offset": "0x4ba38",
+      "entries": [
+        "0x1f3a970"
+      ]
+    },
+    {
+      "name": "func_1504BB88",
+      "guest_pc": "0x1504bb88",
+      "section": ".game",
+      "offset": "0x4bb88",
+      "entries": [
+        "0x1f3a990"
+      ]
+    },
+    {
+      "name": "func_1504BC38",
+      "guest_pc": "0x1504bc38",
+      "section": ".game",
+      "offset": "0x4bc38",
+      "entries": [
+        "0x1f3a9a0"
+      ]
+    },
+    {
+      "name": "func_1504BE2C",
+      "guest_pc": "0x1504be2c",
+      "section": ".game",
+      "offset": "0x4be2c",
+      "entries": [
+        "0x1f3a9b0"
+      ]
+    },
+    {
+      "name": "func_1504C0E8",
+      "guest_pc": "0x1504c0e8",
+      "section": ".game",
+      "offset": "0x4c0e8",
+      "entries": [
+        "0x1f3a9e0"
+      ]
+    },
+    {
+      "name": "func_1504C854",
+      "guest_pc": "0x1504c854",
+      "section": ".game",
+      "offset": "0x4c854",
+      "entries": [
+        "0x1f3a9f0"
+      ]
+    },
+    {
+      "name": "func_1504C8BC",
+      "guest_pc": "0x1504c8bc",
+      "section": ".game",
+      "offset": "0x4c8bc",
+      "entries": [
+        "0x1f3aa00"
+      ]
+    },
+    {
+      "name": "func_1504C9E4",
+      "guest_pc": "0x1504c9e4",
+      "section": ".game",
+      "offset": "0x4c9e4",
+      "entries": [
+        "0x1f3aa10"
+      ]
+    },
+    {
+      "name": "func_1504CA60",
+      "guest_pc": "0x1504ca60",
+      "section": ".game",
+      "offset": "0x4ca60",
+      "entries": [
+        "0x1f3aa20"
+      ]
+    },
+    {
+      "name": "func_15051558",
+      "guest_pc": "0x15051558",
+      "section": ".game",
+      "offset": "0x51558",
+      "entries": [
+        "0x1f3aa50"
+      ]
+    },
+    {
+      "name": "func_15052260",
+      "guest_pc": "0x15052260",
+      "section": ".game",
+      "offset": "0x52260",
+      "entries": [
+        "0x1f3aa70"
+      ]
+    },
+    {
+      "name": "func_15052490",
+      "guest_pc": "0x15052490",
+      "section": ".game",
+      "offset": "0x52490",
+      "entries": [
+        "0x1f3aab0"
+      ]
+    },
+    {
+      "name": "func_1505250C",
+      "guest_pc": "0x1505250c",
+      "section": ".game",
+      "offset": "0x5250c",
+      "entries": [
+        "0x1f3aac0"
+      ]
+    },
+    {
+      "name": "func_15052590",
+      "guest_pc": "0x15052590",
+      "section": ".game",
+      "offset": "0x52590",
+      "entries": [
+        "0x1f3aad0"
+      ]
+    },
+    {
+      "name": "func_15052760",
+      "guest_pc": "0x15052760",
+      "section": ".game",
+      "offset": "0x52760",
+      "entries": [
+        "0x1f3aae0"
+      ]
+    },
+    {
+      "name": "func_15053430",
+      "guest_pc": "0x15053430",
+      "section": ".game",
+      "offset": "0x53430",
+      "entries": [
+        "0x1f3ab40"
+      ]
+    },
+    {
+      "name": "func_150535F4",
+      "guest_pc": "0x150535f4",
+      "section": ".game",
+      "offset": "0x535f4",
+      "entries": [
+        "0x1f3ab50"
+      ]
+    },
+    {
+      "name": "func_15054A5C",
+      "guest_pc": "0x15054a5c",
+      "section": ".game",
+      "offset": "0x54a5c",
+      "entries": [
+        "0x1f3ac00"
+      ]
+    },
+    {
+      "name": "func_15055C88",
+      "guest_pc": "0x15055c88",
+      "section": ".game",
+      "offset": "0x55c88",
+      "entries": [
+        "0x1f3ac90"
+      ]
+    },
+    {
+      "name": "func_15055E50",
+      "guest_pc": "0x15055e50",
+      "section": ".game",
+      "offset": "0x55e50",
+      "entries": [
+        "0x1f3acb0"
+      ]
+    },
+    {
+      "name": "func_15056A00",
+      "guest_pc": "0x15056a00",
+      "section": ".game",
+      "offset": "0x56a00",
+      "entries": [
+        "0x1f3ad00"
+      ]
+    },
+    {
+      "name": "func_1505841C",
+      "guest_pc": "0x1505841c",
+      "section": ".game",
+      "offset": "0x5841c",
+      "entries": [
+        "0x1f3ad20"
+      ]
+    },
+    {
+      "name": "func_150585F0",
+      "guest_pc": "0x150585f0",
+      "section": ".game",
+      "offset": "0x585f0",
+      "entries": [
+        "0x1f3ad30"
+      ]
+    },
+    {
+      "name": "func_15058EA4",
+      "guest_pc": "0x15058ea4",
+      "section": ".game",
+      "offset": "0x58ea4",
+      "entries": [
+        "0x1f3ad50"
+      ]
+    },
+    {
+      "name": "func_15059140",
+      "guest_pc": "0x15059140",
+      "section": ".game",
+      "offset": "0x59140",
+      "entries": [
+        "0x1f3ad70"
+      ]
+    },
+    {
+      "name": "func_150599C8",
+      "guest_pc": "0x150599c8",
+      "section": ".game",
+      "offset": "0x599c8",
+      "entries": [
+        "0x1f3adc0"
+      ]
+    },
+    {
+      "name": "func_15059B54",
+      "guest_pc": "0x15059b54",
+      "section": ".game",
+      "offset": "0x59b54",
+      "entries": [
+        "0x1f3add0"
+      ]
+    },
+    {
+      "name": "func_15059C84",
+      "guest_pc": "0x15059c84",
+      "section": ".game",
+      "offset": "0x59c84",
+      "entries": [
+        "0x1f3ade0"
+      ]
+    },
+    {
+      "name": "func_1505A184",
+      "guest_pc": "0x1505a184",
+      "section": ".game",
+      "offset": "0x5a184",
+      "entries": [
+        "0x1f3adf0"
+      ]
+    },
+    {
+      "name": "func_1505A250",
+      "guest_pc": "0x1505a250",
+      "section": ".game",
+      "offset": "0x5a250",
+      "entries": [
+        "0x1f3ae00"
+      ]
+    },
+    {
+      "name": "func_1505A3A8",
+      "guest_pc": "0x1505a3a8",
+      "section": ".game",
+      "offset": "0x5a3a8",
+      "entries": [
+        "0x1f3ae10"
+      ]
+    },
+    {
+      "name": "func_1505A5CC",
+      "guest_pc": "0x1505a5cc",
+      "section": ".game",
+      "offset": "0x5a5cc",
+      "entries": [
+        "0x1f3ae20"
+      ]
+    },
+    {
+      "name": "func_1505A630",
+      "guest_pc": "0x1505a630",
+      "section": ".game",
+      "offset": "0x5a630",
+      "entries": [
+        "0x1f3ae30"
+      ]
+    },
+    {
+      "name": "func_1505A6F8",
+      "guest_pc": "0x1505a6f8",
+      "section": ".game",
+      "offset": "0x5a6f8",
+      "entries": [
+        "0x1f3ae40"
+      ]
+    },
+    {
+      "name": "func_1505A72C",
+      "guest_pc": "0x1505a72c",
+      "section": ".game",
+      "offset": "0x5a72c",
+      "entries": [
+        "0x1f3ae50"
+      ]
+    },
+    {
+      "name": "func_1505A770",
+      "guest_pc": "0x1505a770",
+      "section": ".game",
+      "offset": "0x5a770",
+      "entries": [
+        "0x1f3ae60"
+      ]
+    },
+    {
+      "name": "func_1505B5F8",
+      "guest_pc": "0x1505b5f8",
+      "section": ".game",
+      "offset": "0x5b5f8",
+      "entries": [
+        "0x1f3ae80"
+      ]
+    },
+    {
+      "name": "func_1505C1A4",
+      "guest_pc": "0x1505c1a4",
+      "section": ".game",
+      "offset": "0x5c1a4",
+      "entries": [
+        "0x1f3aeb0"
+      ]
+    },
+    {
+      "name": "func_1505C1E4",
+      "guest_pc": "0x1505c1e4",
+      "section": ".game",
+      "offset": "0x5c1e4",
+      "entries": [
+        "0x1f3aec0"
+      ]
+    },
+    {
+      "name": "func_1505D34C",
+      "guest_pc": "0x1505d34c",
+      "section": ".game",
+      "offset": "0x5d34c",
+      "entries": [
+        "0x1f3af10"
+      ]
+    },
+    {
+      "name": "func_1505D408",
+      "guest_pc": "0x1505d408",
+      "section": ".game",
+      "offset": "0x5d408",
+      "entries": [
+        "0x1f3af20"
+      ]
+    },
+    {
+      "name": "func_1505D5D0",
+      "guest_pc": "0x1505d5d0",
+      "section": ".game",
+      "offset": "0x5d5d0",
+      "entries": [
+        "0x1f3af30"
+      ]
+    },
+    {
+      "name": "func_1505DFDC",
+      "guest_pc": "0x1505dfdc",
+      "section": ".game",
+      "offset": "0x5dfdc",
+      "entries": [
+        "0x1f3af80"
+      ]
+    },
+    {
+      "name": "func_1505E650",
+      "guest_pc": "0x1505e650",
+      "section": ".game",
+      "offset": "0x5e650",
+      "entries": [
+        "0x1f3afb0"
+      ]
+    },
+    {
+      "name": "func_1505E7CC",
+      "guest_pc": "0x1505e7cc",
+      "section": ".game",
+      "offset": "0x5e7cc",
+      "entries": [
+        "0x1f3afc0"
+      ]
+    },
+    {
+      "name": "func_1505E874",
+      "guest_pc": "0x1505e874",
+      "section": ".game",
+      "offset": "0x5e874",
+      "entries": [
+        "0x1f3afd0"
+      ]
+    },
+    {
+      "name": "func_1505F188",
+      "guest_pc": "0x1505f188",
+      "section": ".game",
+      "offset": "0x5f188",
+      "entries": [
+        "0x1f3b030"
+      ]
+    },
+    {
+      "name": "func_1505F298",
+      "guest_pc": "0x1505f298",
+      "section": ".game",
+      "offset": "0x5f298",
+      "entries": [
+        "0x1f3b040"
+      ]
+    },
+    {
+      "name": "func_1506045C",
+      "guest_pc": "0x1506045c",
+      "section": ".game",
+      "offset": "0x6045c",
+      "entries": [
+        "0x1f3b050"
+      ]
+    },
+    {
+      "name": "func_15060778",
+      "guest_pc": "0x15060778",
+      "section": ".game",
+      "offset": "0x60778",
+      "entries": [
+        "0x1f3b060"
+      ]
+    },
+    {
+      "name": "func_15060A30",
+      "guest_pc": "0x15060a30",
+      "section": ".game",
+      "offset": "0x60a30",
+      "entries": [
+        "0x1f3b070"
+      ]
+    },
+    {
+      "name": "func_15060A9C",
+      "guest_pc": "0x15060a9c",
+      "section": ".game",
+      "offset": "0x60a9c",
+      "entries": [
+        "0x1f3b080"
+      ]
+    },
+    {
+      "name": "func_15060B70",
+      "guest_pc": "0x15060b70",
+      "section": ".game",
+      "offset": "0x60b70",
+      "entries": [
+        "0x1f3b0a0"
+      ]
+    },
+    {
+      "name": "func_15060BA4",
+      "guest_pc": "0x15060ba4",
+      "section": ".game",
+      "offset": "0x60ba4",
+      "entries": [
+        "0x1f3b0b0"
+      ]
+    },
+    {
+      "name": "func_150615DC",
+      "guest_pc": "0x150615dc",
+      "section": ".game",
+      "offset": "0x615dc",
+      "entries": [
+        "0x1f3b100"
+      ]
+    },
+    {
+      "name": "func_1506160C",
+      "guest_pc": "0x1506160c",
+      "section": ".game",
+      "offset": "0x6160c",
+      "entries": [
+        "0x1f3b110"
+      ]
+    },
+    {
+      "name": "func_150617BC",
+      "guest_pc": "0x150617bc",
+      "section": ".game",
+      "offset": "0x617bc",
+      "entries": [
+        "0x1f3b120"
+      ]
+    },
+    {
+      "name": "func_1506196C",
+      "guest_pc": "0x1506196c",
+      "section": ".game",
+      "offset": "0x6196c",
+      "entries": [
+        "0x1f3b130"
+      ]
+    },
+    {
+      "name": "func_150627D4",
+      "guest_pc": "0x150627d4",
+      "section": ".game",
+      "offset": "0x627d4",
+      "entries": [
+        "0x1f3b180"
+      ]
+    },
+    {
+      "name": "func_15062BDC",
+      "guest_pc": "0x15062bdc",
+      "section": ".game",
+      "offset": "0x62bdc",
+      "entries": [
+        "0x1f3b1e0"
+      ]
+    },
+    {
+      "name": "func_15062D10",
+      "guest_pc": "0x15062d10",
+      "section": ".game",
+      "offset": "0x62d10",
+      "entries": [
+        "0x1f3b1f0"
+      ]
+    },
+    {
+      "name": "func_15062FC0",
+      "guest_pc": "0x15062fc0",
+      "section": ".game",
+      "offset": "0x62fc0",
+      "entries": [
+        "0x1f3b210"
+      ]
+    },
+    {
+      "name": "func_15063628",
+      "guest_pc": "0x15063628",
+      "section": ".game",
+      "offset": "0x63628",
+      "entries": [
+        "0x1f3b280"
+      ]
+    },
+    {
+      "name": "func_15063A38",
+      "guest_pc": "0x15063a38",
+      "section": ".game",
+      "offset": "0x63a38",
+      "entries": [
+        "0x1f3b2c0"
+      ]
+    },
+    {
+      "name": "func_15063E84",
+      "guest_pc": "0x15063e84",
+      "section": ".game",
+      "offset": "0x63e84",
+      "entries": [
+        "0x1f3b2f0"
+      ]
+    },
+    {
+      "name": "func_15063FA0",
+      "guest_pc": "0x15063fa0",
+      "section": ".game",
+      "offset": "0x63fa0",
+      "entries": [
+        "0x1f3b300"
+      ]
+    },
+    {
+      "name": "func_150641D8",
+      "guest_pc": "0x150641d8",
+      "section": ".game",
+      "offset": "0x641d8",
+      "entries": [
+        "0x1f3b310"
+      ]
+    },
+    {
+      "name": "func_1506AC8C",
+      "guest_pc": "0x1506ac8c",
+      "section": ".game",
+      "offset": "0x6ac8c",
+      "entries": [
+        "0x1f3b460"
+      ]
+    },
+    {
+      "name": "func_1506AD30",
+      "guest_pc": "0x1506ad30",
+      "section": ".game",
+      "offset": "0x6ad30",
+      "entries": [
+        "0x1f3b470"
+      ]
+    },
+    {
+      "name": "func_1506AF74",
+      "guest_pc": "0x1506af74",
+      "section": ".game",
+      "offset": "0x6af74",
+      "entries": [
+        "0x1f3b480"
+      ]
+    },
+    {
+      "name": "func_1506B100",
+      "guest_pc": "0x1506b100",
+      "section": ".game",
+      "offset": "0x6b100",
+      "entries": [
+        "0x1f3b4d0"
+      ]
+    },
+    {
+      "name": "func_1506D538",
+      "guest_pc": "0x1506d538",
+      "section": ".game",
+      "offset": "0x6d538",
+      "entries": [
+        "0x1f3b860"
+      ]
+    },
+    {
+      "name": "func_1506E46C",
+      "guest_pc": "0x1506e46c",
+      "section": ".game",
+      "offset": "0x6e46c",
+      "entries": [
+        "0x1f3ba40"
+      ]
+    },
+    {
+      "name": "func_1506E5FC",
+      "guest_pc": "0x1506e5fc",
+      "section": ".game",
+      "offset": "0x6e5fc",
+      "entries": [
+        "0x1f3ba50"
+      ]
+    },
+    {
+      "name": "func_1506E6FC",
+      "guest_pc": "0x1506e6fc",
+      "section": ".game",
+      "offset": "0x6e6fc",
+      "entries": [
+        "0x1f3ba90"
+      ]
+    },
+    {
+      "name": "func_1506E8D8",
+      "guest_pc": "0x1506e8d8",
+      "section": ".game",
+      "offset": "0x6e8d8",
+      "entries": [
+        "0x1f3bb00"
+      ]
+    },
+    {
+      "name": "func_1506E9D8",
+      "guest_pc": "0x1506e9d8",
+      "section": ".game",
+      "offset": "0x6e9d8",
+      "entries": [
+        "0x1f3bb40"
+      ]
+    },
+    {
+      "name": "func_15071D38",
+      "guest_pc": "0x15071d38",
+      "section": ".game",
+      "offset": "0x71d38",
+      "entries": [
+        "0x1f3c2a0"
+      ]
+    },
+    {
+      "name": "func_150721E8",
+      "guest_pc": "0x150721e8",
+      "section": ".game",
+      "offset": "0x721e8",
+      "entries": [
+        "0x1f3c380"
+      ]
+    },
+    {
+      "name": "func_15073F1C",
+      "guest_pc": "0x15073f1c",
+      "section": ".game",
+      "offset": "0x73f1c",
+      "entries": [
+        "0x1f3c6f0"
+      ]
+    },
+    {
+      "name": "func_15075400",
+      "guest_pc": "0x15075400",
+      "section": ".game",
+      "offset": "0x75400",
+      "entries": [
+        "0x1f3c910"
+      ]
+    },
+    {
+      "name": "func_15075548",
+      "guest_pc": "0x15075548",
+      "section": ".game",
+      "offset": "0x75548",
+      "entries": [
+        "0x1f3c930"
+      ]
+    },
+    {
+      "name": "func_15075F40",
+      "guest_pc": "0x15075f40",
+      "section": ".game",
+      "offset": "0x75f40",
+      "entries": [
+        "0x1f3caa0"
+      ]
+    },
+    {
+      "name": "func_1507BB28",
+      "guest_pc": "0x1507bb28",
+      "section": ".game",
+      "offset": "0x7bb28",
+      "entries": [
+        "0x1f3d620"
+      ]
+    },
+    {
+      "name": "func_1507BC14",
+      "guest_pc": "0x1507bc14",
+      "section": ".game",
+      "offset": "0x7bc14",
+      "entries": [
+        "0x1f3d630"
+      ]
+    },
+    {
+      "name": "func_1507C324",
+      "guest_pc": "0x1507c324",
+      "section": ".game",
+      "offset": "0x7c324",
+      "entries": [
+        "0x1f3d660"
+      ]
+    },
+    {
+      "name": "func_1507C3E0",
+      "guest_pc": "0x1507c3e0",
+      "section": ".game",
+      "offset": "0x7c3e0",
+      "entries": [
+        "0x1f3d680"
+      ]
+    },
+    {
+      "name": "func_1507C8E0",
+      "guest_pc": "0x1507c8e0",
+      "section": ".game",
+      "offset": "0x7c8e0",
+      "entries": [
+        "0x1f3d690"
+      ]
+    },
+    {
+      "name": "func_1507DE4C",
+      "guest_pc": "0x1507de4c",
+      "section": ".game",
+      "offset": "0x7de4c",
+      "entries": [
+        "0x1f3d740"
+      ]
+    },
+    {
+      "name": "func_1507DFE4",
+      "guest_pc": "0x1507dfe4",
+      "section": ".game",
+      "offset": "0x7dfe4",
+      "entries": [
+        "0x1f3d760"
+      ]
+    },
+    {
+      "name": "func_1507E114",
+      "guest_pc": "0x1507e114",
+      "section": ".game",
+      "offset": "0x7e114",
+      "entries": [
+        "0x1f3d770"
+      ]
+    },
+    {
+      "name": "func_1507E1D0",
+      "guest_pc": "0x1507e1d0",
+      "section": ".game",
+      "offset": "0x7e1d0",
+      "entries": [
+        "0x1f3d780"
+      ]
+    },
+    {
+      "name": "func_1507E3C0",
+      "guest_pc": "0x1507e3c0",
+      "section": ".game",
+      "offset": "0x7e3c0",
+      "entries": [
+        "0x1f3d7a0"
+      ]
+    },
+    {
+      "name": "func_1507E73C",
+      "guest_pc": "0x1507e73c",
+      "section": ".game",
+      "offset": "0x7e73c",
+      "entries": [
+        "0x1f3d7e0"
+      ]
+    },
+    {
+      "name": "func_1507E7E4",
+      "guest_pc": "0x1507e7e4",
+      "section": ".game",
+      "offset": "0x7e7e4",
+      "entries": [
+        "0x1f3d7f0"
+      ]
+    },
+    {
+      "name": "func_1507E908",
+      "guest_pc": "0x1507e908",
+      "section": ".game",
+      "offset": "0x7e908",
+      "entries": [
+        "0x1f3d800"
+      ]
+    },
+    {
+      "name": "func_1507E9E8",
+      "guest_pc": "0x1507e9e8",
+      "section": ".game",
+      "offset": "0x7e9e8",
+      "entries": [
+        "0x1f3d820"
+      ]
+    },
+    {
+      "name": "func_1507EABC",
+      "guest_pc": "0x1507eabc",
+      "section": ".game",
+      "offset": "0x7eabc",
+      "entries": [
+        "0x1f3d850"
+      ]
+    },
+    {
+      "name": "func_1507EB2C",
+      "guest_pc": "0x1507eb2c",
+      "section": ".game",
+      "offset": "0x7eb2c",
+      "entries": [
+        "0x1f3d860"
+      ]
+    },
+    {
+      "name": "func_1507EB4C",
+      "guest_pc": "0x1507eb4c",
+      "section": ".game",
+      "offset": "0x7eb4c",
+      "entries": [
+        "0x1f3d870"
+      ]
+    },
+    {
+      "name": "func_1507EB80",
+      "guest_pc": "0x1507eb80",
+      "section": ".game",
+      "offset": "0x7eb80",
+      "entries": [
+        "0x1f3d880"
+      ]
+    },
+    {
+      "name": "func_1507EBB8",
+      "guest_pc": "0x1507ebb8",
+      "section": ".game",
+      "offset": "0x7ebb8",
+      "entries": [
+        "0x1f3d890"
+      ]
+    },
+    {
+      "name": "func_1507EC38",
+      "guest_pc": "0x1507ec38",
+      "section": ".game",
+      "offset": "0x7ec38",
+      "entries": [
+        "0x1f3d8a0"
+      ]
+    },
+    {
+      "name": "func_1507EE58",
+      "guest_pc": "0x1507ee58",
+      "section": ".game",
+      "offset": "0x7ee58",
+      "entries": [
+        "0x1f3d8b0"
+      ]
+    },
+    {
+      "name": "func_1507EEF4",
+      "guest_pc": "0x1507eef4",
+      "section": ".game",
+      "offset": "0x7eef4",
+      "entries": [
+        "0x1f3d8d0"
+      ]
+    },
+    {
+      "name": "func_1507EFA0",
+      "guest_pc": "0x1507efa0",
+      "section": ".game",
+      "offset": "0x7efa0",
+      "entries": [
+        "0x1f3d8e0"
+      ]
+    },
+    {
+      "name": "func_1507F4C0",
+      "guest_pc": "0x1507f4c0",
+      "section": ".game",
+      "offset": "0x7f4c0",
+      "entries": [
+        "0x1f3d910"
+      ]
+    },
+    {
+      "name": "func_1507F640",
+      "guest_pc": "0x1507f640",
+      "section": ".game",
+      "offset": "0x7f640",
+      "entries": [
+        "0x1f3d930"
+      ]
+    },
+    {
+      "name": "func_1507FEA0",
+      "guest_pc": "0x1507fea0",
+      "section": ".game",
+      "offset": "0x7fea0",
+      "entries": [
+        "0x1f3d950"
+      ]
+    },
+    {
+      "name": "func_1507FF94",
+      "guest_pc": "0x1507ff94",
+      "section": ".game",
+      "offset": "0x7ff94",
+      "entries": [
+        "0x1f3d960"
+      ]
+    },
+    {
+      "name": "func_15080200",
+      "guest_pc": "0x15080200",
+      "section": ".game",
+      "offset": "0x80200",
+      "entries": [
+        "0x1f3d980"
+      ]
+    },
+    {
+      "name": "func_15080430",
+      "guest_pc": "0x15080430",
+      "section": ".game",
+      "offset": "0x80430",
+      "entries": [
+        "0x1f3d9b0"
+      ]
+    },
+    {
+      "name": "func_15080500",
+      "guest_pc": "0x15080500",
+      "section": ".game",
+      "offset": "0x80500",
+      "entries": [
+        "0x1f3d9c0"
+      ]
+    },
+    {
+      "name": "func_15080828",
+      "guest_pc": "0x15080828",
+      "section": ".game",
+      "offset": "0x80828",
+      "entries": [
+        "0x1f3da30"
+      ]
+    },
+    {
+      "name": "func_15080BE8",
+      "guest_pc": "0x15080be8",
+      "section": ".game",
+      "offset": "0x80be8",
+      "entries": [
+        "0x1f3da40"
+      ]
+    },
+    {
+      "name": "func_15080C64",
+      "guest_pc": "0x15080c64",
+      "section": ".game",
+      "offset": "0x80c64",
+      "entries": [
+        "0x1f3da50"
+      ]
+    },
+    {
+      "name": "func_15080CF4",
+      "guest_pc": "0x15080cf4",
+      "section": ".game",
+      "offset": "0x80cf4",
+      "entries": [
+        "0x1f3da60"
+      ]
+    },
+    {
+      "name": "func_1508108C",
+      "guest_pc": "0x1508108c",
+      "section": ".game",
+      "offset": "0x8108c",
+      "entries": [
+        "0x1f3da80"
+      ]
+    },
+    {
+      "name": "func_1508114C",
+      "guest_pc": "0x1508114c",
+      "section": ".game",
+      "offset": "0x8114c",
+      "entries": [
+        "0x1f3da90"
+      ]
+    },
+    {
+      "name": "func_15081C20",
+      "guest_pc": "0x15081c20",
+      "section": ".game",
+      "offset": "0x81c20",
+      "entries": [
+        "0x1f3dac0"
+      ]
+    },
+    {
+      "name": "func_15081E0C",
+      "guest_pc": "0x15081e0c",
+      "section": ".game",
+      "offset": "0x81e0c",
+      "entries": [
+        "0x1f3dad0"
+      ]
+    },
+    {
+      "name": "func_1508295C",
+      "guest_pc": "0x1508295c",
+      "section": ".game",
+      "offset": "0x8295c",
+      "entries": [
+        "0x1f3db00"
+      ]
+    },
+    {
+      "name": "func_150829D8",
+      "guest_pc": "0x150829d8",
+      "section": ".game",
+      "offset": "0x829d8",
+      "entries": [
+        "0x1f3db10"
+      ]
+    },
+    {
+      "name": "func_150832AC",
+      "guest_pc": "0x150832ac",
+      "section": ".game",
+      "offset": "0x832ac",
+      "entries": [
+        "0x1f3db30"
+      ]
+    },
+    {
+      "name": "func_15083384",
+      "guest_pc": "0x15083384",
+      "section": ".game",
+      "offset": "0x83384",
+      "entries": [
+        "0x1f3db40"
+      ]
+    },
+    {
+      "name": "func_15083568",
+      "guest_pc": "0x15083568",
+      "section": ".game",
+      "offset": "0x83568",
+      "entries": [
+        "0x1f3db50"
+      ]
+    },
+    {
+      "name": "func_150838EC",
+      "guest_pc": "0x150838ec",
+      "section": ".game",
+      "offset": "0x838ec",
+      "entries": [
+        "0x1f3db80"
+      ]
+    },
+    {
+      "name": "func_150839B8",
+      "guest_pc": "0x150839b8",
+      "section": ".game",
+      "offset": "0x839b8",
+      "entries": [
+        "0x1f3db90"
+      ]
+    },
+    {
+      "name": "func_15083DA0",
+      "guest_pc": "0x15083da0",
+      "section": ".game",
+      "offset": "0x83da0",
+      "entries": [
+        "0x1f3dbb0"
+      ]
+    },
+    {
+      "name": "func_15083E0C",
+      "guest_pc": "0x15083e0c",
+      "section": ".game",
+      "offset": "0x83e0c",
+      "entries": [
+        "0x1f3dbc0"
+      ]
+    },
+    {
+      "name": "func_1508434C",
+      "guest_pc": "0x1508434c",
+      "section": ".game",
+      "offset": "0x8434c",
+      "entries": [
+        "0x1f3dc10"
+      ]
+    },
+    {
+      "name": "func_150843AC",
+      "guest_pc": "0x150843ac",
+      "section": ".game",
+      "offset": "0x843ac",
+      "entries": [
+        "0x1f3dc20"
+      ]
+    },
+    {
+      "name": "func_15084488",
+      "guest_pc": "0x15084488",
+      "section": ".game",
+      "offset": "0x84488",
+      "entries": [
+        "0x1f3dc30"
+      ]
+    },
+    {
+      "name": "func_150849A0",
+      "guest_pc": "0x150849a0",
+      "section": ".game",
+      "offset": "0x849a0",
+      "entries": [
+        "0x1f3dc50"
+      ]
+    },
+    {
+      "name": "func_150849CC",
+      "guest_pc": "0x150849cc",
+      "section": ".game",
+      "offset": "0x849cc",
+      "entries": [
+        "0x1f3dc60"
+      ]
+    },
+    {
+      "name": "func_15084C30",
+      "guest_pc": "0x15084c30",
+      "section": ".game",
+      "offset": "0x84c30",
+      "entries": [
+        "0x1f3dc80"
+      ]
+    },
+    {
+      "name": "func_15084CB0",
+      "guest_pc": "0x15084cb0",
+      "section": ".game",
+      "offset": "0x84cb0",
+      "entries": [
+        "0x1f3dc90"
+      ]
+    },
+    {
+      "name": "func_15084D00",
+      "guest_pc": "0x15084d00",
+      "section": ".game",
+      "offset": "0x84d00",
+      "entries": [
+        "0x1f3dca0"
+      ]
+    },
+    {
+      "name": "func_15085410",
+      "guest_pc": "0x15085410",
+      "section": ".game",
+      "offset": "0x85410",
+      "entries": [
+        "0x1f3dcc0"
+      ]
+    },
+    {
+      "name": "func_15085420",
+      "guest_pc": "0x15085420",
+      "section": ".game",
+      "offset": "0x85420",
+      "entries": [
+        "0x1f3dcd0"
+      ]
+    },
+    {
+      "name": "func_15085710",
+      "guest_pc": "0x15085710",
+      "section": ".game",
+      "offset": "0x85710",
+      "entries": [
+        "0x1f3dcf0"
+      ]
+    },
+    {
+      "name": "func_150859AC",
+      "guest_pc": "0x150859ac",
+      "section": ".game",
+      "offset": "0x859ac",
+      "entries": [
+        "0x1f3dd00"
+      ]
+    },
+    {
+      "name": "func_15085B70",
+      "guest_pc": "0x15085b70",
+      "section": ".game",
+      "offset": "0x85b70",
+      "entries": [
+        "0x1f3dd20"
+      ]
+    },
+    {
+      "name": "func_15085DA8",
+      "guest_pc": "0x15085da8",
+      "section": ".game",
+      "offset": "0x85da8",
+      "entries": [
+        "0x1f3dd40"
+      ]
+    },
+    {
+      "name": "func_15085DF8",
+      "guest_pc": "0x15085df8",
+      "section": ".game",
+      "offset": "0x85df8",
+      "entries": [
+        "0x1f3dd50"
+      ]
+    },
+    {
+      "name": "func_15086098",
+      "guest_pc": "0x15086098",
+      "section": ".game",
+      "offset": "0x86098",
+      "entries": [
+        "0x1f3dd60"
+      ]
+    },
+    {
+      "name": "func_15086364",
+      "guest_pc": "0x15086364",
+      "section": ".game",
+      "offset": "0x86364",
+      "entries": [
+        "0x1f3dd70"
+      ]
+    },
+    {
+      "name": "func_15086CBC",
+      "guest_pc": "0x15086cbc",
+      "section": ".game",
+      "offset": "0x86cbc",
+      "entries": [
+        "0x1f3dda0"
+      ]
+    },
+    {
+      "name": "func_15086D48",
+      "guest_pc": "0x15086d48",
+      "section": ".game",
+      "offset": "0x86d48",
+      "entries": [
+        "0x1f3ddb0"
+      ]
+    },
+    {
+      "name": "func_15086D94",
+      "guest_pc": "0x15086d94",
+      "section": ".game",
+      "offset": "0x86d94",
+      "entries": [
+        "0x1f3ddc0"
+      ]
+    },
+    {
+      "name": "func_15087E54",
+      "guest_pc": "0x15087e54",
+      "section": ".game",
+      "offset": "0x87e54",
+      "entries": [
+        "0x1f3de10"
+      ]
+    },
+    {
+      "name": "func_15088780",
+      "guest_pc": "0x15088780",
+      "section": ".game",
+      "offset": "0x88780",
+      "entries": [
+        "0x1f3df00"
+      ]
+    },
+    {
+      "name": "func_15088824",
+      "guest_pc": "0x15088824",
+      "section": ".game",
+      "offset": "0x88824",
+      "entries": [
+        "0x1f3df20"
+      ]
+    },
+    {
+      "name": "func_15088A08",
+      "guest_pc": "0x15088a08",
+      "section": ".game",
+      "offset": "0x88a08",
+      "entries": [
+        "0x1f3df40"
+      ]
+    },
+    {
+      "name": "func_15088D58",
+      "guest_pc": "0x15088d58",
+      "section": ".game",
+      "offset": "0x88d58",
+      "entries": [
+        "0x1f3df50"
+      ]
+    },
+    {
+      "name": "func_15088F30",
+      "guest_pc": "0x15088f30",
+      "section": ".game",
+      "offset": "0x88f30",
+      "entries": [
+        "0x1f3df60"
+      ]
+    },
+    {
+      "name": "func_150891E8",
+      "guest_pc": "0x150891e8",
+      "section": ".game",
+      "offset": "0x891e8",
+      "entries": [
+        "0x1f3df80"
+      ]
+    },
+    {
+      "name": "func_150896EC",
+      "guest_pc": "0x150896ec",
+      "section": ".game",
+      "offset": "0x896ec",
+      "entries": [
+        "0x1f3df90"
+      ]
+    },
+    {
+      "name": "func_1508B20C",
+      "guest_pc": "0x1508b20c",
+      "section": ".game",
+      "offset": "0x8b20c",
+      "entries": [
+        "0x1f3e010"
+      ]
+    },
+    {
+      "name": "func_1508B2A8",
+      "guest_pc": "0x1508b2a8",
+      "section": ".game",
+      "offset": "0x8b2a8",
+      "entries": [
+        "0x1f3e020"
+      ]
+    },
+    {
+      "name": "func_1508E780",
+      "guest_pc": "0x1508e780",
+      "section": ".game",
+      "offset": "0x8e780",
+      "entries": [
+        "0x1f3e130"
+      ]
+    },
+    {
+      "name": "func_1508EE0C",
+      "guest_pc": "0x1508ee0c",
+      "section": ".game",
+      "offset": "0x8ee0c",
+      "entries": [
+        "0x1f3e1a0"
+      ]
+    },
+    {
+      "name": "func_1508F060",
+      "guest_pc": "0x1508f060",
+      "section": ".game",
+      "offset": "0x8f060",
+      "entries": [
+        "0x1f3e1c0"
+      ]
+    },
+    {
+      "name": "func_1508F7BC",
+      "guest_pc": "0x1508f7bc",
+      "section": ".game",
+      "offset": "0x8f7bc",
+      "entries": [
+        "0x1f3e1f0"
+      ]
+    },
+    {
+      "name": "func_1508F9C4",
+      "guest_pc": "0x1508f9c4",
+      "section": ".game",
+      "offset": "0x8f9c4",
+      "entries": [
+        "0x1f3e200"
+      ]
+    },
+    {
+      "name": "func_15091534",
+      "guest_pc": "0x15091534",
+      "section": ".game",
+      "offset": "0x91534",
+      "entries": [
+        "0x1f3e270"
+      ]
+    },
+    {
+      "name": "func_150916B4",
+      "guest_pc": "0x150916b4",
+      "section": ".game",
+      "offset": "0x916b4",
+      "entries": [
+        "0x1f3e280"
+      ]
+    },
+    {
+      "name": "func_15093818",
+      "guest_pc": "0x15093818",
+      "section": ".game",
+      "offset": "0x93818",
+      "entries": [
+        "0x1f3e2a0"
+      ]
+    },
+    {
+      "name": "func_15094AB8",
+      "guest_pc": "0x15094ab8",
+      "section": ".game",
+      "offset": "0x94ab8",
+      "entries": [
+        "0x1f3e300"
+      ]
+    },
+    {
+      "name": "func_15094F70",
+      "guest_pc": "0x15094f70",
+      "section": ".game",
+      "offset": "0x94f70",
+      "entries": [
+        "0x1f3e330"
+      ]
+    },
+    {
+      "name": "func_15095760",
+      "guest_pc": "0x15095760",
+      "section": ".game",
+      "offset": "0x95760",
+      "entries": [
+        "0x1f3e380"
+      ]
+    },
+    {
+      "name": "func_15096934",
+      "guest_pc": "0x15096934",
+      "section": ".game",
+      "offset": "0x96934",
+      "entries": [
+        "0x1f3e400"
+      ]
+    },
+    {
+      "name": "func_150969A0",
+      "guest_pc": "0x150969a0",
+      "section": ".game",
+      "offset": "0x969a0",
+      "entries": [
+        "0x1f3e420"
+      ]
+    },
+    {
+      "name": "func_15096A68",
+      "guest_pc": "0x15096a68",
+      "section": ".game",
+      "offset": "0x96a68",
+      "entries": [
+        "0x1f3e430"
+      ]
+    },
+    {
+      "name": "func_1509B570",
+      "guest_pc": "0x1509b570",
+      "section": ".game",
+      "offset": "0x9b570",
+      "entries": [
+        "0x1f3e4d0"
+      ]
+    },
+    {
+      "name": "func_1509B5AC",
+      "guest_pc": "0x1509b5ac",
+      "section": ".game",
+      "offset": "0x9b5ac",
+      "entries": [
+        "0x1f3e4e0"
+      ]
+    },
+    {
+      "name": "func_1509B704",
+      "guest_pc": "0x1509b704",
+      "section": ".game",
+      "offset": "0x9b704",
+      "entries": [
+        "0x1f3e4f0"
+      ]
+    },
+    {
+      "name": "func_1509BBA0",
+      "guest_pc": "0x1509bba0",
+      "section": ".game",
+      "offset": "0x9bba0",
+      "entries": [
+        "0x1f3e550"
+      ]
+    },
+    {
+      "name": "func_1509BE40",
+      "guest_pc": "0x1509be40",
+      "section": ".game",
+      "offset": "0x9be40",
+      "entries": [
+        "0x1f3e560"
+      ]
+    },
+    {
+      "name": "func_1509BFB0",
+      "guest_pc": "0x1509bfb0",
+      "section": ".game",
+      "offset": "0x9bfb0",
+      "entries": [
+        "0x1f3e570"
+      ]
+    },
+    {
+      "name": "func_1509C2A4",
+      "guest_pc": "0x1509c2a4",
+      "section": ".game",
+      "offset": "0x9c2a4",
+      "entries": [
+        "0x1f3e5a0"
+      ]
+    },
+    {
+      "name": "func_1509C3A0",
+      "guest_pc": "0x1509c3a0",
+      "section": ".game",
+      "offset": "0x9c3a0",
+      "entries": [
+        "0x1f3e5b0"
+      ]
+    },
+    {
+      "name": "func_150A1040",
+      "guest_pc": "0x150a1040",
+      "section": ".game",
+      "offset": "0xa1040",
+      "entries": [
+        "0x1f3ea00"
+      ]
+    },
+    {
+      "name": "func_150A104C",
+      "guest_pc": "0x150a104c",
+      "section": ".game",
+      "offset": "0xa104c",
+      "entries": [
+        "0x1f3ea10"
+      ]
+    },
+    {
+      "name": "func_150A1DA0",
+      "guest_pc": "0x150a1da0",
+      "section": ".game",
+      "offset": "0xa1da0",
+      "entries": [
+        "0x1f3ea30"
+      ]
+    },
+    {
+      "name": "func_150A23E4",
+      "guest_pc": "0x150a23e4",
+      "section": ".game",
+      "offset": "0xa23e4",
+      "entries": [
+        "0x1f3ea40"
+      ]
+    },
+    {
+      "name": "func_150A24C0",
+      "guest_pc": "0x150a24c0",
+      "section": ".game",
+      "offset": "0xa24c0",
+      "entries": [
+        "0x1f3ea50"
+      ]
+    },
+    {
+      "name": "func_150A25D4",
+      "guest_pc": "0x150a25d4",
+      "section": ".game",
+      "offset": "0xa25d4",
+      "entries": [
+        "0x1f3ea60"
+      ]
+    },
+    {
+      "name": "func_150A278C",
+      "guest_pc": "0x150a278c",
+      "section": ".game",
+      "offset": "0xa278c",
+      "entries": [
+        "0x1f3ea70"
+      ]
+    },
+    {
+      "name": "func_150A2CA4",
+      "guest_pc": "0x150a2ca4",
+      "section": ".game",
+      "offset": "0xa2ca4",
+      "entries": [
+        "0x1f3eac0"
+      ]
+    },
+    {
+      "name": "func_150A2D84",
+      "guest_pc": "0x150a2d84",
+      "section": ".game",
+      "offset": "0xa2d84",
+      "entries": [
+        "0x1f3ead0"
+      ]
+    },
+    {
+      "name": "func_150A2E4C",
+      "guest_pc": "0x150a2e4c",
+      "section": ".game",
+      "offset": "0xa2e4c",
+      "entries": [
+        "0x1f3eae0"
+      ]
+    },
+    {
+      "name": "func_150A2FA4",
+      "guest_pc": "0x150a2fa4",
+      "section": ".game",
+      "offset": "0xa2fa4",
+      "entries": [
+        "0x1f3eb00"
+      ]
+    },
+    {
+      "name": "func_150A3194",
+      "guest_pc": "0x150a3194",
+      "section": ".game",
+      "offset": "0xa3194",
+      "entries": [
+        "0x1f3eb20"
+      ]
+    },
+    {
+      "name": "func_150A3330",
+      "guest_pc": "0x150a3330",
+      "section": ".game",
+      "offset": "0xa3330",
+      "entries": [
+        "0x1f3eb40"
+      ]
+    },
+    {
+      "name": "func_150A3A70",
+      "guest_pc": "0x150a3a70",
+      "section": ".game",
+      "offset": "0xa3a70",
+      "entries": [
+        "0x1f3eb90"
+      ]
+    },
+    {
+      "name": "func_150A3BAC",
+      "guest_pc": "0x150a3bac",
+      "section": ".game",
+      "offset": "0xa3bac",
+      "entries": [
+        "0x1f3ebc0"
+      ]
+    },
+    {
+      "name": "func_150A3FC4",
+      "guest_pc": "0x150a3fc4",
+      "section": ".game",
+      "offset": "0xa3fc4",
+      "entries": [
+        "0x1f3ec10"
+      ]
+    },
+    {
+      "name": "func_150A43E0",
+      "guest_pc": "0x150a43e0",
+      "section": ".game",
+      "offset": "0xa43e0",
+      "entries": [
+        "0x1f3ec50"
+      ]
+    },
+    {
+      "name": "func_150A44F0",
+      "guest_pc": "0x150a44f0",
+      "section": ".game",
+      "offset": "0xa44f0",
+      "entries": [
+        "0x1f3ec80"
+      ]
+    },
+    {
+      "name": "func_150A4F5C",
+      "guest_pc": "0x150a4f5c",
+      "section": ".game",
+      "offset": "0xa4f5c",
+      "entries": [
+        "0x1f3ed50"
+      ]
+    },
+    {
+      "name": "func_150A6360",
+      "guest_pc": "0x150a6360",
+      "section": ".game",
+      "offset": "0xa6360",
+      "entries": [
+        "0x1f3f010"
+      ]
+    },
+    {
+      "name": "func_150A64C8",
+      "guest_pc": "0x150a64c8",
+      "section": ".game",
+      "offset": "0xa64c8",
+      "entries": [
+        "0x1f3f040"
+      ]
+    },
+    {
+      "name": "func_150A6568",
+      "guest_pc": "0x150a6568",
+      "section": ".game",
+      "offset": "0xa6568",
+      "entries": [
+        "0x1f3f060"
+      ]
+    },
+    {
+      "name": "func_150A7960",
+      "guest_pc": "0x150a7960",
+      "section": ".game",
+      "offset": "0xa7960",
+      "entries": [
+        "0x1f3f2b0"
+      ]
+    },
+    {
+      "name": "func_150A7A48",
+      "guest_pc": "0x150a7a48",
+      "section": ".game",
+      "offset": "0xa7a48",
+      "entries": [
+        "0x1f3f2e0"
+      ]
+    },
+    {
+      "name": "func_150A7B80",
+      "guest_pc": "0x150a7b80",
+      "section": ".game",
+      "offset": "0xa7b80",
+      "entries": [
+        "0x1f3f2f0"
+      ]
+    },
+    {
+      "name": "func_150A7CB0",
+      "guest_pc": "0x150a7cb0",
+      "section": ".game",
+      "offset": "0xa7cb0",
+      "entries": [
+        "0x1f3f320"
+      ]
+    },
+    {
+      "name": "func_150A7D00",
+      "guest_pc": "0x150a7d00",
+      "section": ".game",
+      "offset": "0xa7d00",
+      "entries": [
+        "0x1f3f330"
+      ]
+    },
+    {
+      "name": "func_150A7DA0",
+      "guest_pc": "0x150a7da0",
+      "section": ".game",
+      "offset": "0xa7da0",
+      "entries": [
+        "0x1f3f340"
+      ]
+    },
+    {
+      "name": "func_150A8050",
+      "guest_pc": "0x150a8050",
+      "section": ".game",
+      "offset": "0xa8050",
+      "entries": [
+        "0x1f3f360"
+      ]
+    },
+    {
+      "name": "func_150A81D0",
+      "guest_pc": "0x150a81d0",
+      "section": ".game",
+      "offset": "0xa81d0",
+      "entries": [
+        "0x1f3f380"
+      ]
+    },
+    {
+      "name": "func_150A9B0C",
+      "guest_pc": "0x150a9b0c",
+      "section": ".game",
+      "offset": "0xa9b0c",
+      "entries": [
+        "0x1f3f5a0"
+      ]
+    },
+    {
+      "name": "func_150AAA20",
+      "guest_pc": "0x150aaa20",
+      "section": ".game",
+      "offset": "0xaaa20",
+      "entries": [
+        "0x1f3f630"
+      ]
+    },
+    {
+      "name": "func_150ABD20",
+      "guest_pc": "0x150abd20",
+      "section": ".game",
+      "offset": "0xabd20",
+      "entries": [
+        "0x1f3f760"
+      ]
+    },
+    {
+      "name": "func_150ABEEC",
+      "guest_pc": "0x150abeec",
+      "section": ".game",
+      "offset": "0xabeec",
+      "entries": [
+        "0x1f3f7a0"
+      ]
+    },
+    {
+      "name": "func_150AC0F8",
+      "guest_pc": "0x150ac0f8",
+      "section": ".game",
+      "offset": "0xac0f8",
+      "entries": [
+        "0x1f3f7d0"
+      ]
+    },
+    {
+      "name": "func_150AC290",
+      "guest_pc": "0x150ac290",
+      "section": ".game",
+      "offset": "0xac290",
+      "entries": [
+        "0x1f3f820"
+      ]
+    },
+    {
+      "name": "func_150AC2A0",
+      "guest_pc": "0x150ac2a0",
+      "section": ".game",
+      "offset": "0xac2a0",
+      "entries": [
+        "0x1f3f830"
+      ]
+    },
+    {
+      "name": "func_150AC2D8",
+      "guest_pc": "0x150ac2d8",
+      "section": ".game",
+      "offset": "0xac2d8",
+      "entries": [
+        "0x1f3f850"
+      ]
+    },
+    {
+      "name": "func_150AC344",
+      "guest_pc": "0x150ac344",
+      "section": ".game",
+      "offset": "0xac344",
+      "entries": [
+        "0x1f3f860"
+      ]
+    },
+    {
+      "name": "func_150AC9C0",
+      "guest_pc": "0x150ac9c0",
+      "section": ".game",
+      "offset": "0xac9c0",
+      "entries": [
+        "0x1f3f900"
+      ]
+    },
+    {
+      "name": "func_150AD780",
+      "guest_pc": "0x150ad780",
+      "section": ".game",
+      "offset": "0xad780",
+      "entries": [
+        "0x1f3f9f0"
+      ]
+    },
+    {
+      "name": "func_150AD78C",
+      "guest_pc": "0x150ad78c",
+      "section": ".game",
+      "offset": "0xad78c",
+      "entries": [
+        "0x1f3fa00"
+      ]
+    },
+    {
+      "name": "func_150AD900",
+      "guest_pc": "0x150ad900",
+      "section": ".game",
+      "offset": "0xad900",
+      "entries": [
+        "0x1f3fa30"
+      ]
+    },
+    {
+      "name": "func_150AD930",
+      "guest_pc": "0x150ad930",
+      "section": ".game",
+      "offset": "0xad930",
+      "entries": [
+        "0x1f3fa40"
+      ]
+    },
+    {
+      "name": "func_150AD960",
+      "guest_pc": "0x150ad960",
+      "section": ".game",
+      "offset": "0xad960",
+      "entries": [
+        "0x1f3fa50"
+      ]
+    },
+    {
+      "name": "func_150AD9A0",
+      "guest_pc": "0x150ad9a0",
+      "section": ".game",
+      "offset": "0xad9a0",
+      "entries": [
+        "0x1f3fa70"
+      ]
+    },
+    {
+      "name": "func_150ADBC4",
+      "guest_pc": "0x150adbc4",
+      "section": ".game",
+      "offset": "0xadbc4",
+      "entries": [
+        "0x1f3fae0"
+      ]
+    },
+    {
+      "name": "func_150AE280",
+      "guest_pc": "0x150ae280",
+      "section": ".game",
+      "offset": "0xae280",
+      "entries": [
+        "0x1f3fd90"
+      ]
+    },
+    {
+      "name": "func_150AF738",
+      "guest_pc": "0x150af738",
+      "section": ".game",
+      "offset": "0xaf738",
+      "entries": [
+        "0x1f3feb0"
+      ]
+    },
+    {
+      "name": "func_150B0094",
+      "guest_pc": "0x150b0094",
+      "section": ".game",
+      "offset": "0xb0094",
+      "entries": [
+        "0x1f3ff30"
+      ]
+    },
+    {
+      "name": "func_150B0A60",
+      "guest_pc": "0x150b0a60",
+      "section": ".game",
+      "offset": "0xb0a60",
+      "entries": [
+        "0x1f3ffa0"
+      ]
+    },
+    {
+      "name": "func_150B2494",
+      "guest_pc": "0x150b2494",
+      "section": ".game",
+      "offset": "0xb2494",
+      "entries": [
+        "0x1f400a0"
+      ]
+    },
+    {
+      "name": "func_150B53D0",
+      "guest_pc": "0x150b53d0",
+      "section": ".game",
+      "offset": "0xb53d0",
+      "entries": [
+        "0x1f401e0"
+      ]
+    },
+    {
+      "name": "func_150B5C38",
+      "guest_pc": "0x150b5c38",
+      "section": ".game",
+      "offset": "0xb5c38",
+      "entries": [
+        "0x1f40270"
+      ]
+    },
+    {
+      "name": "func_150B648C",
+      "guest_pc": "0x150b648c",
+      "section": ".game",
+      "offset": "0xb648c",
+      "entries": [
+        "0x1f402d0"
+      ]
+    },
+    {
+      "name": "func_150B6754",
+      "guest_pc": "0x150b6754",
+      "section": ".game",
+      "offset": "0xb6754",
+      "entries": [
+        "0x1f402f0"
+      ]
+    },
+    {
+      "name": "func_150B7220",
+      "guest_pc": "0x150b7220",
+      "section": ".game",
+      "offset": "0xb7220",
+      "entries": [
+        "0x1f40390"
+      ]
+    },
+    {
+      "name": "func_150B9ED0",
+      "guest_pc": "0x150b9ed0",
+      "section": ".game",
+      "offset": "0xb9ed0",
+      "entries": [
+        "0x1f404e0"
+      ]
+    },
+    {
+      "name": "func_150BA4C0",
+      "guest_pc": "0x150ba4c0",
+      "section": ".game",
+      "offset": "0xba4c0",
+      "entries": [
+        "0x1f40520"
+      ]
+    },
+    {
+      "name": "func_150BAA14",
+      "guest_pc": "0x150baa14",
+      "section": ".game",
+      "offset": "0xbaa14",
+      "entries": [
+        "0x1f40570"
+      ]
+    },
+    {
+      "name": "func_150BD070",
+      "guest_pc": "0x150bd070",
+      "section": ".game",
+      "offset": "0xbd070",
+      "entries": [
+        "0x1f40640"
+      ]
+    },
+    {
+      "name": "func_150BEF7C",
+      "guest_pc": "0x150bef7c",
+      "section": ".game",
+      "offset": "0xbef7c",
+      "entries": [
+        "0x1f407a0"
+      ]
+    },
+    {
+      "name": "func_150C1F60",
+      "guest_pc": "0x150c1f60",
+      "section": ".game",
+      "offset": "0xc1f60",
+      "entries": [
+        "0x1f40920"
+      ]
+    },
+    {
+      "name": "func_150C2290",
+      "guest_pc": "0x150c2290",
+      "section": ".game",
+      "offset": "0xc2290",
+      "entries": [
+        "0x1f40930"
+      ]
+    },
+    {
+      "name": "func_150C2424",
+      "guest_pc": "0x150c2424",
+      "section": ".game",
+      "offset": "0xc2424",
+      "entries": [
+        "0x1f40940"
+      ]
+    },
+    {
+      "name": "func_150C2804",
+      "guest_pc": "0x150c2804",
+      "section": ".game",
+      "offset": "0xc2804",
+      "entries": [
+        "0x1f40980"
+      ]
+    },
+    {
+      "name": "func_150C3160",
+      "guest_pc": "0x150c3160",
+      "section": ".game",
+      "offset": "0xc3160",
+      "entries": [
+        "0x1f409e0"
+      ]
+    },
+    {
+      "name": "func_150C4120",
+      "guest_pc": "0x150c4120",
+      "section": ".game",
+      "offset": "0xc4120",
+      "entries": [
+        "0x1f40a40"
+      ]
+    },
+    {
+      "name": "func_150C5C74",
+      "guest_pc": "0x150c5c74",
+      "section": ".game",
+      "offset": "0xc5c74",
+      "entries": [
+        "0x1f40bc0"
+      ]
+    },
+    {
+      "name": "func_150C5C9C",
+      "guest_pc": "0x150c5c9c",
+      "section": ".game",
+      "offset": "0xc5c9c",
+      "entries": [
+        "0x1f40bd0"
+      ]
+    },
+    {
+      "name": "func_150C7020",
+      "guest_pc": "0x150c7020",
+      "section": ".game",
+      "offset": "0xc7020",
+      "entries": [
+        "0x1f40d40"
+      ]
+    },
+    {
+      "name": "func_150C851C",
+      "guest_pc": "0x150c851c",
+      "section": ".game",
+      "offset": "0xc851c",
+      "entries": [
+        "0x1f40e50"
+      ]
+    },
+    {
+      "name": "func_150CA930",
+      "guest_pc": "0x150ca930",
+      "section": ".game",
+      "offset": "0xca930",
+      "entries": [
+        "0x1f40f00"
+      ]
+    },
+    {
+      "name": "func_150CE150",
+      "guest_pc": "0x150ce150",
+      "section": ".game",
+      "offset": "0xce150",
+      "entries": [
+        "0x1f410f0"
+      ]
+    },
+    {
+      "name": "func_150CF680",
+      "guest_pc": "0x150cf680",
+      "section": ".game",
+      "offset": "0xcf680",
+      "entries": [
+        "0x1f411e0"
+      ]
+    },
+    {
+      "name": "func_150CFC38",
+      "guest_pc": "0x150cfc38",
+      "section": ".game",
+      "offset": "0xcfc38",
+      "entries": [
+        "0x1f41210"
+      ]
+    },
+    {
+      "name": "func_150D0134",
+      "guest_pc": "0x150d0134",
+      "section": ".game",
+      "offset": "0xd0134",
+      "entries": [
+        "0x1f412c0"
+      ]
+    },
+    {
+      "name": "func_150D02B4",
+      "guest_pc": "0x150d02b4",
+      "section": ".game",
+      "offset": "0xd02b4",
+      "entries": [
+        "0x1f412e0"
+      ]
+    },
+    {
+      "name": "func_150D04C4",
+      "guest_pc": "0x150d04c4",
+      "section": ".game",
+      "offset": "0xd04c4",
+      "entries": [
+        "0x1f41300"
+      ]
+    },
+    {
+      "name": "func_150D4AE0",
+      "guest_pc": "0x150d4ae0",
+      "section": ".game",
+      "offset": "0xd4ae0",
+      "entries": [
+        "0x1f41590"
+      ]
+    },
+    {
+      "name": "func_150D4D58",
+      "guest_pc": "0x150d4d58",
+      "section": ".game",
+      "offset": "0xd4d58",
+      "entries": [
+        "0x1f415e0"
+      ]
+    },
+    {
+      "name": "func_150D5A6C",
+      "guest_pc": "0x150d5a6c",
+      "section": ".game",
+      "offset": "0xd5a6c",
+      "entries": [
+        "0x1f41650"
+      ]
+    },
+    {
+      "name": "func_150D7120",
+      "guest_pc": "0x150d7120",
+      "section": ".game",
+      "offset": "0xd7120",
+      "entries": [
+        "0x1f41710"
+      ]
+    },
+    {
+      "name": "func_150D728C",
+      "guest_pc": "0x150d728c",
+      "section": ".game",
+      "offset": "0xd728c",
+      "entries": [
+        "0x1f41720"
+      ]
+    },
+    {
+      "name": "func_150D7790",
+      "guest_pc": "0x150d7790",
+      "section": ".game",
+      "offset": "0xd7790",
+      "entries": [
+        "0x1f41780"
+      ]
+    },
+    {
+      "name": "func_150D8590",
+      "guest_pc": "0x150d8590",
+      "section": ".game",
+      "offset": "0xd8590",
+      "entries": [
+        "0x1f417d0"
+      ]
+    },
+    {
+      "name": "func_150D8B88",
+      "guest_pc": "0x150d8b88",
+      "section": ".game",
+      "offset": "0xd8b88",
+      "entries": [
+        "0x1f41850"
+      ]
+    },
+    {
+      "name": "func_150DA5EC",
+      "guest_pc": "0x150da5ec",
+      "section": ".game",
+      "offset": "0xda5ec",
+      "entries": [
+        "0x1f41900"
+      ]
+    },
+    {
+      "name": "func_150DA67C",
+      "guest_pc": "0x150da67c",
+      "section": ".game",
+      "offset": "0xda67c",
+      "entries": [
+        "0x1f41920"
+      ]
+    },
+    {
+      "name": "func_150DAE70",
+      "guest_pc": "0x150dae70",
+      "section": ".game",
+      "offset": "0xdae70",
+      "entries": [
+        "0x1f41930"
+      ]
+    },
+    {
+      "name": "func_150DB518",
+      "guest_pc": "0x150db518",
+      "section": ".game",
+      "offset": "0xdb518",
+      "entries": [
+        "0x1f41960"
+      ]
+    },
+    {
+      "name": "func_150DB9E0",
+      "guest_pc": "0x150db9e0",
+      "section": ".game",
+      "offset": "0xdb9e0",
+      "entries": [
+        "0x1f41990"
+      ]
+    },
+    {
+      "name": "func_150DBD70",
+      "guest_pc": "0x150dbd70",
+      "section": ".game",
+      "offset": "0xdbd70",
+      "entries": [
+        "0x1f419b0"
+      ]
+    },
+    {
+      "name": "func_150DECC0",
+      "guest_pc": "0x150decc0",
+      "section": ".game",
+      "offset": "0xdecc0",
+      "entries": [
+        "0x1f41b00"
+      ]
+    },
+    {
+      "name": "func_150DFDA4",
+      "guest_pc": "0x150dfda4",
+      "section": ".game",
+      "offset": "0xdfda4",
+      "entries": [
+        "0x1f41b80"
+      ]
+    },
+    {
+      "name": "func_150E0300",
+      "guest_pc": "0x150e0300",
+      "section": ".game",
+      "offset": "0xe0300",
+      "entries": [
+        "0x1f41bc0"
+      ]
+    },
+    {
+      "name": "func_150E06D8",
+      "guest_pc": "0x150e06d8",
+      "section": ".game",
+      "offset": "0xe06d8",
+      "entries": [
+        "0x1f41c00"
+      ]
+    },
+    {
+      "name": "func_150E0870",
+      "guest_pc": "0x150e0870",
+      "section": ".game",
+      "offset": "0xe0870",
+      "entries": [
+        "0x1f41c10"
+      ]
+    },
+    {
+      "name": "func_150E1060",
+      "guest_pc": "0x150e1060",
+      "section": ".game",
+      "offset": "0xe1060",
+      "entries": [
+        "0x1f41c40"
+      ]
+    },
+    {
+      "name": "func_150E1AB0",
+      "guest_pc": "0x150e1ab0",
+      "section": ".game",
+      "offset": "0xe1ab0",
+      "entries": [
+        "0x1f41c90"
+      ]
+    },
+    {
+      "name": "func_150E2DB4",
+      "guest_pc": "0x150e2db4",
+      "section": ".game",
+      "offset": "0xe2db4",
+      "entries": [
+        "0x1f41cd0"
+      ]
+    },
+    {
+      "name": "func_150E3208",
+      "guest_pc": "0x150e3208",
+      "section": ".game",
+      "offset": "0xe3208",
+      "entries": [
+        "0x1f41d20"
+      ]
+    },
+    {
+      "name": "func_150E32D0",
+      "guest_pc": "0x150e32d0",
+      "section": ".game",
+      "offset": "0xe32d0",
+      "entries": [
+        "0x1f41d30"
+      ]
+    },
+    {
+      "name": "func_150E3340",
+      "guest_pc": "0x150e3340",
+      "section": ".game",
+      "offset": "0xe3340",
+      "entries": [
+        "0x1f41d40"
+      ]
+    },
+    {
+      "name": "func_150E3414",
+      "guest_pc": "0x150e3414",
+      "section": ".game",
+      "offset": "0xe3414",
+      "entries": [
+        "0x1f41d60"
+      ]
+    },
+    {
+      "name": "func_150E4550",
+      "guest_pc": "0x150e4550",
+      "section": ".game",
+      "offset": "0xe4550",
+      "entries": [
+        "0x1f41e10"
+      ]
+    },
+    {
+      "name": "func_150E7994",
+      "guest_pc": "0x150e7994",
+      "section": ".game",
+      "offset": "0xe7994",
+      "entries": [
+        "0x1f41f90"
+      ]
+    },
+    {
+      "name": "func_150E81A8",
+      "guest_pc": "0x150e81a8",
+      "section": ".game",
+      "offset": "0xe81a8",
+      "entries": [
+        "0x1f41fc0"
+      ]
+    },
+    {
+      "name": "func_150E8930",
+      "guest_pc": "0x150e8930",
+      "section": ".game",
+      "offset": "0xe8930",
+      "entries": [
+        "0x1f42020"
+      ]
+    },
+    {
+      "name": "func_150E9FE0",
+      "guest_pc": "0x150e9fe0",
+      "section": ".game",
+      "offset": "0xe9fe0",
+      "entries": [
+        "0x1f420c0"
+      ]
+    },
+    {
+      "name": "func_150EA500",
+      "guest_pc": "0x150ea500",
+      "section": ".game",
+      "offset": "0xea500",
+      "entries": [
+        "0x1f42100"
+      ]
+    },
+    {
+      "name": "func_150EB484",
+      "guest_pc": "0x150eb484",
+      "section": ".game",
+      "offset": "0xeb484",
+      "entries": [
+        "0x1f421c0"
+      ]
+    },
+    {
+      "name": "func_150ECC00",
+      "guest_pc": "0x150ecc00",
+      "section": ".game",
+      "offset": "0xecc00",
+      "entries": [
+        "0x1f42290"
+      ]
+    },
+    {
+      "name": "func_150ED1D0",
+      "guest_pc": "0x150ed1d0",
+      "section": ".game",
+      "offset": "0xed1d0",
+      "entries": [
+        "0x1f422b0"
+      ]
+    },
+    {
+      "name": "func_150ED234",
+      "guest_pc": "0x150ed234",
+      "section": ".game",
+      "offset": "0xed234",
+      "entries": [
+        "0x1f422c0"
+      ]
+    },
+    {
+      "name": "func_150ED298",
+      "guest_pc": "0x150ed298",
+      "section": ".game",
+      "offset": "0xed298",
+      "entries": [
+        "0x1f422d0"
+      ]
+    },
+    {
+      "name": "func_150ED638",
+      "guest_pc": "0x150ed638",
+      "section": ".game",
+      "offset": "0xed638",
+      "entries": [
+        "0x1f422f0"
+      ]
+    },
+    {
+      "name": "func_150F16DC",
+      "guest_pc": "0x150f16dc",
+      "section": ".game",
+      "offset": "0xf16dc",
+      "entries": [
+        "0x1f42580"
+      ]
+    },
+    {
+      "name": "func_150F1A00",
+      "guest_pc": "0x150f1a00",
+      "section": ".game",
+      "offset": "0xf1a00",
+      "entries": [
+        "0x1f42590"
+      ]
+    },
+    {
+      "name": "func_150F1CB0",
+      "guest_pc": "0x150f1cb0",
+      "section": ".game",
+      "offset": "0xf1cb0",
+      "entries": [
+        "0x1f425b0"
+      ]
+    },
+    {
+      "name": "func_150F34A0",
+      "guest_pc": "0x150f34a0",
+      "section": ".game",
+      "offset": "0xf34a0",
+      "entries": [
+        "0x1f42710"
+      ]
+    },
+    {
+      "name": "func_150F5340",
+      "guest_pc": "0x150f5340",
+      "section": ".game",
+      "offset": "0xf5340",
+      "entries": [
+        "0x1f427f0"
+      ]
+    },
+    {
+      "name": "func_150F5420",
+      "guest_pc": "0x150f5420",
+      "section": ".game",
+      "offset": "0xf5420",
+      "entries": [
+        "0x1f42800"
+      ]
+    },
+    {
+      "name": "func_150F5C08",
+      "guest_pc": "0x150f5c08",
+      "section": ".game",
+      "offset": "0xf5c08",
+      "entries": [
+        "0x1f42860"
+      ]
+    },
+    {
+      "name": "func_150F6890",
+      "guest_pc": "0x150f6890",
+      "section": ".game",
+      "offset": "0xf6890",
+      "entries": [
+        "0x1f42960"
+      ]
+    },
+    {
+      "name": "func_150F6DE4",
+      "guest_pc": "0x150f6de4",
+      "section": ".game",
+      "offset": "0xf6de4",
+      "entries": [
+        "0x1f429a0"
+      ]
+    },
+    {
+      "name": "func_150F802C",
+      "guest_pc": "0x150f802c",
+      "section": ".game",
+      "offset": "0xf802c",
+      "entries": [
+        "0x1f42a50"
+      ]
+    },
+    {
+      "name": "func_150F97EC",
+      "guest_pc": "0x150f97ec",
+      "section": ".game",
+      "offset": "0xf97ec",
+      "entries": [
+        "0x1f42af0"
+      ]
+    },
+    {
+      "name": "func_150F9950",
+      "guest_pc": "0x150f9950",
+      "section": ".game",
+      "offset": "0xf9950",
+      "entries": [
+        "0x1f42b00"
+      ]
+    },
+    {
+      "name": "func_150FAA40",
+      "guest_pc": "0x150faa40",
+      "section": ".game",
+      "offset": "0xfaa40",
+      "entries": [
+        "0x1f42b70"
+      ]
+    },
+    {
+      "name": "func_150FAD28",
+      "guest_pc": "0x150fad28",
+      "section": ".game",
+      "offset": "0xfad28",
+      "entries": [
+        "0x1f42ba0"
+      ]
+    },
+    {
+      "name": "func_150FAD78",
+      "guest_pc": "0x150fad78",
+      "section": ".game",
+      "offset": "0xfad78",
+      "entries": [
+        "0x1f42bb0"
+      ]
+    },
+    {
+      "name": "func_150FAE18",
+      "guest_pc": "0x150fae18",
+      "section": ".game",
+      "offset": "0xfae18",
+      "entries": [
+        "0x1f42bd0"
+      ]
+    },
+    {
+      "name": "func_150FB324",
+      "guest_pc": "0x150fb324",
+      "section": ".game",
+      "offset": "0xfb324",
+      "entries": [
+        "0x1f42c30"
+      ]
+    },
+    {
+      "name": "func_150FC438",
+      "guest_pc": "0x150fc438",
+      "section": ".game",
+      "offset": "0xfc438",
+      "entries": [
+        "0x1f42c70"
+      ]
+    },
+    {
+      "name": "func_150FCA30",
+      "guest_pc": "0x150fca30",
+      "section": ".game",
+      "offset": "0xfca30",
+      "entries": [
+        "0x1f42cf0"
+      ]
+    },
+    {
+      "name": "func_150FCFD4",
+      "guest_pc": "0x150fcfd4",
+      "section": ".game",
+      "offset": "0xfcfd4",
+      "entries": [
+        "0x1f42d30"
+      ]
+    },
+    {
+      "name": "func_150FFCC8",
+      "guest_pc": "0x150ffcc8",
+      "section": ".game",
+      "offset": "0xffcc8",
+      "entries": [
+        "0x1f42f50"
+      ]
+    },
+    {
+      "name": "func_150FFD84",
+      "guest_pc": "0x150ffd84",
+      "section": ".game",
+      "offset": "0xffd84",
+      "entries": [
+        "0x1f42f70"
+      ]
+    },
+    {
+      "name": "func_151026BC",
+      "guest_pc": "0x151026bc",
+      "section": ".game",
+      "offset": "0x1026bc",
+      "entries": [
+        "0x1f43110"
+      ]
+    },
+    {
+      "name": "func_151027E8",
+      "guest_pc": "0x151027e8",
+      "section": ".game",
+      "offset": "0x1027e8",
+      "entries": [
+        "0x1f43120"
+      ]
+    },
+    {
+      "name": "func_15102B38",
+      "guest_pc": "0x15102b38",
+      "section": ".game",
+      "offset": "0x102b38",
+      "entries": [
+        "0x1f43170"
+      ]
+    },
+    {
+      "name": "func_15103828",
+      "guest_pc": "0x15103828",
+      "section": ".game",
+      "offset": "0x103828",
+      "entries": [
+        "0x1f43210"
+      ]
+    },
+    {
+      "name": "func_15103E40",
+      "guest_pc": "0x15103e40",
+      "section": ".game",
+      "offset": "0x103e40",
+      "entries": [
+        "0x1f43250"
+      ]
+    },
+    {
+      "name": "func_15104608",
+      "guest_pc": "0x15104608",
+      "section": ".game",
+      "offset": "0x104608",
+      "entries": [
+        "0x1f432d0"
+      ]
+    },
+    {
+      "name": "func_15104634",
+      "guest_pc": "0x15104634",
+      "section": ".game",
+      "offset": "0x104634",
+      "entries": [
+        "0x1f432f0"
+      ]
+    },
+    {
+      "name": "func_15105C24",
+      "guest_pc": "0x15105c24",
+      "section": ".game",
+      "offset": "0x105c24",
+      "entries": [
+        "0x1f433a0"
+      ]
+    },
+    {
+      "name": "func_15107700",
+      "guest_pc": "0x15107700",
+      "section": ".game",
+      "offset": "0x107700",
+      "entries": [
+        "0x1f43560"
+      ]
+    },
+    {
+      "name": "func_15107B78",
+      "guest_pc": "0x15107b78",
+      "section": ".game",
+      "offset": "0x107b78",
+      "entries": [
+        "0x1f435b0"
+      ]
+    },
+    {
+      "name": "func_15108120",
+      "guest_pc": "0x15108120",
+      "section": ".game",
+      "offset": "0x108120",
+      "entries": [
+        "0x1f43610"
+      ]
+    },
+    {
+      "name": "func_15108FFC",
+      "guest_pc": "0x15108ffc",
+      "section": ".game",
+      "offset": "0x108ffc",
+      "entries": [
+        "0x1f436c0"
+      ]
+    },
+    {
+      "name": "func_151090DC",
+      "guest_pc": "0x151090dc",
+      "section": ".game",
+      "offset": "0x1090dc",
+      "entries": [
+        "0x1f436e0"
+      ]
+    },
+    {
+      "name": "func_15109410",
+      "guest_pc": "0x15109410",
+      "section": ".game",
+      "offset": "0x109410",
+      "entries": [
+        "0x1f43700"
+      ]
+    },
+    {
+      "name": "func_15109ED4",
+      "guest_pc": "0x15109ed4",
+      "section": ".game",
+      "offset": "0x109ed4",
+      "entries": [
+        "0x1f43740"
+      ]
+    },
+    {
+      "name": "func_1510A344",
+      "guest_pc": "0x1510a344",
+      "section": ".game",
+      "offset": "0x10a344",
+      "entries": [
+        "0x1f43760"
+      ]
+    },
+    {
+      "name": "func_1510A930",
+      "guest_pc": "0x1510a930",
+      "section": ".game",
+      "offset": "0x10a930",
+      "entries": [
+        "0x1f437a0"
+      ]
+    },
+    {
+      "name": "func_1510B070",
+      "guest_pc": "0x1510b070",
+      "section": ".game",
+      "offset": "0x10b070",
+      "entries": [
+        "0x1f437f0"
+      ]
+    },
+    {
+      "name": "func_1510B128",
+      "guest_pc": "0x1510b128",
+      "section": ".game",
+      "offset": "0x10b128",
+      "entries": [
+        "0x1f43800"
+      ]
+    },
+    {
+      "name": "func_1510B32C",
+      "guest_pc": "0x1510b32c",
+      "section": ".game",
+      "offset": "0x10b32c",
+      "entries": [
+        "0x1f43810"
+      ]
+    },
+    {
+      "name": "func_1510B458",
+      "guest_pc": "0x1510b458",
+      "section": ".game",
+      "offset": "0x10b458",
+      "entries": [
+        "0x1f43830"
+      ]
+    },
+    {
+      "name": "func_1510B7B4",
+      "guest_pc": "0x1510b7b4",
+      "section": ".game",
+      "offset": "0x10b7b4",
+      "entries": [
+        "0x1f43870"
+      ]
+    },
+    {
+      "name": "func_1510D0EC",
+      "guest_pc": "0x1510d0ec",
+      "section": ".game",
+      "offset": "0x10d0ec",
+      "entries": [
+        "0x1f43900"
+      ]
+    },
+    {
+      "name": "func_1510D720",
+      "guest_pc": "0x1510d720",
+      "section": ".game",
+      "offset": "0x10d720",
+      "entries": [
+        "0x1f43960"
+      ]
+    },
+    {
+      "name": "func_1510D970",
+      "guest_pc": "0x1510d970",
+      "section": ".game",
+      "offset": "0x10d970",
+      "entries": [
+        "0x1f439b0"
+      ]
+    },
+    {
+      "name": "func_1510E670",
+      "guest_pc": "0x1510e670",
+      "section": ".game",
+      "offset": "0x10e670",
+      "entries": [
+        "0x1f43a00"
+      ]
+    },
+    {
+      "name": "func_1510E7A4",
+      "guest_pc": "0x1510e7a4",
+      "section": ".game",
+      "offset": "0x10e7a4",
+      "entries": [
+        "0x1f43a10"
+      ]
+    },
+    {
+      "name": "func_1510E8BC",
+      "guest_pc": "0x1510e8bc",
+      "section": ".game",
+      "offset": "0x10e8bc",
+      "entries": [
+        "0x1f43a30"
+      ]
+    },
+    {
+      "name": "func_1510F648",
+      "guest_pc": "0x1510f648",
+      "section": ".game",
+      "offset": "0x10f648",
+      "entries": [
+        "0x1f43a50"
+      ]
+    },
+    {
+      "name": "func_1510F800",
+      "guest_pc": "0x1510f800",
+      "section": ".game",
+      "offset": "0x10f800",
+      "entries": [
+        "0x1f43a70"
+      ]
+    },
+    {
+      "name": "func_1510F8CC",
+      "guest_pc": "0x1510f8cc",
+      "section": ".game",
+      "offset": "0x10f8cc",
+      "entries": [
+        "0x1f43a90"
+      ]
+    },
+    {
+      "name": "func_1510F8D8",
+      "guest_pc": "0x1510f8d8",
+      "section": ".game",
+      "offset": "0x10f8d8",
+      "entries": [
+        "0x1f43aa0"
+      ]
+    },
+    {
+      "name": "func_15114050",
+      "guest_pc": "0x15114050",
+      "section": ".game",
+      "offset": "0x114050",
+      "entries": [
+        "0x1f43c20"
+      ]
+    },
+    {
+      "name": "func_151140C4",
+      "guest_pc": "0x151140c4",
+      "section": ".game",
+      "offset": "0x1140c4",
+      "entries": [
+        "0x1f43c30"
+      ]
+    },
+    {
+      "name": "func_15114348",
+      "guest_pc": "0x15114348",
+      "section": ".game",
+      "offset": "0x114348",
+      "entries": [
+        "0x1f43c50"
+      ]
+    },
+    {
+      "name": "func_1511490C",
+      "guest_pc": "0x1511490c",
+      "section": ".game",
+      "offset": "0x11490c",
+      "entries": [
+        "0x1f43c80"
+      ]
+    },
+    {
+      "name": "func_151149AC",
+      "guest_pc": "0x151149ac",
+      "section": ".game",
+      "offset": "0x1149ac",
+      "entries": [
+        "0x1f43c90"
+      ]
+    },
+    {
+      "name": "func_15114D24",
+      "guest_pc": "0x15114d24",
+      "section": ".game",
+      "offset": "0x114d24",
+      "entries": [
+        "0x1f43cd0"
+      ]
+    },
+    {
+      "name": "func_1511515C",
+      "guest_pc": "0x1511515c",
+      "section": ".game",
+      "offset": "0x11515c",
+      "entries": [
+        "0x1f43d20"
+      ]
+    },
+    {
+      "name": "func_15116888",
+      "guest_pc": "0x15116888",
+      "section": ".game",
+      "offset": "0x116888",
+      "entries": [
+        "0x1f43e20"
+      ]
+    },
+    {
+      "name": "func_15117770",
+      "guest_pc": "0x15117770",
+      "section": ".game",
+      "offset": "0x117770",
+      "entries": [
+        "0x1f43ef0"
+      ]
+    },
+    {
+      "name": "func_15117798",
+      "guest_pc": "0x15117798",
+      "section": ".game",
+      "offset": "0x117798",
+      "entries": [
+        "0x1f43f00"
+      ]
+    },
+    {
+      "name": "func_15117DA4",
+      "guest_pc": "0x15117da4",
+      "section": ".game",
+      "offset": "0x117da4",
+      "entries": [
+        "0x1f43f40"
+      ]
+    },
+    {
+      "name": "func_1511BE5C",
+      "guest_pc": "0x1511be5c",
+      "section": ".game",
+      "offset": "0x11be5c",
+      "entries": [
+        "0x1f440d0"
+      ]
+    },
+    {
+      "name": "func_1511DD98",
+      "guest_pc": "0x1511dd98",
+      "section": ".game",
+      "offset": "0x11dd98",
+      "entries": [
+        "0x1f44180"
+      ]
+    },
+    {
+      "name": "func_1511F980",
+      "guest_pc": "0x1511f980",
+      "section": ".game",
+      "offset": "0x11f980",
+      "entries": [
+        "0x1f44240"
+      ]
+    },
+    {
+      "name": "func_15121490",
+      "guest_pc": "0x15121490",
+      "section": ".game",
+      "offset": "0x121490",
+      "entries": [
+        "0x1f442b0"
+      ]
+    },
+    {
+      "name": "func_15123070",
+      "guest_pc": "0x15123070",
+      "section": ".game",
+      "offset": "0x123070",
+      "entries": [
+        "0x1f44380"
+      ]
+    },
+    {
+      "name": "func_151236D0",
+      "guest_pc": "0x151236d0",
+      "section": ".game",
+      "offset": "0x1236d0",
+      "entries": [
+        "0x1f443c0"
+      ]
+    },
+    {
+      "name": "func_15123934",
+      "guest_pc": "0x15123934",
+      "section": ".game",
+      "offset": "0x123934",
+      "entries": [
+        "0x1f443d0"
+      ]
+    },
+    {
+      "name": "func_151239CC",
+      "guest_pc": "0x151239cc",
+      "section": ".game",
+      "offset": "0x1239cc",
+      "entries": [
+        "0x1f443e0"
+      ]
+    },
+    {
+      "name": "func_15124AB4",
+      "guest_pc": "0x15124ab4",
+      "section": ".game",
+      "offset": "0x124ab4",
+      "entries": [
+        "0x1f44420"
+      ]
+    },
+    {
+      "name": "func_15124B18",
+      "guest_pc": "0x15124b18",
+      "section": ".game",
+      "offset": "0x124b18",
+      "entries": [
+        "0x1f44430"
+      ]
+    },
+    {
+      "name": "func_15124C38",
+      "guest_pc": "0x15124c38",
+      "section": ".game",
+      "offset": "0x124c38",
+      "entries": [
+        "0x1f44440"
+      ]
+    },
+    {
+      "name": "func_15125394",
+      "guest_pc": "0x15125394",
+      "section": ".game",
+      "offset": "0x125394",
+      "entries": [
+        "0x1f44470"
+      ]
+    },
+    {
+      "name": "func_15125594",
+      "guest_pc": "0x15125594",
+      "section": ".game",
+      "offset": "0x125594",
+      "entries": [
+        "0x1f444b0"
+      ]
+    },
+    {
+      "name": "func_15125690",
+      "guest_pc": "0x15125690",
+      "section": ".game",
+      "offset": "0x125690",
+      "entries": [
+        "0x1f444e0"
+      ]
+    },
+    {
+      "name": "func_15125924",
+      "guest_pc": "0x15125924",
+      "section": ".game",
+      "offset": "0x125924",
+      "entries": [
+        "0x1f44500"
+      ]
+    },
+    {
+      "name": "func_15126138",
+      "guest_pc": "0x15126138",
+      "section": ".game",
+      "offset": "0x126138",
+      "entries": [
+        "0x1f44540"
+      ]
+    },
+    {
+      "name": "func_1512623C",
+      "guest_pc": "0x1512623c",
+      "section": ".game",
+      "offset": "0x12623c",
+      "entries": [
+        "0x1f44550"
+      ]
+    },
+    {
+      "name": "func_151279A0",
+      "guest_pc": "0x151279a0",
+      "section": ".game",
+      "offset": "0x1279a0",
+      "entries": [
+        "0x1f44590"
+      ]
+    },
+    {
+      "name": "func_15127FEC",
+      "guest_pc": "0x15127fec",
+      "section": ".game",
+      "offset": "0x127fec",
+      "entries": [
+        "0x1f445b0"
+      ]
+    },
+    {
+      "name": "func_151283B8",
+      "guest_pc": "0x151283b8",
+      "section": ".game",
+      "offset": "0x1283b8",
+      "entries": [
+        "0x1f445d0"
+      ]
+    },
+    {
+      "name": "func_15128774",
+      "guest_pc": "0x15128774",
+      "section": ".game",
+      "offset": "0x128774",
+      "entries": [
+        "0x1f44620"
+      ]
+    },
+    {
+      "name": "func_151287E0",
+      "guest_pc": "0x151287e0",
+      "section": ".game",
+      "offset": "0x1287e0",
+      "entries": [
+        "0x1f44630"
+      ]
+    },
+    {
+      "name": "func_151298C0",
+      "guest_pc": "0x151298c0",
+      "section": ".game",
+      "offset": "0x1298c0",
+      "entries": [
+        "0x1f44650"
+      ]
+    },
+    {
+      "name": "func_1512A390",
+      "guest_pc": "0x1512a390",
+      "section": ".game",
+      "offset": "0x12a390",
+      "entries": [
+        "0x1f44690"
+      ]
+    },
+    {
+      "name": "func_1512D2E4",
+      "guest_pc": "0x1512d2e4",
+      "section": ".game",
+      "offset": "0x12d2e4",
+      "entries": [
+        "0x1f447b0"
+      ]
+    },
+    {
+      "name": "func_1512D560",
+      "guest_pc": "0x1512d560",
+      "section": ".game",
+      "offset": "0x12d560",
+      "entries": [
+        "0x1f44800"
+      ]
+    },
+    {
+      "name": "func_1512D604",
+      "guest_pc": "0x1512d604",
+      "section": ".game",
+      "offset": "0x12d604",
+      "entries": [
+        "0x1f44810"
+      ]
+    },
+    {
+      "name": "func_1512D66C",
+      "guest_pc": "0x1512d66c",
+      "section": ".game",
+      "offset": "0x12d66c",
+      "entries": [
+        "0x1f44820"
+      ]
+    },
+    {
+      "name": "func_1512D6B0",
+      "guest_pc": "0x1512d6b0",
+      "section": ".game",
+      "offset": "0x12d6b0",
+      "entries": [
+        "0x1f44830"
+      ]
+    },
+    {
+      "name": "func_1512D6F0",
+      "guest_pc": "0x1512d6f0",
+      "section": ".game",
+      "offset": "0x12d6f0",
+      "entries": [
+        "0x1f44840"
+      ]
+    },
+    {
+      "name": "func_1512D748",
+      "guest_pc": "0x1512d748",
+      "section": ".game",
+      "offset": "0x12d748",
+      "entries": [
+        "0x1f44850"
+      ]
+    },
+    {
+      "name": "func_1512DD50",
+      "guest_pc": "0x1512dd50",
+      "section": ".game",
+      "offset": "0x12dd50",
+      "entries": [
+        "0x1f44870"
+      ]
+    },
+    {
+      "name": "func_1512E140",
+      "guest_pc": "0x1512e140",
+      "section": ".game",
+      "offset": "0x12e140",
+      "entries": [
+        "0x1f44890"
+      ]
+    },
+    {
+      "name": "func_1512FE00",
+      "guest_pc": "0x1512fe00",
+      "section": ".game",
+      "offset": "0x12fe00",
+      "entries": [
+        "0x1f448d0"
+      ]
+    },
+    {
+      "name": "func_15130280",
+      "guest_pc": "0x15130280",
+      "section": ".game",
+      "offset": "0x130280",
+      "entries": [
+        "0x1f448f0"
+      ]
+    },
+    {
+      "name": "func_15130374",
+      "guest_pc": "0x15130374",
+      "section": ".game",
+      "offset": "0x130374",
+      "entries": [
+        "0x1f44900"
+      ]
+    },
+    {
+      "name": "func_15131EE4",
+      "guest_pc": "0x15131ee4",
+      "section": ".game",
+      "offset": "0x131ee4",
+      "entries": [
+        "0x1f44ad0"
+      ]
+    },
+    {
+      "name": "func_1513264C",
+      "guest_pc": "0x1513264c",
+      "section": ".game",
+      "offset": "0x13264c",
+      "entries": [
+        "0x1f44b50"
+      ]
+    },
+    {
+      "name": "func_15134908",
+      "guest_pc": "0x15134908",
+      "section": ".game",
+      "offset": "0x134908",
+      "entries": [
+        "0x1f44d80"
+      ]
+    },
+    {
+      "name": "func_151356D4",
+      "guest_pc": "0x151356d4",
+      "section": ".game",
+      "offset": "0x1356d4",
+      "entries": [
+        "0x1f44e90"
+      ]
+    },
+    {
+      "name": "func_15136404",
+      "guest_pc": "0x15136404",
+      "section": ".game",
+      "offset": "0x136404",
+      "entries": [
+        "0x1f44ec0"
+      ]
+    },
+    {
+      "name": "func_15136698",
+      "guest_pc": "0x15136698",
+      "section": ".game",
+      "offset": "0x136698",
+      "entries": [
+        "0x1f44ed0"
+      ]
+    },
+    {
+      "name": "func_15136A50",
+      "guest_pc": "0x15136a50",
+      "section": ".game",
+      "offset": "0x136a50",
+      "entries": [
+        "0x1f44f10"
+      ]
+    },
+    {
+      "name": "func_15136C3C",
+      "guest_pc": "0x15136c3c",
+      "section": ".game",
+      "offset": "0x136c3c",
+      "entries": [
+        "0x1f44f30"
+      ]
+    },
+    {
+      "name": "func_15137610",
+      "guest_pc": "0x15137610",
+      "section": ".game",
+      "offset": "0x137610",
+      "entries": [
+        "0x1f44f50"
+      ]
+    },
+    {
+      "name": "func_1513783C",
+      "guest_pc": "0x1513783c",
+      "section": ".game",
+      "offset": "0x13783c",
+      "entries": [
+        "0x1f44f60"
+      ]
+    },
+    {
+      "name": "func_15138C80",
+      "guest_pc": "0x15138c80",
+      "section": ".game",
+      "offset": "0x138c80",
+      "entries": [
+        "0x1f45010"
+      ]
+    },
+    {
+      "name": "func_1513B5E0",
+      "guest_pc": "0x1513b5e0",
+      "section": ".game",
+      "offset": "0x13b5e0",
+      "entries": [
+        "0x1f450e0"
+      ]
+    },
+    {
+      "name": "func_1513D2F0",
+      "guest_pc": "0x1513d2f0",
+      "section": ".game",
+      "offset": "0x13d2f0",
+      "entries": [
+        "0x1f45310"
+      ]
+    },
+    {
+      "name": "func_1513D4B8",
+      "guest_pc": "0x1513d4b8",
+      "section": ".game",
+      "offset": "0x13d4b8",
+      "entries": [
+        "0x1f45320"
+      ]
+    },
+    {
+      "name": "func_151407D0",
+      "guest_pc": "0x151407d0",
+      "section": ".game",
+      "offset": "0x1407d0",
+      "entries": [
+        "0x1f45560"
+      ]
+    },
+    {
+      "name": "func_15143134",
+      "guest_pc": "0x15143134",
+      "section": ".game",
+      "offset": "0x143134",
+      "entries": [
+        "0x1f45890"
+      ]
+    },
+    {
+      "name": "func_1514373C",
+      "guest_pc": "0x1514373c",
+      "section": ".game",
+      "offset": "0x14373c",
+      "entries": [
+        "0x1f458c0"
+      ]
+    },
+    {
+      "name": "func_15143794",
+      "guest_pc": "0x15143794",
+      "section": ".game",
+      "offset": "0x143794",
+      "entries": [
+        "0x1f458d0"
+      ]
+    },
+    {
+      "name": "func_15143874",
+      "guest_pc": "0x15143874",
+      "section": ".game",
+      "offset": "0x143874",
+      "entries": [
+        "0x1f458f0"
+      ]
+    },
+    {
+      "name": "func_15143E64",
+      "guest_pc": "0x15143e64",
+      "section": ".game",
+      "offset": "0x143e64",
+      "entries": [
+        "0x1f45950"
+      ]
+    },
+    {
+      "name": "func_15144528",
+      "guest_pc": "0x15144528",
+      "section": ".game",
+      "offset": "0x144528",
+      "entries": [
+        "0x1f459b0"
+      ]
+    },
+    {
+      "name": "func_15144B68",
+      "guest_pc": "0x15144b68",
+      "section": ".game",
+      "offset": "0x144b68",
+      "entries": [
+        "0x1f45a20"
+      ]
+    },
+    {
+      "name": "func_15144BC8",
+      "guest_pc": "0x15144bc8",
+      "section": ".game",
+      "offset": "0x144bc8",
+      "entries": [
+        "0x1f45a30"
+      ]
+    },
+    {
+      "name": "func_15145128",
+      "guest_pc": "0x15145128",
+      "section": ".game",
+      "offset": "0x145128",
+      "entries": [
+        "0x1f45a90"
+      ]
+    },
+    {
+      "name": "func_151452C4",
+      "guest_pc": "0x151452c4",
+      "section": ".game",
+      "offset": "0x1452c4",
+      "entries": [
+        "0x1f45ab0"
+      ]
+    },
+    {
+      "name": "func_15145974",
+      "guest_pc": "0x15145974",
+      "section": ".game",
+      "offset": "0x145974",
+      "entries": [
+        "0x1f45b00"
+      ]
+    },
+    {
+      "name": "func_15145A50",
+      "guest_pc": "0x15145a50",
+      "section": ".game",
+      "offset": "0x145a50",
+      "entries": [
+        "0x1f45b20"
+      ]
+    },
+    {
+      "name": "func_15145EA4",
+      "guest_pc": "0x15145ea4",
+      "section": ".game",
+      "offset": "0x145ea4",
+      "entries": [
+        "0x1f45b70"
+      ]
+    },
+    {
+      "name": "func_15146078",
+      "guest_pc": "0x15146078",
+      "section": ".game",
+      "offset": "0x146078",
+      "entries": [
+        "0x1f45b80"
+      ]
+    },
+    {
+      "name": "func_15146508",
+      "guest_pc": "0x15146508",
+      "section": ".game",
+      "offset": "0x146508",
+      "entries": [
+        "0x1f45bb0"
+      ]
+    },
+    {
+      "name": "func_1514654C",
+      "guest_pc": "0x1514654c",
+      "section": ".game",
+      "offset": "0x14654c",
+      "entries": [
+        "0x1f45bc0"
+      ]
+    },
+    {
+      "name": "func_15147D64",
+      "guest_pc": "0x15147d64",
+      "section": ".game",
+      "offset": "0x147d64",
+      "entries": [
+        "0x1f45d60"
+      ]
+    },
+    {
+      "name": "func_15148F1C",
+      "guest_pc": "0x15148f1c",
+      "section": ".game",
+      "offset": "0x148f1c",
+      "entries": [
+        "0x1f45df0"
+      ]
+    },
+    {
+      "name": "func_15149130",
+      "guest_pc": "0x15149130",
+      "section": ".game",
+      "offset": "0x149130",
+      "entries": [
+        "0x1f45e20"
+      ]
+    },
+    {
+      "name": "func_151494E0",
+      "guest_pc": "0x151494e0",
+      "section": ".game",
+      "offset": "0x1494e0",
+      "entries": [
+        "0x1f45ec0"
+      ]
+    },
+    {
+      "name": "func_1514CA80",
+      "guest_pc": "0x1514ca80",
+      "section": ".game",
+      "offset": "0x14ca80",
+      "entries": [
+        "0x1f46120"
+      ]
+    },
+    {
+      "name": "func_1514D310",
+      "guest_pc": "0x1514d310",
+      "section": ".game",
+      "offset": "0x14d310",
+      "entries": [
+        "0x1f46140"
+      ]
+    },
+    {
+      "name": "func_1514D3B0",
+      "guest_pc": "0x1514d3b0",
+      "section": ".game",
+      "offset": "0x14d3b0",
+      "entries": [
+        "0x1f46150"
+      ]
+    },
+    {
+      "name": "func_1514D4B8",
+      "guest_pc": "0x1514d4b8",
+      "section": ".game",
+      "offset": "0x14d4b8",
+      "entries": [
+        "0x1f46160"
+      ]
+    },
+    {
+      "name": "func_1514DE94",
+      "guest_pc": "0x1514de94",
+      "section": ".game",
+      "offset": "0x14de94",
+      "entries": [
+        "0x1f46360"
+      ]
+    },
+    {
+      "name": "func_1514EC1C",
+      "guest_pc": "0x1514ec1c",
+      "section": ".game",
+      "offset": "0x14ec1c",
+      "entries": [
+        "0x1f464c0"
+      ]
+    },
+    {
+      "name": "func_1514F568",
+      "guest_pc": "0x1514f568",
+      "section": ".game",
+      "offset": "0x14f568",
+      "entries": [
+        "0x1f465d0"
+      ]
+    },
+    {
+      "name": "func_15153F18",
+      "guest_pc": "0x15153f18",
+      "section": ".game",
+      "offset": "0x153f18",
+      "entries": [
+        "0x1f467d0"
+      ]
+    },
+    {
+      "name": "func_15155780",
+      "guest_pc": "0x15155780",
+      "section": ".game",
+      "offset": "0x155780",
+      "entries": [
+        "0x1f46890"
+      ]
+    },
+    {
+      "name": "func_15155FD4",
+      "guest_pc": "0x15155fd4",
+      "section": ".game",
+      "offset": "0x155fd4",
+      "entries": [
+        "0x1f46900"
+      ]
+    },
+    {
+      "name": "func_15158BD0",
+      "guest_pc": "0x15158bd0",
+      "section": ".game",
+      "offset": "0x158bd0",
+      "entries": [
+        "0x1f46b80"
+      ]
+    },
+    {
+      "name": "func_1515942C",
+      "guest_pc": "0x1515942c",
+      "section": ".game",
+      "offset": "0x15942c",
+      "entries": [
+        "0x1f46c30"
+      ]
+    },
+    {
+      "name": "func_1515C0F8",
+      "guest_pc": "0x1515c0f8",
+      "section": ".game",
+      "offset": "0x15c0f8",
+      "entries": [
+        "0x1f46e40"
+      ]
+    },
+    {
+      "name": "func_1515C1A0",
+      "guest_pc": "0x1515c1a0",
+      "section": ".game",
+      "offset": "0x15c1a0",
+      "entries": [
+        "0x1f46e60"
+      ]
+    },
+    {
+      "name": "func_1515D440",
+      "guest_pc": "0x1515d440",
+      "section": ".game",
+      "offset": "0x15d440",
+      "entries": [
+        "0x1f46f00"
+      ]
+    },
+    {
+      "name": "func_1515D480",
+      "guest_pc": "0x1515d480",
+      "section": ".game",
+      "offset": "0x15d480",
+      "entries": [
+        "0x1f46f10"
+      ]
+    },
+    {
+      "name": "func_1515D5F8",
+      "guest_pc": "0x1515d5f8",
+      "section": ".game",
+      "offset": "0x15d5f8",
+      "entries": [
+        "0x1f46f50"
+      ]
+    },
+    {
+      "name": "func_1515D914",
+      "guest_pc": "0x1515d914",
+      "section": ".game",
+      "offset": "0x15d914",
+      "entries": [
+        "0x1f46f90"
+      ]
+    },
+    {
+      "name": "func_1515E544",
+      "guest_pc": "0x1515e544",
+      "section": ".game",
+      "offset": "0x15e544",
+      "entries": [
+        "0x1f46fc0"
+      ]
+    },
+    {
+      "name": "func_1515F10C",
+      "guest_pc": "0x1515f10c",
+      "section": ".game",
+      "offset": "0x15f10c",
+      "entries": [
+        "0x1f47040"
+      ]
+    },
+    {
+      "name": "func_1515F170",
+      "guest_pc": "0x1515f170",
+      "section": ".game",
+      "offset": "0x15f170",
+      "entries": [
+        "0x1f47050"
+      ]
+    },
+    {
+      "name": "func_151602C0",
+      "guest_pc": "0x151602c0",
+      "section": ".game",
+      "offset": "0x1602c0",
+      "entries": [
+        "0x1f47190"
+      ]
+    },
+    {
+      "name": "func_151616D0",
+      "guest_pc": "0x151616d0",
+      "section": ".game",
+      "offset": "0x1616d0",
+      "entries": [
+        "0x1f472e0"
+      ]
+    },
+    {
+      "name": "func_151619A0",
+      "guest_pc": "0x151619a0",
+      "section": ".game",
+      "offset": "0x1619a0",
+      "entries": [
+        "0x1f47380"
+      ]
+    },
+    {
+      "name": "func_15163A60",
+      "guest_pc": "0x15163a60",
+      "section": ".game",
+      "offset": "0x163a60",
+      "entries": [
+        "0x1f47540"
+      ]
+    },
+    {
+      "name": "func_151645C4",
+      "guest_pc": "0x151645c4",
+      "section": ".game",
+      "offset": "0x1645c4",
+      "entries": [
+        "0x1f47660"
+      ]
+    },
+    {
+      "name": "func_15164F0C",
+      "guest_pc": "0x15164f0c",
+      "section": ".game",
+      "offset": "0x164f0c",
+      "entries": [
+        "0x1f476b0"
+      ]
+    },
+    {
+      "name": "func_15165F80",
+      "guest_pc": "0x15165f80",
+      "section": ".game",
+      "offset": "0x165f80",
+      "entries": [
+        "0x1f47720"
+      ]
+    },
+    {
+      "name": "func_15167A68",
+      "guest_pc": "0x15167a68",
+      "section": ".game",
+      "offset": "0x167a68",
+      "entries": [
+        "0x1f47820"
+      ]
+    },
+    {
+      "name": "func_15167AD8",
+      "guest_pc": "0x15167ad8",
+      "section": ".game",
+      "offset": "0x167ad8",
+      "entries": [
+        "0x1f47830"
+      ]
+    },
+    {
+      "name": "func_15167D84",
+      "guest_pc": "0x15167d84",
+      "section": ".game",
+      "offset": "0x167d84",
+      "entries": [
+        "0x1f47860"
+      ]
+    },
+    {
+      "name": "func_15169040",
+      "guest_pc": "0x15169040",
+      "section": ".game",
+      "offset": "0x169040",
+      "entries": [
+        "0x1f47980"
+      ]
+    },
+    {
+      "name": "func_15169070",
+      "guest_pc": "0x15169070",
+      "section": ".game",
+      "offset": "0x169070",
+      "entries": [
+        "0x1f47990"
+      ]
+    },
+    {
+      "name": "func_151695F0",
+      "guest_pc": "0x151695f0",
+      "section": ".game",
+      "offset": "0x1695f0",
+      "entries": [
+        "0x1f479c0"
+      ]
+    },
+    {
+      "name": "func_1516972C",
+      "guest_pc": "0x1516972c",
+      "section": ".game",
+      "offset": "0x16972c",
+      "entries": [
+        "0x1f47a10"
+      ]
+    },
+    {
+      "name": "func_1516979C",
+      "guest_pc": "0x1516979c",
+      "section": ".game",
+      "offset": "0x16979c",
+      "entries": [
+        "0x1f47a20"
+      ]
+    },
+    {
+      "name": "func_1516A770",
+      "guest_pc": "0x1516a770",
+      "section": ".game",
+      "offset": "0x16a770",
+      "entries": [
+        "0x1f47ae0"
+      ]
+    },
+    {
+      "name": "func_1516C878",
+      "guest_pc": "0x1516c878",
+      "section": ".game",
+      "offset": "0x16c878",
+      "entries": [
+        "0x1f47b20"
+      ]
+    },
+    {
+      "name": "func_1516D0CC",
+      "guest_pc": "0x1516d0cc",
+      "section": ".game",
+      "offset": "0x16d0cc",
+      "entries": [
+        "0x1f47b50"
+      ]
+    },
+    {
+      "name": "func_1516D2E0",
+      "guest_pc": "0x1516d2e0",
+      "section": ".game",
+      "offset": "0x16d2e0",
+      "entries": [
+        "0x1f47b60"
+      ]
+    },
+    {
+      "name": "func_1516D378",
+      "guest_pc": "0x1516d378",
+      "section": ".game",
+      "offset": "0x16d378",
+      "entries": [
+        "0x1f47b80"
+      ]
+    },
+    {
+      "name": "func_1516D3C4",
+      "guest_pc": "0x1516d3c4",
+      "section": ".game",
+      "offset": "0x16d3c4",
+      "entries": [
+        "0x1f47b90"
+      ]
+    },
+    {
+      "name": "func_1516D4E8",
+      "guest_pc": "0x1516d4e8",
+      "section": ".game",
+      "offset": "0x16d4e8",
+      "entries": [
+        "0x1f47bb0"
+      ]
+    },
+    {
+      "name": "func_1516D99C",
+      "guest_pc": "0x1516d99c",
+      "section": ".game",
+      "offset": "0x16d99c",
+      "entries": [
+        "0x1f47be0"
+      ]
+    },
+    {
+      "name": "func_1516E778",
+      "guest_pc": "0x1516e778",
+      "section": ".game",
+      "offset": "0x16e778",
+      "entries": [
+        "0x1f47c00"
+      ]
+    },
+    {
+      "name": "func_1516F1C0",
+      "guest_pc": "0x1516f1c0",
+      "section": ".game",
+      "offset": "0x16f1c0",
+      "entries": [
+        "0x1f47c60"
+      ]
+    },
+    {
+      "name": "func_1516F2F8",
+      "guest_pc": "0x1516f2f8",
+      "section": ".game",
+      "offset": "0x16f2f8",
+      "entries": [
+        "0x1f47c70"
+      ]
+    },
+    {
+      "name": "func_1516F548",
+      "guest_pc": "0x1516f548",
+      "section": ".game",
+      "offset": "0x16f548",
+      "entries": [
+        "0x1f47c80"
+      ]
+    },
+    {
+      "name": "func_15170034",
+      "guest_pc": "0x15170034",
+      "section": ".game",
+      "offset": "0x170034",
+      "entries": [
+        "0x1f47d30"
+      ]
+    },
+    {
+      "name": "func_15170B90",
+      "guest_pc": "0x15170b90",
+      "section": ".game",
+      "offset": "0x170b90",
+      "entries": [
+        "0x1f47d80"
+      ]
+    },
+    {
+      "name": "func_15170EC4",
+      "guest_pc": "0x15170ec4",
+      "section": ".game",
+      "offset": "0x170ec4",
+      "entries": [
+        "0x1f47d90"
+      ]
+    },
+    {
+      "name": "func_151711C4",
+      "guest_pc": "0x151711c4",
+      "section": ".game",
+      "offset": "0x1711c4",
+      "entries": [
+        "0x1f47db0"
+      ]
+    },
+    {
+      "name": "func_15171600",
+      "guest_pc": "0x15171600",
+      "section": ".game",
+      "offset": "0x171600",
+      "entries": [
+        "0x1f47dd0"
+      ]
+    },
+    {
+      "name": "func_15171BF4",
+      "guest_pc": "0x15171bf4",
+      "section": ".game",
+      "offset": "0x171bf4",
+      "entries": [
+        "0x1f47e00"
+      ]
+    },
+    {
+      "name": "func_15172CA8",
+      "guest_pc": "0x15172ca8",
+      "section": ".game",
+      "offset": "0x172ca8",
+      "entries": [
+        "0x1f47e90"
+      ]
+    },
+    {
+      "name": "func_15172D28",
+      "guest_pc": "0x15172d28",
+      "section": ".game",
+      "offset": "0x172d28",
+      "entries": [
+        "0x1f47ea0"
+      ]
+    },
+    {
+      "name": "func_15172E7C",
+      "guest_pc": "0x15172e7c",
+      "section": ".game",
+      "offset": "0x172e7c",
+      "entries": [
+        "0x1f47ec0"
+      ]
+    },
+    {
+      "name": "func_151732E0",
+      "guest_pc": "0x151732e0",
+      "section": ".game",
+      "offset": "0x1732e0",
+      "entries": [
+        "0x1f47ee0"
+      ]
+    },
+    {
+      "name": "func_15174BF0",
+      "guest_pc": "0x15174bf0",
+      "section": ".game",
+      "offset": "0x174bf0",
+      "entries": [
+        "0x1f47ff0"
+      ]
+    },
+    {
+      "name": "func_15174FA4",
+      "guest_pc": "0x15174fa4",
+      "section": ".game",
+      "offset": "0x174fa4",
+      "entries": [
+        "0x1f48000"
+      ]
+    },
+    {
+      "name": "func_15175390",
+      "guest_pc": "0x15175390",
+      "section": ".game",
+      "offset": "0x175390",
+      "entries": [
+        "0x1f48010"
+      ]
+    },
+    {
+      "name": "func_15175958",
+      "guest_pc": "0x15175958",
+      "section": ".game",
+      "offset": "0x175958",
+      "entries": [
+        "0x1f48020"
+      ]
+    },
+    {
+      "name": "func_15177F90",
+      "guest_pc": "0x15177f90",
+      "section": ".game",
+      "offset": "0x177f90",
+      "entries": [
+        "0x1f480a0"
+      ]
+    },
+    {
+      "name": "func_15178B98",
+      "guest_pc": "0x15178b98",
+      "section": ".game",
+      "offset": "0x178b98",
+      "entries": [
+        "0x1f480f0"
+      ]
+    },
+    {
+      "name": "func_15178BE4",
+      "guest_pc": "0x15178be4",
+      "section": ".game",
+      "offset": "0x178be4",
+      "entries": [
+        "0x1f48100"
+      ]
+    },
+    {
+      "name": "func_15178C34",
+      "guest_pc": "0x15178c34",
+      "section": ".game",
+      "offset": "0x178c34",
+      "entries": [
+        "0x1f48110"
+      ]
+    },
+    {
+      "name": "func_15178EFC",
+      "guest_pc": "0x15178efc",
+      "section": ".game",
+      "offset": "0x178efc",
+      "entries": [
+        "0x1f48170"
+      ]
+    },
+    {
+      "name": "func_1517AA20",
+      "guest_pc": "0x1517aa20",
+      "section": ".game",
+      "offset": "0x17aa20",
+      "entries": [
+        "0x1f48280"
+      ]
+    },
+    {
+      "name": "func_1517BBAC",
+      "guest_pc": "0x1517bbac",
+      "section": ".game",
+      "offset": "0x17bbac",
+      "entries": [
+        "0x1f48310"
+      ]
+    },
+    {
+      "name": "func_1517EE40",
+      "guest_pc": "0x1517ee40",
+      "section": ".game",
+      "offset": "0x17ee40",
+      "entries": [
+        "0x1f48420"
+      ]
+    },
+    {
+      "name": "func_1517EFAC",
+      "guest_pc": "0x1517efac",
+      "section": ".game",
+      "offset": "0x17efac",
+      "entries": [
+        "0x1f48440"
+      ]
+    },
+    {
+      "name": "func_1517F40C",
+      "guest_pc": "0x1517f40c",
+      "section": ".game",
+      "offset": "0x17f40c",
+      "entries": [
+        "0x1f48480"
+      ]
+    },
+    {
+      "name": "func_1517F488",
+      "guest_pc": "0x1517f488",
+      "section": ".game",
+      "offset": "0x17f488",
+      "entries": [
+        "0x1f484a0"
+      ]
+    },
+    {
+      "name": "func_1517F720",
+      "guest_pc": "0x1517f720",
+      "section": ".game",
+      "offset": "0x17f720",
+      "entries": [
+        "0x1f484d0"
+      ]
+    },
+    {
+      "name": "func_1517F814",
+      "guest_pc": "0x1517f814",
+      "section": ".game",
+      "offset": "0x17f814",
+      "entries": [
+        "0x1f48500"
+      ]
+    },
+    {
+      "name": "func_15181D70",
+      "guest_pc": "0x15181d70",
+      "section": ".game",
+      "offset": "0x181d70",
+      "entries": [
+        "0x1f48570"
+      ]
+    },
+    {
+      "name": "func_15181DC8",
+      "guest_pc": "0x15181dc8",
+      "section": ".game",
+      "offset": "0x181dc8",
+      "entries": [
+        "0x1f48580"
+      ]
+    },
+    {
+      "name": "func_15181E18",
+      "guest_pc": "0x15181e18",
+      "section": ".game",
+      "offset": "0x181e18",
+      "entries": [
+        "0x1f485a0"
+      ]
+    },
+    {
+      "name": "func_15182FDC",
+      "guest_pc": "0x15182fdc",
+      "section": ".game",
+      "offset": "0x182fdc",
+      "entries": [
+        "0x1f48620"
+      ]
+    },
+    {
+      "name": "func_151838B0",
+      "guest_pc": "0x151838b0",
+      "section": ".game",
+      "offset": "0x1838b0",
+      "entries": [
+        "0x1f48640"
+      ]
+    },
+    {
+      "name": "func_15183974",
+      "guest_pc": "0x15183974",
+      "section": ".game",
+      "offset": "0x183974",
+      "entries": [
+        "0x1f48650"
+      ]
+    },
+    {
+      "name": "func_151839F0",
+      "guest_pc": "0x151839f0",
+      "section": ".game",
+      "offset": "0x1839f0",
+      "entries": [
+        "0x1f48660"
+      ]
+    },
+    {
+      "name": "func_15183ACC",
+      "guest_pc": "0x15183acc",
+      "section": ".game",
+      "offset": "0x183acc",
+      "entries": [
+        "0x1f48670"
+      ]
+    },
+    {
+      "name": "func_15184118",
+      "guest_pc": "0x15184118",
+      "section": ".game",
+      "offset": "0x184118",
+      "entries": [
+        "0x1f486b0"
+      ]
+    },
+    {
+      "name": "func_15185F24",
+      "guest_pc": "0x15185f24",
+      "section": ".game",
+      "offset": "0x185f24",
+      "entries": [
+        "0x1f48830"
+      ]
+    },
+    {
+      "name": "func_1518652C",
+      "guest_pc": "0x1518652c",
+      "section": ".game",
+      "offset": "0x18652c",
+      "entries": [
+        "0x1f48840"
+      ]
+    },
+    {
+      "name": "func_151873E4",
+      "guest_pc": "0x151873e4",
+      "section": ".game",
+      "offset": "0x1873e4",
+      "entries": [
+        "0x1f48870"
+      ]
+    },
+    {
+      "name": "func_15187F90",
+      "guest_pc": "0x15187f90",
+      "section": ".game",
+      "offset": "0x187f90",
+      "entries": [
+        "0x1f488d0"
+      ]
+    },
+    {
+      "name": "func_15188810",
+      "guest_pc": "0x15188810",
+      "section": ".game",
+      "offset": "0x188810",
+      "entries": [
+        "0x1f48920"
+      ]
+    },
+    {
+      "name": "func_15188AD0",
+      "guest_pc": "0x15188ad0",
+      "section": ".game",
+      "offset": "0x188ad0",
+      "entries": [
+        "0x1f48960"
+      ]
+    },
+    {
+      "name": "func_1518B264",
+      "guest_pc": "0x1518b264",
+      "section": ".game",
+      "offset": "0x18b264",
+      "entries": [
+        "0x1f48b50"
+      ]
+    },
+    {
+      "name": "func_1518B2A8",
+      "guest_pc": "0x1518b2a8",
+      "section": ".game",
+      "offset": "0x18b2a8",
+      "entries": [
+        "0x1f48b60"
+      ]
+    },
+    {
+      "name": "func_1518B6B0",
+      "guest_pc": "0x1518b6b0",
+      "section": ".game",
+      "offset": "0x18b6b0",
+      "entries": [
+        "0x1f48b70"
+      ]
+    },
+    {
+      "name": "func_1518BA90",
+      "guest_pc": "0x1518ba90",
+      "section": ".game",
+      "offset": "0x18ba90",
+      "entries": [
+        "0x1f48b80"
+      ]
+    },
+    {
+      "name": "func_1518BBF4",
+      "guest_pc": "0x1518bbf4",
+      "section": ".game",
+      "offset": "0x18bbf4",
+      "entries": [
+        "0x1f48b90"
+      ]
+    },
+    {
+      "name": "func_1518C900",
+      "guest_pc": "0x1518c900",
+      "section": ".game",
+      "offset": "0x18c900",
+      "entries": [
+        "0x1f48c10"
+      ]
+    },
+    {
+      "name": "func_1518CD20",
+      "guest_pc": "0x1518cd20",
+      "section": ".game",
+      "offset": "0x18cd20",
+      "entries": [
+        "0x1f48c50"
+      ]
+    },
+    {
+      "name": "func_1518D1C0",
+      "guest_pc": "0x1518d1c0",
+      "section": ".game",
+      "offset": "0x18d1c0",
+      "entries": [
+        "0x1f48c60"
+      ]
+    },
+    {
+      "name": "func_1518F45C",
+      "guest_pc": "0x1518f45c",
+      "section": ".game",
+      "offset": "0x18f45c",
+      "entries": [
+        "0x1f48db0"
+      ]
+    },
+    {
+      "name": "func_1518F51C",
+      "guest_pc": "0x1518f51c",
+      "section": ".game",
+      "offset": "0x18f51c",
+      "entries": [
+        "0x1f48dd0"
+      ]
+    },
+    {
+      "name": "func_1519003C",
+      "guest_pc": "0x1519003c",
+      "section": ".game",
+      "offset": "0x19003c",
+      "entries": [
+        "0x1f48e70"
+      ]
+    },
+    {
+      "name": "func_15190518",
+      "guest_pc": "0x15190518",
+      "section": ".game",
+      "offset": "0x190518",
+      "entries": [
+        "0x1f48ef0"
+      ]
+    },
+    {
+      "name": "func_15190770",
+      "guest_pc": "0x15190770",
+      "section": ".game",
+      "offset": "0x190770",
+      "entries": [
+        "0x1f48f50"
+      ]
+    },
+    {
+      "name": "func_15191B8C",
+      "guest_pc": "0x15191b8c",
+      "section": ".game",
+      "offset": "0x191b8c",
+      "entries": [
+        "0x1f49010"
+      ]
+    },
+    {
+      "name": "func_151925C4",
+      "guest_pc": "0x151925c4",
+      "section": ".game",
+      "offset": "0x1925c4",
+      "entries": [
+        "0x1f49080"
+      ]
+    },
+    {
+      "name": "func_15192D48",
+      "guest_pc": "0x15192d48",
+      "section": ".game",
+      "offset": "0x192d48",
+      "entries": [
+        "0x1f490f0"
+      ]
+    },
+    {
+      "name": "func_15193660",
+      "guest_pc": "0x15193660",
+      "section": ".game",
+      "offset": "0x193660",
+      "entries": [
+        "0x1f49150"
+      ]
+    },
+    {
+      "name": "func_151937F4",
+      "guest_pc": "0x151937f4",
+      "section": ".game",
+      "offset": "0x1937f4",
+      "entries": [
+        "0x1f49160"
+      ]
+    },
+    {
+      "name": "func_151951E0",
+      "guest_pc": "0x151951e0",
+      "section": ".game",
+      "offset": "0x1951e0",
+      "entries": [
+        "0x1f49310"
+      ]
+    },
+    {
+      "name": "func_15196318",
+      "guest_pc": "0x15196318",
+      "section": ".game",
+      "offset": "0x196318",
+      "entries": [
+        "0x1f49400"
+      ]
+    },
+    {
+      "name": "func_1519D030",
+      "guest_pc": "0x1519d030",
+      "section": ".game",
+      "offset": "0x19d030",
+      "entries": [
+        "0x1f497e0"
+      ]
+    },
+    {
+      "name": "func_1519E970",
+      "guest_pc": "0x1519e970",
+      "section": ".game",
+      "offset": "0x19e970",
+      "entries": [
+        "0x1f49910"
+      ]
+    },
+    {
+      "name": "func_1519EA78",
+      "guest_pc": "0x1519ea78",
+      "section": ".game",
+      "offset": "0x19ea78",
+      "entries": [
+        "0x1f49930"
+      ]
+    },
+    {
+      "name": "func_1519EB8C",
+      "guest_pc": "0x1519eb8c",
+      "section": ".game",
+      "offset": "0x19eb8c",
+      "entries": [
+        "0x1f49940"
+      ]
+    },
+    {
+      "name": "func_1519ED84",
+      "guest_pc": "0x1519ed84",
+      "section": ".game",
+      "offset": "0x19ed84",
+      "entries": [
+        "0x1f49960"
+      ]
+    },
+    {
+      "name": "func_151A0A10",
+      "guest_pc": "0x151a0a10",
+      "section": ".game",
+      "offset": "0x1a0a10",
+      "entries": [
+        "0x1f49a70"
+      ]
+    },
+    {
+      "name": "func_151A3390",
+      "guest_pc": "0x151a3390",
+      "section": ".game",
+      "offset": "0x1a3390",
+      "entries": [
+        "0x1f49c00"
+      ]
+    },
+    {
+      "name": "func_151A4FD0",
+      "guest_pc": "0x151a4fd0",
+      "section": ".game",
+      "offset": "0x1a4fd0",
+      "entries": [
+        "0x1f49d10"
+      ]
+    },
+    {
+      "name": "func_151A6BD8",
+      "guest_pc": "0x151a6bd8",
+      "section": ".game",
+      "offset": "0x1a6bd8",
+      "entries": [
+        "0x1f49e40"
+      ]
+    },
+    {
+      "name": "func_151A6F00",
+      "guest_pc": "0x151a6f00",
+      "section": ".game",
+      "offset": "0x1a6f00",
+      "entries": [
+        "0x1f49e60"
+      ]
+    },
+    {
+      "name": "func_151A9390",
+      "guest_pc": "0x151a9390",
+      "section": ".game",
+      "offset": "0x1a9390",
+      "entries": [
+        "0x1f4a010"
+      ]
+    },
+    {
+      "name": "func_151ACB38",
+      "guest_pc": "0x151acb38",
+      "section": ".game",
+      "offset": "0x1acb38",
+      "entries": [
+        "0x1f4a370"
+      ]
+    },
+    {
+      "name": "func_151AE06C",
+      "guest_pc": "0x151ae06c",
+      "section": ".game",
+      "offset": "0x1ae06c",
+      "entries": [
+        "0x1f4a3d0"
+      ]
+    },
+    {
+      "name": "func_151AE264",
+      "guest_pc": "0x151ae264",
+      "section": ".game",
+      "offset": "0x1ae264",
+      "entries": [
+        "0x1f4a3f0"
+      ]
+    },
+    {
+      "name": "func_151AF4D0",
+      "guest_pc": "0x151af4d0",
+      "section": ".game",
+      "offset": "0x1af4d0",
+      "entries": [
+        "0x1f4a4d0"
+      ]
+    },
+    {
+      "name": "func_151B09BC",
+      "guest_pc": "0x151b09bc",
+      "section": ".game",
+      "offset": "0x1b09bc",
+      "entries": [
+        "0x1f4a580"
+      ]
+    },
+    {
+      "name": "func_151B5240",
+      "guest_pc": "0x151b5240",
+      "section": ".game",
+      "offset": "0x1b5240",
+      "entries": [
+        "0x1f4a8e0"
+      ]
+    },
+    {
+      "name": "func_151B5BA0",
+      "guest_pc": "0x151b5ba0",
+      "section": ".game",
+      "offset": "0x1b5ba0",
+      "entries": [
+        "0x1f4a910"
+      ]
+    },
+    {
+      "name": "func_151B9BF0",
+      "guest_pc": "0x151b9bf0",
+      "section": ".game",
+      "offset": "0x1b9bf0",
+      "entries": [
+        "0x1f4ab90"
+      ]
+    },
+    {
+      "name": "func_151BE850",
+      "guest_pc": "0x151be850",
+      "section": ".game",
+      "offset": "0x1be850",
+      "entries": [
+        "0x1f4ae70"
+      ]
+    },
+    {
+      "name": "func_151BEE94",
+      "guest_pc": "0x151bee94",
+      "section": ".game",
+      "offset": "0x1bee94",
+      "entries": [
+        "0x1f4aeb0"
+      ]
+    },
+    {
+      "name": "func_151BEEE0",
+      "guest_pc": "0x151beee0",
+      "section": ".game",
+      "offset": "0x1beee0",
+      "entries": [
+        "0x1f4aec0"
+      ]
+    },
+    {
+      "name": "func_151BF0C8",
+      "guest_pc": "0x151bf0c8",
+      "section": ".game",
+      "offset": "0x1bf0c8",
+      "entries": [
+        "0x1f4aed0"
+      ]
+    },
+    {
+      "name": "func_151BF340",
+      "guest_pc": "0x151bf340",
+      "section": ".game",
+      "offset": "0x1bf340",
+      "entries": [
+        "0x1f4aee0"
+      ]
+    },
+    {
+      "name": "func_151BFE84",
+      "guest_pc": "0x151bfe84",
+      "section": ".game",
+      "offset": "0x1bfe84",
+      "entries": [
+        "0x1f4af60"
+      ]
+    },
+    {
+      "name": "func_151C0098",
+      "guest_pc": "0x151c0098",
+      "section": ".game",
+      "offset": "0x1c0098",
+      "entries": [
+        "0x1f4af70"
+      ]
+    },
+    {
+      "name": "func_151C0698",
+      "guest_pc": "0x151c0698",
+      "section": ".game",
+      "offset": "0x1c0698",
+      "entries": [
+        "0x1f4aff0"
+      ]
+    },
+    {
+      "name": "func_151C1860",
+      "guest_pc": "0x151c1860",
+      "section": ".game",
+      "offset": "0x1c1860",
+      "entries": [
+        "0x1f4b080"
+      ]
+    },
+    {
+      "name": "func_151C1FB8",
+      "guest_pc": "0x151c1fb8",
+      "section": ".game",
+      "offset": "0x1c1fb8",
+      "entries": [
+        "0x1f4b0c0"
+      ]
+    },
+    {
+      "name": "func_151C2050",
+      "guest_pc": "0x151c2050",
+      "section": ".game",
+      "offset": "0x1c2050",
+      "entries": [
+        "0x1f4b0d0"
+      ]
+    },
+    {
+      "name": "func_151C329C",
+      "guest_pc": "0x151c329c",
+      "section": ".game",
+      "offset": "0x1c329c",
+      "entries": [
+        "0x1f4b150"
+      ]
+    },
+    {
+      "name": "func_151C36D8",
+      "guest_pc": "0x151c36d8",
+      "section": ".game",
+      "offset": "0x1c36d8",
+      "entries": [
+        "0x1f4b160"
+      ]
+    },
+    {
+      "name": "func_151C5588",
+      "guest_pc": "0x151c5588",
+      "section": ".game",
+      "offset": "0x1c5588",
+      "entries": [
+        "0x1f4b210"
+      ]
+    },
+    {
+      "name": "func_151C56A4",
+      "guest_pc": "0x151c56a4",
+      "section": ".game",
+      "offset": "0x1c56a4",
+      "entries": [
+        "0x1f4b220"
+      ]
+    },
+    {
+      "name": "func_151C62D0",
+      "guest_pc": "0x151c62d0",
+      "section": ".game",
+      "offset": "0x1c62d0",
+      "entries": [
+        "0x1f4b280"
+      ]
+    },
+    {
+      "name": "func_151C970C",
+      "guest_pc": "0x151c970c",
+      "section": ".game",
+      "offset": "0x1c970c",
+      "entries": [
+        "0x1f4b3e0"
+      ]
+    },
+    {
+      "name": "func_151C9BA0",
+      "guest_pc": "0x151c9ba0",
+      "section": ".game",
+      "offset": "0x1c9ba0",
+      "entries": [
+        "0x1f4b430"
+      ]
+    },
+    {
+      "name": "func_151C9DE8",
+      "guest_pc": "0x151c9de8",
+      "section": ".game",
+      "offset": "0x1c9de8",
+      "entries": [
+        "0x1f4b440"
+      ]
+    },
+    {
+      "name": "func_151C9ED4",
+      "guest_pc": "0x151c9ed4",
+      "section": ".game",
+      "offset": "0x1c9ed4",
+      "entries": [
+        "0x1f4b450"
+      ]
+    },
+    {
+      "name": "func_151CC290",
+      "guest_pc": "0x151cc290",
+      "section": ".game",
+      "offset": "0x1cc290",
+      "entries": [
+        "0x1f4b550"
+      ]
+    },
+    {
+      "name": "func_151CD35C",
+      "guest_pc": "0x151cd35c",
+      "section": ".game",
+      "offset": "0x1cd35c",
+      "entries": [
+        "0x1f4b5f0"
+      ]
+    },
+    {
+      "name": "func_151CD394",
+      "guest_pc": "0x151cd394",
+      "section": ".game",
+      "offset": "0x1cd394",
+      "entries": [
+        "0x1f4b600"
+      ]
+    },
+    {
+      "name": "func_151CF898",
+      "guest_pc": "0x151cf898",
+      "section": ".game",
+      "offset": "0x1cf898",
+      "entries": [
+        "0x1f4b740"
+      ]
+    },
+    {
+      "name": "func_151CFA4C",
+      "guest_pc": "0x151cfa4c",
+      "section": ".game",
+      "offset": "0x1cfa4c",
+      "entries": [
+        "0x1f4b750"
+      ]
+    },
+    {
+      "name": "func_151D26C0",
+      "guest_pc": "0x151d26c0",
+      "section": ".game",
+      "offset": "0x1d26c0",
+      "entries": [
+        "0x1f4b920"
+      ]
+    },
+    {
+      "name": "func_151D3480",
+      "guest_pc": "0x151d3480",
+      "section": ".game",
+      "offset": "0x1d3480",
+      "entries": [
+        "0x1f4ba90"
+      ]
+    },
+    {
+      "name": "func_151D4668",
+      "guest_pc": "0x151d4668",
+      "section": ".game",
+      "offset": "0x1d4668",
+      "entries": [
+        "0x1f4bb20"
+      ]
+    },
+    {
+      "name": "func_151D469C",
+      "guest_pc": "0x151d469c",
+      "section": ".game",
+      "offset": "0x1d469c",
+      "entries": [
+        "0x1f4bb30"
+      ]
+    },
+    {
+      "name": "func_151D4D58",
+      "guest_pc": "0x151d4d58",
+      "section": ".game",
+      "offset": "0x1d4d58",
+      "entries": [
+        "0x1f4bb70"
+      ]
+    },
+    {
+      "name": "func_151D5648",
+      "guest_pc": "0x151d5648",
+      "section": ".game",
+      "offset": "0x1d5648",
+      "entries": [
+        "0x1f4bbe0"
+      ]
+    },
+    {
+      "name": "func_151D57F8",
+      "guest_pc": "0x151d57f8",
+      "section": ".game",
+      "offset": "0x1d57f8",
+      "entries": [
+        "0x1f4bc00"
+      ]
+    },
+    {
+      "name": "func_151D6970",
+      "guest_pc": "0x151d6970",
+      "section": ".game",
+      "offset": "0x1d6970",
+      "entries": [
+        "0x1f4bca0"
+      ]
+    },
+    {
+      "name": "func_151D69B4",
+      "guest_pc": "0x151d69b4",
+      "section": ".game",
+      "offset": "0x1d69b4",
+      "entries": [
+        "0x1f4bcb0"
+      ]
+    },
+    {
+      "name": "func_151D6BFC",
+      "guest_pc": "0x151d6bfc",
+      "section": ".game",
+      "offset": "0x1d6bfc",
+      "entries": [
+        "0x1f4bcc0"
+      ]
+    },
+    {
+      "name": "func_151D8868",
+      "guest_pc": "0x151d8868",
+      "section": ".game",
+      "offset": "0x1d8868",
+      "entries": [
+        "0x1f4be90"
+      ]
+    },
+    {
+      "name": "func_151D8DE8",
+      "guest_pc": "0x151d8de8",
+      "section": ".game",
+      "offset": "0x1d8de8",
+      "entries": [
+        "0x1f4bf20"
+      ]
+    },
+    {
+      "name": "func_151D9014",
+      "guest_pc": "0x151d9014",
+      "section": ".game",
+      "offset": "0x1d9014",
+      "entries": [
+        "0x1f4c000"
+      ]
+    },
+    {
+      "name": "func_151DB5D0",
+      "guest_pc": "0x151db5d0",
+      "section": ".game",
+      "offset": "0x1db5d0",
+      "entries": [
+        "0x1f4c280"
+      ]
+    },
+    {
+      "name": "func_151DBAA8",
+      "guest_pc": "0x151dbaa8",
+      "section": ".game",
+      "offset": "0x1dbaa8",
+      "entries": [
+        "0x1f4c2a0"
+      ]
+    },
+    {
+      "name": "func_151DC484",
+      "guest_pc": "0x151dc484",
+      "section": ".game",
+      "offset": "0x1dc484",
+      "entries": [
+        "0x1f4c300"
+      ]
+    },
+    {
+      "name": "func_151DC8BC",
+      "guest_pc": "0x151dc8bc",
+      "section": ".game",
+      "offset": "0x1dc8bc",
+      "entries": [
+        "0x1f4c320"
+      ]
+    },
+    {
+      "name": "func_151DE7D4",
+      "guest_pc": "0x151de7d4",
+      "section": ".game",
+      "offset": "0x1de7d4",
+      "entries": [
+        "0x1f4c420"
+      ]
+    },
+    {
+      "name": "func_151E3344",
+      "guest_pc": "0x151e3344",
+      "section": ".game",
+      "offset": "0x1e3344",
+      "entries": [
+        "0x1f4c560"
+      ]
+    },
+    {
+      "name": "func_151E4BD8",
+      "guest_pc": "0x151e4bd8",
+      "section": ".game",
+      "offset": "0x1e4bd8",
+      "entries": [
+        "0x1f4c5a0"
+      ]
+    },
+    {
+      "name": "func_151E4DC4",
+      "guest_pc": "0x151e4dc4",
+      "section": ".game",
+      "offset": "0x1e4dc4",
+      "entries": [
+        "0x1f4c5b0"
+      ]
+    },
+    {
+      "name": "func_151E530C",
+      "guest_pc": "0x151e530c",
+      "section": ".game",
+      "offset": "0x1e530c",
+      "entries": [
+        "0x1f4c630"
+      ]
+    },
+    {
+      "name": "func_151E562C",
+      "guest_pc": "0x151e562c",
+      "section": ".game",
+      "offset": "0x1e562c",
+      "entries": [
+        "0x1f4c670"
+      ]
+    },
+    {
+      "name": "func_151E564C",
+      "guest_pc": "0x151e564c",
+      "section": ".game",
+      "offset": "0x1e564c",
+      "entries": [
+        "0x1f4c680"
+      ]
+    },
+    {
+      "name": "func_151E5F64",
+      "guest_pc": "0x151e5f64",
+      "section": ".game",
+      "offset": "0x1e5f64",
+      "entries": [
+        "0x1f4c6a0"
+      ]
+    },
+    {
+      "name": "func_151E5FAC",
+      "guest_pc": "0x151e5fac",
+      "section": ".game",
+      "offset": "0x1e5fac",
+      "entries": [
+        "0x1f4c6b0"
+      ]
+    },
+    {
+      "name": "func_151E7E9C",
+      "guest_pc": "0x151e7e9c",
+      "section": ".game",
+      "offset": "0x1e7e9c",
+      "entries": [
+        "0x1f4c710"
+      ]
+    },
+    {
+      "name": "func_151E81EC",
+      "guest_pc": "0x151e81ec",
+      "section": ".game",
+      "offset": "0x1e81ec",
+      "entries": [
+        "0x1f4c740"
+      ]
+    },
+    {
+      "name": "func_151E8214",
+      "guest_pc": "0x151e8214",
+      "section": ".game",
+      "offset": "0x1e8214",
+      "entries": [
+        "0x1f4c750"
+      ]
+    },
+    {
+      "name": "func_151E86E4",
+      "guest_pc": "0x151e86e4",
+      "section": ".game",
+      "offset": "0x1e86e4",
+      "entries": [
+        "0x1f4c7a0"
+      ]
+    },
+    {
+      "name": "func_151E966C",
+      "guest_pc": "0x151e966c",
+      "section": ".game",
+      "offset": "0x1e966c",
+      "entries": [
+        "0x1f4c7c0"
+      ]
+    },
+    {
+      "name": "func_151EF610",
+      "guest_pc": "0x151ef610",
+      "section": ".game",
+      "offset": "0x1ef610",
+      "entries": [
+        "0x1f4c990"
+      ]
+    },
+    {
+      "name": "func_151EFE88",
+      "guest_pc": "0x151efe88",
+      "section": ".game",
+      "offset": "0x1efe88",
+      "entries": [
+        "0x1f4ca20"
+      ]
+    },
+    {
+      "name": "func_151F2BA8",
+      "guest_pc": "0x151f2ba8",
+      "section": ".game",
+      "offset": "0x1f2ba8",
+      "entries": [
+        "0x1f4cb10"
+      ]
+    },
+    {
+      "name": "func_151F2BE8",
+      "guest_pc": "0x151f2be8",
+      "section": ".game",
+      "offset": "0x1f2be8",
+      "entries": [
+        "0x1f4cb20"
+      ]
+    },
+    {
+      "name": "func_151F2C4C",
+      "guest_pc": "0x151f2c4c",
+      "section": ".game",
+      "offset": "0x1f2c4c",
+      "entries": [
+        "0x1f4cb30"
+      ]
+    },
+    {
+      "name": "func_151F2CDC",
+      "guest_pc": "0x151f2cdc",
+      "section": ".game",
+      "offset": "0x1f2cdc",
+      "entries": [
+        "0x1f4cb40"
+      ]
+    },
+    {
+      "name": "func_151F2D6C",
+      "guest_pc": "0x151f2d6c",
+      "section": ".game",
+      "offset": "0x1f2d6c",
+      "entries": [
+        "0x1f4cb50"
+      ]
+    },
+    {
+      "name": "guMtxF2L",
+      "guest_pc": "0x150a7790",
+      "section": ".game",
+      "offset": "0xa7790",
+      "entries": [
+        "0x1f3f2a0"
+      ]
+    },
+    {
+      "name": "guMtxIdentF",
+      "guest_pc": "0x150a7bc0",
+      "section": ".game",
+      "offset": "0xa7bc0",
+      "entries": [
+        "0x1f3f300"
+      ]
+    },
+    {
+      "name": "guMtxL2F",
+      "guest_pc": "0x151efeb8",
+      "section": ".game",
+      "offset": "0x1efeb8",
+      "entries": [
+        "0x1f4ca30"
+      ]
+    },
+    {
+      "name": "guPerspective",
+      "guest_pc": "0x15048134",
+      "section": ".game",
+      "offset": "0x48134",
+      "entries": [
+        "0x1f3a650"
+      ]
+    },
+    {
+      "name": "guPerspectiveF",
+      "guest_pc": "0x15047f00",
+      "section": ".game",
+      "offset": "0x47f00",
+      "entries": [
+        "0x1f3a640"
+      ]
+    },
+    {
+      "name": "memcpy",
+      "guest_pc": "0x10022ec0",
+      "section": ".init",
+      "offset": "0x21ec0",
+      "entries": [
+        "0x1f370a0"
+      ]
+    },
+    {
+      "name": "osGetCount",
+      "guest_pc": "0x10024770",
+      "section": ".init",
+      "offset": "0x23770",
+      "entries": [
+        "0x1f371b0"
+      ]
+    },
+    {
+      "name": "osRecvMesg",
+      "guest_pc": "0x10023440",
+      "section": ".init",
+      "offset": "0x22440",
+      "entries": [
+        "0x1f37110"
+      ]
+    },
+    {
+      "name": "osWritebackDCache",
+      "guest_pc": "0x10023d20",
+      "section": ".init",
+      "offset": "0x22d20",
+      "entries": [
+        "0x1f37180"
+      ]
+    },
+    {
+      "name": "random_float",
+      "guest_pc": "0x150ada68",
+      "section": ".game",
+      "offset": "0xada68",
+      "entries": [
+        "0x1f3faa0",
+        "0x1f3fab0"
+      ],
+      "canonical_first_entry": "0x1f3faa0",
+      "duplicate_same_offset_and_size_native_alias": true,
+      "selection_proof": "N64ModernRuntime/librecomp/src/overlays.cpp: get_func_entry_by_section_index_function_offset returns first match"
+    },
+    {
+      "name": "random_u32",
+      "guest_pc": "0x150ada20",
+      "section": ".game",
+      "offset": "0xada20",
+      "entries": [
+        "0x1f3fa80",
+        "0x1f3fa90"
+      ],
+      "canonical_first_entry": "0x1f3fa80",
+      "duplicate_same_offset_and_size_native_alias": true,
+      "selection_proof": "N64ModernRuntime/librecomp/src/overlays.cpp: get_func_entry_by_section_index_function_offset returns first match"
+    },
+    {
+      "name": "sinf",
+      "guest_pc": "0x15047d60",
+      "section": ".game",
+      "offset": "0x47d60",
+      "entries": [
+        "0x1f3a630"
+      ]
+    }
+  ],
+  "missing": [],
+  "reimplemented_zero_rom_size_entries_accepted": true
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "query_cases": 12960,
+  "writer_reset_cases": 830,
+  "aggregate_cases": 100,
+  "actual_candidate_search_cases": 60,
+  "retail_branch_comparisons": 21,
+  "boot_clears_contact_mask_and_preserves_probe_chain": true,
+  "four_guards_and_cic6105_valid": true,
+  "limitations": [
+    "No geometry or77 live actors",
+    "LO for selected-actor query explicitly supplied",
+    "Runtime verification pending"
+  ]
+}

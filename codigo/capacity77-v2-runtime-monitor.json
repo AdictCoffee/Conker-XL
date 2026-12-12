@@ -1,0 +1,24 @@
+{
+  "pid": 18796,
+  "samples": [
+    {
+      "elapsed_seconds": 0.02,
+      "participants": 16,
+      "active_actors": 23,
+      "bots_moved_since_first": 0,
+      "guest_fault": "0x0",
+      "bad_pages": [],
+      "errors": []
+    },
+    {
+      "elapsed_seconds": 20.08,
+      "participants": 1,
+      "active_actors": 6,
+      "bots_moved_since_first": null,
+      "guest_fault": "0x0",
+      "bad_pages": [],
+      "errors": []
+    }
+  ],
+  "limitations": "Observations during one match; does not verify64 participants, all maps, scores or every respawn path."
+}

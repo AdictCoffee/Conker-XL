@@ -1,0 +1,57 @@
+{
+  "compiled_groups": 27,
+  "p1_slide_events_confirmed_in_v10": 2,
+  "test_cases": {
+    "result": "PASSED",
+    "captured_floor_before": 71.0859375,
+    "captured_roof": 997,
+    "participant_cases": 64,
+    "wall_normal_blocked": true,
+    "tangent_axes": [
+      "x",
+      "z"
+    ],
+    "bot_detour_slots": [
+      33,
+      127
+    ],
+    "floor_metadata_restored": true,
+    "controls_unchanged": [
+      "step",
+      "jump",
+      "fall",
+      "respawn",
+      "sentinel"
+    ],
+    "mode_capacity_guards": 3,
+    "wrapper_register_cases": 3,
+    "airborne_roof_cases": 2,
+    "limitation": "Compiled projection guard replay; temple entrance/interior require live verification. Root geometry defect not fully diagnosed."
+  },
+  "user_v10_observations": [
+    "Cavernícolas que siguen saltando en la pared.",
+    "Algunos dinosaurios se ven encima de cavernícolas."
+  ],
+  "captured_stationary_weapon_bot": {
+    "slot": 78,
+    "goals": [
+      119,
+      121
+    ],
+    "position": [
+      2614.124,
+      370.0625,
+      -719.0447
+    ],
+    "capture": "%USERPROFILE%\\Downloads\\Proyecto CONKER XXL\\conker-bots\\conker-bots\\experimental-raptor128-v10\\captures128\\20261119-122316-692495"
+  },
+  "previous_version": "%USERPROFILE%\\Downloads\\Proyecto CONKER XXL\\conker-bots\\conker-bots\\experimental-raptor128-v10",
+  "whole_gameplay_and_overlap_fix_verified": false,
+  "observed_detour_outcomes": {
+    "samples": 0,
+    "moved_more_than_50_units_in_3s": 0
+  },
+  "routes_read_log": "%USERPROFILE%\\Documents\\Codex\\2026-10-16\\cha\\work\\raptor128-v11-122909-routes.jsonl",
+  "persistent_deep_mixed_pairs": [],
+  "mixed_read_log": "%USERPROFILE%\\Documents\\Codex\\2026-10-16\\cha\\work\\raptor128-v11-122909-mixed.jsonl"
+}

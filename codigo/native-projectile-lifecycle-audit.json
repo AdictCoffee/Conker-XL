@@ -1,0 +1,113 @@
+{
+  "status": "PASSED bounded original-MIPS lifecycle",
+  "fixture": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ray-producer-match-c-ram.bin",
+  "fixture_sha256": "a1b8bd9fb529274fe7d202706550a00dd07620e2a96e3c91184c2db0a99fea83",
+  "dispatch_stride": 52,
+  "cases": [
+    {
+      "type": 22,
+      "mode": "retire_then_free",
+      "variant": 0,
+      "allocation_bytes": 464,
+      "retire_dispatch": "0x0",
+      "free_dispatch": "0x0"
+    },
+    {
+      "type": 22,
+      "mode": "retire_then_free",
+      "variant": 1,
+      "allocation_bytes": 464,
+      "retire_dispatch": "0x0",
+      "free_dispatch": "0x0"
+    },
+    {
+      "type": 22,
+      "mode": "immediate",
+      "variant": 0,
+      "allocation_bytes": 464,
+      "retire_dispatch": "0x0",
+      "free_dispatch": "0x0"
+    },
+    {
+      "type": 22,
+      "mode": "immediate",
+      "variant": 1,
+      "allocation_bytes": 464,
+      "retire_dispatch": "0x0",
+      "free_dispatch": "0x0"
+    },
+    {
+      "type": 25,
+      "mode": "retire_then_free",
+      "variant": 0,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 25,
+      "mode": "retire_then_free",
+      "variant": 1,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 25,
+      "mode": "immediate",
+      "variant": 0,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 25,
+      "mode": "immediate",
+      "variant": 1,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 72,
+      "mode": "retire_then_free",
+      "variant": 0,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 72,
+      "mode": "retire_then_free",
+      "variant": 1,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 72,
+      "mode": "immediate",
+      "variant": 0,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    },
+    {
+      "type": 72,
+      "mode": "immediate",
+      "variant": 1,
+      "allocation_bytes": 592,
+      "retire_dispatch": "0x151323ac",
+      "free_dispatch": "0x151323f8"
+    }
+  ],
+  "descriptor_stays_in_same_allocation": true,
+  "retire_does_not_copy_payload": true,
+  "original_free_reads_allocation_header": true,
+  "whole_free_block_restored": true,
+  "limitations": [
+    "Resource refcounts/model and audio release mocked; arbitrary GC interleavings not exercised",
+    "Known source paths reviewed; incomplete decompilation does not prove no unknown aliases",
+    "Not a native gameplay or64 participant proof"
+  ]
+}

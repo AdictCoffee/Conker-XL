@@ -1,0 +1,289 @@
+{
+  "participants": 16,
+  "humans": 1,
+  "bots": 15,
+  "new_actor_base": "0x80418000",
+  "graphics_task_entry_intact": true,
+  "guest_faults_present": false,
+  "old_actor_pool_zero": true,
+  "distinct_state_pointers": 16,
+  "bots_with_position_changes": 15,
+  "actors": [
+    {
+      "index": 0,
+      "actor_address": "0x80418000",
+      "state_pointer_a": "0x801b3b2c",
+      "state_pointer_b": "0x801b3b2c",
+      "position_a": [
+        5037.0,
+        -73.19140625,
+        1167.0
+      ],
+      "position_b": [
+        5048.66259765625,
+        -74.625,
+        1111.1121826171875
+      ],
+      "moved": true
+    },
+    {
+      "index": 1,
+      "actor_address": "0x8041832c",
+      "state_pointer_a": "0x801b42dc",
+      "state_pointer_b": "0x801b42dc",
+      "position_a": [
+        2886.961669921875,
+        56.33203125,
+        951.2647705078125
+      ],
+      "position_b": [
+        5409.76611328125,
+        -71.11328125,
+        1298.1719970703125
+      ],
+      "moved": true
+    },
+    {
+      "index": 2,
+      "actor_address": "0x80418658",
+      "state_pointer_a": "0x801b49cc",
+      "state_pointer_b": "0x801b49cc",
+      "position_a": [
+        3578.135498046875,
+        -23.640625,
+        160.87571716308594
+      ],
+      "position_b": [
+        3128.307373046875,
+        753.63671875,
+        -1291.9625244140625
+      ],
+      "moved": true
+    },
+    {
+      "index": 3,
+      "actor_address": "0x80418984",
+      "state_pointer_a": "0x801b516c",
+      "state_pointer_b": "0x801b516c",
+      "position_a": [
+        6758.2138671875,
+        210.61328125,
+        2636.96240234375
+      ],
+      "position_b": [
+        3063.24609375,
+        754.8359375,
+        -1338.5335693359375
+      ],
+      "moved": true
+    },
+    {
+      "index": 4,
+      "actor_address": "0x80418cb0",
+      "state_pointer_a": "0x801b590c",
+      "state_pointer_b": "0x801b590c",
+      "position_a": [
+        6400.9052734375,
+        278.578125,
+        2981.07470703125
+      ],
+      "position_b": [
+        2755.634521484375,
+        179.02734375,
+        1147.6202392578125
+      ],
+      "moved": true
+    },
+    {
+      "index": 5,
+      "actor_address": "0x80418fdc",
+      "state_pointer_a": "0x801b60dc",
+      "state_pointer_b": "0x801b60b0",
+      "position_a": [
+        4347.09423828125,
+        568.82421875,
+        2881.99609375
+      ],
+      "position_b": [
+        2593.0419921875,
+        997.0,
+        2.80267333984375
+      ],
+      "moved": true
+    },
+    {
+      "index": 6,
+      "actor_address": "0x80419308",
+      "state_pointer_a": "0x801e28bc",
+      "state_pointer_b": "0x801e2890",
+      "position_a": [
+        3653.740966796875,
+        731.4296875,
+        -1164.17822265625
+      ],
+      "position_b": [
+        3912.7431640625,
+        716.23046875,
+        -1099.377197265625
+      ],
+      "moved": true
+    },
+    {
+      "index": 7,
+      "actor_address": "0x80419634",
+      "state_pointer_a": "0x801e308c",
+      "state_pointer_b": "0x801e3050",
+      "position_a": [
+        2613.170654296875,
+        1112.7373046875,
+        -1188.203125
+      ],
+      "position_b": [
+        5442.2958984375,
+        -6.9375,
+        2014.12939453125
+      ],
+      "moved": true
+    },
+    {
+      "index": 8,
+      "actor_address": "0x80419960",
+      "state_pointer_a": "0x801e3940",
+      "state_pointer_b": "0x801e36a0",
+      "position_a": [
+        -4237.87890625,
+        -54.0,
+        -364.70355224609375
+      ],
+      "position_b": [
+        2843.107666015625,
+        111.19140625,
+        1018.2801513671875
+      ],
+      "moved": true
+    },
+    {
+      "index": 9,
+      "actor_address": "0x80419c8c",
+      "state_pointer_a": "0x801e40dc",
+      "state_pointer_b": "0x801e40dc",
+      "position_a": [
+        -4396.24755859375,
+        -55.15234375,
+        -555.6431274414062
+      ],
+      "position_b": [
+        -6903.2314453125,
+        50.85546875,
+        -1469.6751708984375
+      ],
+      "moved": true
+    },
+    {
+      "index": 10,
+      "actor_address": "0x80419fb8",
+      "state_pointer_a": "0x801e48cc",
+      "state_pointer_b": "0x801e48cc",
+      "position_a": [
+        -3266.418701171875,
+        0.0,
+        -58.410072326660156
+      ],
+      "position_b": [
+        5262.22314453125,
+        -78.34765625,
+        1276.5592041015625
+      ],
+      "moved": true
+    },
+    {
+      "index": 11,
+      "actor_address": "0x8041a2e4",
+      "state_pointer_a": "0x801eeafc",
+      "state_pointer_b": "0x801eeafc",
+      "position_a": [
+        -7014.94140625,
+        93.2109375,
+        -1718.790771484375
+      ],
+      "position_b": [
+        3773.3994140625,
+        28.84765625,
+        941.8798217773438
+      ],
+      "moved": true
+    },
+    {
+      "index": 12,
+      "actor_address": "0x8041a610",
+      "state_pointer_a": "0x801ef2ec",
+      "state_pointer_b": "0x801ef2ec",
+      "position_a": [
+        -5969.6533203125,
+        330.171875,
+        -3024.038330078125
+      ],
+      "position_b": [
+        4964.2333984375,
+        -72.94140625,
+        1275.12060546875
+      ],
+      "moved": true
+    },
+    {
+      "index": 13,
+      "actor_address": "0x8041a93c",
+      "state_pointer_a": "0x801efadc",
+      "state_pointer_b": "0x801efadc",
+      "position_a": [
+        -4312.64404296875,
+        571.515625,
+        -2826.96435546875
+      ],
+      "position_b": [
+        -6898.8154296875,
+        210.4296875,
+        -2738.92138671875
+      ],
+      "moved": true
+    },
+    {
+      "index": 14,
+      "actor_address": "0x8041ac68",
+      "state_pointer_a": "0x801f02cc",
+      "state_pointer_b": "0x801f02cc",
+      "position_a": [
+        -3341.388671875,
+        749.984375,
+        1267.438720703125
+      ],
+      "position_b": [
+        5054.64404296875,
+        -75.12109375,
+        1088.4794921875
+      ],
+      "moved": true
+    },
+    {
+      "index": 15,
+      "actor_address": "0x8041af94",
+      "state_pointer_a": "0x801f0abc",
+      "state_pointer_b": "0x801f0abc",
+      "position_a": [
+        -2604.0029296875,
+        756.0,
+        1277.3565673828125
+      ],
+      "position_b": [
+        5324.5595703125,
+        -61.0,
+        1487.91259765625
+      ],
+      "moved": true
+    }
+  ],
+  "limitations": [
+    "Does not verify match completion, all maps, scoring or all respawn paths.",
+    "Roster still16 participants;64 is not implemented. Internal actor capacity may be larger."
+  ]
+}

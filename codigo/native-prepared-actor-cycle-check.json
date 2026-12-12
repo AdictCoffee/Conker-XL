@@ -1,0 +1,35 @@
+{
+  "result": "PASSED private prototype",
+  "installed_mod_sha256": "5334dd19502556e775f19a3e732dd3c270076285bd05f2f8053b9d7eaaaf7946",
+  "prototype_instruction_overlay": {
+    "0x1503f98c": "0x2881004d",
+    "0x1503f9cc": "0x2881004d"
+  },
+  "cycle_cases": 72,
+  "actor_indices": [
+    0,
+    24,
+    25,
+    31,
+    32,
+    63,
+    64,
+    76
+  ],
+  "wrap_at77": true,
+  "sentinel_never_read": true,
+  "reviewed_future_guard_sites": [
+    "0x1503f98c",
+    "0x1503f9cc",
+    "0x1505457c",
+    "0x1508e18c",
+    "0x15156088",
+    "0x15156134",
+    "0x1515614c",
+    "0x151896c8"
+  ],
+  "package_changed": false,
+  "process_changed": false,
+  "runtime_tested": false,
+  "limitation": "Two cyclic iterator guards executed in a private code overlay. Six other guards need compiled path fixtures after integration; no high-count gameplay."
+}

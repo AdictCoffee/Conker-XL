@@ -1,0 +1,1786 @@
+{
+  "rom": "raptor16-ranking64-v1",
+  "resource_pointer": "0x8017ec80",
+  "banks": [
+    {
+      "offset": "0x5c",
+      "accesses": [
+        {
+          "pc": "0x1508aaa4",
+          "word": "af04005c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508aa94 00156880 sll $t5, $s5, 2",
+            "1508aa98 adc00000 sw $zero, ($t6)",
+            "1508aa9c 8e2f0000 lw $t7, ($s1)",
+            "1508aaa0 01f0c021 addu $t8, $t7, $s0",
+            "1508aaa4 af04005c sw $a0, 0x5c($t8)",
+            "1508aaa8 8e2b0000 lw $t3, ($s1)",
+            "1508aaac 01705021 addu $t2, $t3, $s0",
+            "1508aab0 ad59011c sw $t9, 0x11c($t2)"
+          ]
+        },
+        {
+          "pc": "0x1508b8cc",
+          "word": "adca005c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508b8bc 3c0d800d lui $t5, 0x800d",
+            "1508b8c0 8dad23b0 lw $t5, 0x23b0($t5)",
+            "1508b8c4 240a0001 addiu $t2, $zero, 1",
+            "1508b8c8 01a37021 addu $t6, $t5, $v1",
+            "1508b8cc adca005c sw $t2, 0x5c($t6)",
+            "1508b8d0 904f0007 lbu $t7, 7($v0)",
+            "1508b8d4 ac8f0000 sw $t7, ($a0)",
+            "1508b8d8 3c028009 lui $v0, 0x8009"
+          ]
+        },
+        {
+          "pc": "0x1508e594",
+          "word": "af0d005c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e584 ad8a0000 sw $t2, ($t4)",
+            "1508e588 8dce23b0 lw $t6, 0x23b0($t6)",
+            "1508e58c 240d0001 addiu $t5, $zero, 1",
+            "1508e590 01c2c021 addu $t8, $t6, $v0",
+            "1508e594 af0d005c sw $t5, 0x5c($t8)",
+            "1508e598 3c0f800d lui $t7, 0x800d",
+            "1508e59c 8def23b0 lw $t7, 0x23b0($t7)",
+            "1508e5a0 00114080 sll $t0, $s1, 2"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x1",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x9c",
+      "accesses": [
+        {
+          "pc": "0x1508a328",
+          "word": "8f240000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508a318 8fb80040 lw $t8, 0x40($sp)",
+            "1508a31c 3c0e800d lui $t6, 0x800d",
+            "1508a320 8dce23b0 lw $t6, 0x23b0($t6)",
+            "1508a324 02d8c821 addu $t9, $s6, $t8",
+            "1508a328 8f240000 lw $a0, ($t9)",
+            "1508a32c 3c068009 lui $a2, 0x8009",
+            "1508a330 80c6fd90 lb $a2, -0x270($a2)",
+            "1508a334 02cd2821 addu $a1, $s6, $t5"
+          ]
+        },
+        {
+          "pc": "0x1508a39c",
+          "word": "8cae0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508a38c 44082000 mfc1 $t0, $f4",
+            "1508a390 10000002 b 0x1508a39c",
+            "1508a394 00000000 nop ",
+            "1508a398 24087d00 addiu $t0, $zero, 0x7d00",
+            "1508a39c 8cae0000 lw $t6, ($a1)",
+            "1508a3a0 3c0f0001 lui $t7, 1",
+            "1508a3a4 01009025 move $s2, $t0",
+            "1508a3a8 108e0002 beq $a0, $t6, 0x1508a3b4"
+          ]
+        },
+        {
+          "pc": "0x1508e9bc",
+          "word": "8d6c009c",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9ac 00077080 sll $t6, $a3, 2",
+            "1508e9b0 004e6821 addu $t5, $v0, $t6",
+            "1508e9b4 000ac880 sll $t9, $t2, 2",
+            "1508e9b8 00595821 addu $t3, $v0, $t9",
+            "1508e9bc 8d6c009c lw $t4, 0x9c($t3)",
+            "1508e9c0 adac009c sw $t4, 0x9c($t5)",
+            "1508e9c4 8ca20000 lw $v0, ($a1)",
+            "1508e9c8 8faa0054 lw $t2, 0x54($sp)"
+          ]
+        },
+        {
+          "pc": "0x1508e9c0",
+          "word": "adac009c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9b0 004e6821 addu $t5, $v0, $t6",
+            "1508e9b4 000ac880 sll $t9, $t2, 2",
+            "1508e9b8 00595821 addu $t3, $v0, $t9",
+            "1508e9bc 8d6c009c lw $t4, 0x9c($t3)",
+            "1508e9c0 adac009c sw $t4, 0x9c($t5)",
+            "1508e9c4 8ca20000 lw $v0, ($a1)",
+            "1508e9c8 8faa0054 lw $t2, 0x54($sp)",
+            "1508e9cc 244f039c addiu $t7, $v0, 0x39c"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x1"
+      ]
+    },
+    {
+      "offset": "0x11c",
+      "accesses": [
+        {
+          "pc": "0x1508aab0",
+          "word": "ad59011c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508aaa0 01f0c021 addu $t8, $t7, $s0",
+            "1508aaa4 af04005c sw $a0, 0x5c($t8)",
+            "1508aaa8 8e2b0000 lw $t3, ($s1)",
+            "1508aaac 01705021 addu $t2, $t3, $s0",
+            "1508aab0 ad59011c sw $t9, 0x11c($t2)",
+            "1508aab4 8fac00b0 lw $t4, 0xb0($sp)",
+            "1508aab8 018d1021 addu $v0, $t4, $t5",
+            "1508aabc 8c4e0000 lw $t6, ($v0)"
+          ]
+        },
+        {
+          "pc": "0x1508bb20",
+          "word": "8dcf0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508bb10 3c014f80 lui $at, 0x4f80",
+            "1508bb14 44814000 mtc1 $at, $f8",
+            "1508bb18 00000000 nop ",
+            "1508bb1c 46083180 add.s $f6, $f6, $f8",
+            "1508bb20 8dcf0000 lw $t7, ($t6)",
+            "1508bb24 46023002 mul.s $f0, $f6, $f2",
+            "1508bb28 156f0003 bne $t3, $t7, 0x1508bb38",
+            "1508bb2c 46805420 cvt.s.w $f16, $f10"
+          ]
+        },
+        {
+          "pc": "0x1508d884",
+          "word": "8d0f0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508d874 00043080 sll $a2, $a0, 2",
+            "1508d878 3c0d800e lui $t5, 0x800e",
+            "1508d87c 2443011c addiu $v1, $v0, 0x11c",
+            "1508d880 00664021 addu $t0, $v1, $a2",
+            "1508d884 8d0f0000 lw $t7, ($t0)",
+            "1508d888 3c038008 lui $v1, 0x8008",
+            "1508d88c 244a029c addiu $t2, $v0, 0x29c",
+            "1508d890 00007012 mflo $t6"
+          ]
+        },
+        {
+          "pc": "0x1508d8a0",
+          "word": "8d050000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508d890 00007012 mflo $t6",
+            "1508d894 00ee4821 addu $t1, $a3, $t6",
+            "1508d898 8d38031c lw $t8, 0x31c($t1)",
+            "1508d89c a30f0129 sb $t7, 0x129($t8)",
+            "1508d8a0 8d050000 lw $a1, ($t0)",
+            "1508d8a4 04a10003 bgez $a1, 0x1508d8b4",
+            "1508d8a8 00000000 nop ",
+            "1508d8ac 10000057 b 0x1508da0c"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xd",
+        "0x9",
+        "0x9",
+        "0xd",
+        "0xa",
+        "0x8",
+        "0xf",
+        "0x3",
+        "0x3",
+        "0x0",
+        "0xffffffff",
+        "0x0",
+        "0x4",
+        "0x7",
+        "0x2"
+      ]
+    },
+    {
+      "offset": "0x15c",
+      "accesses": [
+        {
+          "pc": "0x15089ff4",
+          "word": "8dcf015c",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "15089fe4 8c4223b0 lw $v0, 0x23b0($v0)",
+            "15089fe8 0004a880 sll $s5, $a0, 2",
+            "15089fec 2416ffff addiu $s6, $zero, -1",
+            "15089ff0 00557021 addu $t6, $v0, $s5",
+            "15089ff4 8dcf015c lw $t7, 0x15c($t6)",
+            "15089ff8 24430e64 addiu $v1, $v0, 0xe64",
+            "15089ffc 8c5e0014 lw $fp, 0x14($v0)",
+            "1508a000 15e00006 bnez $t7, 0x1508a01c"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x1",
+        "0x0",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1",
+        "0x1"
+      ]
+    },
+    {
+      "offset": "0x29c",
+      "accesses": [
+        {
+          "pc": "0x1508d6a0",
+          "word": "8f38029c",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508d690 244223b0 addiu $v0, $v0, 0x23b0",
+            "1508d694 8c4f0000 lw $t7, ($v0)",
+            "1508d698 240e2000 addiu $t6, $zero, 0x2000",
+            "1508d69c 01e8c821 addu $t9, $t7, $t0",
+            "1508d6a0 8f38029c lw $t8, 0x29c($t9)",
+            "1508d6a4 0702004b bltzl $t8, 0x1508d7d4",
+            "1508d6a8 8ce2031c lw $v0, 0x31c($a3)",
+            "1508d6ac 8cef031c lw $t7, 0x31c($a3)"
+          ]
+        },
+        {
+          "pc": "0x1508d6e0",
+          "word": "8f38029c",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508d6d0 8c4f0000 lw $t7, ($v0)",
+            "1508d6d4 3c0e8008 lui $t6, 0x8008",
+            "1508d6d8 01d87021 addu $t6, $t6, $t8",
+            "1508d6dc 01e8c821 addu $t9, $t7, $t0",
+            "1508d6e0 8f38029c lw $t8, 0x29c($t9)",
+            "1508d6e4 81ce72d8 lb $t6, 0x72d8($t6)",
+            "1508d6e8 01d8082a slt $at, $t6, $t8",
+            "1508d6ec 50200039 beql $at, $zero, 0x1508d7d4"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0x1e",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8",
+        "0xffffffd8"
+      ]
+    },
+    {
+      "offset": "0x39c",
+      "accesses": [
+        {
+          "pc": "0x1508a2f4",
+          "word": "8e6e0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508a2e4 00006825 move $t5, $zero",
+            "1508a2e8 00a09825 move $s3, $a1",
+            "1508a2ec 2415032c addiu $s5, $zero, 0x32c",
+            "1508a2f0 241fffff addiu $ra, $zero, -1",
+            "1508a2f4 8e6e0000 lw $t6, ($s3)",
+            "1508a2f8 8faf0078 lw $t7, 0x78($sp)",
+            "1508a2fc 19c000ca blez $t6, 0x1508a628",
+            "1508a300 01edc021 addu $t8, $t7, $t5"
+          ]
+        },
+        {
+          "pc": "0x1508e9dc",
+          "word": "8f19039c",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9cc 244f039c addiu $t7, $v0, 0x39c",
+            "1508e9d0 11e00006 beqz $t7, 0x1508e9ec",
+            "1508e9d4 000a3080 sll $a2, $t2, 2",
+            "1508e9d8 0046c021 addu $t8, $v0, $a2",
+            "1508e9dc 8f19039c lw $t9, 0x39c($t8)",
+            "1508e9e0 00435821 addu $t3, $v0, $v1",
+            "1508e9e4 ad79039c sw $t9, 0x39c($t3)",
+            "1508e9e8 8ca20000 lw $v0, ($a1)"
+          ]
+        },
+        {
+          "pc": "0x1508e9e4",
+          "word": "ad79039c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9d4 000a3080 sll $a2, $t2, 2",
+            "1508e9d8 0046c021 addu $t8, $v0, $a2",
+            "1508e9dc 8f19039c lw $t9, 0x39c($t8)",
+            "1508e9e0 00435821 addu $t3, $v0, $v1",
+            "1508e9e4 ad79039c sw $t9, 0x39c($t3)",
+            "1508e9e8 8ca20000 lw $v0, ($a1)",
+            "1508e9ec 244e03dc addiu $t6, $v0, 0x3dc",
+            "1508e9f0 11c00005 beqz $t6, 0x1508ea08"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x5",
+        "0x6",
+        "0x6",
+        "0x5",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6"
+      ]
+    },
+    {
+      "offset": "0x3dc",
+      "accesses": [
+        {
+          "pc": "0x1508e9f8",
+          "word": "8d8d03dc",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9e8 8ca20000 lw $v0, ($a1)",
+            "1508e9ec 244e03dc addiu $t6, $v0, 0x3dc",
+            "1508e9f0 11c00005 beqz $t6, 0x1508ea08",
+            "1508e9f4 00466021 addu $t4, $v0, $a2",
+            "1508e9f8 8d8d03dc lw $t5, 0x3dc($t4)",
+            "1508e9fc 00437821 addu $t7, $v0, $v1",
+            "1508ea00 aded03dc sw $t5, 0x3dc($t7)",
+            "1508ea04 8ca20000 lw $v0, ($a1)"
+          ]
+        },
+        {
+          "pc": "0x1508ea00",
+          "word": "aded03dc",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e9f0 11c00005 beqz $t6, 0x1508ea08",
+            "1508e9f4 00466021 addu $t4, $v0, $a2",
+            "1508e9f8 8d8d03dc lw $t5, 0x3dc($t4)",
+            "1508e9fc 00437821 addu $t7, $v0, $v1",
+            "1508ea00 aded03dc sw $t5, 0x3dc($t7)",
+            "1508ea04 8ca20000 lw $v0, ($a1)",
+            "1508ea08 24580eb0 addiu $t8, $v0, 0xeb0",
+            "1508ea0c 1300000d beqz $t8, 0x1508ea44"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x9",
+        "0xa",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x9",
+        "0x0",
+        "0x5",
+        "0x3",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x45c",
+      "accesses": [
+        {
+          "pc": "0x1508bbe4",
+          "word": "adf9045c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508bbd4 46000004 sqrt.s $f0, $f0",
+            "1508bbd8 4600020d trunc.w.s $f8, $f0",
+            "1508bbdc 44194000 mfc1 $t9, $f8",
+            "1508bbe0 00000000 nop ",
+            "1508bbe4 adf9045c sw $t9, 0x45c($t7)",
+            "1508bbe8 10000006 b 0x1508bc04",
+            "1508bbec 00001025 move $v0, $zero",
+            "1508bbf0 3c18800d lui $t8, 0x800d"
+          ]
+        },
+        {
+          "pc": "0x1508bbfc",
+          "word": "adcd045c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508bbec 00001025 move $v0, $zero",
+            "1508bbf0 3c18800d lui $t8, 0x800d",
+            "1508bbf4 8f1823b0 lw $t8, 0x23b0($t8)",
+            "1508bbf8 03047021 addu $t6, $t8, $a0",
+            "1508bbfc adcd045c sw $t5, 0x45c($t6)",
+            "1508bc00 00001025 move $v0, $zero",
+            "1508bc04 8fbf0024 lw $ra, 0x24($sp)",
+            "1508bc08 8fb00014 lw $s0, 0x14($sp)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x2d5",
+        "0x3504",
+        "0x292e",
+        "0x85",
+        "0x70",
+        "0xd9c",
+        "0x3198",
+        "0x2a84",
+        "0x1ba",
+        "0x198",
+        "0x23ee",
+        "0x270",
+        "0x4c6",
+        "0x24a",
+        "0x383e",
+        "0x368c"
+      ]
+    },
+    {
+      "offset": "0x49c",
+      "accesses": [
+        {
+          "pc": "0x1508bb78",
+          "word": "af3f049c",
+          "opcode": 43,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508bb68 00092080 sll $a0, $t1, 2",
+            "1508bb6c 2407ffff addiu $a3, $zero, -1",
+            "1508bb70 0264c821 addu $t9, $s3, $a0",
+            "1508bb74 13e7001e beq $ra, $a3, 0x1508bbf0",
+            "1508bb78 af3f049c sw $ra, 0x49c($t9)",
+            "1508bb7c 3c058042 lui $a1, 0x8042",
+            "1508bb80 24a58000 addiu $a1, $a1, -0x8000",
+            "1508bb84 2406032c addiu $a2, $zero, 0x32c"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xc",
+        "0xd",
+        "0x9",
+        "0xb",
+        "0xd",
+        "0xd",
+        "0x8",
+        "0xc",
+        "0x3",
+        "0x3",
+        "0x5",
+        "0x3",
+        "0x0",
+        "0x4",
+        "0x7",
+        "0x2"
+      ]
+    },
+    {
+      "offset": "0x4dc",
+      "accesses": [
+        {
+          "pc": "0x1508a9f0",
+          "word": "af0f04dc",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508a9e0 a0cd0000 sb $t5, ($a2)",
+            "1508a9e4 8e6e031c lw $t6, 0x31c($s3)",
+            "1508a9e8 0130c021 addu $t8, $t1, $s0",
+            "1508a9ec 91cf019a lbu $t7, 0x19a($t6)",
+            "1508a9f0 af0f04dc sw $t7, 0x4dc($t8)",
+            "1508a9f4 03202025 move $a0, $t9",
+            "1508a9f8 0d42166b jal 0x150859ac",
+            "1508a9fc 24050004 addiu $a1, $zero, 4"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x6",
+        "0x6",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3",
+        "0x3"
+      ]
+    },
+    {
+      "offset": "0x51c",
+      "accesses": [
+        {
+          "pc": "0x1508a6c8",
+          "word": "af17051c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508a6b8 8faf0040 lw $t7, 0x40($sp)",
+            "1508a6bc 244e051c addiu $t6, $v0, 0x51c",
+            "1508a6c0 11c00002 beqz $t6, 0x1508a6cc",
+            "1508a6c4 004fc021 addu $t8, $v0, $t7",
+            "1508a6c8 af17051c sw $s7, 0x51c($t8)",
+            "1508a6cc 00001025 move $v0, $zero",
+            "1508a6d0 0947ed3c j 0x151fb4f0",
+            "1508a6d4 00000000 nop "
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x263",
+        "0x18d9",
+        "0xc54",
+        "0x9c",
+        "0x13b",
+        "0x182",
+        "0x1251",
+        "0xba4",
+        "0x425",
+        "0x112",
+        "0x1b45",
+        "0x85",
+        "0x38b",
+        "0x38",
+        "0xc81",
+        "0x527"
+      ]
+    },
+    {
+      "offset": "0x55c",
+      "accesses": [
+        {
+          "pc": "0x1508b464",
+          "word": "8c6f0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508b454 afa0013c sw $zero, 0x13c($sp)",
+            "1508b458 18400013 blez $v0, 0x1508b4a8",
+            "1508b45c 24641748 addiu $a0, $v1, 0x1748",
+            "1508b460 01c01825 move $v1, $t6",
+            "1508b464 8c6f0000 lw $t7, ($v1)",
+            "1508b468 2401ffff addiu $at, $zero, -1",
+            "1508b46c 2418fffe addiu $t8, $zero, -2",
+            "1508b470 51e10005 beql $t7, $at, 0x1508b488"
+          ]
+        },
+        {
+          "pc": "0x1508b478",
+          "word": "ac780000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508b468 2401ffff addiu $at, $zero, -1",
+            "1508b46c 2418fffe addiu $t8, $zero, -2",
+            "1508b470 51e10005 beql $t7, $at, 0x1508b488",
+            "1508b474 8fb9013c lw $t9, 0x13c($sp)",
+            "1508b478 ac780000 sw $t8, ($v1)",
+            "1508b47c 3c028009 lui $v0, 0x8009",
+            "1508b480 8042fd8c lb $v0, -0x274($v0)",
+            "1508b484 8fb9013c lw $t9, 0x13c($sp)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ]
+    },
+    {
+      "offset": "0x59c",
+      "accesses": [
+        {
+          "pc": "0x1508aa6c",
+          "word": "af22059c",
+          "opcode": 43,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508aa5c 8e2b0000 lw $t3, ($s1)",
+            "1508aa60 8e380000 lw $t8, ($s1)",
+            "1508aa64 0310c821 addu $t9, $t8, $s0",
+            "1508aa68 10000005 b 0x1508aa80",
+            "1508aa6c af22059c sw $v0, 0x59c($t9)",
+            "1508aa70 8e2b0000 lw $t3, ($s1)",
+            "1508aa74 240affff addiu $t2, $zero, -1",
+            "1508aa78 01706021 addu $t4, $t3, $s0"
+          ]
+        },
+        {
+          "pc": "0x1508aa7c",
+          "word": "ad8a059c",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508aa6c af22059c sw $v0, 0x59c($t9)",
+            "1508aa70 8e2b0000 lw $t3, ($s1)",
+            "1508aa74 240affff addiu $t2, $zero, -1",
+            "1508aa78 01706021 addu $t4, $t3, $s0",
+            "1508aa7c ad8a059c sw $t2, 0x59c($t4)",
+            "1508aa80 aec40000 sw $a0, ($s6)",
+            "1508aa84 8fad0074 lw $t5, 0x74($sp)",
+            "1508aa88 2419ffff addiu $t9, $zero, -1"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xffffffff",
+        "0x80",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0x31",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ]
+    },
+    {
+      "offset": "0xe64",
+      "accesses": [
+        {
+          "pc": "0x1508a06c",
+          "word": "8e380000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508a05c c43ada54 lwc1 $f26, -0x25ac($at)",
+            "1508a060 00608825 move $s1, $v1",
+            "1508a064 24170003 addiu $s7, $zero, 3",
+            "1508a068 2413032c addiu $s3, $zero, 0x32c",
+            "1508a06c 8e380000 lw $t8, ($s1)",
+            "1508a070 24190001 addiu $t9, $zero, 1",
+            "1508a074 02191004 sllv $v0, $t9, $s0",
+            "1508a078 12f8003a beq $s7, $t8, 0x1508a164"
+          ]
+        },
+        {
+          "pc": "0x1508bf84",
+          "word": "8df50000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508bf74 00027080 sll $t6, $v0, 2",
+            "1508bf78 afb80064 sw $t8, 0x64($sp)",
+            "1508bf7c afb90060 sw $t9, 0x60($sp)",
+            "1508bf80 028e7821 addu $t7, $s4, $t6",
+            "1508bf84 8df50000 lw $s5, ($t7)",
+            "1508bf88 0947ed32 j 0x151fb4c8",
+            "1508bf8c 00000000 nop ",
+            "1508bf90 00000000 nop "
+          ]
+        },
+        {
+          "pc": "0x1508c03c",
+          "word": "8f190000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508c02c 14800045 bnez $a0, 0x1508c144",
+            "1508c030 8faf00d4 lw $t7, 0xd4($sp)",
+            "1508c034 11e00043 beqz $t7, 0x1508c144",
+            "1508c038 0296c021 addu $t8, $s4, $s6",
+            "1508c03c 8f190000 lw $t9, ($t8)",
+            "1508c040 3c100098 lui $s0, 0x98",
+            "1508c044 01008825 move $s1, $t0",
+            "1508c048 16b9003e bne $s5, $t9, 0x1508c144"
+          ]
+        },
+        {
+          "pc": "0x1508c084",
+          "word": "8f2e0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508c074 25ad0004 addiu $t5, $t5, 4",
+            "1508c078 028cc821 addu $t9, $s4, $t4",
+            "1508c07c 5b000028 blezl $t8, 0x1508c120",
+            "1508c080 24e70001 addiu $a3, $a3, 1",
+            "1508c084 8f2e0000 lw $t6, ($t9)",
+            "1508c088 00071180 sll $v0, $a3, 6",
+            "1508c08c 01003025 move $a2, $t0",
+            "1508c090 12ae0022 beq $s5, $t6, 0x1508c11c"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x2",
+        "0x2",
+        "0x2",
+        "0x2",
+        "0x2",
+        "0x2",
+        "0x2",
+        "0x2"
+      ]
+    },
+    {
+      "offset": "0xea4",
+      "accesses": [
+        {
+          "pc": "0x1508da80",
+          "word": "8c780ea4",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508da70 012f082a slt $at, $t1, $t7",
+            "1508da74 5420fffa bnel $at, $zero, 0x1508da60",
+            "1508da78 ad500000 sw $s0, ($t2)",
+            "1508da7c 00004825 move $t1, $zero",
+            "1508da80 8c780ea4 lw $t8, 0xea4($v1)",
+            "1508da84 2410ffff addiu $s0, $zero, -1",
+            "1508da88 00a01825 move $v1, $a1",
+            "1508da8c 1b000014 blez $t8, 0x1508dae0"
+          ]
+        },
+        {
+          "pc": "0x1508dac4",
+          "word": "8f2e0ea4",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dab4 ad800000 sw $zero, ($t4)",
+            "1508dab8 8db90000 lw $t9, ($t5)",
+            "1508dabc 25290001 addiu $t1, $t1, 1",
+            "1508dac0 24420004 addiu $v0, $v0, 4",
+            "1508dac4 8f2e0ea4 lw $t6, 0xea4($t9)",
+            "1508dac8 24630004 addiu $v1, $v1, 4",
+            "1508dacc 254a0004 addiu $t2, $t2, 4",
+            "1508dad0 012e082a slt $at, $t1, $t6"
+          ]
+        },
+        {
+          "pc": "0x1508e278",
+          "word": "8c4f0ea4",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508e268 14200003 bnez $at, 0x1508e278",
+            "1508e26c 3c1e8042 lui $fp, 0x8042",
+            "1508e270 3c018008 lui $at, 0x8008",
+            "1508e274 a0207340 sb $zero, 0x7340($at)",
+            "1508e278 8c4f0ea4 lw $t7, 0xea4($v0)",
+            "1508e27c 8fb700d4 lw $s7, 0xd4($sp)",
+            "1508e280 3c01800a lui $at, 0x800a",
+            "1508e284 19e00103 blez $t7, 0x1508e694"
+          ]
+        },
+        {
+          "pc": "0x1508e684",
+          "word": "8c480ea4",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e674 26940004 addiu $s4, $s4, 4",
+            "1508e678 26f70004 addiu $s7, $s7, 4",
+            "1508e67c 24630001 addiu $v1, $v1, 1",
+            "1508e680 afa30110 sw $v1, 0x110($sp)",
+            "1508e684 8c480ea4 lw $t0, 0xea4($v0)",
+            "1508e688 0068082a slt $at, $v1, $t0",
+            "1508e68c 1420ff00 bnez $at, 0x1508e290",
+            "1508e690 00000000 nop "
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xa",
+        "0xa",
+        "0xf0",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0x6",
+        "0x6",
+        "0xffffffff",
+        "0x6",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ]
+    },
+    {
+      "offset": "0xeb0",
+      "accesses": [
+        {
+          "pc": "0x1508da5c",
+          "word": "ad500000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508da4c 246710f0 addiu $a3, $v1, 0x10f0",
+            "1508da50 19c0000b blez $t6, 0x1508da80",
+            "1508da54 246812f4 addiu $t0, $v1, 0x12f4",
+            "1508da58 00405025 move $t2, $v0",
+            "1508da5c ad500000 sw $s0, ($t2)",
+            "1508da60 8da30000 lw $v1, ($t5)",
+            "1508da64 25290001 addiu $t1, $t1, 1",
+            "1508da68 254a0004 addiu $t2, $t2, 4"
+          ]
+        },
+        {
+          "pc": "0x1508da78",
+          "word": "ad500000",
+          "opcode": 43,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508da68 254a0004 addiu $t2, $t2, 4",
+            "1508da6c 8c6f0010 lw $t7, 0x10($v1)",
+            "1508da70 012f082a slt $at, $t1, $t7",
+            "1508da74 5420fffa bnel $at, $zero, 0x1508da60",
+            "1508da78 ad500000 sw $s0, ($t2)",
+            "1508da7c 00004825 move $t1, $zero",
+            "1508da80 8c780ea4 lw $t8, 0xea4($v1)",
+            "1508da84 2410ffff addiu $s0, $zero, -1"
+          ]
+        },
+        {
+          "pc": "0x1508db10",
+          "word": "8ca30eb0",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508db00 14400003 bnez $v0, 0x1508db10",
+            "1508db04 004e2821 addu $a1, $v0, $t6",
+            "1508db08 03e00008 jr $ra",
+            "1508db0c 00001025 move $v0, $zero",
+            "1508db10 8ca30eb0 lw $v1, 0xeb0($a1)",
+            "1508db14 04620041 bltzl $v1, 0x1508dc1c",
+            "1508db18 00001025 move $v0, $zero",
+            "1508db1c 04c10003 bgez $a2, 0x1508db2c"
+          ]
+        },
+        {
+          "pc": "0x1508db2c",
+          "word": "acaa0eb0",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508db1c 04c10003 bgez $a2, 0x1508db2c",
+            "1508db20 240affff addiu $t2, $zero, -1",
+            "1508db24 03e00008 jr $ra",
+            "1508db28 24020001 addiu $v0, $zero, 1",
+            "1508db2c acaa0eb0 sw $t2, 0xeb0($a1)",
+            "1508db30 8d2f0000 lw $t7, ($t1)",
+            "1508db34 00033880 sll $a3, $v1, 2",
+            "1508db38 01e74021 addu $t0, $t7, $a3"
+          ]
+        },
+        {
+          "pc": "0x1508ea14",
+          "word": "8f2b0eb0",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508ea04 8ca20000 lw $v0, ($a1)",
+            "1508ea08 24580eb0 addiu $t8, $v0, 0xeb0",
+            "1508ea0c 1300000d beqz $t8, 0x1508ea44",
+            "1508ea10 0046c821 addu $t9, $v0, $a2",
+            "1508ea14 8f2b0eb0 lw $t3, 0xeb0($t9)",
+            "1508ea18 00437021 addu $t6, $v0, $v1",
+            "1508ea1c adcb0eb0 sw $t3, 0xeb0($t6)",
+            "1508ea20 8ca20000 lw $v0, ($a1)"
+          ]
+        },
+        {
+          "pc": "0x1508ea1c",
+          "word": "adcb0eb0",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508ea0c 1300000d beqz $t8, 0x1508ea44",
+            "1508ea10 0046c821 addu $t9, $v0, $a2",
+            "1508ea14 8f2b0eb0 lw $t3, 0xeb0($t9)",
+            "1508ea18 00437021 addu $t6, $v0, $v1",
+            "1508ea1c adcb0eb0 sw $t3, 0xeb0($t6)",
+            "1508ea20 8ca20000 lw $v0, ($a1)",
+            "1508ea24 00436021 addu $t4, $v0, $v1",
+            "1508ea28 8d840eb0 lw $a0, 0xeb0($t4)"
+          ]
+        },
+        {
+          "pc": "0x1508ea28",
+          "word": "8d840eb0",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508ea18 00437021 addu $t6, $v0, $v1",
+            "1508ea1c adcb0eb0 sw $t3, 0xeb0($t6)",
+            "1508ea20 8ca20000 lw $v0, ($a1)",
+            "1508ea24 00436021 addu $t4, $v0, $v1",
+            "1508ea28 8d840eb0 lw $a0, 0xeb0($t4)",
+            "1508ea2c 04800005 bltz $a0, 0x1508ea44",
+            "1508ea30 00046880 sll $t5, $a0, 2",
+            "1508ea34 004d7821 addu $t7, $v0, $t5"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0x6",
+        "0x6",
+        "0xffffffff",
+        "0x6",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff"
+      ]
+    },
+    {
+      "offset": "0xf70",
+      "accesses": [
+        {
+          "pc": "0x1508daa4",
+          "word": "ac500000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": true,
+          "context": [
+            "1508da94 00801025 move $v0, $a0",
+            "1508da98 24040001 addiu $a0, $zero, 1",
+            "1508da9c 00c05825 move $t3, $a2",
+            "1508daa0 01006025 move $t4, $t0",
+            "1508daa4 ac500000 sw $s0, ($v0)",
+            "1508daa8 ac600000 sw $zero, ($v1)",
+            "1508daac ad500000 sw $s0, ($t2)",
+            "1508dab0 ad640000 sw $a0, ($t3)"
+          ]
+        },
+        {
+          "pc": "0x1508db4c",
+          "word": "ad0a0f70",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": true,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508db3c 8d1811f4 lw $t8, 0x11f4($t0)",
+            "1508db40 33190002 andi $t9, $t8, 2",
+            "1508db44 57200035 bnel $t9, $zero, 0x1508dc1c",
+            "1508db48 00001025 move $v0, $zero",
+            "1508db4c ad0a0f70 sw $t2, 0xf70($t0)",
+            "1508db50 8d2b0000 lw $t3, ($t1)",
+            "1508db54 24010001 addiu $at, $zero, 1",
+            "1508db58 240d012c addiu $t5, $zero, 0x12c"
+          ]
+        },
+        {
+          "pc": "0x1508ea38",
+          "word": "ade70f70",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508ea28 8d840eb0 lw $a0, 0xeb0($t4)",
+            "1508ea2c 04800005 bltz $a0, 0x1508ea44",
+            "1508ea30 00046880 sll $t5, $a0, 2",
+            "1508ea34 004d7821 addu $t7, $v0, $t5",
+            "1508ea38 ade70f70 sw $a3, 0xf70($t7)",
+            "1508ea3c 3c02800d lui $v0, 0x800d",
+            "1508ea40 8c4223b0 lw $v0, 0x23b0($v0)",
+            "1508ea44 00e90019 multu $a3, $t1"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0xff0",
+      "accesses": [
+        {
+          "pc": "0x1508ab2c",
+          "word": "ad400ff0",
+          "opcode": 43,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508ab1c 01305021 addu $t2, $t1, $s0",
+            "1508ab20 53210004 beql $t9, $at, 0x1508ab34",
+            "1508ab24 8fac0100 lw $t4, 0x100($sp)",
+            "1508ab28 0d4236bb jal 0x1508daec",
+            "1508ab2c ad400ff0 sw $zero, 0xff0($t2)",
+            "1508ab30 8fac0100 lw $t4, 0x100($sp)",
+            "1508ab34 019e6825 or $t5, $t4, $fp",
+            "1508ab38 10000002 b 0x1508ab44"
+          ]
+        },
+        {
+          "pc": "0x1508daa8",
+          "word": "ac600000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508da98 24040001 addiu $a0, $zero, 1",
+            "1508da9c 00c05825 move $t3, $a2",
+            "1508daa0 01006025 move $t4, $t0",
+            "1508daa4 ac500000 sw $s0, ($v0)",
+            "1508daa8 ac600000 sw $zero, ($v1)",
+            "1508daac ad500000 sw $s0, ($t2)",
+            "1508dab0 ad640000 sw $a0, ($t3)",
+            "1508dab4 ad800000 sw $zero, ($t4)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x1070",
+      "accesses": [
+        {
+          "pc": "0x1508dab0",
+          "word": "ad640000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508daa0 01006025 move $t4, $t0",
+            "1508daa4 ac500000 sw $s0, ($v0)",
+            "1508daa8 ac600000 sw $zero, ($v1)",
+            "1508daac ad500000 sw $s0, ($t2)",
+            "1508dab0 ad640000 sw $a0, ($t3)",
+            "1508dab4 ad800000 sw $zero, ($t4)",
+            "1508dab8 8db90000 lw $t9, ($t5)",
+            "1508dabc 25290001 addiu $t1, $t1, 1"
+          ]
+        },
+        {
+          "pc": "0x1508dc14",
+          "word": "af051070",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dc04 00000000 nop ",
+            "1508dc08 adcb1474 sw $t3, 0x1474($t6)",
+            "1508dc0c 8d220000 lw $v0, ($t1)",
+            "1508dc10 0047c021 addu $t8, $v0, $a3",
+            "1508dc14 af051070 sw $a1, 0x1070($t8)",
+            "1508dc18 00001025 move $v0, $zero",
+            "1508dc1c 03e00008 jr $ra",
+            "1508dc20 00000000 nop "
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0xdb",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x10f0",
+      "accesses": [
+        {
+          "pc": "0x1508daac",
+          "word": "ad500000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508da9c 00c05825 move $t3, $a2",
+            "1508daa0 01006025 move $t4, $t0",
+            "1508daa4 ac500000 sw $s0, ($v0)",
+            "1508daa8 ac600000 sw $zero, ($v1)",
+            "1508daac ad500000 sw $s0, ($t2)",
+            "1508dab0 ad640000 sw $a0, ($t3)",
+            "1508dab4 ad800000 sw $zero, ($t4)",
+            "1508dab8 8db90000 lw $t9, ($t5)"
+          ]
+        },
+        {
+          "pc": "0x1508db60",
+          "word": "ad8a10f0",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508db50 8d2b0000 lw $t3, ($t1)",
+            "1508db54 24010001 addiu $at, $zero, 1",
+            "1508db58 240d012c addiu $t5, $zero, 0x12c",
+            "1508db5c 01676021 addu $t4, $t3, $a3",
+            "1508db60 ad8a10f0 sw $t2, 0x10f0($t4)",
+            "1508db64 8d220000 lw $v0, ($t1)",
+            "1508db68 00047880 sll $t7, $a0, 2",
+            "1508db6c 14c10028 bne $a2, $at, 0x1508dc10"
+          ]
+        },
+        {
+          "pc": "0x1508e3bc",
+          "word": "8dcf0000",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e3ac 44039000 mfc1 $v1, $f18",
+            "1508e3b0 1840000b blez $v0, 0x1508e3e0",
+            "1508e3b4 00106880 sll $t5, $s0, 2",
+            "1508e3b8 026d7021 addu $t6, $s3, $t5",
+            "1508e3bc 8dcf0000 lw $t7, ($t6)",
+            "1508e3c0 546f0004 bnel $v1, $t7, 0x1508e3d4",
+            "1508e3c4 26100001 addiu $s0, $s0, 1",
+            "1508e3c8 2403ffff addiu $v1, $zero, -1"
+          ]
+        },
+        {
+          "pc": "0x1508e3f0",
+          "word": "ae430000",
+          "opcode": 43,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e3e0 2401ffff addiu $at, $zero, -1",
+            "1508e3e4 1061ffe8 beq $v1, $at, 0x1508e388",
+            "1508e3e8 00000000 nop ",
+            "1508e3ec 10000005 b 0x1508e404",
+            "1508e3f0 ae430000 sw $v1, ($s2)",
+            "1508e3f4 8fb800b8 lw $t8, 0xb8($sp)",
+            "1508e3f8 0314c821 addu $t9, $t8, $s4",
+            "1508e3fc 8f230000 lw $v1, ($t9)"
+          ]
+        },
+        {
+          "pc": "0x1508e400",
+          "word": "ae430000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e3f0 ae430000 sw $v1, ($s2)",
+            "1508e3f4 8fb800b8 lw $t8, 0xb8($sp)",
+            "1508e3f8 0314c821 addu $t9, $t8, $s4",
+            "1508e3fc 8f230000 lw $v1, ($t9)",
+            "1508e400 ae430000 sw $v1, ($s2)",
+            "1508e404 3c08800d lui $t0, 0x800d",
+            "1508e408 8d0823b0 lw $t0, 0x23b0($t0)",
+            "1508e40c 00034880 sll $t1, $v1, 2"
+          ]
+        },
+        {
+          "pc": "0x1508e56c",
+          "word": "ad280000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e55c 2408ffff addiu $t0, $zero, -1",
+            "1508e560 02744821 addu $t1, $s3, $s4",
+            "1508e564 0314c821 addu $t9, $t8, $s4",
+            "1508e568 af2f0000 sw $t7, ($t9)",
+            "1508e56c ad280000 sw $t0, ($t1)",
+            "1508e570 ae400000 sw $zero, ($s2)",
+            "1508e574 8fab00d8 lw $t3, 0xd8($sp)",
+            "1508e578 8faa0110 lw $t2, 0x110($sp)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0xffffffff",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x1170",
+      "accesses": [
+        {
+          "pc": "0x1508dd84",
+          "word": "8c501170",
+          "opcode": 35,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dd74 01ae7821 addu $t7, $t5, $t6",
+            "1508dd78 10000006 b 0x1508dd94",
+            "1508dd7c 8df00000 lw $s0, ($t7)",
+            "1508dd80 10000004 b 0x1508dd94",
+            "1508dd84 8c501170 lw $s0, 0x1170($v0)",
+            "1508dd88 56010003 bnel $s0, $at, 0x1508dd98",
+            "1508dd8c 240100b8 addiu $at, $zero, 0xb8",
+            "1508dd90 00008025 move $s0, $zero"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x40",
+        "0x41",
+        "0x41",
+        "0x3f",
+        "0x3f",
+        "0x41",
+        "0x41",
+        "0x3f",
+        "0x3f",
+        "0x8ae",
+        "0x8ae",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x11f4",
+      "accesses": [
+        {
+          "pc": "0x1508db3c",
+          "word": "8d1811f4",
+          "opcode": 35,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508db2c acaa0eb0 sw $t2, 0xeb0($a1)",
+            "1508db30 8d2f0000 lw $t7, ($t1)",
+            "1508db34 00033880 sll $a3, $v1, 2",
+            "1508db38 01e74021 addu $t0, $t7, $a3",
+            "1508db3c 8d1811f4 lw $t8, 0x11f4($t0)",
+            "1508db40 33190002 andi $t9, $t8, 2",
+            "1508db44 57200035 bnel $t9, $zero, 0x1508dc1c",
+            "1508db48 00001025 move $v0, $zero"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x6",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x12f4",
+      "accesses": [
+        {
+          "pc": "0x1508dab4",
+          "word": "ad800000",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508daa4 ac500000 sw $s0, ($v0)",
+            "1508daa8 ac600000 sw $zero, ($v1)",
+            "1508daac ad500000 sw $s0, ($t2)",
+            "1508dab0 ad640000 sw $a0, ($t3)",
+            "1508dab4 ad800000 sw $zero, ($t4)",
+            "1508dab8 8db90000 lw $t9, ($t5)",
+            "1508dabc 25290001 addiu $t1, $t1, 1",
+            "1508dac0 24420004 addiu $v0, $v0, 4"
+          ]
+        },
+        {
+          "pc": "0x1508dba0",
+          "word": "adcd12f4",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508db90 3c188042 lui $t8, 0x8042",
+            "1508db94 00477021 addu $t6, $v0, $a3",
+            "1508db98 27188000 addiu $t8, $t8, -0x8000",
+            "1508db9c 000f7880 sll $t7, $t7, 2",
+            "1508dba0 adcd12f4 sw $t5, 0x12f4($t6)",
+            "1508dba4 01f81821 addu $v1, $t7, $t8",
+            "1508dba8 c4640014 lwc1 $f4, 0x14($v1)",
+            "1508dbac 8d2c0000 lw $t4, ($t1)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x1374",
+      "accesses": [
+        {
+          "pc": "0x1508dbcc",
+          "word": "adab1374",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dbbc 44815000 mtc1 $at, $f10",
+            "1508dbc0 24050004 addiu $a1, $zero, 4",
+            "1508dbc4 440b3000 mfc1 $t3, $f6",
+            "1508dbc8 00000000 nop ",
+            "1508dbcc adab1374 sw $t3, 0x1374($t5)",
+            "1508dbd0 c4680018 lwc1 $f8, 0x18($v1)",
+            "1508dbd4 8d380000 lw $t8, ($t1)",
+            "1508dbd8 460a4400 add.s $f16, $f8, $f10"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x13f4",
+      "accesses": [
+        {
+          "pc": "0x1508dbec",
+          "word": "af2f13f4",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dbdc 0307c821 addu $t9, $t8, $a3",
+            "1508dbe0 4600848d trunc.w.s $f18, $f16",
+            "1508dbe4 440f9000 mfc1 $t7, $f18",
+            "1508dbe8 00000000 nop ",
+            "1508dbec af2f13f4 sw $t7, 0x13f4($t9)",
+            "1508dbf0 c464001c lwc1 $f4, 0x1c($v1)",
+            "1508dbf4 8d2d0000 lw $t5, ($t1)",
+            "1508dbf8 4600218d trunc.w.s $f6, $f4"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x1474",
+      "accesses": [
+        {
+          "pc": "0x1508dc08",
+          "word": "adcb1474",
+          "opcode": 43,
+          "previous_is_control": false,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508dbf8 4600218d trunc.w.s $f6, $f4",
+            "1508dbfc 01a77021 addu $t6, $t5, $a3",
+            "1508dc00 440b3000 mfc1 $t3, $f6",
+            "1508dc04 00000000 nop ",
+            "1508dc08 adcb1474 sw $t3, 0x1474($t6)",
+            "1508dc0c 8d220000 lw $v0, ($t1)",
+            "1508dc10 0047c021 addu $t8, $v0, $a3",
+            "1508dc14 af051070 sw $a1, 0x1070($t8)"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "offset": "0x14f4",
+      "accesses": [
+        {
+          "pc": "0x1508e418",
+          "word": "8d4414f4",
+          "opcode": 35,
+          "previous_is_control": true,
+          "previous_is_delay_slot": false,
+          "memory_is_direct_target": false,
+          "context": [
+            "1508e408 8d0823b0 lw $t0, 0x23b0($t0)",
+            "1508e40c 00034880 sll $t1, $v1, 2",
+            "1508e410 01095021 addu $t2, $t0, $t1",
+            "1508e414 0d421b52 jal 0x15086d48",
+            "1508e418 8d4414f4 lw $a0, 0x14f4($t2)",
+            "1508e41c 2401ffff addiu $at, $zero, -1",
+            "1508e420 10410091 beq $v0, $at, 0x1508e668",
+            "1508e424 00402025 move $a0, $v0"
+          ]
+        }
+      ],
+      "first16_words": [
+        "0x25",
+        "0x20",
+        "0x76",
+        "0x77",
+        "0x78",
+        "0x75",
+        "0x79",
+        "0x7b",
+        "0xe",
+        "0x1b",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    }
+  ],
+  "limitations": [
+    "Bounded provenance can miss stack/call/indirect aliases",
+    "Literal offset and neighbouring gap do not establish vector dimensions",
+    "Some blocks may index objects or teams rather than participants",
+    "Live RAM was sampled by pages and is not atomic",
+    "No ROM or process mutation"
+  ]
+}

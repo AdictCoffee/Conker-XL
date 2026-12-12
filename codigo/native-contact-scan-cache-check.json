@@ -1,0 +1,39 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "5334dd19502556e775f19a3e732dd3c270076285bd05f2f8053b9d7eaaaf7946",
+  "literal_pairs": 8,
+  "literal_sites": 16,
+  "boundary_address_cases": 29,
+  "asset_bits": [
+    0,
+    31,
+    32,
+    63,
+    64,
+    127,
+    128,
+    191
+  ],
+  "asset_clear_rows": 64,
+  "real_u64_helper_and_clear_loop_executed": true,
+  "kernel_bzero_only_mocked": true,
+  "full_init_bytes": 1536,
+  "four_bounds16_retained": false,
+  "cache_bound": 64,
+  "result_victim_indices_executed": [
+    0,
+    15,
+    16,
+    22,
+    24,
+    25,
+    63,
+    64,
+    76
+  ],
+  "result_clear_size": 77,
+  "result_guard_preserved": true,
+  "canaries": true,
+  "participants": 16,
+  "runtime_tested": false
+}

@@ -1,0 +1,333 @@
+{
+  "rom": "raptor16-raycast77-v1",
+  "cases": [
+    {
+      "count": 0,
+      "alternate_geometry": false,
+      "legacy_mask": "0x0",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2495
+    },
+    {
+      "count": 0,
+      "alternate_geometry": false,
+      "legacy_mask": "0x1",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2481
+    },
+    {
+      "count": 0,
+      "alternate_geometry": false,
+      "legacy_mask": "0x80000000",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2481
+    },
+    {
+      "count": 0,
+      "alternate_geometry": false,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2047
+    },
+    {
+      "count": 0,
+      "alternate_geometry": true,
+      "legacy_mask": "0x0",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2495
+    },
+    {
+      "count": 0,
+      "alternate_geometry": true,
+      "legacy_mask": "0x1",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2481
+    },
+    {
+      "count": 0,
+      "alternate_geometry": true,
+      "legacy_mask": "0x80000000",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2481
+    },
+    {
+      "count": 0,
+      "alternate_geometry": true,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2047
+    },
+    {
+      "count": 1,
+      "alternate_geometry": false,
+      "legacy_mask": "0x0",
+      "visited": 1,
+      "closest_index": 0,
+      "instructions": 2566
+    },
+    {
+      "count": 1,
+      "alternate_geometry": false,
+      "legacy_mask": "0x1",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2483
+    },
+    {
+      "count": 1,
+      "alternate_geometry": false,
+      "legacy_mask": "0x80000000",
+      "visited": 1,
+      "closest_index": 0,
+      "instructions": 2552
+    },
+    {
+      "count": 1,
+      "alternate_geometry": false,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2049
+    },
+    {
+      "count": 1,
+      "alternate_geometry": true,
+      "legacy_mask": "0x0",
+      "visited": 1,
+      "closest_index": 0,
+      "instructions": 2546
+    },
+    {
+      "count": 1,
+      "alternate_geometry": true,
+      "legacy_mask": "0x1",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2483
+    },
+    {
+      "count": 1,
+      "alternate_geometry": true,
+      "legacy_mask": "0x80000000",
+      "visited": 1,
+      "closest_index": 0,
+      "instructions": 2532
+    },
+    {
+      "count": 1,
+      "alternate_geometry": true,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2049
+    },
+    {
+      "count": 16,
+      "alternate_geometry": false,
+      "legacy_mask": "0x0",
+      "visited": 16,
+      "closest_index": 15,
+      "instructions": 3691
+    },
+    {
+      "count": 16,
+      "alternate_geometry": false,
+      "legacy_mask": "0x1",
+      "visited": 15,
+      "closest_index": 15,
+      "instructions": 3604
+    },
+    {
+      "count": 16,
+      "alternate_geometry": false,
+      "legacy_mask": "0x80000000",
+      "visited": 16,
+      "closest_index": 15,
+      "instructions": 3677
+    },
+    {
+      "count": 16,
+      "alternate_geometry": false,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2079
+    },
+    {
+      "count": 16,
+      "alternate_geometry": true,
+      "legacy_mask": "0x0",
+      "visited": 16,
+      "closest_index": 15,
+      "instructions": 3371
+    },
+    {
+      "count": 16,
+      "alternate_geometry": true,
+      "legacy_mask": "0x1",
+      "visited": 15,
+      "closest_index": 15,
+      "instructions": 3304
+    },
+    {
+      "count": 16,
+      "alternate_geometry": true,
+      "legacy_mask": "0x80000000",
+      "visited": 16,
+      "closest_index": 15,
+      "instructions": 3357
+    },
+    {
+      "count": 16,
+      "alternate_geometry": true,
+      "legacy_mask": "0xffffffff",
+      "visited": 0,
+      "closest_index": null,
+      "instructions": 2079
+    },
+    {
+      "count": 64,
+      "alternate_geometry": false,
+      "legacy_mask": "0x0",
+      "visited": 64,
+      "closest_index": 63,
+      "instructions": 7291
+    },
+    {
+      "count": 64,
+      "alternate_geometry": false,
+      "legacy_mask": "0x1",
+      "visited": 63,
+      "closest_index": 63,
+      "instructions": 7204
+    },
+    {
+      "count": 64,
+      "alternate_geometry": false,
+      "legacy_mask": "0x80000000",
+      "visited": 63,
+      "closest_index": 63,
+      "instructions": 7204
+    },
+    {
+      "count": 64,
+      "alternate_geometry": false,
+      "legacy_mask": "0xffffffff",
+      "visited": 32,
+      "closest_index": 63,
+      "instructions": 4507
+    },
+    {
+      "count": 64,
+      "alternate_geometry": true,
+      "legacy_mask": "0x0",
+      "visited": 64,
+      "closest_index": 63,
+      "instructions": 6011
+    },
+    {
+      "count": 64,
+      "alternate_geometry": true,
+      "legacy_mask": "0x1",
+      "visited": 63,
+      "closest_index": 63,
+      "instructions": 5944
+    },
+    {
+      "count": 64,
+      "alternate_geometry": true,
+      "legacy_mask": "0x80000000",
+      "visited": 63,
+      "closest_index": 63,
+      "instructions": 5944
+    },
+    {
+      "count": 64,
+      "alternate_geometry": true,
+      "legacy_mask": "0xffffffff",
+      "visited": 32,
+      "closest_index": 63,
+      "instructions": 3867
+    },
+    {
+      "count": 77,
+      "alternate_geometry": false,
+      "legacy_mask": "0x0",
+      "visited": 77,
+      "closest_index": 76,
+      "instructions": 8266
+    },
+    {
+      "count": 77,
+      "alternate_geometry": false,
+      "legacy_mask": "0x1",
+      "visited": 76,
+      "closest_index": 76,
+      "instructions": 8179
+    },
+    {
+      "count": 77,
+      "alternate_geometry": false,
+      "legacy_mask": "0x80000000",
+      "visited": 76,
+      "closest_index": 76,
+      "instructions": 8179
+    },
+    {
+      "count": 77,
+      "alternate_geometry": false,
+      "legacy_mask": "0xffffffff",
+      "visited": 45,
+      "closest_index": 76,
+      "instructions": 5482
+    },
+    {
+      "count": 77,
+      "alternate_geometry": true,
+      "legacy_mask": "0x0",
+      "visited": 77,
+      "closest_index": 76,
+      "instructions": 6726
+    },
+    {
+      "count": 77,
+      "alternate_geometry": true,
+      "legacy_mask": "0x1",
+      "visited": 76,
+      "closest_index": 76,
+      "instructions": 6659
+    },
+    {
+      "count": 77,
+      "alternate_geometry": true,
+      "legacy_mask": "0x80000000",
+      "visited": 76,
+      "closest_index": 76,
+      "instructions": 6659
+    },
+    {
+      "count": 77,
+      "alternate_geometry": true,
+      "legacy_mask": "0xffffffff",
+      "visited": 45,
+      "closest_index": 76,
+      "instructions": 4582
+    }
+  ],
+  "source_actor63_skipped": true,
+  "parent_map_index63_disjoint": true,
+  "fallback_branch_likely_reaches77": true,
+  "stack_and_saved_registers_preserved": true,
+  "legacy_bit31_does_not_exclude63": true,
+  "guards_and_crc_passed": true,
+  "actual_participant_limit": 16,
+  "limitations": "Real frame/loops with synthetic geometry callbacks; legacy filter only represents0..31. Does not verify64-player gameplay."
+}

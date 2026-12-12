@@ -1,0 +1,5 @@
+{
+  "kernel_literal_candidates": [],
+  "aligned_embedded_pointer_candidates": [],
+  "limitation": "Linear kernel provenance and aligned values do not prove absence of computed references."
+}

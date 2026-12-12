@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "rom": "raptor16-status64-v1",
+  "query_cases": 10948,
+  "writer_cases": 2345,
+  "transfer_cases": 13068,
+  "low16_retail_comparisons": 512,
+  "low16_mirrors": true,
+  "branch_likely_continuations_retained": true,
+  "live_float_at_preserved": true,
+  "original_call_return_preserved": true,
+  "reset_and_boot_clear_wide_words": true,
+  "four_integrity_guards": true,
+  "cic6105": true,
+  "limitations": "Synthetic instruction checks; no64-person gameplay. Legacy aggregate APIs and actor-active mask still pending."
+}

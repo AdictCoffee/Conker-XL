@@ -1,0 +1,7103 @@
+{
+  "status": "Read-only section table provenance audit",
+  "executable_sha256": "fd100916f26a421315e9345a68232997052c32c639b086835389b64ee8ee1d54",
+  "required_actor_functions": 418,
+  "attributed_actor_functions": 418,
+  "runs": [
+    {
+      "section": ".init",
+      "file_start": "0x1f35470",
+      "file_end": "0x1f35550",
+      "entries": 14,
+      "first_guest": "0x10001050",
+      "last_guest": "0x10002718"
+    },
+    {
+      "section": ".init",
+      "file_start": "0x1f355d0",
+      "file_end": "0x1f357d0",
+      "entries": 32,
+      "first_guest": "0x100038c0",
+      "last_guest": "0x100052a0"
+    },
+    {
+      "section": ".init",
+      "file_start": "0x1f35800",
+      "file_end": "0x1f37010",
+      "entries": 385,
+      "first_guest": "0x10005ab0",
+      "last_guest": "0x100226f0"
+    },
+    {
+      "section": ".game",
+      "file_start": "0x1f373a0",
+      "file_end": "0x1f3fa90",
+      "entries": 2159,
+      "first_guest": "0x15000000",
+      "last_guest": "0x150ada20"
+    },
+    {
+      "section": ".game",
+      "file_start": "0x1f3fab0",
+      "file_end": "0x1f4c370",
+      "entries": 3212,
+      "first_guest": "0x150ada68",
+      "last_guest": "0x151dcfd8"
+    },
+    {
+      "section": ".game",
+      "file_start": "0x1f4c3b0",
+      "file_end": "0x1f4c930",
+      "entries": 88,
+      "first_guest": "0x151dd8c0",
+      "last_guest": "0x151eeff0"
+    },
+    {
+      "section": ".game",
+      "file_start": "0x1f4ca00",
+      "file_end": "0x1f4cd20",
+      "entries": 50,
+      "first_guest": "0x151efd00",
+      "last_guest": "0x151f9bf0"
+    }
+  ],
+  "unresolved": [],
+  "functions": [
+    {
+      "guest_pc": "0x1000ceac",
+      "section": ".init",
+      "table_file_offset": "0x1f35fd0",
+      "entry_rva": "0x4d31a",
+      "resolved_body_rva": "0x3e7880",
+      "guest_size": 1100,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4d31a",
+          "0x3e7880"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1000eb00",
+      "section": ".init",
+      "table_file_offset": "0x1f36150",
+      "entry_rva": "0x2e2a3",
+      "resolved_body_rva": "0x3ede60",
+      "guest_size": 196,
+      "body_prefix": "48895c241048896c2418565741574883ec208b82e8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2e2a3",
+          "0x3ede60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150054c4",
+      "section": ".game",
+      "table_file_offset": "0x1f37750",
+      "entry_rva": "0x6a78a",
+      "resolved_body_rva": "0x5b3800",
+      "guest_size": 852,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6a78a",
+          "0x5b3800"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15007b3c",
+      "section": ".game",
+      "table_file_offset": "0x1f37a90",
+      "entry_rva": "0xae25",
+      "resolved_body_rva": "0x5d92e0",
+      "guest_size": 1704,
+      "body_prefix": "4053574883ec388b82e8000000488bda488bf948896c2450",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xae25",
+          "0x5d92e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150162b0",
+      "section": ".game",
+      "table_file_offset": "0x1f38850",
+      "entry_rva": "0x34e14",
+      "resolved_body_rva": "0x664930",
+      "guest_size": 180,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x34e14",
+          "0x664930"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15016370",
+      "section": ".game",
+      "table_file_offset": "0x1f38860",
+      "entry_rva": "0x5b6bd",
+      "resolved_body_rva": "0x664ac0",
+      "guest_size": 92,
+      "body_prefix": "4883ec0848c742208cfd08804c8bd14c0fbe818ffd08004c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5b6bd",
+          "0x664ac0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150169a0",
+      "section": ".game",
+      "table_file_offset": "0x1f388e0",
+      "entry_rva": "0x49f99",
+      "resolved_body_rva": "0x666510",
+      "guest_size": 1908,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49f99",
+          "0x666510"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1501c730",
+      "section": ".game",
+      "table_file_offset": "0x1f38cf0",
+      "entry_rva": "0x30a2b",
+      "resolved_body_rva": "0x6a10d0",
+      "guest_size": 304,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x30a2b",
+          "0x6a10d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1501de18",
+      "section": ".game",
+      "table_file_offset": "0x1f38dd0",
+      "entry_rva": "0x62675",
+      "resolved_body_rva": "0x6a6ad0",
+      "guest_size": 236,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x62675",
+          "0x6a6ad0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1501df04",
+      "section": ".game",
+      "table_file_offset": "0x1f38de0",
+      "entry_rva": "0xd251",
+      "resolved_body_rva": "0x6a6e70",
+      "guest_size": 344,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xd251",
+          "0x6a6e70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1501ea18",
+      "section": ".game",
+      "table_file_offset": "0x1f38e60",
+      "entry_rva": "0x42c2b",
+      "resolved_body_rva": "0x6a96e0",
+      "guest_size": 544,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x42c2b",
+          "0x6a96e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502178c",
+      "section": ".game",
+      "table_file_offset": "0x1f38ef0",
+      "entry_rva": "0x18101",
+      "resolved_body_rva": "0x6b5ff0",
+      "guest_size": 1580,
+      "body_prefix": "48895c242056574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x18101",
+          "0x6b5ff0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15021db8",
+      "section": ".game",
+      "table_file_offset": "0x1f38f00",
+      "entry_rva": "0x27eb2",
+      "resolved_body_rva": "0x6b79b0",
+      "guest_size": 620,
+      "body_prefix": "405355565741544155415641578b82e80000004c8bd983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x27eb2",
+          "0x6b79b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15022024",
+      "section": ".game",
+      "table_file_offset": "0x1f38f10",
+      "entry_rva": "0x296bd",
+      "resolved_body_rva": "0x6b82c0",
+      "guest_size": 364,
+      "body_prefix": "40535556574154415641578b82e80000004c8bd183e8104c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x296bd",
+          "0x6b82c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15022398",
+      "section": ".game",
+      "table_file_offset": "0x1f38f80",
+      "entry_rva": "0x44a35",
+      "resolved_body_rva": "0x6b9030",
+      "guest_size": 400,
+      "body_prefix": "405355565741554883ec208b82e8000000488bda83e84048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x44a35",
+          "0x6b9030"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150228e4",
+      "section": ".game",
+      "table_file_offset": "0x1f38ff0",
+      "entry_rva": "0xc55e",
+      "resolved_body_rva": "0x6d5860",
+      "guest_size": 180,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xc55e",
+          "0x6d5860"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150235dc",
+      "section": ".game",
+      "table_file_offset": "0x1f39090",
+      "entry_rva": "0x4cabe",
+      "resolved_body_rva": "0x6d8f60",
+      "guest_size": 432,
+      "body_prefix": "48895c2418488974242057415441574883ec208b82e80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4cabe",
+          "0x6d8f60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502378c",
+      "section": ".game",
+      "table_file_offset": "0x1f390a0",
+      "entry_rva": "0x4e558",
+      "resolved_body_rva": "0x6d96e0",
+      "guest_size": 228,
+      "body_prefix": "48895c241048896c24185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4e558",
+          "0x6d96e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502460c",
+      "section": ".game",
+      "table_file_offset": "0x1f39130",
+      "entry_rva": "0x5d6ed",
+      "resolved_body_rva": "0x6dcdf0",
+      "guest_size": 8128,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5d6ed",
+          "0x6dcdf0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150265cc",
+      "section": ".game",
+      "table_file_offset": "0x1f39140",
+      "entry_rva": "0x1c099",
+      "resolved_body_rva": "0x6e3630",
+      "guest_size": 13804,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1c099",
+          "0x6e3630"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502bad0",
+      "section": ".game",
+      "table_file_offset": "0x1f39260",
+      "entry_rva": "0xa68c",
+      "resolved_body_rva": "0x6f8b20",
+      "guest_size": 692,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xa68c",
+          "0x6f8b20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502bee4",
+      "section": ".game",
+      "table_file_offset": "0x1f39280",
+      "entry_rva": "0x3fa7b",
+      "resolved_body_rva": "0x6f97e0",
+      "guest_size": 704,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3fa7b",
+          "0x6f97e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c1a4",
+      "section": ".game",
+      "table_file_offset": "0x1f39290",
+      "entry_rva": "0x2e578",
+      "resolved_body_rva": "0x6fa210",
+      "guest_size": 476,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2e578",
+          "0x6fa210"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c3bc",
+      "section": ".game",
+      "table_file_offset": "0x1f392b0",
+      "entry_rva": "0x6938",
+      "resolved_body_rva": "0x6fa950",
+      "guest_size": 76,
+      "body_prefix": "4c8b4a204c8bd14a8d048d00000000412bc1489848c1e002",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6938",
+          "0x6fa950"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c408",
+      "section": ".game",
+      "table_file_offset": "0x1f392c0",
+      "entry_rva": "0x13179",
+      "resolved_body_rva": "0x6faa00",
+      "guest_size": 512,
+      "body_prefix": "4053565741564883ec288b82e8000000488bf983c080488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x13179",
+          "0x6faa00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c608",
+      "section": ".game",
+      "table_file_offset": "0x1f392d0",
+      "entry_rva": "0x4f084",
+      "resolved_body_rva": "0x6fb200",
+      "guest_size": 224,
+      "body_prefix": "4053555741564883ec288b82e8000000488bda83e82841be",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4f084",
+          "0x6fb200"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c6e8",
+      "section": ".game",
+      "table_file_offset": "0x1f392e0",
+      "entry_rva": "0xd4a4",
+      "resolved_body_rva": "0x6fb530",
+      "guest_size": 652,
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xd4a4",
+          "0x6fb530"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502c974",
+      "section": ".game",
+      "table_file_offset": "0x1f392f0",
+      "entry_rva": "0x483d8",
+      "resolved_body_rva": "0x6fbd40",
+      "guest_size": 704,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x483d8",
+          "0x6fbd40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502ccfc",
+      "section": ".game",
+      "table_file_offset": "0x1f39310",
+      "entry_rva": "0x70da10",
+      "resolved_body_rva": "0x70da10",
+      "guest_size": 2128,
+      "body_prefix": "48895c241855574154415641574883ec208b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502d54c",
+      "section": ".game",
+      "table_file_offset": "0x1f39320",
+      "entry_rva": "0x4d162",
+      "resolved_body_rva": "0x70f670",
+      "guest_size": 228,
+      "body_prefix": "48895c240848897c24104c8b4a204c8bd9bf0000008048c7",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4d162",
+          "0x70f670"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502db84",
+      "section": ".game",
+      "table_file_offset": "0x1f39360",
+      "entry_rva": "0x424dd",
+      "resolved_body_rva": "0x710c00",
+      "guest_size": 948,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x424dd",
+          "0x710c00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502df38",
+      "section": ".game",
+      "table_file_offset": "0x1f39370",
+      "entry_rva": "0xba0f",
+      "resolved_body_rva": "0x711a70",
+      "guest_size": 1340,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xba0f",
+          "0x711a70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502e4c4",
+      "section": ".game",
+      "table_file_offset": "0x1f39390",
+      "entry_rva": "0x27647",
+      "resolved_body_rva": "0x712f00",
+      "guest_size": 1336,
+      "body_prefix": "48895c241855574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x27647",
+          "0x712f00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502ee8c",
+      "section": ".game",
+      "table_file_offset": "0x1f39420",
+      "entry_rva": "0x1d4cb",
+      "resolved_body_rva": "0x7152a0",
+      "guest_size": 104,
+      "body_prefix": "4c8b4a204c8bd14a8d048d00000000412bc1489848c1e002",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1d4cb",
+          "0x7152a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502eef4",
+      "section": ".game",
+      "table_file_offset": "0x1f39430",
+      "entry_rva": "0x3eda6",
+      "resolved_body_rva": "0x715380",
+      "guest_size": 296,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3eda6",
+          "0x715380"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502f01c",
+      "section": ".game",
+      "table_file_offset": "0x1f39440",
+      "entry_rva": "0x2d74",
+      "resolved_body_rva": "0x715780",
+      "guest_size": 584,
+      "body_prefix": "40535556574154415541574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d74",
+          "0x715780"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502f264",
+      "section": ".game",
+      "table_file_offset": "0x1f39450",
+      "entry_rva": "0x3d91",
+      "resolved_body_rva": "0x7160c0",
+      "guest_size": 356,
+      "body_prefix": "48895c24086942202c030000bb000000804c8bd148c74228",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3d91",
+          "0x7160c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502f3c8",
+      "section": ".game",
+      "table_file_offset": "0x1f39460",
+      "entry_rva": "0x46aba",
+      "resolved_body_rva": "0x716740",
+      "guest_size": 200,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x46aba",
+          "0x716740"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502f9fc",
+      "section": ".game",
+      "table_file_offset": "0x1f39490",
+      "entry_rva": "0x49c01",
+      "resolved_body_rva": "0x7185a0",
+      "guest_size": 492,
+      "body_prefix": "48895c241848896c242057415641574883ec208b82e80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49c01",
+          "0x7185a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1502fbe8",
+      "section": ".game",
+      "table_file_offset": "0x1f394a0",
+      "entry_rva": "0x55498",
+      "resolved_body_rva": "0x718c90",
+      "guest_size": 392,
+      "body_prefix": "40535657415441554883ec208b82e8000000488bf983e840",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x55498",
+          "0x718c90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150311c4",
+      "section": ".game",
+      "table_file_offset": "0x1f39580",
+      "entry_rva": "0x2849d",
+      "resolved_body_rva": "0x71e430",
+      "guest_size": 1896,
+      "body_prefix": "4053565741574883ec288b82e8000000488bf92d18010000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2849d",
+          "0x71e430"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15033fe0",
+      "section": ".game",
+      "table_file_offset": "0x1f39740",
+      "entry_rva": "0xd6de",
+      "resolved_body_rva": "0x746700",
+      "guest_size": 476,
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xd6de",
+          "0x746700"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150341bc",
+      "section": ".game",
+      "table_file_offset": "0x1f39750",
+      "entry_rva": "0x62d32",
+      "resolved_body_rva": "0x746c20",
+      "guest_size": 388,
+      "body_prefix": "48895c242041564c8b4a284c8bd24c8bd9488974241848c7",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x62d32",
+          "0x746c20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15034340",
+      "section": ".game",
+      "table_file_offset": "0x1f39760",
+      "entry_rva": "0x54fe3",
+      "resolved_body_rva": "0x747120",
+      "guest_size": 112,
+      "body_prefix": "48895c24084c8b4a284c8bd948c74278d0c20c804c8bd2bb",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x54fe3",
+          "0x747120"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150343b0",
+      "section": ".game",
+      "table_file_offset": "0x1f39770",
+      "entry_rva": "0x7009",
+      "resolved_body_rva": "0x747270",
+      "guest_size": 112,
+      "body_prefix": "48895c24084c8b4a284c8bd948c74278d0c20c804c8bd2bb",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x7009",
+          "0x747270"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15034420",
+      "section": ".game",
+      "table_file_offset": "0x1f39780",
+      "entry_rva": "0x47f2d",
+      "resolved_body_rva": "0x7473c0",
+      "guest_size": 128,
+      "body_prefix": "4c8b4a284c8bd24c8bd941b8000000804a8d048d00000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x47f2d",
+          "0x7473c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150344a0",
+      "section": ".game",
+      "table_file_offset": "0x1f39790",
+      "entry_rva": "0x552ea",
+      "resolved_body_rva": "0x747570",
+      "guest_size": 156,
+      "body_prefix": "4c8b4a284c8bd148c742080000098041b8000000808b811c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x552ea",
+          "0x747570"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503453c",
+      "section": ".game",
+      "table_file_offset": "0x1f397a0",
+      "entry_rva": "0x28358",
+      "resolved_body_rva": "0x747750",
+      "guest_size": 168,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x28358",
+          "0x747750"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150345e4",
+      "section": ".game",
+      "table_file_offset": "0x1f397b0",
+      "entry_rva": "0x429fb",
+      "resolved_body_rva": "0x747910",
+      "guest_size": 324,
+      "body_prefix": "48895c2418565741564883ec208b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x429fb",
+          "0x747910"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150347e8",
+      "section": ".game",
+      "table_file_offset": "0x1f397d0",
+      "entry_rva": "0x5e1fb",
+      "resolved_body_rva": "0x747ff0",
+      "guest_size": 120,
+      "body_prefix": "48895c241848897c24204154415641574883ec208b82e800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5e1fb",
+          "0x747ff0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15035808",
+      "section": ".game",
+      "table_file_offset": "0x1f39840",
+      "entry_rva": "0x66d06",
+      "resolved_body_rva": "0x74b5b0",
+      "guest_size": 1380,
+      "body_prefix": "40535557415441554883ec208b82e8000000488bf92dd800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x66d06",
+          "0x74b5b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15036148",
+      "section": ".game",
+      "table_file_offset": "0x1f39870",
+      "entry_rva": "0x1e100",
+      "resolved_body_rva": "0x74da20",
+      "guest_size": 456,
+      "body_prefix": "4053574883ec288b82e8000000488bf92d98000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1e100",
+          "0x74da20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15036310",
+      "section": ".game",
+      "table_file_offset": "0x1f39880",
+      "entry_rva": "0x55ab",
+      "resolved_body_rva": "0x74e2d0",
+      "guest_size": 608,
+      "body_prefix": "40535557415641574883ec208b82e8000000488bda83e878",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x55ab",
+          "0x74e2d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15036570",
+      "section": ".game",
+      "table_file_offset": "0x1f39890",
+      "entry_rva": "0x2d6be",
+      "resolved_body_rva": "0x74eeb0",
+      "guest_size": 852,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d6be",
+          "0x74eeb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150368c4",
+      "section": ".game",
+      "table_file_offset": "0x1f398a0",
+      "entry_rva": "0x31b1a",
+      "resolved_body_rva": "0x74faf0",
+      "guest_size": 940,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bf983c0",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x31b1a",
+          "0x74faf0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15036ce8",
+      "section": ".game",
+      "table_file_offset": "0x1f398c0",
+      "entry_rva": "0x169af",
+      "resolved_body_rva": "0x750b60",
+      "guest_size": 588,
+      "body_prefix": "40535741554883ec308b82e8000000488bf983e878488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x169af",
+          "0x750b60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15036f34",
+      "section": ".game",
+      "table_file_offset": "0x1f398d0",
+      "entry_rva": "0x3030f",
+      "resolved_body_rva": "0x751390",
+      "guest_size": 1892,
+      "body_prefix": "48895c241048896c241856574154415541564883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3030f",
+          "0x751390"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15037698",
+      "section": ".game",
+      "table_file_offset": "0x1f398e0",
+      "entry_rva": "0x22ce6",
+      "resolved_body_rva": "0x752600",
+      "guest_size": 488,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x22ce6",
+          "0x752600"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15037880",
+      "section": ".game",
+      "table_file_offset": "0x1f398f0",
+      "entry_rva": "0x48298",
+      "resolved_body_rva": "0x752e70",
+      "guest_size": 348,
+      "body_prefix": "48895c24084c8b4a204c8bd948c74278d0c20c80bb000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x48298",
+          "0x752e70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150379dc",
+      "section": ".game",
+      "table_file_offset": "0x1f39900",
+      "entry_rva": "0x28074",
+      "resolved_body_rva": "0x7532a0",
+      "guest_size": 1764,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x28074",
+          "0x7532a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150380c0",
+      "section": ".game",
+      "table_file_offset": "0x1f39910",
+      "entry_rva": "0x6b3d8",
+      "resolved_body_rva": "0x754f80",
+      "guest_size": 936,
+      "body_prefix": "4053565741574883ec288b82e8000000488bf983c080488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6b3d8",
+          "0x754f80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15038620",
+      "section": ".game",
+      "table_file_offset": "0x1f39930",
+      "entry_rva": "0x19c0e",
+      "resolved_body_rva": "0x756420",
+      "guest_size": 5172,
+      "body_prefix": "4c8bdc535741574883ec708b82e8000000488bf92d680200",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x19c0e",
+          "0x756420"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15039a78",
+      "section": ".game",
+      "table_file_offset": "0x1f39950",
+      "entry_rva": "0x15f73",
+      "resolved_body_rva": "0x7733b0",
+      "guest_size": 592,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x15f73",
+          "0x7733b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503a60c",
+      "section": ".game",
+      "table_file_offset": "0x1f39990",
+      "entry_rva": "0x1f9dd",
+      "resolved_body_rva": "0x775dd0",
+      "guest_size": 108,
+      "body_prefix": "4c8bd248c74228783e0c8048c74220d0c20c804c8bd948c7",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1f9dd",
+          "0x775dd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503a678",
+      "section": ".game",
+      "table_file_offset": "0x1f399a0",
+      "entry_rva": "0x33154",
+      "resolved_body_rva": "0x775f40",
+      "guest_size": 376,
+      "body_prefix": "4053574883ec388b82e8000000488bda2dd8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x33154",
+          "0x775f40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503a830",
+      "section": ".game",
+      "table_file_offset": "0x1f399c0",
+      "entry_rva": "0x1f7da",
+      "resolved_body_rva": "0x776640",
+      "guest_size": 3800,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1f7da",
+          "0x776640"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503b95c",
+      "section": ".game",
+      "table_file_offset": "0x1f39a00",
+      "entry_rva": "0x51a41",
+      "resolved_body_rva": "0x77a580",
+      "guest_size": 96,
+      "body_prefix": "4c8b4a204c8bd141b8000000804a8d048d00000000412bc1",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x51a41",
+          "0x77a580"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503b9bc",
+      "section": ".game",
+      "table_file_offset": "0x1f39a10",
+      "entry_rva": "0x12963",
+      "resolved_body_rva": "0x77a660",
+      "guest_size": 4572,
+      "body_prefix": "48895c241048896c24185741544155415641574883ec708b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x12963",
+          "0x77a660"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503cb98",
+      "section": ".game",
+      "table_file_offset": "0x1f39a20",
+      "entry_rva": "0x5a407",
+      "resolved_body_rva": "0x77e500",
+      "guest_size": 904,
+      "body_prefix": "4053574883ec488b82e8000000488bf9488bda48896c2460",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5a407",
+          "0x77e500"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503de70",
+      "section": ".game",
+      "table_file_offset": "0x1f39b30",
+      "entry_rva": "0x440fd",
+      "resolved_body_rva": "0x783a70",
+      "guest_size": 156,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x440fd",
+          "0x783a70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503df48",
+      "section": ".game",
+      "table_file_offset": "0x1f39b50",
+      "entry_rva": "0x57220",
+      "resolved_body_rva": "0x783da0",
+      "guest_size": 684,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x57220",
+          "0x783da0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503e260",
+      "section": ".game",
+      "table_file_offset": "0x1f39b70",
+      "entry_rva": "0x33190",
+      "resolved_body_rva": "0x784950",
+      "guest_size": 356,
+      "body_prefix": "405355574154415541574883ec288b82e8000000488bda48",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x33190",
+          "0x784950"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503e3c4",
+      "section": ".game",
+      "table_file_offset": "0x1f39b80",
+      "entry_rva": "0x24145",
+      "resolved_body_rva": "0x784f40",
+      "guest_size": 564,
+      "body_prefix": "405355565741544155415641574883ec588b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x24145",
+          "0x784f40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503e82c",
+      "section": ".game",
+      "table_file_offset": "0x1f39ba0",
+      "entry_rva": "0x42e42",
+      "resolved_body_rva": "0x786420",
+      "guest_size": 552,
+      "body_prefix": "48895c24185741544155415641574883ec208b82e8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x42e42",
+          "0x786420"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503eec0",
+      "section": ".game",
+      "table_file_offset": "0x1f39bf0",
+      "entry_rva": "0x6a28a",
+      "resolved_body_rva": "0x788460",
+      "guest_size": 140,
+      "body_prefix": "40535556574883ec288b82e8000000bd1400008083e818be",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6a28a",
+          "0x788460"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503f108",
+      "section": ".game",
+      "table_file_offset": "0x1f39c50",
+      "entry_rva": "0x693cb",
+      "resolved_body_rva": "0x788d80",
+      "guest_size": 100,
+      "body_prefix": "4c8b4a204c8bd148c7420800000d80b90000008048c74278",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x693cb",
+          "0x788d80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503f16c",
+      "section": ".game",
+      "table_file_offset": "0x1f39c60",
+      "entry_rva": "0x1cbca",
+      "resolved_body_rva": "0x788e90",
+      "guest_size": 324,
+      "body_prefix": "405355565741564883ec208b82e8000000488bf983e82048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1cbca",
+          "0x788e90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503f2b0",
+      "section": ".game",
+      "table_file_offset": "0x1f39c70",
+      "entry_rva": "0x60717",
+      "resolved_body_rva": "0x7a6330",
+      "guest_size": 340,
+      "body_prefix": "4053555741564883ec288b82e8000000488bf983e82041be",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x60717",
+          "0x7a6330"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1503f964",
+      "section": ".game",
+      "table_file_offset": "0x1f39cf0",
+      "entry_rva": "0x187b9",
+      "resolved_body_rva": "0x7a7d50",
+      "guest_size": 140,
+      "body_prefix": "4883ec0848c7427000000c804c8bd10fb681f3670c004889",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x187b9",
+          "0x7a7d50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044660",
+      "section": ".game",
+      "table_file_offset": "0x1f3a3b0",
+      "entry_rva": "0x5713f",
+      "resolved_body_rva": "0x7dbe20",
+      "guest_size": 624,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5713f",
+          "0x7dbe20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044b78",
+      "section": ".game",
+      "table_file_offset": "0x1f3a3f0",
+      "entry_rva": "0x48bda",
+      "resolved_body_rva": "0x7dd180",
+      "guest_size": 364,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x48bda",
+          "0x7dd180"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044da0",
+      "section": ".game",
+      "table_file_offset": "0x1f3a420",
+      "entry_rva": "0x69821",
+      "resolved_body_rva": "0x7ddb40",
+      "guest_size": 72,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x69821",
+          "0x7ddb40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044de8",
+      "section": ".game",
+      "table_file_offset": "0x1f3a430",
+      "entry_rva": "0x53b7a",
+      "resolved_body_rva": "0x7ddc70",
+      "guest_size": 88,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x53b7a",
+          "0x7ddc70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044e40",
+      "section": ".game",
+      "table_file_offset": "0x1f3a440",
+      "entry_rva": "0x285f6",
+      "resolved_body_rva": "0x7dddc0",
+      "guest_size": 72,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x285f6",
+          "0x7dddc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15044e88",
+      "section": ".game",
+      "table_file_offset": "0x1f3a450",
+      "entry_rva": "0x400a2",
+      "resolved_body_rva": "0x7ddef0",
+      "guest_size": 72,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x400a2",
+          "0x7ddef0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1504a730",
+      "section": ".game",
+      "table_file_offset": "0x1f3a920",
+      "entry_rva": "0x50ce",
+      "resolved_body_rva": "0x824e40",
+      "guest_size": 1696,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x50ce",
+          "0x824e40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1504add0",
+      "section": ".game",
+      "table_file_offset": "0x1f3a930",
+      "entry_rva": "0x6ca3",
+      "resolved_body_rva": "0x826470",
+      "guest_size": 292,
+      "body_prefix": "48895c241856574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6ca3",
+          "0x826470"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1504af10",
+      "section": ".game",
+      "table_file_offset": "0x1f3a950",
+      "entry_rva": "0x4eed1",
+      "resolved_body_rva": "0x826980",
+      "guest_size": 492,
+      "body_prefix": "48895c241855574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4eed1",
+          "0x826980"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1504baf0",
+      "section": ".game",
+      "table_file_offset": "0x1f3a980",
+      "entry_rva": "0x49765",
+      "resolved_body_rva": "0x8292a0",
+      "guest_size": 152,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49765",
+          "0x8292a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1504cb98",
+      "section": ".game",
+      "table_file_offset": "0x1f3aa30",
+      "entry_rva": "0x6ad93",
+      "resolved_body_rva": "0x82c8d0",
+      "guest_size": 18000,
+      "body_prefix": "405355565741544155415641574881ec980000008b82e800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6ad93",
+          "0x82c8d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150528c8",
+      "section": ".game",
+      "table_file_offset": "0x1f3aaf0",
+      "entry_rva": "0x351ca",
+      "resolved_body_rva": "0x841a50",
+      "guest_size": 1576,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x351ca",
+          "0x841a50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15052f58",
+      "section": ".game",
+      "table_file_offset": "0x1f3ab10",
+      "entry_rva": "0x34987",
+      "resolved_body_rva": "0x8431c0",
+      "guest_size": 68,
+      "body_prefix": "4c8b4a204c8bd148c74278d0c20c8041b8000000804a8d04",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x34987",
+          "0x8431c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15052f9c",
+      "section": ".game",
+      "table_file_offset": "0x1f3ab20",
+      "entry_rva": "0x2d9fc",
+      "resolved_body_rva": "0x843290",
+      "guest_size": 736,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d9fc",
+          "0x843290"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505327c",
+      "section": ".game",
+      "table_file_offset": "0x1f3ab30",
+      "entry_rva": "0x1c31e",
+      "resolved_body_rva": "0x843ef0",
+      "guest_size": 436,
+      "body_prefix": "4053574155415641574883ec208b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1c31e",
+          "0x843ef0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150538cc",
+      "section": ".game",
+      "table_file_offset": "0x1f3abc0",
+      "entry_rva": "0x5a420",
+      "resolved_body_rva": "0x8455e0",
+      "guest_size": 4108,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5a420",
+          "0x8455e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150548e4",
+      "section": ".game",
+      "table_file_offset": "0x1f3abe0",
+      "entry_rva": "0x545b1",
+      "resolved_body_rva": "0x849310",
+      "guest_size": 296,
+      "body_prefix": "48895c2418555657415441554883ec208b82e8000000488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x545b1",
+          "0x849310"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15054a94",
+      "section": ".game",
+      "table_file_offset": "0x1f3ac10",
+      "entry_rva": "0x3bf93",
+      "resolved_body_rva": "0x857220",
+      "guest_size": 1248,
+      "body_prefix": "40535741554883ec308b82e8000000488bf983e850488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3bf93",
+          "0x857220"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15054f74",
+      "section": ".game",
+      "table_file_offset": "0x1f3ac20",
+      "entry_rva": "0x108fc",
+      "resolved_body_rva": "0x858160",
+      "guest_size": 748,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x108fc",
+          "0x858160"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15055d48",
+      "section": ".game",
+      "table_file_offset": "0x1f3aca0",
+      "entry_rva": "0x633e5",
+      "resolved_body_rva": "0x85b380",
+      "guest_size": 260,
+      "body_prefix": "4053555741564883ec288b82e8000000488bda83e818488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x633e5",
+          "0x85b380"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150562fc",
+      "section": ".game",
+      "table_file_offset": "0x1f3ace0",
+      "entry_rva": "0x1f1d6",
+      "resolved_body_rva": "0x85cbf0",
+      "guest_size": 1600,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1f1d6",
+          "0x85cbf0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505693c",
+      "section": ".game",
+      "table_file_offset": "0x1f3acf0",
+      "entry_rva": "0x6424a",
+      "resolved_body_rva": "0x85e300",
+      "guest_size": 196,
+      "body_prefix": "40535657488b42204c8bd2488b5a2848053f0100004883f0",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6424a",
+          "0x85e300"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15056b08",
+      "section": ".game",
+      "table_file_offset": "0x1f3ad10",
+      "entry_rva": "0x2d4bb",
+      "resolved_body_rva": "0x85e960",
+      "guest_size": 6420,
+      "body_prefix": "48895c2418555657415641574883ec408b82e8000000488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d4bb",
+          "0x85e960"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15058898",
+      "section": ".game",
+      "table_file_offset": "0x1f3ad40",
+      "entry_rva": "0x3ac5b",
+      "resolved_body_rva": "0x865760",
+      "guest_size": 1548,
+      "body_prefix": "48895c241048896c241856574154415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3ac5b",
+          "0x865760"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505959c",
+      "section": ".game",
+      "table_file_offset": "0x1f3ada0",
+      "entry_rva": "0xe2eb",
+      "resolved_body_rva": "0x868550",
+      "guest_size": 608,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xe2eb",
+          "0x868550"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150597fc",
+      "section": ".game",
+      "table_file_offset": "0x1f3adb0",
+      "entry_rva": "0x6131f",
+      "resolved_body_rva": "0x868ec0",
+      "guest_size": 460,
+      "body_prefix": "48895c241848896c242057415541564883ec208b82e80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6131f",
+          "0x868ec0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505a9ac",
+      "section": ".game",
+      "table_file_offset": "0x1f3ae70",
+      "entry_rva": "0x1d0de",
+      "resolved_body_rva": "0x86d310",
+      "guest_size": 3148,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1d0de",
+          "0x86d310"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505b9c4",
+      "section": ".game",
+      "table_file_offset": "0x1f3ae90",
+      "entry_rva": "0x28506",
+      "resolved_body_rva": "0x8709e0",
+      "guest_size": 1916,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x28506",
+          "0x8709e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505c7d8",
+      "section": ".game",
+      "table_file_offset": "0x1f3aed0",
+      "entry_rva": "0x18854",
+      "resolved_body_rva": "0x874090",
+      "guest_size": 2124,
+      "body_prefix": "4056415641574881ecd00000008b82e80000004c8bf94c8b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x18854",
+          "0x874090"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505d024",
+      "section": ".game",
+      "table_file_offset": "0x1f3aee0",
+      "entry_rva": "0x5c50e",
+      "resolved_body_rva": "0x8766c0",
+      "guest_size": 416,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5c50e",
+          "0x8766c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505d1c4",
+      "section": ".game",
+      "table_file_offset": "0x1f3aef0",
+      "entry_rva": "0x32bf0",
+      "resolved_body_rva": "0x876c00",
+      "guest_size": 244,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x32bf0",
+          "0x876c00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505d6f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3af40",
+      "entry_rva": "0x3a657",
+      "resolved_body_rva": "0x883a90",
+      "guest_size": 1004,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3a657",
+          "0x883a90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505dadc",
+      "section": ".game",
+      "table_file_offset": "0x1f3af50",
+      "entry_rva": "0x586e3",
+      "resolved_body_rva": "0x884a80",
+      "guest_size": 716,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x586e3",
+          "0x884a80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505dda8",
+      "section": ".game",
+      "table_file_offset": "0x1f3af60",
+      "entry_rva": "0x4fa1b",
+      "resolved_body_rva": "0x885790",
+      "guest_size": 360,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4fa1b",
+          "0x885790"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505df10",
+      "section": ".game",
+      "table_file_offset": "0x1f3af70",
+      "entry_rva": "0x16d0b",
+      "resolved_body_rva": "0x885e50",
+      "guest_size": 204,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x16d0b",
+          "0x885e50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505e0c4",
+      "section": ".game",
+      "table_file_offset": "0x1f3afa0",
+      "entry_rva": "0x1620c",
+      "resolved_body_rva": "0x886680",
+      "guest_size": 1420,
+      "body_prefix": "48895c241848896c242056574155415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1620c",
+          "0x886680"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505ed34",
+      "section": ".game",
+      "table_file_offset": "0x1f3afe0",
+      "entry_rva": "0x24302",
+      "resolved_body_rva": "0x889480",
+      "guest_size": 380,
+      "body_prefix": "48895c241048896c241856574155415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x24302",
+          "0x889480"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505eeb0",
+      "section": ".game",
+      "table_file_offset": "0x1f3aff0",
+      "entry_rva": "0x1ca7b",
+      "resolved_body_rva": "0x889980",
+      "guest_size": 68,
+      "body_prefix": "40535657488b7a2049c7c2d0c20c8048c7427000000d8045",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1ca7b",
+          "0x889980"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505eef4",
+      "section": ".game",
+      "table_file_offset": "0x1f3b000",
+      "entry_rva": "0x1f073",
+      "resolved_body_rva": "0x889a70",
+      "guest_size": 220,
+      "body_prefix": "4883ec0848c7427000000d8049c7c1fcc50c804c6381d0c2",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1f073",
+          "0x889a70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505efd0",
+      "section": ".game",
+      "table_file_offset": "0x1f3b010",
+      "entry_rva": "0x117c0",
+      "resolved_body_rva": "0x889cb0",
+      "guest_size": 220,
+      "body_prefix": "4883ec0848c7427000000d8049c7c1fcc50c804c6381d0c2",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x117c0",
+          "0x889cb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1505f0ac",
+      "section": ".game",
+      "table_file_offset": "0x1f3b020",
+      "entry_rva": "0x3c48e",
+      "resolved_body_rva": "0x889ef0",
+      "guest_size": 220,
+      "body_prefix": "4883ec0848c7427000000d8049c7c1fcc50c804c6381d0c2",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3c48e",
+          "0x889ef0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15060d54",
+      "section": ".game",
+      "table_file_offset": "0x1f3b0d0",
+      "entry_rva": "0x280b0",
+      "resolved_body_rva": "0x890bc0",
+      "guest_size": 468,
+      "body_prefix": "4053555657415641574883ec28488bda48c7427000000d80",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x280b0",
+          "0x890bc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15060f28",
+      "section": ".game",
+      "table_file_offset": "0x1f3b0e0",
+      "entry_rva": "0x3f10c",
+      "resolved_body_rva": "0x891130",
+      "guest_size": 704,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3f10c",
+          "0x891130"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150619a8",
+      "section": ".game",
+      "table_file_offset": "0x1f3b140",
+      "entry_rva": "0x2372c",
+      "resolved_body_rva": "0x893280",
+      "guest_size": 420,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2372c",
+          "0x893280"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15061b4c",
+      "section": ".game",
+      "table_file_offset": "0x1f3b150",
+      "entry_rva": "0x1585c",
+      "resolved_body_rva": "0x8938b0",
+      "guest_size": 2216,
+      "body_prefix": "48895c241048896c241856574154415541564883ec408b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1585c",
+          "0x8938b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150623f4",
+      "section": ".game",
+      "table_file_offset": "0x1f3b160",
+      "entry_rva": "0x19c4",
+      "resolved_body_rva": "0x8957c0",
+      "guest_size": 760,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x19c4",
+          "0x8957c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150626ec",
+      "section": ".game",
+      "table_file_offset": "0x1f3b170",
+      "entry_rva": "0x4d77",
+      "resolved_body_rva": "0x8964d0",
+      "guest_size": 232,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4d77",
+          "0x8964d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15062800",
+      "section": ".game",
+      "table_file_offset": "0x1f3b190",
+      "entry_rva": "0x36c78",
+      "resolved_body_rva": "0x896990",
+      "guest_size": 708,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x36c78",
+          "0x896990"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15062e24",
+      "section": ".game",
+      "table_file_offset": "0x1f3b200",
+      "entry_rva": "0xb6fe",
+      "resolved_body_rva": "0x898050",
+      "guest_size": 412,
+      "body_prefix": "4053555741544883ec288b82e8000000488be983e860488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xb6fe",
+          "0x898050"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063168",
+      "section": ".game",
+      "table_file_offset": "0x1f3b220",
+      "entry_rva": "0x5f358",
+      "resolved_body_rva": "0x899250",
+      "guest_size": 236,
+      "body_prefix": "48895c24185741544155415641574883ec208b82e8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5f358",
+          "0x899250"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063254",
+      "section": ".game",
+      "table_file_offset": "0x1f3b230",
+      "entry_rva": "0x39dab",
+      "resolved_body_rva": "0x899620",
+      "guest_size": 316,
+      "body_prefix": "4053565741544155415641574883ec208b82e8000000488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x39dab",
+          "0x899620"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063390",
+      "section": ".game",
+      "table_file_offset": "0x1f3b240",
+      "entry_rva": "0x43987",
+      "resolved_body_rva": "0x899cd0",
+      "guest_size": 116,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x43987",
+          "0x899cd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063404",
+      "section": ".game",
+      "table_file_offset": "0x1f3b250",
+      "entry_rva": "0x3d875",
+      "resolved_body_rva": "0x8a84f0",
+      "guest_size": 224,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3d875",
+          "0x8a84f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150634e4",
+      "section": ".game",
+      "table_file_offset": "0x1f3b260",
+      "entry_rva": "0x21df",
+      "resolved_body_rva": "0x8a8860",
+      "guest_size": 140,
+      "body_prefix": "405355565741564883ec208b82e8000000488bfa83e81848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x21df",
+          "0x8a8860"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063570",
+      "section": ".game",
+      "table_file_offset": "0x1f3b270",
+      "entry_rva": "0x2da1",
+      "resolved_body_rva": "0x8a8aa0",
+      "guest_size": 184,
+      "body_prefix": "40535657415641574883ec208b82e8000000488bfa83e828",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2da1",
+          "0x8a8aa0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150636a4",
+      "section": ".game",
+      "table_file_offset": "0x1f3b290",
+      "entry_rva": "0x28678",
+      "resolved_body_rva": "0x8a9000",
+      "guest_size": 76,
+      "body_prefix": "4c8bca41bb1c030080488b52204c8bd14a8d041a4c630408",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x28678",
+          "0x8a9000"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150636f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3b2a0",
+      "entry_rva": "0x6af64",
+      "resolved_body_rva": "0x8a9110",
+      "guest_size": 716,
+      "body_prefix": "405355565741544155415641574883ec288b82e80000004c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6af64",
+          "0x8a9110"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063b64",
+      "section": ".game",
+      "table_file_offset": "0x1f3b2d0",
+      "entry_rva": "0x3201f",
+      "resolved_body_rva": "0x8aa0f0",
+      "guest_size": 252,
+      "body_prefix": "4053555657415441564883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3201f",
+          "0x8aa0f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15063c60",
+      "section": ".game",
+      "table_file_offset": "0x1f3b2e0",
+      "entry_rva": "0x52699",
+      "resolved_body_rva": "0x8aa500",
+      "guest_size": 548,
+      "body_prefix": "4053574883ec28488bda48c7427000000d80486391d0c20c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x52699",
+          "0x8aa500"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150649a0",
+      "section": ".game",
+      "table_file_offset": "0x1f3b330",
+      "entry_rva": "0x1be8c",
+      "resolved_body_rva": "0x8ad5d0",
+      "guest_size": 116,
+      "body_prefix": "6942282c0300004c8bca48c74230d0c20c804c8bd148c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1be8c",
+          "0x8ad5d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15064a14",
+      "section": ".game",
+      "table_file_offset": "0x1f3b340",
+      "entry_rva": "0x2d3d5",
+      "resolved_body_rva": "0x8ad730",
+      "guest_size": 384,
+      "body_prefix": "405355565741564883ec208b82e8000000488bda83e82848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d3d5",
+          "0x8ad730"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15065a5c",
+      "section": ".game",
+      "table_file_offset": "0x1f3b360",
+      "entry_rva": "0x4c055",
+      "resolved_body_rva": "0x8b05d0",
+      "guest_size": 19348,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4c055",
+          "0x8b05d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506aae0",
+      "section": ".game",
+      "table_file_offset": "0x1f3b410",
+      "entry_rva": "0x381ea",
+      "resolved_body_rva": "0x8c2870",
+      "guest_size": 156,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x381ea",
+          "0x8c2870"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506b2bc",
+      "section": ".game",
+      "table_file_offset": "0x1f3b530",
+      "entry_rva": "0x53b25",
+      "resolved_body_rva": "0x8c4a30",
+      "guest_size": 108,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x53b25",
+          "0x8c4a30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506b370",
+      "section": ".game",
+      "table_file_offset": "0x1f3b560",
+      "entry_rva": "0x542dc",
+      "resolved_body_rva": "0x8c4d00",
+      "guest_size": 64,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x542dc",
+          "0x8c4d00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506b3b8",
+      "section": ".game",
+      "table_file_offset": "0x1f3b580",
+      "entry_rva": "0x5a85d",
+      "resolved_body_rva": "0x8d7df0",
+      "guest_size": 308,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e82048c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5a85d",
+          "0x8d7df0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506c460",
+      "section": ".game",
+      "table_file_offset": "0x1f3b810",
+      "entry_rva": "0x17378",
+      "resolved_body_rva": "0x8db6f0",
+      "guest_size": 2572,
+      "body_prefix": "488bc45357415541574883ec48488bda48896808488bf948",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x17378",
+          "0x8db6f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506ce6c",
+      "section": ".game",
+      "table_file_offset": "0x1f3b820",
+      "entry_rva": "0x4529b",
+      "resolved_body_rva": "0x8de010",
+      "guest_size": 1148,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4529b",
+          "0x8de010"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506d958",
+      "section": ".game",
+      "table_file_offset": "0x1f3b8e0",
+      "entry_rva": "0x94bc",
+      "resolved_body_rva": "0x8e6d40",
+      "guest_size": 288,
+      "body_prefix": "4883ec0848c7421800000d804c8bd14c638980150d0048c7",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x94bc",
+          "0x8e6d40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506ea98",
+      "section": ".game",
+      "table_file_offset": "0x1f3bb70",
+      "entry_rva": "0x46d85",
+      "resolved_body_rva": "0x8eb020",
+      "guest_size": 296,
+      "body_prefix": "4053555741564883ec288b82e800000041be1400008083e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x46d85",
+          "0x8eb020"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506ebc0",
+      "section": ".game",
+      "table_file_offset": "0x1f3bb80",
+      "entry_rva": "0x6221a",
+      "resolved_body_rva": "0x8eb4d0",
+      "guest_size": 144,
+      "body_prefix": "48895c240848c7421800000d80bb000000804c63914c150d",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6221a",
+          "0x8eb4d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1506ec50",
+      "section": ".game",
+      "table_file_offset": "0x1f3bb90",
+      "entry_rva": "0x1238c",
+      "resolved_body_rva": "0x8eb6d0",
+      "guest_size": 128,
+      "body_prefix": "48c7421000000d804c8bc94c63814c150d004c89421048c7",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1238c",
+          "0x8eb6d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15070300",
+      "section": ".game",
+      "table_file_offset": "0x1f3bfb0",
+      "entry_rva": "0x42118",
+      "resolved_body_rva": "0x91d5d0",
+      "guest_size": 912,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x42118",
+          "0x91d5d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15070c40",
+      "section": ".game",
+      "table_file_offset": "0x1f3c070",
+      "entry_rva": "0x4d90a",
+      "resolved_body_rva": "0x91fdd0",
+      "guest_size": 156,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4d90a",
+          "0x91fdd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15071a64",
+      "section": ".game",
+      "table_file_offset": "0x1f3c270",
+      "entry_rva": "0x4da3b",
+      "resolved_body_rva": "0x9345c0",
+      "guest_size": 180,
+      "body_prefix": "40535556574883ec288b82e8000000488bf983e858be1c00",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4da3b",
+          "0x9345c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15071fdc",
+      "section": ".game",
+      "table_file_offset": "0x1f3c360",
+      "entry_rva": "0x4b00b",
+      "resolved_body_rva": "0x935ac0",
+      "guest_size": 456,
+      "body_prefix": "4053555657415641574883ec288b82e800000041be240000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4b00b",
+          "0x935ac0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15072208",
+      "section": ".game",
+      "table_file_offset": "0x1f3c390",
+      "entry_rva": "0x551fa",
+      "resolved_body_rva": "0x936260",
+      "guest_size": 232,
+      "body_prefix": "4883ec088b42204c8bc24c8b522805303df37f4c8952304c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x551fa",
+          "0x936260"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15072420",
+      "section": ".game",
+      "table_file_offset": "0x1f3c400",
+      "entry_rva": "0x53af3",
+      "resolved_body_rva": "0x936910",
+      "guest_size": 588,
+      "body_prefix": "48895c241048896c241856574155415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x53af3",
+          "0x936910"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507266c",
+      "section": ".game",
+      "table_file_offset": "0x1f3c410",
+      "entry_rva": "0x38023",
+      "resolved_body_rva": "0x937100",
+      "guest_size": 212,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x38023",
+          "0x937100"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15072740",
+      "section": ".game",
+      "table_file_offset": "0x1f3c420",
+      "entry_rva": "0x39db0",
+      "resolved_body_rva": "0x937480",
+      "guest_size": 108,
+      "body_prefix": "48895c24084c8bd948c7427800000d804863814c150d004c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x39db0",
+          "0x937480"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150727f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3c440",
+      "entry_rva": "0x1015e",
+      "resolved_body_rva": "0x9376e0",
+      "guest_size": 296,
+      "body_prefix": "40555657415441554156415748c7427000000d8033f64c63",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1015e",
+          "0x9376e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15073118",
+      "section": ".game",
+      "table_file_offset": "0x1f3c5d0",
+      "entry_rva": "0x5ec0f",
+      "resolved_body_rva": "0x94a630",
+      "guest_size": 788,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5ec0f",
+          "0x94a630"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507342c",
+      "section": ".game",
+      "table_file_offset": "0x1f3c5e0",
+      "entry_rva": "0x6a000",
+      "resolved_body_rva": "0x94b290",
+      "guest_size": 1212,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6a000",
+          "0x94b290"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150738e8",
+      "section": ".game",
+      "table_file_offset": "0x1f3c5f0",
+      "entry_rva": "0x5bea1",
+      "resolved_body_rva": "0x94c570",
+      "guest_size": 188,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5bea1",
+          "0x94c570"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15073a50",
+      "section": ".game",
+      "table_file_offset": "0x1f3c630",
+      "entry_rva": "0x207ca",
+      "resolved_body_rva": "0x94caa0",
+      "guest_size": 232,
+      "body_prefix": "48895c2418555741564883ec208b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x207ca",
+          "0x94caa0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15073c50",
+      "section": ".game",
+      "table_file_offset": "0x1f3c670",
+      "entry_rva": "0x35639",
+      "resolved_body_rva": "0x94d160",
+      "guest_size": 104,
+      "body_prefix": "48895c240848c7421000000d804c8bd94c63894c150d00bb",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35639",
+          "0x94d160"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15073fa0",
+      "section": ".game",
+      "table_file_offset": "0x1f3c730",
+      "entry_rva": "0x65280",
+      "resolved_body_rva": "0x94de10",
+      "guest_size": 1700,
+      "body_prefix": "405356574883ec308b82e8000000488bf92d88000000be78",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x65280",
+          "0x94de10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150746f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3c760",
+      "entry_rva": "0xcb71",
+      "resolved_body_rva": "0x94fa50",
+      "guest_size": 244,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1c00",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xcb71",
+          "0x94fa50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150747e4",
+      "section": ".game",
+      "table_file_offset": "0x1f3c770",
+      "entry_rva": "0x2ca52",
+      "resolved_body_rva": "0x94fd80",
+      "guest_size": 92,
+      "body_prefix": "48c7427000000d8041bb000000804863814c150d004c8bc9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2ca52",
+          "0x94fd80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150748f4",
+      "section": ".game",
+      "table_file_offset": "0x1f3c7b0",
+      "entry_rva": "0x35c79",
+      "resolved_body_rva": "0x9500d0",
+      "guest_size": 24,
+      "body_prefix": "48c7427000000d804c638180150d004c89427048c7420800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35c79",
+          "0x9500d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507490c",
+      "section": ".game",
+      "table_file_offset": "0x1f3c7c0",
+      "entry_rva": "0x367ff",
+      "resolved_body_rva": "0x950100",
+      "guest_size": 116,
+      "body_prefix": "48c7427000000d8041bb000000804863814c150d004c8bc9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x367ff",
+          "0x950100"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15074980",
+      "section": ".game",
+      "table_file_offset": "0x1f3c7d0",
+      "entry_rva": "0x1242c",
+      "resolved_body_rva": "0x950260",
+      "guest_size": 196,
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1242c",
+          "0x950260"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15074a94",
+      "section": ".game",
+      "table_file_offset": "0x1f3c800",
+      "entry_rva": "0xbe10",
+      "resolved_body_rva": "0x950720",
+      "guest_size": 232,
+      "body_prefix": "40535556574883ec288b82e8000000488bf983e81848c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xbe10",
+          "0x950720"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15074e04",
+      "section": ".game",
+      "table_file_offset": "0x1f3c870",
+      "entry_rva": "0x5d26a",
+      "resolved_body_rva": "0x9607e0",
+      "guest_size": 124,
+      "body_prefix": "4053555741564883ec288b82e8000000488bd983e828488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5d26a",
+          "0x9607e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507515c",
+      "section": ".game",
+      "table_file_offset": "0x1f3c900",
+      "entry_rva": "0x12e22",
+      "resolved_body_rva": "0x95c8c0",
+      "guest_size": 676,
+      "body_prefix": "48895c2418574883ec20488bda48c7427000000d8048c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x12e22",
+          "0x95c8c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507652c",
+      "section": ".game",
+      "table_file_offset": "0x1f3cb90",
+      "entry_rva": "0x62c97",
+      "resolved_body_rva": "0x971160",
+      "guest_size": 112,
+      "body_prefix": "48c7427000000d804c8bca0fb68192180d004c8bd1488942",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x62c97",
+          "0x971160"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150767f4",
+      "section": ".game",
+      "table_file_offset": "0x1f3cc20",
+      "entry_rva": "0x495df",
+      "resolved_body_rva": "0x9719f0",
+      "guest_size": 232,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e818488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x495df",
+          "0x9719f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150768dc",
+      "section": ".game",
+      "table_file_offset": "0x1f3cc30",
+      "entry_rva": "0x17f80",
+      "resolved_body_rva": "0x971ce0",
+      "guest_size": 640,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x17f80",
+          "0x971ce0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15076b94",
+      "section": ".game",
+      "table_file_offset": "0x1f3cc60",
+      "entry_rva": "0x22967",
+      "resolved_body_rva": "0x972890",
+      "guest_size": 232,
+      "body_prefix": "4053555741564883ec288b82e8000000488bda83e820488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x22967",
+          "0x972890"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150770e4",
+      "section": ".game",
+      "table_file_offset": "0x1f3cd30",
+      "entry_rva": "0x6643c",
+      "resolved_body_rva": "0x973b30",
+      "guest_size": 144,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6643c",
+          "0x973b30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150779d4",
+      "section": ".game",
+      "table_file_offset": "0x1f3ce10",
+      "entry_rva": "0x4a6ec",
+      "resolved_body_rva": "0x975bd0",
+      "guest_size": 204,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4a6ec",
+          "0x975bd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15077c38",
+      "section": ".game",
+      "table_file_offset": "0x1f3cea0",
+      "entry_rva": "0x740f",
+      "resolved_body_rva": "0x985860",
+      "guest_size": 360,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x740f",
+          "0x985860"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15078074",
+      "section": ".game",
+      "table_file_offset": "0x1f3cf20",
+      "entry_rva": "0x432d4",
+      "resolved_body_rva": "0x986900",
+      "guest_size": 200,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x432d4",
+          "0x986900"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507813c",
+      "section": ".game",
+      "table_file_offset": "0x1f3cf30",
+      "entry_rva": "0x27674",
+      "resolved_body_rva": "0x986c70",
+      "guest_size": 104,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x27674",
+          "0x986c70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507839c",
+      "section": ".game",
+      "table_file_offset": "0x1f3cf90",
+      "entry_rva": "0x3e06d",
+      "resolved_body_rva": "0x987550",
+      "guest_size": 388,
+      "body_prefix": "48895c241048896c2418574883ec208b82e8000000bd1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3e06d",
+          "0x987550"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15078544",
+      "section": ".game",
+      "table_file_offset": "0x1f3cfb0",
+      "entry_rva": "0x3f5bc",
+      "resolved_body_rva": "0x987a10",
+      "guest_size": 600,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3f5bc",
+          "0x987a10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507879c",
+      "section": ".game",
+      "table_file_offset": "0x1f3cfc0",
+      "entry_rva": "0x34d97",
+      "resolved_body_rva": "0x988390",
+      "guest_size": 216,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x34d97",
+          "0x988390"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15078900",
+      "section": ".game",
+      "table_file_offset": "0x1f3cff0",
+      "entry_rva": "0x597c8",
+      "resolved_body_rva": "0x988800",
+      "guest_size": 264,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x597c8",
+          "0x988800"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15078a08",
+      "section": ".game",
+      "table_file_offset": "0x1f3d000",
+      "entry_rva": "0x10c8",
+      "resolved_body_rva": "0x988b40",
+      "guest_size": 88,
+      "body_prefix": "48c7421800000d804c8bd94c63894c150d004c8bd248c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x10c8",
+          "0x988b40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15078a60",
+      "section": ".game",
+      "table_file_offset": "0x1f3d010",
+      "entry_rva": "0x47a05",
+      "resolved_body_rva": "0x988c50",
+      "guest_size": 1452,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x47a05",
+          "0x988c50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507911c",
+      "section": ".game",
+      "table_file_offset": "0x1f3d060",
+      "entry_rva": "0xe052",
+      "resolved_body_rva": "0x989e90",
+      "guest_size": 212,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xe052",
+          "0x989e90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079334",
+      "section": ".game",
+      "table_file_offset": "0x1f3d0b0",
+      "entry_rva": "0x4305e",
+      "resolved_body_rva": "0x98a570",
+      "guest_size": 92,
+      "body_prefix": "48c7427000000d8041bb000000804863814c150d004c8bd1",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4305e",
+          "0x98a570"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150793d8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d0d0",
+      "entry_rva": "0x512c1",
+      "resolved_body_rva": "0x98a7a0",
+      "guest_size": 408,
+      "body_prefix": "40535657415641574883ec208b82e8000000488bda83e838",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x512c1",
+          "0x98a7a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079570",
+      "section": ".game",
+      "table_file_offset": "0x1f3d0e0",
+      "entry_rva": "0x2642c",
+      "resolved_body_rva": "0x98ad70",
+      "guest_size": 236,
+      "body_prefix": "40535556574883ec288b82e8000000488bd983e81848c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2642c",
+          "0x98ad70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507965c",
+      "section": ".game",
+      "table_file_offset": "0x1f3d0f0",
+      "entry_rva": "0x44b70",
+      "resolved_body_rva": "0x98b0a0",
+      "guest_size": 112,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x44b70",
+          "0x98b0a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150796cc",
+      "section": ".game",
+      "table_file_offset": "0x1f3d100",
+      "entry_rva": "0x69c40",
+      "resolved_body_rva": "0x98b240",
+      "guest_size": 196,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x69c40",
+          "0x98b240"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079880",
+      "section": ".game",
+      "table_file_offset": "0x1f3d120",
+      "entry_rva": "0x4b056",
+      "resolved_body_rva": "0x98b800",
+      "guest_size": 120,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4b056",
+          "0x98b800"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079a98",
+      "section": ".game",
+      "table_file_offset": "0x1f3d190",
+      "entry_rva": "0x5f141",
+      "resolved_body_rva": "0x9a8950",
+      "guest_size": 152,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5f141",
+          "0x9a8950"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079b30",
+      "section": ".game",
+      "table_file_offset": "0x1f3d1a0",
+      "entry_rva": "0x55079",
+      "resolved_body_rva": "0x9a8bb0",
+      "guest_size": 1012,
+      "body_prefix": "48895c2418565741544883ec208b82e800000041bc140000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x55079",
+          "0x9a8bb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15079fbc",
+      "section": ".game",
+      "table_file_offset": "0x1f3d1e0",
+      "entry_rva": "0x2f77",
+      "resolved_body_rva": "0x9a99a0",
+      "guest_size": 324,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e81848c742",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2f77",
+          "0x9a99a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a164",
+      "section": ".game",
+      "table_file_offset": "0x1f3d200",
+      "entry_rva": "0x51d2f",
+      "resolved_body_rva": "0x9a9f20",
+      "guest_size": 172,
+      "body_prefix": "48c7427000000d804c8bd14c0fbe8191180d004c89427048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x51d2f",
+          "0x9a9f20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a2f8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d240",
+      "entry_rva": "0x67986",
+      "resolved_body_rva": "0x9aa470",
+      "guest_size": 188,
+      "body_prefix": "4053555741564883ec288b82e8000000488bda83e8404533",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x67986",
+          "0x9aa470"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a620",
+      "section": ".game",
+      "table_file_offset": "0x1f3d2c0",
+      "entry_rva": "0x3c281",
+      "resolved_body_rva": "0x9aaeb0",
+      "guest_size": 220,
+      "body_prefix": "40535556574883ec288b82e8000000be1400008083e818bd",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3c281",
+          "0x9aaeb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a8a8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d350",
+      "entry_rva": "0x631ec",
+      "resolved_body_rva": "0x9ab7e0",
+      "guest_size": 68,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x631ec",
+          "0x9ab7e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a8ec",
+      "section": ".game",
+      "table_file_offset": "0x1f3d360",
+      "entry_rva": "0x888c",
+      "resolved_body_rva": "0x9ab8e0",
+      "guest_size": 152,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x888c",
+          "0x9ab8e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507a984",
+      "section": ".game",
+      "table_file_offset": "0x1f3d370",
+      "entry_rva": "0x2c10b",
+      "resolved_body_rva": "0x9abac0",
+      "guest_size": 196,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2c10b",
+          "0x9abac0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507aa48",
+      "section": ".game",
+      "table_file_offset": "0x1f3d380",
+      "entry_rva": "0x43fb3",
+      "resolved_body_rva": "0x9abd60",
+      "guest_size": 616,
+      "body_prefix": "48895c241048896c2418574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x43fb3",
+          "0x9abd60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507b058",
+      "section": ".game",
+      "table_file_offset": "0x1f3d450",
+      "entry_rva": "0x3499b",
+      "resolved_body_rva": "0x9ad2d0",
+      "guest_size": 260,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3499b",
+          "0x9ad2d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507b7e8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d590",
+      "entry_rva": "0x6276",
+      "resolved_body_rva": "0x9cbe00",
+      "guest_size": 156,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6276",
+          "0x9cbe00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507b974",
+      "section": ".game",
+      "table_file_offset": "0x1f3d5d0",
+      "entry_rva": "0x35738",
+      "resolved_body_rva": "0x9cc370",
+      "guest_size": 212,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35738",
+          "0x9cc370"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507bdb0",
+      "section": ".game",
+      "table_file_offset": "0x1f3d640",
+      "entry_rva": "0x62ee5",
+      "resolved_body_rva": "0x9cd360",
+      "guest_size": 1148,
+      "body_prefix": "40535741554883ec408b82e8000000488bda83e838488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x62ee5",
+          "0x9cd360"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507c22c",
+      "section": ".game",
+      "table_file_offset": "0x1f3d650",
+      "entry_rva": "0x5208b",
+      "resolved_body_rva": "0x9ce2d0",
+      "guest_size": 248,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5208b",
+          "0x9ce2d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507c370",
+      "section": ".game",
+      "table_file_offset": "0x1f3d670",
+      "entry_rva": "0x51dac",
+      "resolved_body_rva": "0x9ce7a0",
+      "guest_size": 112,
+      "body_prefix": "48895c241048896c241857415641574883ec208b82e80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x51dac",
+          "0x9ce7a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507c8fc",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6a0",
+      "entry_rva": "0x44ed6",
+      "resolved_body_rva": "0x9cfc40",
+      "guest_size": 1040,
+      "body_prefix": "48895c241048896c241856574154415541564883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x44ed6",
+          "0x9cfc40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507cd0c",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6b0",
+      "entry_rva": "0x9afc",
+      "resolved_body_rva": "0x9d0aa0",
+      "guest_size": 88,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x9afc",
+          "0x9d0aa0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507cd64",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6c0",
+      "entry_rva": "0x4a02a",
+      "resolved_body_rva": "0x9d0c10",
+      "guest_size": 1012,
+      "body_prefix": "48895c241855574154415541564883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4a02a",
+          "0x9d0c10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507d158",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6d0",
+      "entry_rva": "0x5f7e",
+      "resolved_body_rva": "0x9d19e0",
+      "guest_size": 128,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5f7e",
+          "0x9d19e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507d1d8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6e0",
+      "entry_rva": "0xb91a",
+      "resolved_body_rva": "0x9d1bf0",
+      "guest_size": 800,
+      "body_prefix": "48895c241048896c24185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xb91a",
+          "0x9d1bf0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507d4f8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d6f0",
+      "entry_rva": "0x5e5de",
+      "resolved_body_rva": "0x9d2920",
+      "guest_size": 604,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5e5de",
+          "0x9d2920"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507efd0",
+      "section": ".game",
+      "table_file_offset": "0x1f3d8f0",
+      "entry_rva": "0x4aff7",
+      "resolved_body_rva": "0x9f3ce0",
+      "guest_size": 1156,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4aff7",
+          "0x9f3ce0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1507ffd8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d970",
+      "entry_rva": "0x8193",
+      "resolved_body_rva": "0x9f6e70",
+      "guest_size": 552,
+      "body_prefix": "48895c241856574154415641574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x8193",
+          "0x9f6e70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15080228",
+      "section": ".game",
+      "table_file_offset": "0x1f3d990",
+      "entry_rva": "0x3ffad",
+      "resolved_body_rva": "0x9f7880",
+      "guest_size": 288,
+      "body_prefix": "48895c24185741544155415641574883ec208b82e8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3ffad",
+          "0x9f7880"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15080620",
+      "section": ".game",
+      "table_file_offset": "0x1f3d9d0",
+      "entry_rva": "0x15555",
+      "resolved_body_rva": "0x9f8790",
+      "guest_size": 136,
+      "body_prefix": "4c8b82e80000004c8bd98b4238b90c0000804c03c14c8bca",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x15555",
+          "0x9f8790"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150806a8",
+      "section": ".game",
+      "table_file_offset": "0x1f3d9e0",
+      "entry_rva": "0x2081a",
+      "resolved_body_rva": "0x9f88a0",
+      "guest_size": 112,
+      "body_prefix": "48895c240848897c24104c8b4a204c8bd148c74278d0c20c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2081a",
+          "0x9f88a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15080d20",
+      "section": ".game",
+      "table_file_offset": "0x1f3da70",
+      "entry_rva": "0x4a34f",
+      "resolved_body_rva": "0x9f9e50",
+      "guest_size": 876,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4a34f",
+          "0x9f9e50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15081574",
+      "section": ".game",
+      "table_file_offset": "0x1f3daa0",
+      "entry_rva": "0x1e993",
+      "resolved_body_rva": "0x9fc2c0",
+      "guest_size": 284,
+      "body_prefix": "40535556574155415641574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1e993",
+          "0x9fc2c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15081690",
+      "section": ".game",
+      "table_file_offset": "0x1f3dab0",
+      "entry_rva": "0x243a2",
+      "resolved_body_rva": "0x9fc830",
+      "guest_size": 1424,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x243a2",
+          "0x9fc830"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15081e78",
+      "section": ".game",
+      "table_file_offset": "0x1f3dae0",
+      "entry_rva": "0x1626b",
+      "resolved_body_rva": "0x9fec60",
+      "guest_size": 1864,
+      "body_prefix": "405357415541564883ec288b82e8000000488bf92db00300",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1626b",
+          "0x9fec60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150825c0",
+      "section": ".game",
+      "table_file_offset": "0x1f3daf0",
+      "entry_rva": "0x626ed",
+      "resolved_body_rva": "0xa15cb0",
+      "guest_size": 924,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x626ed",
+          "0xa15cb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15082a44",
+      "section": ".game",
+      "table_file_offset": "0x1f3db20",
+      "entry_rva": "0x430fe",
+      "resolved_body_rva": "0xa16c20",
+      "guest_size": 2152,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x430fe",
+          "0xa16c20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150836cc",
+      "section": ".game",
+      "table_file_offset": "0x1f3db60",
+      "entry_rva": "0x3a65c",
+      "resolved_body_rva": "0xa1a050",
+      "guest_size": 264,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3a65c",
+          "0xa1a050"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150837d4",
+      "section": ".game",
+      "table_file_offset": "0x1f3db70",
+      "entry_rva": "0x2bf85",
+      "resolved_body_rva": "0xa1a490",
+      "guest_size": 280,
+      "body_prefix": "48895c241857415441574883ec208b82e8000000488bda83",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2bf85",
+          "0xa1a490"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15083ac8",
+      "section": ".game",
+      "table_file_offset": "0x1f3dba0",
+      "entry_rva": "0x50d17",
+      "resolved_body_rva": "0xa1b130",
+      "guest_size": 728,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x50d17",
+          "0xa1b130"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15083e90",
+      "section": ".game",
+      "table_file_offset": "0x1f3dbd0",
+      "entry_rva": "0x3df19",
+      "resolved_body_rva": "0xa1c140",
+      "guest_size": 288,
+      "body_prefix": "40534c8b82e8000000bb000000808b42204c03c34c8bc941",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3df19",
+          "0xa1c140"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15083fb0",
+      "section": ".game",
+      "table_file_offset": "0x1f3dbe0",
+      "entry_rva": "0x5c44b",
+      "resolved_body_rva": "0xa1c3d0",
+      "guest_size": 80,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bd9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5c44b",
+          "0xa1c3d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15084000",
+      "section": ".game",
+      "table_file_offset": "0x1f3dbf0",
+      "entry_rva": "0x237b8",
+      "resolved_body_rva": "0xa1c4f0",
+      "guest_size": 68,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x237b8",
+          "0xa1c4f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15084558",
+      "section": ".game",
+      "table_file_offset": "0x1f3dc40",
+      "entry_rva": "0x507d1",
+      "resolved_body_rva": "0xa1da30",
+      "guest_size": 1096,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x507d1",
+          "0xa1da30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15084a18",
+      "section": ".game",
+      "table_file_offset": "0x1f3dc70",
+      "entry_rva": "0x4af89",
+      "resolved_body_rva": "0xa1eab0",
+      "guest_size": 536,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4af89",
+          "0xa1eab0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15084d70",
+      "section": ".game",
+      "table_file_offset": "0x1f3dcb0",
+      "entry_rva": "0x57649",
+      "resolved_body_rva": "0xa1f810",
+      "guest_size": 1696,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x57649",
+          "0xa1f810"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15085430",
+      "section": ".game",
+      "table_file_offset": "0x1f3dce0",
+      "entry_rva": "0x21d0a",
+      "resolved_body_rva": "0xa20fc0",
+      "guest_size": 736,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x21d0a",
+          "0xa20fc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15085abc",
+      "section": ".game",
+      "table_file_offset": "0x1f3dd10",
+      "entry_rva": "0x5f92f",
+      "resolved_body_rva": "0xa22890",
+      "guest_size": 180,
+      "body_prefix": "48895c241048896c24185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5f92f",
+          "0xa22890"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15087350",
+      "section": ".game",
+      "table_file_offset": "0x1f3dde0",
+      "entry_rva": "0x29feb",
+      "resolved_body_rva": "0xa28d30",
+      "guest_size": 2416,
+      "body_prefix": "4c8bdc49895b1049896b185741544155415641574881ec90",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x29feb",
+          "0xa28d30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15087cc0",
+      "section": ".game",
+      "table_file_offset": "0x1f3ddf0",
+      "entry_rva": "0x37c22",
+      "resolved_body_rva": "0xa2b4b0",
+      "guest_size": 268,
+      "body_prefix": "48895c241855574154415541564883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x37c22",
+          "0xa2b4b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508802c",
+      "section": ".game",
+      "table_file_offset": "0x1f3de50",
+      "entry_rva": "0xf2d1",
+      "resolved_body_rva": "0xa41700",
+      "guest_size": 204,
+      "body_prefix": "48895c241048897c24184154415641574883ec208b82e800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xf2d1",
+          "0xa41700"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150880f8",
+      "section": ".game",
+      "table_file_offset": "0x1f3de60",
+      "entry_rva": "0x448c8",
+      "resolved_body_rva": "0xa41a80",
+      "guest_size": 212,
+      "body_prefix": "4053565741564883ec288b82e8000000488bda83e820488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x448c8",
+          "0xa41a80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150883b0",
+      "section": ".game",
+      "table_file_offset": "0x1f3dec0",
+      "entry_rva": "0x315cf",
+      "resolved_body_rva": "0xa42340",
+      "guest_size": 428,
+      "body_prefix": "4053555641544155415641578b82e8000000488bf183e820",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x315cf",
+          "0xa42340"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508855c",
+      "section": ".game",
+      "table_file_offset": "0x1f3ded0",
+      "entry_rva": "0x42f78",
+      "resolved_body_rva": "0xa42a00",
+      "guest_size": 144,
+      "body_prefix": "405348c74218000008804c8bc24c6389a0720800488bd94c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x42f78",
+          "0xa42a00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508868c",
+      "section": ".game",
+      "table_file_offset": "0x1f3def0",
+      "entry_rva": "0x5863e",
+      "resolved_body_rva": "0xa42ea0",
+      "guest_size": 244,
+      "body_prefix": "48895c241848897c24204154415641574883ec208b82e800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5863e",
+          "0xa42ea0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15089f9c",
+      "section": ".game",
+      "table_file_offset": "0x1f3dfc0",
+      "entry_rva": "0xa498b0",
+      "resolved_body_rva": "0xa498b0",
+      "guest_size": 544,
+      "body_prefix": "40535557415541564883ec408b82e8000000488bf983e870",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508a1bc",
+      "section": ".game",
+      "table_file_offset": "0x1f3dfd0",
+      "entry_rva": "0xa4a290",
+      "resolved_body_rva": "0xa4a290",
+      "guest_size": 1344,
+      "body_prefix": "4053565741544155415641574883ec208b82e8000000488b",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508a6fc",
+      "section": ".game",
+      "table_file_offset": "0x1f3dfe0",
+      "entry_rva": "0xa4bac0",
+      "resolved_body_rva": "0xa4bac0",
+      "guest_size": 2712,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508b3f8",
+      "section": ".game",
+      "table_file_offset": "0x1f3e030",
+      "entry_rva": "0xa4eec0",
+      "resolved_body_rva": "0xa4eec0",
+      "guest_size": 1476,
+      "body_prefix": "48895c241855565741544155415641574883ec308b82e800",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508b9bc",
+      "section": ".game",
+      "table_file_offset": "0x1f3e040",
+      "entry_rva": "0xa506a0",
+      "resolved_body_rva": "0xa506a0",
+      "guest_size": 612,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508c5b8",
+      "section": ".game",
+      "table_file_offset": "0x1f3e090",
+      "entry_rva": "0xa536c0",
+      "resolved_body_rva": "0xa536c0",
+      "guest_size": 1044,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508c9cc",
+      "section": ".game",
+      "table_file_offset": "0x1f3e0a0",
+      "entry_rva": "0x69411",
+      "resolved_body_rva": "0xa54950",
+      "guest_size": 188,
+      "body_prefix": "405355565741544156415748c7422800000d804533f64863",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x69411",
+          "0xa54950"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508cad8",
+      "section": ".game",
+      "table_file_offset": "0x1f3e0c0",
+      "entry_rva": "0xa54cb0",
+      "resolved_body_rva": "0xa54cb0",
+      "guest_size": 3448,
+      "body_prefix": "405355565741544155415641574883ec688b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508d850",
+      "section": ".game",
+      "table_file_offset": "0x1f3e0d0",
+      "entry_rva": "0xa57cf0",
+      "resolved_body_rva": "0xa57cf0",
+      "guest_size": 460,
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508daec",
+      "section": ".game",
+      "table_file_offset": "0x1f3e0f0",
+      "entry_rva": "0x53567",
+      "resolved_body_rva": "0xa58800",
+      "guest_size": 312,
+      "body_prefix": "40564c8bd248c74248b0230d80488b52284c8bd9498b4220",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x53567",
+          "0xa58800"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508dc24",
+      "section": ".game",
+      "table_file_offset": "0x1f3e100",
+      "entry_rva": "0xa58c20",
+      "resolved_body_rva": "0xa58c20",
+      "guest_size": 2724,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508e89c",
+      "section": ".game",
+      "table_file_offset": "0x1f3e140",
+      "entry_rva": "0x1b2a70",
+      "resolved_body_rva": "0x1b2a70",
+      "guest_size": 756,
+      "body_prefix": "48895c241848897c24204155415641574883ec208b82e800",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508eb90",
+      "section": ".game",
+      "table_file_offset": "0x1f3e150",
+      "entry_rva": "0x45165",
+      "resolved_body_rva": "0x1b35b0",
+      "guest_size": 104,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bd9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x45165",
+          "0x1b35b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508ebf8",
+      "section": ".game",
+      "table_file_offset": "0x1f3e160",
+      "entry_rva": "0x165cc",
+      "resolved_body_rva": "0x1b3730",
+      "guest_size": 100,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x165cc",
+          "0x1b3730"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508ec5c",
+      "section": ".game",
+      "table_file_offset": "0x1f3e170",
+      "entry_rva": "0x9200",
+      "resolved_body_rva": "0x1b38a0",
+      "guest_size": 100,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x9200",
+          "0x1b38a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508f0d4",
+      "section": ".game",
+      "table_file_offset": "0x1f3e1e0",
+      "entry_rva": "0x2fe6e",
+      "resolved_body_rva": "0x1b4a60",
+      "guest_size": 1768,
+      "body_prefix": "40535657415441574883ec308b82e8000000488bf983e848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2fe6e",
+          "0x1b4a60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1508f9f4",
+      "section": ".game",
+      "table_file_offset": "0x1f3e210",
+      "entry_rva": "0x71e4",
+      "resolved_body_rva": "0x1b69e0",
+      "guest_size": 836,
+      "body_prefix": "48895c241048896c241856574155415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x71e4",
+          "0x1b69e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150900f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3e230",
+      "entry_rva": "0x1b103",
+      "resolved_body_rva": "0x1b8490",
+      "guest_size": 1344,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1b103",
+          "0x1b8490"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1509093c",
+      "section": ".game",
+      "table_file_offset": "0x1f3e250",
+      "entry_rva": "0xa5ce",
+      "resolved_body_rva": "0x1ba790",
+      "guest_size": 2232,
+      "body_prefix": "40535657415441574883ec408b82e8000000488bf92da000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xa5ce",
+          "0x1ba790"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150918ec",
+      "section": ".game",
+      "table_file_offset": "0x1f3e290",
+      "entry_rva": "0x3fe5e",
+      "resolved_body_rva": "0x1be2d0",
+      "guest_size": 7980,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3fe5e",
+          "0x1be2d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15093b58",
+      "section": ".game",
+      "table_file_offset": "0x1f3e2d0",
+      "entry_rva": "0x38339",
+      "resolved_body_rva": "0x1c51f0",
+      "guest_size": 3432,
+      "body_prefix": "4056574154415641574883ec208b82e80000004c8bf12de8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x38339",
+          "0x1c51f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15096d78",
+      "section": ".game",
+      "table_file_offset": "0x1f3e450",
+      "entry_rva": "0x45732",
+      "resolved_body_rva": "0x1dedc0",
+      "guest_size": 2084,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x45732",
+          "0x1dedc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15097a8c",
+      "section": ".game",
+      "table_file_offset": "0x1f3e4a0",
+      "entry_rva": "0x54408",
+      "resolved_body_rva": "0x1e1ce0",
+      "guest_size": 8584,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x54408",
+          "0x1e1ce0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15099c14",
+      "section": ".game",
+      "table_file_offset": "0x1f3e4b0",
+      "entry_rva": "0x566db",
+      "resolved_body_rva": "0x1e90b0",
+      "guest_size": 6284,
+      "body_prefix": "48895c241855565741544155415641574883ec208b82e800",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x566db",
+          "0x1e90b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1509d180",
+      "section": ".game",
+      "table_file_offset": "0x1f3e6f0",
+      "entry_rva": "0x1ab5e",
+      "resolved_body_rva": "0x1f4d30",
+      "guest_size": 1536,
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1ab5e",
+          "0x1f4d30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1509ddfc",
+      "section": ".game",
+      "table_file_offset": "0x1f3e790",
+      "entry_rva": "0x2073f0",
+      "resolved_body_rva": "0x2073f0",
+      "guest_size": 200,
+      "body_prefix": "405355565741564883ec208b82e8000000488bf983e828bd",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1509ed74",
+      "section": ".game",
+      "table_file_offset": "0x1f3e840",
+      "entry_rva": "0x3c2ea",
+      "resolved_body_rva": "0x20a700",
+      "guest_size": 636,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3c2ea",
+          "0x20a700"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1509f850",
+      "section": ".game",
+      "table_file_offset": "0x1f3e940",
+      "entry_rva": "0x572cf",
+      "resolved_body_rva": "0x20ceb0",
+      "guest_size": 1468,
+      "body_prefix": "48895c241048896c241856574154415641574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x572cf",
+          "0x20ceb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a04d8",
+      "section": ".game",
+      "table_file_offset": "0x1f3e9c0",
+      "entry_rva": "0x40935",
+      "resolved_body_rva": "0x20f650",
+      "guest_size": 1272,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x40935",
+          "0x20f650"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a09d0",
+      "section": ".game",
+      "table_file_offset": "0x1f3e9d0",
+      "entry_rva": "0x6347b",
+      "resolved_body_rva": "0x2105c0",
+      "guest_size": 836,
+      "body_prefix": "4053555741564883ec288b82e8000000488bf983e840488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6347b",
+          "0x2105c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a0d8c",
+      "section": ".game",
+      "table_file_offset": "0x1f3e9f0",
+      "entry_rva": "0x610ea",
+      "resolved_body_rva": "0x211730",
+      "guest_size": 692,
+      "body_prefix": "40535741574883ec308b82e8000000488bf983c080488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x610ea",
+          "0x211730"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a11c4",
+      "section": ".game",
+      "table_file_offset": "0x1f3ea20",
+      "entry_rva": "0x441cf",
+      "resolved_body_rva": "0x212ac0",
+      "guest_size": 3036,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x441cf",
+          "0x212ac0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a29c8",
+      "section": ".game",
+      "table_file_offset": "0x1f3eaa0",
+      "entry_rva": "0x2d7d6",
+      "resolved_body_rva": "0x2366d0",
+      "guest_size": 292,
+      "body_prefix": "405355565741564883ec208b82e8000000488bda83e82048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d7d6",
+          "0x2366d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a2aec",
+      "section": ".game",
+      "table_file_offset": "0x1f3eab0",
+      "entry_rva": "0x1f4c9",
+      "resolved_body_rva": "0x236a80",
+      "guest_size": 440,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1f4c9",
+          "0x236a80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a2ee4",
+      "section": ".game",
+      "table_file_offset": "0x1f3eaf0",
+      "entry_rva": "0x3a12a",
+      "resolved_body_rva": "0x237a50",
+      "guest_size": 192,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3a12a",
+          "0x237a50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a4b04",
+      "section": ".game",
+      "table_file_offset": "0x1f3ed30",
+      "entry_rva": "0x30cf1",
+      "resolved_body_rva": "0x2429d0",
+      "guest_size": 1112,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x30cf1",
+          "0x2429d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150a4fa0",
+      "section": ".game",
+      "table_file_offset": "0x1f3ed60",
+      "entry_rva": "0x11c2",
+      "resolved_body_rva": "0x2443c0",
+      "guest_size": 288,
+      "body_prefix": "4053555641564883ec288b82800000004c8bd94c8b821002",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x11c2",
+          "0x2443c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ab228",
+      "section": ".game",
+      "table_file_offset": "0x1f3f680",
+      "entry_rva": "0x2cc8c",
+      "resolved_body_rva": "0x2b3b30",
+      "guest_size": 484,
+      "body_prefix": "405355565741544155415641574883ec284c8b82e8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2cc8c",
+          "0x2b3b30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ab6f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3f710",
+      "entry_rva": "0x4762c",
+      "resolved_body_rva": "0x2c4330",
+      "guest_size": 664,
+      "body_prefix": "405355565741544155415641574883ec2841bf4801008048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4762c",
+          "0x2c4330"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ab988",
+      "section": ".game",
+      "table_file_offset": "0x1f3f740",
+      "entry_rva": "0x427fd",
+      "resolved_body_rva": "0x2c5420",
+      "guest_size": 920,
+      "body_prefix": "405355565741544155415641574883ec284c8b82b0000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x427fd",
+          "0x2c5420"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ac3e4",
+      "section": ".game",
+      "table_file_offset": "0x1f3f880",
+      "entry_rva": "0x25c39",
+      "resolved_body_rva": "0x2cadf0",
+      "guest_size": 156,
+      "body_prefix": "488b42384c8bd1b9200000804c8bca4803c14e6304104c89",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x25c39",
+          "0x2cadf0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ac964",
+      "section": ".game",
+      "table_file_offset": "0x1f3f8e0",
+      "entry_rva": "0x4fcc3",
+      "resolved_body_rva": "0x2ced80",
+      "guest_size": 76,
+      "body_prefix": "4883ba88000000004c8bc24c8bc9750433c0eb17488b82e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4fcc3",
+          "0x2ced80"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ae5b0",
+      "section": ".game",
+      "table_file_offset": "0x1f3fdd0",
+      "entry_rva": "0x1ca85",
+      "resolved_body_rva": "0x306850",
+      "guest_size": 480,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1ca85",
+          "0x306850"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150af200",
+      "section": ".game",
+      "table_file_offset": "0x1f3fe70",
+      "entry_rva": "0x5eea8",
+      "resolved_body_rva": "0x30a160",
+      "guest_size": 224,
+      "body_prefix": "48895c24184889742420574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5eea8",
+          "0x30a160"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b0d20",
+      "section": ".game",
+      "table_file_offset": "0x1f3ffe0",
+      "entry_rva": "0x3d9a6",
+      "resolved_body_rva": "0x311f10",
+      "guest_size": 976,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3d9a6",
+          "0x311f10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b10f0",
+      "section": ".game",
+      "table_file_offset": "0x1f3fff0",
+      "entry_rva": "0x66d51",
+      "resolved_body_rva": "0x313090",
+      "guest_size": 524,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x66d51",
+          "0x313090"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b1484",
+      "section": ".game",
+      "table_file_offset": "0x1f40010",
+      "entry_rva": "0x46fb5",
+      "resolved_body_rva": "0x313e50",
+      "guest_size": 856,
+      "body_prefix": "4053574154415541564883ec208b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x46fb5",
+          "0x313e50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b17dc",
+      "section": ".game",
+      "table_file_offset": "0x1f40020",
+      "entry_rva": "0x4d937",
+      "resolved_body_rva": "0x3149f0",
+      "guest_size": 516,
+      "body_prefix": "4053565741544155415641574883ec208b82e8000000488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4d937",
+          "0x3149f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b19e0",
+      "section": ".game",
+      "table_file_offset": "0x1f40030",
+      "entry_rva": "0xdd9b",
+      "resolved_body_rva": "0x315330",
+      "guest_size": 976,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xdd9b",
+          "0x315330"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150b58f0",
+      "section": ".game",
+      "table_file_offset": "0x1f40240",
+      "entry_rva": "0x37849",
+      "resolved_body_rva": "0x342f00",
+      "guest_size": 96,
+      "body_prefix": "4c8b4a284c8bd148c7427000000c8041bb1a000000440fb6",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x37849",
+          "0x342f00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150bdb70",
+      "section": ".game",
+      "table_file_offset": "0x1f40680",
+      "entry_rva": "0x49fa3",
+      "resolved_body_rva": "0x385810",
+      "guest_size": 800,
+      "body_prefix": "48895c241856574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49fa3",
+          "0x385810"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150be438",
+      "section": ".game",
+      "table_file_offset": "0x1f406f0",
+      "entry_rva": "0x648b2",
+      "resolved_body_rva": "0x3b09e0",
+      "guest_size": 92,
+      "body_prefix": "4c8b4a284c8bd148c782c0000000d0c20c8041b800000080",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x648b2",
+          "0x3b09e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150be850",
+      "section": ".game",
+      "table_file_offset": "0x1f40710",
+      "entry_rva": "0x2de52",
+      "resolved_body_rva": "0x3b1cd0",
+      "guest_size": 352,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2de52",
+          "0x3b1cd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150bfa7c",
+      "section": ".game",
+      "table_file_offset": "0x1f407e0",
+      "entry_rva": "0x1fd57",
+      "resolved_body_rva": "0x3b6860",
+      "guest_size": 1380,
+      "body_prefix": "40535556574155415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1fd57",
+          "0x3b6860"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150c3230",
+      "section": ".game",
+      "table_file_offset": "0x1f409f0",
+      "entry_rva": "0xa33a",
+      "resolved_body_rva": "0x3ee8f0",
+      "guest_size": 836,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xa33a",
+          "0x3ee8f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150c3574",
+      "section": ".game",
+      "table_file_offset": "0x1f40a00",
+      "entry_rva": "0x6bb85",
+      "resolved_body_rva": "0x3ef3a0",
+      "guest_size": 1056,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6bb85",
+          "0x3ef3a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150c44a4",
+      "section": ".game",
+      "table_file_offset": "0x1f40a50",
+      "entry_rva": "0x1ceb8",
+      "resolved_body_rva": "0x3f2f50",
+      "guest_size": 1588,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1ceb8",
+          "0x3f2f50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150c7e00",
+      "section": ".game",
+      "table_file_offset": "0x1f40e20",
+      "entry_rva": "0x541ec",
+      "resolved_body_rva": "0x424c90",
+      "guest_size": 1360,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x541ec",
+          "0x424c90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150c9bdc",
+      "section": ".game",
+      "table_file_offset": "0x1f40ec0",
+      "entry_rva": "0x53e3b",
+      "resolved_body_rva": "0x42bf50",
+      "guest_size": 488,
+      "body_prefix": "48895c241856574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x53e3b",
+          "0x42bf50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ce740",
+      "section": ".game",
+      "table_file_offset": "0x1f41130",
+      "entry_rva": "0x14af1",
+      "resolved_body_rva": "0x464d60",
+      "guest_size": 2000,
+      "body_prefix": "40535741544883ec408b82e8000000488bf983e84848896c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x14af1",
+          "0x464d60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150cf0a0",
+      "section": ".game",
+      "table_file_offset": "0x1f41180",
+      "entry_rva": "0x3ce57",
+      "resolved_body_rva": "0x466e70",
+      "guest_size": 160,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e818488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3ce57",
+          "0x466e70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150cf530",
+      "section": ".game",
+      "table_file_offset": "0x1f411b0",
+      "entry_rva": "0x353a",
+      "resolved_body_rva": "0x468230",
+      "guest_size": 72,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x353a",
+          "0x468230"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d0650",
+      "section": ".game",
+      "table_file_offset": "0x1f41320",
+      "entry_rva": "0x5c086",
+      "resolved_body_rva": "0x46cd30",
+      "guest_size": 224,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5c086",
+          "0x46cd30"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d0e90",
+      "section": ".game",
+      "table_file_offset": "0x1f41350",
+      "entry_rva": "0x556f",
+      "resolved_body_rva": "0x485fe0",
+      "guest_size": 596,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x556f",
+          "0x485fe0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d1410",
+      "section": ".game",
+      "table_file_offset": "0x1f413a0",
+      "entry_rva": "0x49ad5",
+      "resolved_body_rva": "0x487810",
+      "guest_size": 92,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e818bd1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49ad5",
+          "0x487810"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d3a68",
+      "section": ".game",
+      "table_file_offset": "0x1f41550",
+      "entry_rva": "0x9034",
+      "resolved_body_rva": "0x491900",
+      "guest_size": 1388,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x9034",
+          "0x491900"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d7928",
+      "section": ".game",
+      "table_file_offset": "0x1f41790",
+      "entry_rva": "0x46e2a",
+      "resolved_body_rva": "0x4ba470",
+      "guest_size": 2440,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x46e2a",
+          "0x4ba470"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150d942c",
+      "section": ".game",
+      "table_file_offset": "0x1f418a0",
+      "entry_rva": "0x2b99f",
+      "resolved_body_rva": "0x4c1590",
+      "guest_size": 2128,
+      "body_prefix": "405355565741544155415641574883ec488b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2b99f",
+          "0x4c1590"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150e0be0",
+      "section": ".game",
+      "table_file_offset": "0x1f41c20",
+      "entry_rva": "0x5a7ef",
+      "resolved_body_rva": "0x518870",
+      "guest_size": 432,
+      "body_prefix": "40535556574155415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5a7ef",
+          "0x518870"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150e1570",
+      "section": ".game",
+      "table_file_offset": "0x1f41c60",
+      "entry_rva": "0x4f4a8",
+      "resolved_body_rva": "0x51b000",
+      "guest_size": 656,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4f4a8",
+          "0x51b000"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150e1d14",
+      "section": ".game",
+      "table_file_offset": "0x1f41ca0",
+      "entry_rva": "0x16860",
+      "resolved_body_rva": "0x53ce10",
+      "guest_size": 3016,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x16860",
+          "0x53ce10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150eb614",
+      "section": ".game",
+      "table_file_offset": "0x1f421d0",
+      "entry_rva": "0x64c45",
+      "resolved_body_rva": "0x591440",
+      "guest_size": 688,
+      "body_prefix": "48895c241048896c241856574154415641574883ec308b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x64c45",
+          "0x591440"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ed578",
+      "section": ".game",
+      "table_file_offset": "0x1f422e0",
+      "entry_rva": "0x50a5b",
+      "resolved_body_rva": "0x5bdd60",
+      "guest_size": 192,
+      "body_prefix": "40564c8b5a20be1c0300804c8bca4c8bd1498d04334c6304",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x50a5b",
+          "0x5bdd60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ed748",
+      "section": ".game",
+      "table_file_offset": "0x1f42300",
+      "entry_rva": "0x41bbe",
+      "resolved_body_rva": "0x5be390",
+      "guest_size": 5436,
+      "body_prefix": "405355565741544155415641574883ec788b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x41bbe",
+          "0x5be390"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150eec84",
+      "section": ".game",
+      "table_file_offset": "0x1f42310",
+      "entry_rva": "0x5e84a",
+      "resolved_body_rva": "0x5c31e0",
+      "guest_size": 292,
+      "body_prefix": "48895c242057415541574883ec208b82e8000000488bda83",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5e84a",
+          "0x5c31e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ef38c",
+      "section": ".game",
+      "table_file_offset": "0x1f42360",
+      "entry_rva": "0x19cf9",
+      "resolved_body_rva": "0x5c5330",
+      "guest_size": 1016,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x19cf9",
+          "0x5c5330"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f1b48",
+      "section": ".game",
+      "table_file_offset": "0x1f425a0",
+      "entry_rva": "0x6023a",
+      "resolved_body_rva": "0x5d0190",
+      "guest_size": 360,
+      "body_prefix": "4c8b4a284c8bd94c8bd24a8d048d00000000412bc1489848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6023a",
+          "0x5d0190"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f20f0",
+      "section": ".game",
+      "table_file_offset": "0x1f425d0",
+      "entry_rva": "0x50e8e",
+      "resolved_body_rva": "0x5d18b0",
+      "guest_size": 320,
+      "body_prefix": "405356574154415641574883ec288b82e8000000488bf983",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x50e8e",
+          "0x5d18b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f2a60",
+      "section": ".game",
+      "table_file_offset": "0x1f42680",
+      "entry_rva": "0x11c84",
+      "resolved_body_rva": "0x5e29b0",
+      "guest_size": 556,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x11c84",
+          "0x5e29b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f2d14",
+      "section": ".game",
+      "table_file_offset": "0x1f426a0",
+      "entry_rva": "0x68462",
+      "resolved_body_rva": "0x5e33d0",
+      "guest_size": 1152,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x68462",
+          "0x5e33d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f34f4",
+      "section": ".game",
+      "table_file_offset": "0x1f42720",
+      "entry_rva": "0x433b0",
+      "resolved_body_rva": "0x5e5890",
+      "guest_size": 3836,
+      "body_prefix": "48895c241856574155415641574883ec408b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x433b0",
+          "0x5e5890"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f51e8",
+      "section": ".game",
+      "table_file_offset": "0x1f427c0",
+      "entry_rva": "0x465d3",
+      "resolved_body_rva": "0x5ec830",
+      "guest_size": 188,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x465d3",
+          "0x5ec830"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150f892c",
+      "section": ".game",
+      "table_file_offset": "0x1f42aa0",
+      "entry_rva": "0x5793c",
+      "resolved_body_rva": "0x601180",
+      "guest_size": 3572,
+      "body_prefix": "4053555741574883ec688b82e8000000488bf9488bda2d08",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5793c",
+          "0x601180"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150fdd10",
+      "section": ".game",
+      "table_file_offset": "0x1f42da0",
+      "entry_rva": "0x58229",
+      "resolved_body_rva": "0x62f1f0",
+      "guest_size": 144,
+      "body_prefix": "405355574154415641574883ec288b82e8000000488bda48",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x58229",
+          "0x62f1f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x150ffb6c",
+      "section": ".game",
+      "table_file_offset": "0x1f42f20",
+      "entry_rva": "0x357b",
+      "resolved_body_rva": "0x637a00",
+      "guest_size": 112,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x357b",
+          "0x637a00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15100600",
+      "section": ".game",
+      "table_file_offset": "0x1f42ff0",
+      "entry_rva": "0x34d3d",
+      "resolved_body_rva": "0x64ad20",
+      "guest_size": 2704,
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x34d3d",
+          "0x64ad20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151044f4",
+      "section": ".game",
+      "table_file_offset": "0x1f43290",
+      "entry_rva": "0x1c350",
+      "resolved_body_rva": "0x66b370",
+      "guest_size": 44,
+      "body_prefix": "48c7421800000d80486381ecc50c004889421848c7421000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1c350",
+          "0x66b370"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15104a80",
+      "section": ".game",
+      "table_file_offset": "0x1f43300",
+      "entry_rva": "0x18da4",
+      "resolved_body_rva": "0x66c6f0",
+      "guest_size": 452,
+      "body_prefix": "405355565741574883ec208b82e8000000488bda83e86848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x18da4",
+          "0x66c6f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1510e950",
+      "section": ".game",
+      "table_file_offset": "0x1f43a40",
+      "entry_rva": "0x4dd1",
+      "resolved_body_rva": "0x6c4bc0",
+      "guest_size": 3320,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4dd1",
+          "0x6c4bc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15112520",
+      "section": ".game",
+      "table_file_offset": "0x1f43ba0",
+      "entry_rva": "0x18435",
+      "resolved_body_rva": "0x6d20c0",
+      "guest_size": 1376,
+      "body_prefix": "488bc453574154415641574883ec4048896808488bda4889",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x18435",
+          "0x6d20c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15113218",
+      "section": ".game",
+      "table_file_offset": "0x1f43bd0",
+      "entry_rva": "0x19d85",
+      "resolved_body_rva": "0x6fc9a0",
+      "guest_size": 940,
+      "body_prefix": "405357415441554883ec288b82e8000000488bf92dd80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x19d85",
+          "0x6fc9a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15114188",
+      "section": ".game",
+      "table_file_offset": "0x1f43c40",
+      "entry_rva": "0x5fd62",
+      "resolved_body_rva": "0x700560",
+      "guest_size": 448,
+      "body_prefix": "48895c241855574154415541574883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5fd62",
+          "0x700560"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511473c",
+      "section": ".game",
+      "table_file_offset": "0x1f43c60",
+      "entry_rva": "0x2e6f4",
+      "resolved_body_rva": "0x701e00",
+      "guest_size": 364,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2e6f4",
+          "0x701e00"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15115368",
+      "section": ".game",
+      "table_file_offset": "0x1f43d60",
+      "entry_rva": "0x355cb",
+      "resolved_body_rva": "0x704be0",
+      "guest_size": 600,
+      "body_prefix": "4053555657415441574883ec288b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x355cb",
+          "0x704be0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511617c",
+      "section": ".game",
+      "table_file_offset": "0x1f43de0",
+      "entry_rva": "0x170e4",
+      "resolved_body_rva": "0x708400",
+      "guest_size": 344,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x170e4",
+          "0x708400"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511650c",
+      "section": ".game",
+      "table_file_offset": "0x1f43e10",
+      "entry_rva": "0x50899",
+      "resolved_body_rva": "0x709280",
+      "guest_size": 892,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x50899",
+          "0x709280"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15117f3c",
+      "section": ".game",
+      "table_file_offset": "0x1f43f50",
+      "entry_rva": "0x5d92c",
+      "resolved_body_rva": "0x7267a0",
+      "guest_size": 2608,
+      "body_prefix": "4053555741554883ec288b82e8000000488bda2da8000000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5d92c",
+          "0x7267a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15119fc0",
+      "section": ".game",
+      "table_file_offset": "0x1f43ff0",
+      "entry_rva": "0x3829e",
+      "resolved_body_rva": "0x72da90",
+      "guest_size": 1104,
+      "body_prefix": "48895c241048896c241856574154415641574883ec308b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3829e",
+          "0x72da90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511bebc",
+      "section": ".game",
+      "table_file_offset": "0x1f440e0",
+      "entry_rva": "0x54b60",
+      "resolved_body_rva": "0x736280",
+      "guest_size": 1668,
+      "body_prefix": "4053565741574883ec288b82e8000000488bf983c080be34",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x54b60",
+          "0x736280"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511df6c",
+      "section": ".game",
+      "table_file_offset": "0x1f44190",
+      "entry_rva": "0x35b1b",
+      "resolved_body_rva": "0x73eab0",
+      "guest_size": 2068,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35b1b",
+          "0x73eab0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511ef40",
+      "section": ".game",
+      "table_file_offset": "0x1f441d0",
+      "entry_rva": "0x3ad37",
+      "resolved_body_rva": "0x741cc0",
+      "guest_size": 988,
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3ad37",
+          "0x741cc0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1511f990",
+      "section": ".game",
+      "table_file_offset": "0x1f44250",
+      "entry_rva": "0x1038e",
+      "resolved_body_rva": "0x75bfd0",
+      "guest_size": 656,
+      "body_prefix": "405355565741544155415641574c8b82e80000004c8bca8b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1038e",
+          "0x75bfd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151219d0",
+      "section": ".game",
+      "table_file_offset": "0x1f442e0",
+      "entry_rva": "0x557c2",
+      "resolved_body_rva": "0x7635c0",
+      "guest_size": 560,
+      "body_prefix": "4055565741544155415641578b82e80000004c8bd183e818",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x557c2",
+          "0x7635c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15124770",
+      "section": ".game",
+      "table_file_offset": "0x1f44400",
+      "entry_rva": "0x38b6d",
+      "resolved_body_rva": "0x76e1d0",
+      "guest_size": 80,
+      "body_prefix": "4c8bc24c8bc9488b5228488d0c95000000004863c1498940",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x38b6d",
+          "0x76e1d0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151254f4",
+      "section": ".game",
+      "table_file_offset": "0x1f444a0",
+      "entry_rva": "0x8733",
+      "resolved_body_rva": "0x7711e0",
+      "guest_size": 160,
+      "body_prefix": "405355565741564883ec208b82e8000000488bd983e81848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x8733",
+          "0x7711e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15126378",
+      "section": ".game",
+      "table_file_offset": "0x1f44560",
+      "entry_rva": "0x78a8f0",
+      "resolved_body_rva": "0x78a8f0",
+      "guest_size": 4520,
+      "body_prefix": "405355565741544155415641574883ec588b82e800000048",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15127eb8",
+      "section": ".game",
+      "table_file_offset": "0x1f445a0",
+      "entry_rva": "0x2c20a",
+      "resolved_body_rva": "0x7907f0",
+      "guest_size": 308,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2c20a",
+          "0x7907f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1512868c",
+      "section": ".game",
+      "table_file_offset": "0x1f44610",
+      "entry_rva": "0x39dd3",
+      "resolved_body_rva": "0x792590",
+      "guest_size": 232,
+      "body_prefix": "405355565741574883ec208b82e8000000488bda83e81848",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x39dd3",
+          "0x792590"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15128cb0",
+      "section": ".game",
+      "table_file_offset": "0x1f44640",
+      "entry_rva": "0x26017",
+      "resolved_body_rva": "0x793b70",
+      "guest_size": 3088,
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x26017",
+          "0x793b70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1512e4b0",
+      "section": ".game",
+      "table_file_offset": "0x1f448a0",
+      "entry_rva": "0x1d1ab",
+      "resolved_body_rva": "0x7ae610",
+      "guest_size": 320,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000041",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1d1ab",
+          "0x7ae610"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1512e8e0",
+      "section": ".game",
+      "table_file_offset": "0x1f448c0",
+      "entry_rva": "0x41993",
+      "resolved_body_rva": "0x7af3a0",
+      "guest_size": 5408,
+      "body_prefix": "405355565741574883ec408b82e8000000488bf92dd80000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x41993",
+          "0x7af3a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151420f8",
+      "section": ".game",
+      "table_file_offset": "0x1f45700",
+      "entry_rva": "0x248c",
+      "resolved_body_rva": "0x854420",
+      "guest_size": 136,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bfa",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x248c",
+          "0x854420"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15143e94",
+      "section": ".game",
+      "table_file_offset": "0x1f45960",
+      "entry_rva": "0xee7b",
+      "resolved_body_rva": "0x87c5f0",
+      "guest_size": 392,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xee7b",
+          "0x87c5f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15146970",
+      "section": ".game",
+      "table_file_offset": "0x1f45c00",
+      "entry_rva": "0x58823",
+      "resolved_body_rva": "0x89ddb0",
+      "guest_size": 296,
+      "body_prefix": "40535556574883ec288b82e8000000488bda83e830bd1400",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x58823",
+          "0x89ddb0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1514d15c",
+      "section": ".game",
+      "table_file_offset": "0x1f46130",
+      "entry_rva": "0x1920e",
+      "resolved_body_rva": "0x8d7450",
+      "guest_size": 436,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1920e",
+          "0x8d7450"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151557fc",
+      "section": ".game",
+      "table_file_offset": "0x1f468a0",
+      "entry_rva": "0x38eb5",
+      "resolved_body_rva": "0x9111a0",
+      "guest_size": 160,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda488b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x38eb5",
+          "0x9111a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1515589c",
+      "section": ".game",
+      "table_file_offset": "0x1f468b0",
+      "entry_rva": "0xba5a",
+      "resolved_body_rva": "0x911420",
+      "guest_size": 1120,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0xba5a",
+          "0x911420"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15155cfc",
+      "section": ".game",
+      "table_file_offset": "0x1f468c0",
+      "entry_rva": "0x699c5",
+      "resolved_body_rva": "0x912270",
+      "guest_size": 508,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x699c5",
+          "0x912270"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15156028",
+      "section": ".game",
+      "table_file_offset": "0x1f46910",
+      "entry_rva": "0x68232",
+      "resolved_body_rva": "0x912e40",
+      "guest_size": 360,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x68232",
+          "0x912e40"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1515fbc4",
+      "section": ".game",
+      "table_file_offset": "0x1f47100",
+      "entry_rva": "0x31d4f",
+      "resolved_body_rva": "0x950d90",
+      "guest_size": 112,
+      "body_prefix": "405355565741564883ec208b82e8000000488bda83e82041",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x31d4f",
+          "0x950d90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516a7b0",
+      "section": ".game",
+      "table_file_offset": "0x1f47af0",
+      "entry_rva": "0x44cbf",
+      "resolved_body_rva": "0x990170",
+      "guest_size": 704,
+      "body_prefix": "48895c241048896c241856574154415541574883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x44cbf",
+          "0x990170"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516aa70",
+      "section": ".game",
+      "table_file_offset": "0x1f47b00",
+      "entry_rva": "0x65398",
+      "resolved_body_rva": "0x990c20",
+      "guest_size": 3148,
+      "body_prefix": "48895c241856574154415541564883ec308b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x65398",
+          "0x990c20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516cc58",
+      "section": ".game",
+      "table_file_offset": "0x1f47b40",
+      "entry_rva": "0x685e3",
+      "resolved_body_rva": "0x998190",
+      "guest_size": 1140,
+      "body_prefix": "405355565741544155415641574883ec388b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x685e3",
+          "0x998190"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516db90",
+      "section": ".game",
+      "table_file_offset": "0x1f47bf0",
+      "entry_rva": "0x2d98e",
+      "resolved_body_rva": "0x99c020",
+      "guest_size": 3048,
+      "body_prefix": "48895c241848896c242056574154415541574883ec408b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d98e",
+          "0x99c020"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516ed68",
+      "section": ".game",
+      "table_file_offset": "0x1f47c30",
+      "entry_rva": "0x3a779",
+      "resolved_body_rva": "0x9a06e0",
+      "guest_size": 364,
+      "body_prefix": "405355565741564883ec208b82e8000000488bda2dd00000",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3a779",
+          "0x9a06e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1516fe1c",
+      "section": ".game",
+      "table_file_offset": "0x1f47d20",
+      "entry_rva": "0x35edb",
+      "resolved_body_rva": "0x9a5460",
+      "guest_size": 536,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35edb",
+          "0x9a5460"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15170500",
+      "section": ".game",
+      "table_file_offset": "0x1f47d50",
+      "entry_rva": "0x2d9e3",
+      "resolved_body_rva": "0x9a7560",
+      "guest_size": 736,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2d9e3",
+          "0x9a7560"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15172d80",
+      "section": ".game",
+      "table_file_offset": "0x1f47eb0",
+      "entry_rva": "0x4a8fe",
+      "resolved_body_rva": "0x9b88a0",
+      "guest_size": 252,
+      "body_prefix": "48895c241048896c241856574154415541564883ec208b82",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4a8fe",
+          "0x9b88a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15174690",
+      "section": ".game",
+      "table_file_offset": "0x1f47f90",
+      "entry_rva": "0x6c058",
+      "resolved_body_rva": "0x9bdfd0",
+      "guest_size": 656,
+      "body_prefix": "48895c241855574154415541564883ec308b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6c058",
+          "0x9bdfd0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1517685c",
+      "section": ".game",
+      "table_file_offset": "0x1f48030",
+      "entry_rva": "0x26431",
+      "resolved_body_rva": "0x9c6650",
+      "guest_size": 808,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x26431",
+          "0x9c6650"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15176b84",
+      "section": ".game",
+      "table_file_offset": "0x1f48040",
+      "entry_rva": "0x4651",
+      "resolved_body_rva": "0x9c6fe0",
+      "guest_size": 620,
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bf983e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4651",
+          "0x9c6fe0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15178c9c",
+      "section": ".game",
+      "table_file_offset": "0x1f48120",
+      "entry_rva": "0x13c00",
+      "resolved_body_rva": "0x9db610",
+      "guest_size": 264,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x13c00",
+          "0x9db610"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1517ad00",
+      "section": ".game",
+      "table_file_offset": "0x1f482b0",
+      "entry_rva": "0x40eee",
+      "resolved_body_rva": "0x9e3770",
+      "guest_size": 2048,
+      "body_prefix": "48895c241856574154415541564883ec208b82e80000004c",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x40eee",
+          "0x9e3770"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1517de5c",
+      "section": ".game",
+      "table_file_offset": "0x1f48380",
+      "entry_rva": "0x555fb",
+      "resolved_body_rva": "0x9f0ba0",
+      "guest_size": 512,
+      "body_prefix": "405356574883ec308b82e800000048c7c600000e8083e828",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x555fb",
+          "0x9f0ba0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151814fc",
+      "section": ".game",
+      "table_file_offset": "0x1f48540",
+      "entry_rva": "0x66dd3",
+      "resolved_body_rva": "0xa0b1a0",
+      "guest_size": 1996,
+      "body_prefix": "4c8bdc535741564881eca00000008b82e8000000488bf92d",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x66dd3",
+          "0xa0b1a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151827d0",
+      "section": ".game",
+      "table_file_offset": "0x1f485f0",
+      "entry_rva": "0x3bc73",
+      "resolved_body_rva": "0xa0f190",
+      "guest_size": 1164,
+      "body_prefix": "40535741574883ec408b82e8000000488bf92d6001000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3bc73",
+          "0xa0f190"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15183290",
+      "section": ".game",
+      "table_file_offset": "0x1f48630",
+      "entry_rva": "0x4f165",
+      "resolved_body_rva": "0xa11c50",
+      "guest_size": 1568,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4f165",
+          "0xa11c50"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15184150",
+      "section": ".game",
+      "table_file_offset": "0x1f486c0",
+      "entry_rva": "0x6a078",
+      "resolved_body_rva": "0xa15430",
+      "guest_size": 536,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6a078",
+          "0xa15430"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15184368",
+      "section": ".game",
+      "table_file_offset": "0x1f486d0",
+      "entry_rva": "0x3b5e3",
+      "resolved_body_rva": "0xa2bb60",
+      "guest_size": 2696,
+      "body_prefix": "405355565741544155415641574883ec588b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3b5e3",
+          "0xa2bb60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15184df0",
+      "section": ".game",
+      "table_file_offset": "0x1f486e0",
+      "entry_rva": "0x2ff36",
+      "resolved_body_rva": "0xa2e5e0",
+      "guest_size": 436,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2ff36",
+          "0xa2e5e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15184fa4",
+      "section": ".game",
+      "table_file_offset": "0x1f486f0",
+      "entry_rva": "0x4ca2d",
+      "resolved_body_rva": "0xa2eb70",
+      "guest_size": 1200,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4ca2d",
+          "0xa2eb70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15186794",
+      "section": ".game",
+      "table_file_offset": "0x1f48850",
+      "entry_rva": "0xa35170",
+      "resolved_body_rva": "0xa35170",
+      "guest_size": 2844,
+      "body_prefix": "40535556415541564883ec208b82e8000000488bda2d3801",
+      "short_thunk": false,
+      "jump_chain": [],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151895f4",
+      "section": ".game",
+      "table_file_offset": "0x1f489e0",
+      "entry_rva": "0x201e4",
+      "resolved_body_rva": "0xa40700",
+      "guest_size": 432,
+      "body_prefix": "48895c241855574154415541564883ec208b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x201e4",
+          "0xa40700"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151905bc",
+      "section": ".game",
+      "table_file_offset": "0x1f48f10",
+      "entry_rva": "0x6a645",
+      "resolved_body_rva": "0x1d8550",
+      "guest_size": 264,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x6a645",
+          "0x1d8550"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15194bf0",
+      "section": ".game",
+      "table_file_offset": "0x1f49290",
+      "entry_rva": "0x4e8cd",
+      "resolved_body_rva": "0x204100",
+      "guest_size": 400,
+      "body_prefix": "4053555657415441574883ec288b82e8000000488d35e6be",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x4e8cd",
+          "0x204100"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15194ff4",
+      "section": ".game",
+      "table_file_offset": "0x1f49300",
+      "entry_rva": "0x49576",
+      "resolved_body_rva": "0x205270",
+      "guest_size": 492,
+      "body_prefix": "40535556574154415641574883ec208b82e8000000488bf9",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x49576",
+          "0x205270"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x15198570",
+      "section": ".game",
+      "table_file_offset": "0x1f49500",
+      "entry_rva": "0x680c0",
+      "resolved_body_rva": "0x225b70",
+      "guest_size": 604,
+      "body_prefix": "4053565741554883ec288b82e8000000488bf9488bda2da0",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x680c0",
+          "0x225b70"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151987cc",
+      "section": ".game",
+      "table_file_offset": "0x1f49510",
+      "entry_rva": "0x68b29",
+      "resolved_body_rva": "0x226620",
+      "guest_size": 432,
+      "body_prefix": "405355565741544155415641578b82e80000004c8bd283e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x68b29",
+          "0x226620"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x1519cdb0",
+      "section": ".game",
+      "table_file_offset": "0x1f49790",
+      "entry_rva": "0x41240",
+      "resolved_body_rva": "0x249d90",
+      "guest_size": 448,
+      "body_prefix": "40535556574883ec288b82e8000000488bf983e878488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x41240",
+          "0x249d90"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151a6b68",
+      "section": ".game",
+      "table_file_offset": "0x1f49e30",
+      "entry_rva": "0x62f17",
+      "resolved_body_rva": "0x291d60",
+      "guest_size": 112,
+      "body_prefix": "405355565741564883ec208b82e8000000488bda83e82041",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x62f17",
+          "0x291d60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151aca60",
+      "section": ".game",
+      "table_file_offset": "0x1f4a360",
+      "entry_rva": "0x32330",
+      "resolved_body_rva": "0x2d7da0",
+      "guest_size": 216,
+      "body_prefix": "48895c241048897424185741544155415641574883ec208b",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x32330",
+          "0x2d7da0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151b22f4",
+      "section": ".game",
+      "table_file_offset": "0x1f4a6b0",
+      "entry_rva": "0x39194",
+      "resolved_body_rva": "0x2f33e0",
+      "guest_size": 84,
+      "body_prefix": "4c8b4a204c8bd24c03c941b8280000804c8bd9b900000080",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x39194",
+          "0x2f33e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151b9f00",
+      "section": ".game",
+      "table_file_offset": "0x1f4abb0",
+      "entry_rva": "0x51023",
+      "resolved_body_rva": "0x329930",
+      "guest_size": 388,
+      "body_prefix": "40535556574883ec288b82e8000000488bf983e878bd1c00",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x51023",
+          "0x329930"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151ba084",
+      "section": ".game",
+      "table_file_offset": "0x1f4abc0",
+      "entry_rva": "0x26f1c",
+      "resolved_body_rva": "0x329f10",
+      "guest_size": 996,
+      "body_prefix": "40535557415641574883ec208b82e8000000488bf92d5001",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x26f1c",
+          "0x329f10"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151bdd8c",
+      "section": ".game",
+      "table_file_offset": "0x1f4ad60",
+      "entry_rva": "0x1c87d",
+      "resolved_body_rva": "0x351810",
+      "guest_size": 800,
+      "body_prefix": "40535556574154415541564883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1c87d",
+          "0x351810"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151becb8",
+      "section": ".game",
+      "table_file_offset": "0x1f4aea0",
+      "entry_rva": "0x670d",
+      "resolved_body_rva": "0x355830",
+      "guest_size": 476,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x670d",
+          "0x355830"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151d3e6c",
+      "section": ".game",
+      "table_file_offset": "0x1f4bac0",
+      "entry_rva": "0x3d7ad",
+      "resolved_body_rva": "0x441590",
+      "guest_size": 168,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x3d7ad",
+          "0x441590"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151d40d4",
+      "section": ".game",
+      "table_file_offset": "0x1f4baf0",
+      "entry_rva": "0x1ae6a",
+      "resolved_body_rva": "0x4420a0",
+      "guest_size": 532,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1ae6a",
+          "0x4420a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151d42e8",
+      "section": ".game",
+      "table_file_offset": "0x1f4bb00",
+      "entry_rva": "0x351e8",
+      "resolved_body_rva": "0x4428e0",
+      "guest_size": 288,
+      "body_prefix": "4053574154415541574883ec208b82e8000000488bda83e8",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x351e8",
+          "0x4428e0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151d4dac",
+      "section": ".game",
+      "table_file_offset": "0x1f4bb80",
+      "entry_rva": "0x55614",
+      "resolved_body_rva": "0x445950",
+      "guest_size": 924,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x55614",
+          "0x445950"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151d5b6c",
+      "section": ".game",
+      "table_file_offset": "0x1f4bc20",
+      "entry_rva": "0x48162",
+      "resolved_body_rva": "0x46e4a0",
+      "guest_size": 500,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x48162",
+          "0x46e4a0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151de6d4",
+      "section": ".game",
+      "table_file_offset": "0x1f4c410",
+      "entry_rva": "0x5c31",
+      "resolved_body_rva": "0x4d69b0",
+      "guest_size": 256,
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1c00",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5c31",
+          "0x4d69b0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151df1bc",
+      "section": ".game",
+      "table_file_offset": "0x1f4c470",
+      "entry_rva": "0x90e3",
+      "resolved_body_rva": "0x4d8d20",
+      "guest_size": 952,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x90e3",
+          "0x4d8d20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e53e8",
+      "section": ".game",
+      "table_file_offset": "0x1f4c640",
+      "entry_rva": "0x35e0e",
+      "resolved_body_rva": "0x51fd60",
+      "guest_size": 404,
+      "body_prefix": "48895c24104889742418574883ec208b82e8000000488bda",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x35e0e",
+          "0x51fd60"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e565c",
+      "section": ".game",
+      "table_file_offset": "0x1f4c690",
+      "entry_rva": "0x68138",
+      "resolved_body_rva": "0x5204f0",
+      "guest_size": 2312,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x68138",
+          "0x5204f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e5ff4",
+      "section": ".game",
+      "table_file_offset": "0x1f4c6c0",
+      "entry_rva": "0x38712",
+      "resolved_body_rva": "0x522830",
+      "guest_size": 2416,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x38712",
+          "0x522830"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e7f60",
+      "section": ".game",
+      "table_file_offset": "0x1f4c730",
+      "entry_rva": "0x2bce7",
+      "resolved_body_rva": "0x52a0f0",
+      "guest_size": 652,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x2bce7",
+          "0x52a0f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e89a0",
+      "section": ".game",
+      "table_file_offset": "0x1f4c7b0",
+      "entry_rva": "0x24d4d",
+      "resolved_body_rva": "0x52c0f0",
+      "guest_size": 3276,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x24d4d",
+          "0x52c0f0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151e9d18",
+      "section": ".game",
+      "table_file_offset": "0x1f4c7d0",
+      "entry_rva": "0x69623",
+      "resolved_body_rva": "0x530870",
+      "guest_size": 1092,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x69623",
+          "0x530870"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151ea15c",
+      "section": ".game",
+      "table_file_offset": "0x1f4c7e0",
+      "entry_rva": "0x1c8f5",
+      "resolved_body_rva": "0x5316c0",
+      "guest_size": 3232,
+      "body_prefix": "405355565741544155415641574883ec288b82e800000048",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x1c8f5",
+          "0x5316c0"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    },
+    {
+      "guest_pc": "0x151ee184",
+      "section": ".game",
+      "table_file_offset": "0x1f4c900",
+      "entry_rva": "0x5ddf0",
+      "resolved_body_rva": "0x55cf20",
+      "guest_size": 2660,
+      "body_prefix": "40535741554883ec308b82e8000000488bf92dd000000045",
+      "short_thunk": true,
+      "jump_chain": [
+        [
+          "0x5ddf0",
+          "0x55cf20"
+        ]
+      ],
+      "neighbor_sequence_verified": true
+    }
+  ]
+}

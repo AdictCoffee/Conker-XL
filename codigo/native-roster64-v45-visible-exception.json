@@ -1,0 +1,440 @@
+{
+  "pid": 40276,
+  "ram_base": "0x18b11ae0000",
+  "guest_memory_writes": false,
+  "register_writes": false,
+  "temporary_debug_registers": false,
+  "exceptions": [],
+  "modules": [
+    {
+      "main": true,
+      "base": "0x7ff7d6bb0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6b380000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a1a0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68c60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff64e90000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6afb0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68760000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff690a0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff69070000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a3e0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68580000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff686b0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff693f0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6aa70000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff69d70000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6ae90000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff69c60000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffee9970000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6ad10000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a530000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6b290000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffef2540000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff65990000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff69280000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff65210000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a5e0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff63410000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5fe60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff65370000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff554e0000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffef1a60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff53c70000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff53c60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff683d0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67ab0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5cb90000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff680d0000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffee7610000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff683b0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff22cb0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff671f0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff650b0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff65f80000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff56fd0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff3d5c0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff66840000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68090000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68a40000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68ad0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67b30000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff688c0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff69ba0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff379d0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff30f10000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff64a40000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67ad0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff56400000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68460000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff56020000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5ed50000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff56f60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a270000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff37e60000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5ef50000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff6a410000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff651c0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5fb50000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff53db0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff4c7a0000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffe98030000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff528f0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff22330000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff2a140000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5c660000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5c630000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff578a0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff68490000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffedcab0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67870000"
+    },
+    {
+      "main": false,
+      "base": "0x7ffee2c30000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff50570000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff4e7e0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff4e7b0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67150000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff67320000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff643c0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff63330000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff574e0000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff5fa70000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff52580000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff65720000"
+    },
+    {
+      "main": false,
+      "base": "0x7fff4e0e0000"
+    }
+  ],
+  "writes": [],
+  "automatic_roster64_snapshots": true,
+  "requested_snapshots": [
+    {
+      "label": "auto1-early",
+      "tid": 47160,
+      "paused_snapshot": true,
+      "snapshot": {
+        "ram": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-early-ram.bin",
+        "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-early-mod.bin",
+        "matrix-gap": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-early-matrix-gap.bin"
+      },
+      "thread_contexts": []
+    },
+    {
+      "label": "auto1-motion-a",
+      "tid": 43812,
+      "paused_snapshot": true,
+      "snapshot": {
+        "ram": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-a-ram.bin",
+        "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-a-mod.bin",
+        "matrix-gap": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-a-matrix-gap.bin"
+      },
+      "thread_contexts": []
+    },
+    {
+      "label": "auto1-motion-b",
+      "tid": 49640,
+      "paused_snapshot": true,
+      "snapshot": {
+        "ram": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-b-ram.bin",
+        "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-b-mod.bin",
+        "matrix-gap": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-motion-b-matrix-gap.bin"
+      },
+      "thread_contexts": []
+    },
+    {
+      "label": "auto1-later",
+      "tid": 51252,
+      "paused_snapshot": true,
+      "snapshot": {
+        "ram": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-later-ram.bin",
+        "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-later-mod.bin",
+        "matrix-gap": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-auto1-later-matrix-gap.bin"
+      },
+      "thread_contexts": []
+    },
+    {
+      "label": "combat",
+      "tid": 12052,
+      "paused_snapshot": true,
+      "snapshot": {
+        "ram": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-combat-ram.bin",
+        "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-combat-mod.bin",
+        "matrix-gap": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-roster64-v45-visible-combat-matrix-gap.bin"
+      },
+      "thread_contexts": []
+    }
+  ],
+  "detach_ok": true,
+  "monitor_finished": true,
+  "debug_registers_restored": false
+}

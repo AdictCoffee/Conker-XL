@@ -1,0 +1,13 @@
+{
+  "result": "PASSED",
+  "version": "0.2.0",
+  "participants": 224,
+  "teams": [
+    179,
+    45
+  ],
+  "mod_sha256": "34111be5899a14cf59beb7dd7aff7893a8c15a360aad9bb3bd6c453378048d13",
+  "compiled_test_groups": 84,
+  "gameplay_verified": false,
+  "game_started": false
+}

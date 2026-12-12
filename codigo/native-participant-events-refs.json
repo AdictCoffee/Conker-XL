@@ -1,0 +1,450 @@
+{
+  "status": "Branch-aware literal provenance; indirect jumps and computed pointers still require audit",
+  "input": "native-prepared-game.bin",
+  "range_start": "0x800d2138",
+  "range_end": "0x800d2344",
+  "actor_lui_groups": [
+    {
+      "lui_pc": "0x15007ad4",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15007ad8",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15007ff4",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15007ffc",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150162c8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150162cc",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15016b64",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15016b68",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x1501734c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15017350",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x1501735c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15017374",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 28
+    },
+    {
+      "lui_pc": "0x1501744c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15017450",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x150174a0",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150174a4",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15018e5c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15018e64",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x1502e580",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x1502e58c",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 26
+    },
+    {
+      "lui_pc": "0x15082708",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x1508270c",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x1508575c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085768",
+          "address": "0x800d213c",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085778",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085784",
+          "address": "0x800d2140",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x150857a8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150857b4",
+          "address": "0x800d2144",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x150857c4",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150857c8",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15085820",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085824",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x1508584c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085858",
+          "address": "0x800d2145",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085868",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x1508586c",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150858b4",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150858b8",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150858f8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085904",
+          "address": "0x800d2146",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085914",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085920",
+          "address": "0x800d2148",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085948",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x1508594c",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15085978",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x1508597c",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150859f8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150859fc",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x15085a1c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085a28",
+          "address": "0x800d213c",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085a38",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085a44",
+          "address": "0x800d2140",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085a54",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085a60",
+          "address": "0x800d2144",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085a70",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085a7c",
+          "address": "0x800d2145",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085a8c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085a98",
+          "address": "0x800d2146",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x15085aa8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15085ab0",
+          "address": "0x800d2148",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 2
+    },
+    {
+      "lui_pc": "0x150a2a08",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2a10",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 3
+    },
+    {
+      "lui_pc": "0x150a2b28",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2b2c",
+          "address": "0x800d2340",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 35
+    },
+    {
+      "lui_pc": "0x150a2cec",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2cf0",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x151767d8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x151767dc",
+          "address": "0x800d2138",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 5
+    }
+  ]
+}

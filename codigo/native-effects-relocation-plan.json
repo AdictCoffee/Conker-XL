@@ -1,0 +1,664 @@
+{
+  "status": "Reviewed literal pairs and control-flow inventory; not runtime-tested",
+  "executable_sha256": "77578f0250caa9e2c20bc47257ed1da6bd8287acf0191112d5de1108a77a4833",
+  "groups": [
+    {
+      "lui_pc": "0x15004e00",
+      "low_pc": "0x15004e04",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 1,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x15004e08",
+      "low_pc": "0x15004e0c",
+      "old_address": "0x800c6664",
+      "byte_offset": 4,
+      "register": 1,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x15004e10",
+      "low_pc": "0x15004e14",
+      "old_address": "0x800c6668",
+      "byte_offset": 8,
+      "register": 1,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x15004e18",
+      "low_pc": "0x15004e2c",
+      "old_address": "0x800c666f",
+      "byte_offset": 15,
+      "register": 1,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x15004e1c",
+      "low_pc": "0x15004e28",
+      "old_address": "0x800c6670",
+      "byte_offset": 16,
+      "register": 3,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1502be48",
+      "low_pc": "0x1502be54",
+      "old_address": "0x800c666f",
+      "byte_offset": 15,
+      "register": 9,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503df0c",
+      "low_pc": "0x1503df10",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503df6c",
+      "low_pc": "0x1503df70",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503e204",
+      "low_pc": "0x1503e20c",
+      "old_address": "0x800c6664",
+      "byte_offset": 4,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503e22c",
+      "low_pc": "0x1503e234",
+      "old_address": "0x800c6668",
+      "byte_offset": 8,
+      "register": 10,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503e28c",
+      "low_pc": "0x1503e290",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503e458",
+      "low_pc": "0x1503e460",
+      "old_address": "0x800c666e",
+      "byte_offset": 14,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503e88c",
+      "low_pc": "0x1503e890",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 8,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503ea54",
+      "low_pc": "0x1503ea58",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503ece8",
+      "low_pc": "0x1503ecec",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503eedc",
+      "low_pc": "0x1503eee0",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503ef6c",
+      "low_pc": "0x1503ef7c",
+      "old_address": "0x800c6664",
+      "byte_offset": 4,
+      "register": 25,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503ef94",
+      "low_pc": "0x1503efa0",
+      "old_address": "0x800c6668",
+      "byte_offset": 8,
+      "register": 10,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503efe0",
+      "low_pc": "0x1503efe4",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503f120",
+      "low_pc": "0x1503f128",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    },
+    {
+      "lui_pc": "0x1503f180",
+      "low_pc": "0x1503f18c",
+      "old_address": "0x800c666c",
+      "byte_offset": 12,
+      "register": 1,
+      "delay_slot": false,
+      "indexed": true
+    },
+    {
+      "lui_pc": "0x1503f2c8",
+      "low_pc": "0x1503f2cc",
+      "old_address": "0x800c6660",
+      "byte_offset": 0,
+      "register": 15,
+      "delay_slot": false,
+      "indexed": false
+    }
+  ],
+  "functions": [
+    {
+      "name": "func_15004E00",
+      "vram": "0x15004e00",
+      "size": 128,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [],
+      "native_entry": {
+        "table_file_offset": "0x1f376d0",
+        "entry_rva": "0x40647",
+        "body_rva": "0x581700",
+        "short_ilt": true,
+        "body_prefix": "4533d24c8bc94c899160660c0044899168660c0048c7421870660c8048c74210"
+      }
+    },
+    {
+      "name": "func_1502BD84",
+      "vram": "0x1502bd84",
+      "size": 352,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1502bdac",
+          "target": "0x1502df38",
+          "tail": false
+        },
+        {
+          "pc": "0x1502bddc",
+          "target": "0x1502c608",
+          "tail": false
+        },
+        {
+          "pc": "0x1502bdf8",
+          "target": "0x1502fbe8",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be00",
+          "target": "0x1502e4c4",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be0c",
+          "target": "0x1502df38",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be14",
+          "target": "0x1503a08c",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be34",
+          "target": "0x150345e4",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be3c",
+          "target": "0x1503a830",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be60",
+          "target": "0x1503df48",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be78",
+          "target": "0x1502eef4",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be80",
+          "target": "0x1502f264",
+          "tail": false
+        },
+        {
+          "pc": "0x1502be94",
+          "target": "0x1502eafc",
+          "tail": false
+        },
+        {
+          "pc": "0x1502beac",
+          "target": "0x150a4b04",
+          "tail": false
+        },
+        {
+          "pc": "0x1502bec8",
+          "target": "0x1517ad00",
+          "tail": false
+        }
+      ],
+      "native_entry": {
+        "table_file_offset": "0x1f39270",
+        "entry_rva": "0x58bb1",
+        "body_rva": "0x6f9300",
+        "short_ilt": true,
+        "body_prefix": "40535556574154415541564883ec208b82e8000000488bf983e820488bda4c63"
+      }
+    },
+    {
+      "name": "func_1503DF0C",
+      "vram": "0x1503df0c",
+      "size": 60,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [],
+      "native_entry": {
+        "table_file_offset": "0x1f39b40",
+        "entry_rva": "0x3b5f2",
+        "body_rva": "0x783cc0",
+        "short_ilt": true,
+        "body_prefix": "4c8b42204c8bd149c1e00441bb080000804963c04889427048c7427860660c80"
+      }
+    },
+    {
+      "name": "func_1503DF48",
+      "vram": "0x1503df48",
+      "size": 684,
+      "already_replaced": true,
+      "indirect": [
+        "0x1503e13c",
+        "0x1503e174",
+        "0x1503e1ac"
+      ],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503e010",
+          "target": "0x10003c40",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e0f0",
+          "target": "0x1503e1f4",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e118",
+          "target": "0x1503e3c4",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e1c0",
+          "target": "0x1503ea54",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e1c8",
+          "target": "0x1503e82c",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503E1F4",
+      "vram": "0x1503e1f4",
+      "size": 108,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [],
+      "native_entry": {
+        "table_file_offset": "0x1f39b60",
+        "entry_rva": "0x66090",
+        "body_rva": "0x784870",
+        "short_ilt": true,
+        "body_prefix": "4c8b422033c04983f8200f9cc048894208488b422848c1e0044c63d8b8010000"
+      }
+    },
+    {
+      "name": "func_1503E260",
+      "vram": "0x1503e260",
+      "size": 356,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503e2fc",
+          "target": "0x1503e1f4",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e37c",
+          "target": "0x10004074",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503E3C4",
+      "vram": "0x1503e3c4",
+      "size": 564,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503e434",
+          "target": "0x10023a10",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e490",
+          "target": "0x150499a0",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e4bc",
+          "target": "0x150a7a48",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e500",
+          "target": "0x1503e5f8",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503E82C",
+      "vram": "0x1503e82c",
+      "size": 552,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503e94c",
+          "target": "0x150a7da0",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e964",
+          "target": "0x150a7a48",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e980",
+          "target": "0x150a8050",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e990",
+          "target": "0x150a7a48",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e9ac",
+          "target": "0x150a7cb0",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e9bc",
+          "target": "0x150a7a48",
+          "tail": false
+        },
+        {
+          "pc": "0x1503e9d4",
+          "target": "0x150a8050",
+          "tail": false
+        },
+        {
+          "pc": "0x1503ea08",
+          "target": "0x15043ec8",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503EA54",
+      "vram": "0x1503ea54",
+      "size": 292,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [],
+      "native_entry": {
+        "table_file_offset": "0x1f39bb0",
+        "entry_rva": "0x2801f",
+        "body_rva": "0x786d30",
+        "short_ilt": true,
+        "body_prefix": "4053574883ec184c8b42204c8bca49c1e0044c8bd14963c0bf00000080488942"
+      }
+    },
+    {
+      "name": "func_1503ECA0",
+      "vram": "0x1503eca0",
+      "size": 536,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503ece0",
+          "target": "0x1510f800",
+          "tail": false
+        },
+        {
+          "pc": "0x1503edc0",
+          "target": "0x1510f8d8",
+          "tail": false
+        }
+      ],
+      "native_entry": {
+        "table_file_offset": "0x1f39bd0",
+        "entry_rva": "0x1a537",
+        "body_rva": "0x787a20",
+        "short_ilt": true,
+        "body_prefix": "405355565741544155415641574883ec288b82e8000000488bf983e868488bda"
+      }
+    },
+    {
+      "name": "func_1503EEC0",
+      "vram": "0x1503eec0",
+      "size": 140,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503eed0",
+          "target": "0x1503eca0",
+          "tail": false
+        },
+        {
+          "pc": "0x1503ef34",
+          "target": "0x15060f28",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503EF4C",
+      "vram": "0x1503ef4c",
+      "size": 120,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [],
+      "native_entry": {
+        "table_file_offset": "0x1f39c00",
+        "entry_rva": "0x3e7ca",
+        "body_rva": "0x788630",
+        "short_ilt": true,
+        "body_prefix": "48895c240848897c2410488b42204c8bca4c8bd94c8d0485000000004963c048"
+      }
+    },
+    {
+      "name": "func_1503EFC4",
+      "vram": "0x1503efc4",
+      "size": 180,
+      "already_replaced": false,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503f018",
+          "target": "0x150ada20",
+          "tail": false
+        }
+      ],
+      "native_entry": {
+        "table_file_offset": "0x1f39c10",
+        "entry_rva": "0x446f7",
+        "body_rva": "0x788790",
+        "short_ilt": true,
+        "body_prefix": "48895c241048896c24185741544155415641574883ec208b82e8000000488bf9"
+      }
+    },
+    {
+      "name": "func_1503F108",
+      "vram": "0x1503f108",
+      "size": 100,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": []
+    },
+    {
+      "name": "func_1503F16C",
+      "vram": "0x1503f16c",
+      "size": 324,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503f198",
+          "target": "0x1503ef4c",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f1f4",
+          "target": "0x1503ef4c",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f250",
+          "target": "0x1503ef4c",
+          "tail": false
+        }
+      ]
+    },
+    {
+      "name": "func_1503F2B0",
+      "vram": "0x1503f2b0",
+      "size": 340,
+      "already_replaced": true,
+      "indirect": [],
+      "external_branches": [],
+      "external_calls": [
+        {
+          "pc": "0x1503f2c0",
+          "target": "0x1503eca0",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f2f8",
+          "target": "0x1503e260",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f308",
+          "target": "0x1503ef4c",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f358",
+          "target": "0x1503ef4c",
+          "tail": false
+        },
+        {
+          "pc": "0x1503f3a8",
+          "target": "0x1503ef4c",
+          "tail": false
+        }
+      ]
+    }
+  ],
+  "literal_sites": 44,
+  "new_replacements": 8,
+  "effects_stride": 16,
+  "original_effect_records": 25,
+  "reserve_proposed_records": 77,
+  "clearing_endpoint_pair": [
+    "0x15004e20",
+    "0x15004e24"
+  ],
+  "remaining": [
+    "Audit computed references and embedded data pointers",
+    "Preserve native instruction hooks for new functions",
+    "Compile and test effect clear/access before installation"
+  ]
+}

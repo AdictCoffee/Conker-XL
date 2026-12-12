@@ -1,0 +1,297 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "e6498c5034ffb4ec3ef78e3aa80a1780584027b70e2700253d317a4ba7e101fd",
+  "layout_changes": 55,
+  "frame_bytes": 360,
+  "parent_capacity": 77,
+  "iteration_limit": 77,
+  "filter_bits": 77,
+  "cases": [
+    {
+      "count": 0,
+      "alternate": false,
+      "mask": "0x0",
+      "visited": 0,
+      "instructions": 6788
+    },
+    {
+      "count": 0,
+      "alternate": false,
+      "mask": "0x1",
+      "visited": 0,
+      "instructions": 8160
+    },
+    {
+      "count": 0,
+      "alternate": false,
+      "mask": "0x80000000",
+      "visited": 0,
+      "instructions": 8160
+    },
+    {
+      "count": 0,
+      "alternate": false,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6018
+    },
+    {
+      "count": 0,
+      "alternate": true,
+      "mask": "0x0",
+      "visited": 0,
+      "instructions": 6788
+    },
+    {
+      "count": 0,
+      "alternate": true,
+      "mask": "0x1",
+      "visited": 0,
+      "instructions": 8160
+    },
+    {
+      "count": 0,
+      "alternate": true,
+      "mask": "0x80000000",
+      "visited": 0,
+      "instructions": 8160
+    },
+    {
+      "count": 0,
+      "alternate": true,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6018
+    },
+    {
+      "count": 1,
+      "alternate": false,
+      "mask": "0x0",
+      "visited": 1,
+      "instructions": 6859
+    },
+    {
+      "count": 1,
+      "alternate": false,
+      "mask": "0x1",
+      "visited": 0,
+      "instructions": 8162
+    },
+    {
+      "count": 1,
+      "alternate": false,
+      "mask": "0x80000000",
+      "visited": 1,
+      "instructions": 8231
+    },
+    {
+      "count": 1,
+      "alternate": false,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6020
+    },
+    {
+      "count": 1,
+      "alternate": true,
+      "mask": "0x0",
+      "visited": 1,
+      "instructions": 6839
+    },
+    {
+      "count": 1,
+      "alternate": true,
+      "mask": "0x1",
+      "visited": 0,
+      "instructions": 8162
+    },
+    {
+      "count": 1,
+      "alternate": true,
+      "mask": "0x80000000",
+      "visited": 1,
+      "instructions": 8211
+    },
+    {
+      "count": 1,
+      "alternate": true,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6020
+    },
+    {
+      "count": 16,
+      "alternate": false,
+      "mask": "0x0",
+      "visited": 16,
+      "instructions": 7984
+    },
+    {
+      "count": 16,
+      "alternate": false,
+      "mask": "0x1",
+      "visited": 15,
+      "instructions": 9283
+    },
+    {
+      "count": 16,
+      "alternate": false,
+      "mask": "0x80000000",
+      "visited": 16,
+      "instructions": 9356
+    },
+    {
+      "count": 16,
+      "alternate": false,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6050
+    },
+    {
+      "count": 16,
+      "alternate": true,
+      "mask": "0x0",
+      "visited": 16,
+      "instructions": 7664
+    },
+    {
+      "count": 16,
+      "alternate": true,
+      "mask": "0x1",
+      "visited": 15,
+      "instructions": 8983
+    },
+    {
+      "count": 16,
+      "alternate": true,
+      "mask": "0x80000000",
+      "visited": 16,
+      "instructions": 9036
+    },
+    {
+      "count": 16,
+      "alternate": true,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6050
+    },
+    {
+      "count": 25,
+      "alternate": false,
+      "mask": "0x0",
+      "visited": 25,
+      "instructions": 8659
+    },
+    {
+      "count": 25,
+      "alternate": false,
+      "mask": "0x1",
+      "visited": 24,
+      "instructions": 9958
+    },
+    {
+      "count": 25,
+      "alternate": false,
+      "mask": "0x80000000",
+      "visited": 25,
+      "instructions": 10031
+    },
+    {
+      "count": 25,
+      "alternate": false,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6068
+    },
+    {
+      "count": 25,
+      "alternate": true,
+      "mask": "0x0",
+      "visited": 25,
+      "instructions": 8159
+    },
+    {
+      "count": 25,
+      "alternate": true,
+      "mask": "0x1",
+      "visited": 24,
+      "instructions": 9478
+    },
+    {
+      "count": 25,
+      "alternate": true,
+      "mask": "0x80000000",
+      "visited": 25,
+      "instructions": 9531
+    },
+    {
+      "count": 25,
+      "alternate": true,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6068
+    },
+    {
+      "count": 77,
+      "alternate": false,
+      "mask": "0x0",
+      "visited": 77,
+      "instructions": 12559
+    },
+    {
+      "count": 77,
+      "alternate": false,
+      "mask": "0x1",
+      "visited": 76,
+      "instructions": 13858
+    },
+    {
+      "count": 77,
+      "alternate": false,
+      "mask": "0x80000000",
+      "visited": 76,
+      "instructions": 13858
+    },
+    {
+      "count": 77,
+      "alternate": false,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6172
+    },
+    {
+      "count": 77,
+      "alternate": true,
+      "mask": "0x0",
+      "visited": 77,
+      "instructions": 11019
+    },
+    {
+      "count": 77,
+      "alternate": true,
+      "mask": "0x1",
+      "visited": 76,
+      "instructions": 12338
+    },
+    {
+      "count": 77,
+      "alternate": true,
+      "mask": "0x80000000",
+      "visited": 76,
+      "instructions": 12338
+    },
+    {
+      "count": 77,
+      "alternate": true,
+      "mask": "0xffffffff",
+      "visited": 0,
+      "instructions": 6172
+    }
+  ],
+  "self_exclusion": true,
+  "fallback_path": true,
+  "upper_reserved_parent_bytes_untouched": true,
+  "gap_canary": true,
+  "stack_and_saved_registers_preserved": true,
+  "limitations": "Real compiled frame and loops; kernel clear and environment/body geometry callbacks; no64-player or77-actor gameplay proof"
+}

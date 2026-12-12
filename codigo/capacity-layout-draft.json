@@ -1,0 +1,141 @@
+{
+  "status": "Partial reviewed patch manifest; do not build or run as a64-player modification",
+  "actor_capacity": 77,
+  "participants_still": 16,
+  "patches": [
+    {
+      "offset": "0x2bee4",
+      "old": "27bdff78",
+      "new": "27bdff20",
+      "reason": "Grow actor-update stack frame"
+    },
+    {
+      "offset": "0x2c1a0",
+      "old": "27bd0088",
+      "new": "27bd00e0",
+      "reason": "Restore enlarged actor-update stack frame"
+    },
+    {
+      "offset": "0x2bf5c",
+      "old": "24050019",
+      "new": "2405004d",
+      "reason": "Clear expanded depth array"
+    },
+    {
+      "offset": "0x2c010",
+      "old": "2a010019",
+      "new": "2a01004d",
+      "reason": "Update all actor records"
+    },
+    {
+      "offset": "0x2c034",
+      "old": "24060019",
+      "new": "2406004d",
+      "reason": "Sort all actor dependency depths"
+    },
+    {
+      "offset": "0x2c038",
+      "old": "27a50058",
+      "new": "27a5008c",
+      "reason": "Move order array after expanded depth array"
+    },
+    {
+      "offset": "0x2c0dc",
+      "old": "27b10058",
+      "new": "27b1008c",
+      "reason": "Read expanded order array at its new stack location"
+    },
+    {
+      "offset": "0x5ed58",
+      "old": "24060019",
+      "new": "2406004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5ed60",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5eda8",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5ee00",
+      "old": "24060019",
+      "new": "2406004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5ee28",
+      "old": "28410019",
+      "new": "2841004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5ee6c",
+      "old": "24060019",
+      "new": "2406004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5eecc",
+      "old": "28c10019",
+      "new": "28c1004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5ef28",
+      "old": "24050019",
+      "new": "2405004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5f004",
+      "old": "24050019",
+      "new": "2405004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x5f0e0",
+      "old": "24050019",
+      "new": "2405004d",
+      "reason": "Expand verified actor search capacity"
+    },
+    {
+      "offset": "0x82b64",
+      "old": "24010019",
+      "new": "2401004d",
+      "reason": "Reject the new failure sentinel index"
+    },
+    {
+      "offset": "0x162c4",
+      "old": "24054f4c",
+      "new": "3405f43c",
+      "reason": "Zero expanded usable records with unsigned length"
+    }
+  ],
+  "stack_layout": {
+    "frame": 224,
+    "depths": [
+      60,
+      137
+    ],
+    "order": [
+      140,
+      217
+    ]
+  },
+  "remaining": [
+    "Relocate and expand actor effects array and its clearing iterator",
+    "Move sentinel pointers and all fixed25-record endpoint comparisons",
+    "Audit remaining actor AI, collision and rendering loops",
+    "Expand other temporary25-entry stack arrays",
+    "Expand participant roster, kinds, teams, results and masks",
+    "Implement RAPTOR51/13 roster distribution",
+    "Verify longer RAPTOR gameplay of the corrected16-participant relocation"
+  ]
+}

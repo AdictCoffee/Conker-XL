@@ -1,0 +1,21 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "e21a2499eb21ff0d7689c0315d570a84fc4f4fc7473ce92102d73f4d8625fe39",
+  "literal_pairs": 776,
+  "literal_sites": 1554,
+  "single_instruction_pairs_preserved": true,
+  "retail_sentinel25_and_terminal26_preserved": true,
+  "reserved_actor_records": 78,
+  "usable_actor_records": 25,
+  "local_jump_dispatches": 50,
+  "unique_local_routes_executed": 817,
+  "invalid_routes_trap": 50,
+  "dispatch_preserves_gprs_and_sp": true,
+  "pool_canaries_and_zero_storage_checked": true,
+  "u64_shift_fixture_cases": 896,
+  "u64_helpers_preserve_other_gprs_and_sp": true,
+  "pi_access_noops_preserve_gprs": true,
+  "live_participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitation": "Relocation and dispatch fixtures; original function bodies, tail continuations and gameplay still require runtime validation."
+}

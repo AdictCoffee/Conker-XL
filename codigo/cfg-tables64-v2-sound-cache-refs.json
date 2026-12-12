@@ -1,0 +1,99 @@
+{
+  "status": "Branch-aware literal provenance; indirect jumps and computed pointers still require audit",
+  "input": "raptor16-tables64-v2-game.bin",
+  "range_start": "0x800d30f0",
+  "range_end": "0x800d3270",
+  "actor_lui_groups": [
+    {
+      "lui_pc": "0x15017aec",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x15017af0",
+          "address": "0x800d30f0",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150a1600",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a1604",
+          "address": "0x800d30f0",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x150a28cc",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a28d8",
+          "address": "0x800d30f0",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 3
+    },
+    {
+      "lui_pc": "0x150a2a3c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2a4c",
+          "address": "0x800d30f0",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 4
+    },
+    {
+      "lui_pc": "0x150a2a40",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2a50",
+          "address": "0x800d30f4",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 4
+    },
+    {
+      "lui_pc": "0x150a2b4c",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2b58",
+          "address": "0x800d30f0",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 3
+    },
+    {
+      "lui_pc": "0x150a2ce8",
+      "high": "0x800d0000",
+      "targets": [
+        {
+          "pc": "0x150a2cf4",
+          "address": "0x800d30f0",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 3
+    }
+  ]
+}

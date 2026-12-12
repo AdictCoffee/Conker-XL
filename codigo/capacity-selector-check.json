@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "rom": "raptor16-capacity77-v2",
+  "draft_applied_in_memory": false,
+  "cases": [
+    {
+      "matching_actors": 0,
+      "random": 0,
+      "selected_index": 171,
+      "instructions": 628
+    },
+    {
+      "matching_actors": 0,
+      "random": 76,
+      "selected_index": 171,
+      "instructions": 628
+    },
+    {
+      "matching_actors": 0,
+      "random": 4294967295,
+      "selected_index": 171,
+      "instructions": 628
+    },
+    {
+      "matching_actors": 1,
+      "random": 0,
+      "selected_index": 76,
+      "instructions": 647
+    },
+    {
+      "matching_actors": 1,
+      "random": 76,
+      "selected_index": 76,
+      "instructions": 647
+    },
+    {
+      "matching_actors": 1,
+      "random": 4294967295,
+      "selected_index": 76,
+      "instructions": 647
+    },
+    {
+      "matching_actors": 5,
+      "random": 0,
+      "selected_index": 25,
+      "instructions": 659
+    },
+    {
+      "matching_actors": 5,
+      "random": 76,
+      "selected_index": 32,
+      "instructions": 659
+    },
+    {
+      "matching_actors": 5,
+      "random": 4294967295,
+      "selected_index": 25,
+      "instructions": 659
+    },
+    {
+      "matching_actors": 77,
+      "random": 0,
+      "selected_index": 0,
+      "instructions": 875
+    },
+    {
+      "matching_actors": 77,
+      "random": 76,
+      "selected_index": 76,
+      "instructions": 875
+    },
+    {
+      "matching_actors": 77,
+      "random": 4294967295,
+      "selected_index": 3,
+      "instructions": 875
+    }
+  ],
+  "stack_restored": true,
+  "candidate_buffer_in_bounds": true,
+  "limitation": "Proposed selector instructions only; no ROM build or gameplay validation."
+}

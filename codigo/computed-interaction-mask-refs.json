@@ -1,0 +1,164 @@
+{
+  "input": "raptor16-raycast77-v1-game.bin",
+  "limitations": [
+    "Bounded same-function provenance only",
+    "Unknown indexed offsets retain their base",
+    "Memory-loaded pointers and indirect jumps require manual analysis",
+    "No ROM or running process is modified"
+  ],
+  "bounded_origins": [],
+  "accesses": [
+    {
+      "lui_pc": "0x1504fcf4",
+      "pc": "0x1504fcf8",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505461c",
+      "pc": "0x15054620",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505464c",
+      "pc": "0x15054650",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x15054ff0",
+      "pc": "0x1505502c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x15059158",
+      "pc": "0x1505915c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "write",
+      "opcode": 43
+    },
+    {
+      "lui_pc": "0x15059208",
+      "pc": "0x1505920c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x15059810",
+      "pc": "0x15059814",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505d430",
+      "pc": "0x1505d460",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505d430",
+      "pc": "0x1505d470",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505d430",
+      "pc": "0x1505d47c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x1505d430",
+      "pc": "0x1505d48c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "write",
+      "opcode": 43
+    },
+    {
+      "lui_pc": "0x1505d734",
+      "pc": "0x1505d738",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "write",
+      "opcode": 43
+    },
+    {
+      "lui_pc": "0x150631b8",
+      "pc": "0x150631d0",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150bdd3c",
+      "pc": "0x150bdd40",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150bdd78",
+      "pc": "0x150bdd7c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150cecd0",
+      "pc": "0x150ced0c",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150ceeb8",
+      "pc": "0x150ceec4",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150d7cf4",
+      "pc": "0x150d7d00",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    },
+    {
+      "lui_pc": "0x150eddf4",
+      "pc": "0x150ede00",
+      "base_address": "0x800cc268",
+      "indexed": false,
+      "access": "read",
+      "opcode": 35
+    }
+  ]
+}

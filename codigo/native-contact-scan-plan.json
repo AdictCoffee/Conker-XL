@@ -1,0 +1,87 @@
+{
+  "status": "Prepared; not integrated, compiled or installed",
+  "function": "func_150BDB70",
+  "additional_native_functions": 0,
+  "per_actor_query_sites": [
+    "0x150bdd98",
+    "0x150bddb8"
+  ],
+  "loop_count_sites": [
+    "0x150bdda0",
+    "0x150bdda8",
+    "0x150bddc0",
+    "0x150bddcc",
+    "0x150bde6c"
+  ],
+  "contexts": {
+    "0x150bdd98": [
+      "150BDD90 addiu $t2, $zero, 1",
+      "150BDD94 sllv $t3, $t2, $v0",
+      "150BDD98 and $t4, $t3, $v1",
+      "150BDD9C bnez $t4, 0x150bddcc",
+      "150BDDA0 slti $at, $v0, 0x19",
+      "150BDDA4 beql $at, $zero, 0x150bddd0"
+    ],
+    "0x150bddb8": [
+      "150BDDB0 addiu $t5, $zero, 1",
+      "150BDDB4 sllv $t6, $t5, $v0",
+      "150BDDB8 and $t7, $t6, $v1",
+      "150BDDBC bnez $t7, 0x150bddcc",
+      "150BDDC0 slti $at, $v0, 0x19",
+      "150BDDC4 bnel $at, $zero, 0x150bddb0"
+    ],
+    "0x150bdda0": [
+      "150BDD98 and $t4, $t3, $v1",
+      "150BDD9C bnez $t4, 0x150bddcc",
+      "150BDDA0 slti $at, $v0, 0x19",
+      "150BDDA4 beql $at, $zero, 0x150bddd0",
+      "150BDDA8 slti $at, $v0, 0x19",
+      "150BDDAC addiu $v0, $v0, 1"
+    ],
+    "0x150bdda8": [
+      "150BDDA0 slti $at, $v0, 0x19",
+      "150BDDA4 beql $at, $zero, 0x150bddd0",
+      "150BDDA8 slti $at, $v0, 0x19",
+      "150BDDAC addiu $v0, $v0, 1",
+      "150BDDB0 addiu $t5, $zero, 1",
+      "150BDDB4 sllv $t6, $t5, $v0"
+    ],
+    "0x150bddc0": [
+      "150BDDB8 and $t7, $t6, $v1",
+      "150BDDBC bnez $t7, 0x150bddcc",
+      "150BDDC0 slti $at, $v0, 0x19",
+      "150BDDC4 bnel $at, $zero, 0x150bddb0",
+      "150BDDC8 addiu $v0, $v0, 1",
+      "150BDDCC slti $at, $v0, 0x19"
+    ],
+    "0x150bddcc": [
+      "150BDDC4 bnel $at, $zero, 0x150bddb0",
+      "150BDDC8 addiu $v0, $v0, 1",
+      "150BDDCC slti $at, $v0, 0x19",
+      "150BDDD0 beql $at, $zero, 0x150bde7c",
+      "150BDDD4 lw $ra, 0x34($sp)",
+      "150BDDD8 multu $v0, $a3"
+    ],
+    "0x150bde6c": [
+      "150BDE64 sh $zero, 0x19e($t9)",
+      "150BDE68 addiu $v0, $v0, 1",
+      "150BDE6C slti $at, $v0, 0x19",
+      "150BDE70 bnel $at, $zero, 0x150bdd94",
+      "150BDE74 addiu $t2, $zero, 1",
+      "150BDE78 lw $ra, 0x34($sp)"
+    ]
+  },
+  "filtered_source": "native_contact_word(index,1), with native_status_word eliminated bank for participant indices<64",
+  "folded_aggregate_only_used_for_boolean_gate": true,
+  "original_second_low32_fold_becomes_dead": true,
+  "verification_required": [
+    "Check original low25 scan and new scan agree for low indices",
+    "Execute real compiled helper and search for indices25/31/32/63/64/76, empty set and eliminated targets",
+    "Check mixed low/high targets do not alias and scan failure exits at77",
+    "Execute continuation filters and actor selection with explicit original service callbacks",
+    "Check full GPR/HI/LO save/restore, stack bounds, imports, then low16 gameplay"
+  ],
+  "remaining_actor_candidate_sites": 70,
+  "remaining_candidates_are_not_all_actor_limits": true,
+  "participants64_enabled": false
+}

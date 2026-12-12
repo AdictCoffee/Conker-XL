@@ -1,0 +1,59 @@
+{
+  "status": "Branch-aware literal provenance; indirect jumps and computed pointers still require audit",
+  "range_start": "0x800e0bb8",
+  "range_end": "0x800e0bc8",
+  "actor_lui_groups": [
+    {
+      "lui_pc": "0x1508a894",
+      "high": "0x800e0000",
+      "targets": [
+        {
+          "pc": "0x1508a8a8",
+          "address": "0x800e0bb8",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 5
+    },
+    {
+      "lui_pc": "0x1509a2a0",
+      "high": "0x800e0000",
+      "targets": [
+        {
+          "pc": "0x1509a2a4",
+          "address": "0x800e0bb8",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 1
+    },
+    {
+      "lui_pc": "0x151e2f04",
+      "high": "0x800e0000",
+      "targets": [
+        {
+          "pc": "0x151e2f18",
+          "address": "0x800e0bb8",
+          "indexed": false
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 5
+    },
+    {
+      "lui_pc": "0x151e60f0",
+      "high": "0x800e0000",
+      "targets": [
+        {
+          "pc": "0x151e60fc",
+          "address": "0x800e0bb8",
+          "indexed": true
+        }
+      ],
+      "mixed_addresses": false,
+      "visited_nodes": 7
+    }
+  ]
+}

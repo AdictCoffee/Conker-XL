@@ -1,0 +1,65 @@
+{
+  "status": "Passed low16 native runtime pilot; not64 participants",
+  "capture": "native-vectors-paused-d-read.json",
+  "snapshot_pid": 34172,
+  "snapshot_rdram_base": "0x206b6240000",
+  "active_process_now": null,
+  "process_status": "PID34172 was stopped explicitly to load the next trial; no new crash log or stderr. Sandboxed process enumeration was incomplete.",
+  "participants": 16,
+  "humans": 1,
+  "bots": 15,
+  "bots_moved": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "distinct_state_pointers": 16,
+  "vectors": {
+    "magic": 1447379766,
+    "version": 1,
+    "capacity": 64,
+    "resource": 2149051520,
+    "participants": 16,
+    "initializations": 1,
+    "vm_stores": 70789,
+    "vm_reads": 171197,
+    "direct_stores": 122,
+    "direct_reads": 0,
+    "comparison_frames": 4521,
+    "mismatch_frames": 0,
+    "address": "0x8103ea40",
+    "low16_matches": {
+      "0x5c": true,
+      "0x11c": true
+    }
+  },
+  "paused_snapshot": true,
+  "frames": 7119,
+  "canaries": [
+    "4d454d31",
+    "4d454d32"
+  ],
+  "goal40": 40,
+  "packages": {
+    "conker_bot_diagnostics.nrm": "20401d0345b06b81b75b69c9eda03b3363707bf826c1631957113ab71fd87ef3",
+    "conker_numeric_pilot.nrm": "04bc9f2cbcde615168fee53ac69288e303cc910705c8b3a0470b8617be1dc8c8",
+    "conker_participant_vectors.nrm": "68ab2f56e96ed603e5015f5c8e71badd861b284ea84c60e5b06e8fee57c5191c"
+  },
+  "limitations": [
+    "High slots tested only in compiled MIPS fixtures, not real gameplay.",
+    "Actor pool, masks, relations and projectile filters still need expansion.",
+    "HEIST and WAR have not been tested in the native port."
+  ]
+}

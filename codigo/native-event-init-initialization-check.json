@@ -1,0 +1,195 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "e6498c5034ffb4ec3ef78e3aa80a1780584027b70e2700253d317a4ba7e101fd",
+  "initialization_cases": [
+    {
+      "count": 0,
+      "selection": 0,
+      "iteration_limit": 16
+    },
+    {
+      "count": 0,
+      "selection": 1,
+      "iteration_limit": 16
+    },
+    {
+      "count": 0,
+      "selection": 21930,
+      "iteration_limit": 16
+    },
+    {
+      "count": 0,
+      "selection": 65535,
+      "iteration_limit": 16
+    },
+    {
+      "count": 1,
+      "selection": 0,
+      "iteration_limit": 16
+    },
+    {
+      "count": 1,
+      "selection": 1,
+      "iteration_limit": 16
+    },
+    {
+      "count": 1,
+      "selection": 21930,
+      "iteration_limit": 16
+    },
+    {
+      "count": 1,
+      "selection": 65535,
+      "iteration_limit": 16
+    },
+    {
+      "count": 15,
+      "selection": 0,
+      "iteration_limit": 16
+    },
+    {
+      "count": 15,
+      "selection": 1,
+      "iteration_limit": 16
+    },
+    {
+      "count": 15,
+      "selection": 21930,
+      "iteration_limit": 16
+    },
+    {
+      "count": 15,
+      "selection": 65535,
+      "iteration_limit": 16
+    },
+    {
+      "count": 16,
+      "selection": 0,
+      "iteration_limit": 16
+    },
+    {
+      "count": 16,
+      "selection": 1,
+      "iteration_limit": 16
+    },
+    {
+      "count": 16,
+      "selection": 21930,
+      "iteration_limit": 16
+    },
+    {
+      "count": 16,
+      "selection": 65535,
+      "iteration_limit": 16
+    },
+    {
+      "count": 17,
+      "selection": 0,
+      "iteration_limit": 17
+    },
+    {
+      "count": 17,
+      "selection": 1,
+      "iteration_limit": 17
+    },
+    {
+      "count": 17,
+      "selection": 21930,
+      "iteration_limit": 17
+    },
+    {
+      "count": 17,
+      "selection": 65535,
+      "iteration_limit": 17
+    },
+    {
+      "count": 32,
+      "selection": 0,
+      "iteration_limit": 32
+    },
+    {
+      "count": 32,
+      "selection": 1,
+      "iteration_limit": 32
+    },
+    {
+      "count": 32,
+      "selection": 21930,
+      "iteration_limit": 32
+    },
+    {
+      "count": 32,
+      "selection": 65535,
+      "iteration_limit": 32
+    },
+    {
+      "count": 64,
+      "selection": 0,
+      "iteration_limit": 64
+    },
+    {
+      "count": 64,
+      "selection": 1,
+      "iteration_limit": 64
+    },
+    {
+      "count": 64,
+      "selection": 21930,
+      "iteration_limit": 64
+    },
+    {
+      "count": 64,
+      "selection": 65535,
+      "iteration_limit": 64
+    },
+    {
+      "count": 65,
+      "selection": 0,
+      "iteration_limit": 64
+    },
+    {
+      "count": 65,
+      "selection": 1,
+      "iteration_limit": 64
+    },
+    {
+      "count": 65,
+      "selection": 21930,
+      "iteration_limit": 64
+    },
+    {
+      "count": 65,
+      "selection": 65535,
+      "iteration_limit": 64
+    },
+    {
+      "count": 255,
+      "selection": 0,
+      "iteration_limit": 64
+    },
+    {
+      "count": 255,
+      "selection": 1,
+      "iteration_limit": 64
+    },
+    {
+      "count": 255,
+      "selection": 21930,
+      "iteration_limit": 64
+    },
+    {
+      "count": 255,
+      "selection": 65535,
+      "iteration_limit": 64
+    }
+  ],
+  "case_count": 36,
+  "original_setters_used_as_high_row_reference": true,
+  "low16_retail_equivalent": true,
+  "high_rows_exact": true,
+  "activation64_exact": true,
+  "stack_registers_hilo_and_guards_preserved": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitation": "Compiled initialization and ACT6 helpers; only kernel bzero and the original parameter spill stub are callbacks. Full high-count gameplay remains untested."
+}

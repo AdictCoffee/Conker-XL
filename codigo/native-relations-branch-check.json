@@ -1,0 +1,8 @@
+{
+  "result": "PASSED",
+  "real_query_and_branch_delay_cases": 80,
+  "branch_likely_taken_and_annulled_paths_checked": true,
+  "live_participants": 16,
+  "limitation": "Compiled query and branch fixtures; not full gameplay.",
+  "tested_mod_sha256": "bcad716c8dbe4f9428e290a5bdf9faa142bcb5ee0a70f25e352445177b1650b2"
+}

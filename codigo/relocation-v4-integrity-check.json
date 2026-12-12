@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Graphics task integrity",
+    "start": 1956896,
+    "end": 1959892,
+    "constant": 1998648,
+    "operation": "sum",
+    "original": "0xbfc924e3",
+    "modified": "0xbfc86247",
+    "enabled": true
+  },
+  {
+    "name": "Code page table integrity",
+    "start": 659908,
+    "end": 662944,
+    "constant": 1654040,
+    "operation": "xor",
+    "original": "0xa3c35d52",
+    "modified": "0xa3c39fce",
+    "enabled": true
+  },
+  {
+    "name": "Page checker integrity",
+    "start": 1653920,
+    "end": 1655472,
+    "constant": 827992,
+    "operation": "not_xor",
+    "original": "0x79844c6b",
+    "modified": "0x79848ef7",
+    "enabled": true
+  },
+  {
+    "name": "Graphics checker integrity",
+    "start": 1998584,
+    "end": 1998688,
+    "constant": 761636,
+    "operation": "not_sum",
+    "original": "0x3843095e",
+    "modified": "0x3842cbfb",
+    "enabled": true
+  }
+]

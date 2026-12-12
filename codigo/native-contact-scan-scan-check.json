@@ -1,0 +1,141 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "5334dd19502556e775f19a3e732dd3c270076285bd05f2f8053b9d7eaaaf7946",
+  "wrapper_cases": 316,
+  "search_cases": [
+    {
+      "hits": [],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 77
+    },
+    {
+      "hits": [
+        24
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 24
+    },
+    {
+      "hits": [
+        25
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 25
+    },
+    {
+      "hits": [
+        31
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 31
+    },
+    {
+      "hits": [
+        32
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 32
+    },
+    {
+      "hits": [
+        63
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 63
+    },
+    {
+      "hits": [
+        64
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 64
+    },
+    {
+      "hits": [
+        76
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [],
+      "selected": 76
+    },
+    {
+      "hits": [
+        0,
+        32,
+        64
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [
+        0,
+        32
+      ],
+      "selected": 64
+    },
+    {
+      "hits": [
+        0,
+        32,
+        76
+      ],
+      "eliminated": [
+        0,
+        32
+      ],
+      "blocked_by_original_parent_filter": [],
+      "selected": 76
+    },
+    {
+      "hits": [
+        32,
+        63
+      ],
+      "eliminated": [
+        32,
+        63
+      ],
+      "blocked_by_original_parent_filter": [],
+      "selected": 77
+    },
+    {
+      "hits": [
+        31,
+        32,
+        63
+      ],
+      "eliminated": [
+        31
+      ],
+      "blocked_by_original_parent_filter": [
+        32
+      ],
+      "selected": 63
+    },
+    {
+      "hits": [
+        76
+      ],
+      "eliminated": [],
+      "blocked_by_original_parent_filter": [
+        76
+      ],
+      "selected": 77
+    }
+  ],
+  "original_low25_equivalence_cases": 6,
+  "compiled_contact_and_status_queries": true,
+  "original_actor_continuation_filter_executed": true,
+  "callbacks_used": false,
+  "no_index_aliasing": true,
+  "failure_index": 77,
+  "registers_stack_hilo_and_guards_preserved": true,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitation": "Compiled search and continuation through actor selection. Later animation/damage services and full high-count gameplay remain separate."
+}

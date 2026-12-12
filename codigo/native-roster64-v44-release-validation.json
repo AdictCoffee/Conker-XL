@@ -1,0 +1,46 @@
+{
+  "version": "0.0.44",
+  "mod_sha256": "7b2196211e260dc3b557980416dc6404d729ac5ef8ab6df5b8305a44f2a7a3c9",
+  "executable_sha256": "511fe30f244e9afb41caeacd3f197b85aa5be50e34a923f4320a25a7ad0b335d",
+  "compiled_proofs": 21,
+  "code_reports": [
+    "native-roster64-bounds-check.json",
+    "native-roster64-branch-check.json",
+    "native-roster64-cache-check.json",
+    "native-roster64-code-check.json",
+    "native-roster64-contact-check.json",
+    "native-roster64-core-check.json",
+    "native-roster64-event-check.json",
+    "native-roster64-imports-check.json",
+    "native-roster64-inherited-code-check.json",
+    "native-roster64-initialization-check.json",
+    "native-roster64-literals-check.json",
+    "native-roster64-mask-check.json",
+    "native-roster64-pipeline-check.json",
+    "native-roster64-producer-check.json",
+    "native-roster64-ray-check.json",
+    "native-roster64-render-check.json",
+    "native-roster64-roster-check.json",
+    "native-roster64-routines-check.json",
+    "native-roster64-scan-check.json",
+    "native-roster64-status-check.json",
+    "native-roster64-table-check.json"
+  ],
+  "short_native_replacement_entries": 0,
+  "boot_monitor_seconds": 45,
+  "boot_exceptions": 0,
+  "monitor_detached": true,
+  "new_banks_loaded": [
+    "native_script_roles",
+    "native_script_timers",
+    "native_script_participants",
+    "native_object_kinds"
+  ],
+  "game_closed": true,
+  "gameplay64_verified": false,
+  "variants": {
+    "v42": "fedefc598e6f27b6b42808d8d5424c7a9eb0fec46b44a799e189ff0a815d4525",
+    "v43": "7cd32f735ba48eb4c2769abd076a235c5078d3b02b6ca369bc53b64214addcb1"
+  },
+  "remaining": "RAPTOR64 live gameplay, both teams, weapons, damage/death/respawn, consecutive matches; HEIST/WAR later"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "literal candidates; verify kernel words and control flow before patching",
+  "refs": [
+    {
+      "rom_offset": "0xd164",
+      "lui_rom_offset": "0xd160",
+      "target": "0x800cc2d0",
+      "word": "2484c2d0"
+    },
+    {
+      "rom_offset": "0xeb28",
+      "lui_rom_offset": "0xeb14",
+      "target": "0x800cc37d",
+      "word": "9318c37d"
+    }
+  ],
+  "groups": [
+    {
+      "lui_rom_offset": "0xd160",
+      "targets": [
+        {
+          "rom_offset": "0xd164",
+          "address": "0x800cc2d0",
+          "word": "2484c2d0"
+        }
+      ]
+    },
+    {
+      "lui_rom_offset": "0xeb14",
+      "targets": [
+        {
+          "rom_offset": "0xeb28",
+          "address": "0x800cc37d",
+          "word": "9318c37d"
+        }
+      ]
+    }
+  ],
+  "embedded_candidates": []
+}

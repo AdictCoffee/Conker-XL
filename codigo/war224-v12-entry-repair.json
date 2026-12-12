@@ -1,0 +1,28 @@
+{
+  "result": "PASSED",
+  "original_sha256": "fcad149d89590cfe1f0d87a35fb3db20c8fe5025c37d53bbe46a963270734e08",
+  "patched_sha256": "c0712ef6b9fb29f95ffe9bbfa350ab8860fd333b805c43a1ee81289bbae34fd3",
+  "repair": {
+    "name": "func_15015E80",
+    "pc": "0x15015e80",
+    "table_offset": "0x1f38810",
+    "entry_rva": "0x4c703",
+    "body_rva": "0x6637f0",
+    "chain": [
+      [
+        "0x4c703",
+        "0x6637f0"
+      ]
+    ],
+    "body_prefix": "4053555741564883ec288b82e8000000488bda83e81848c7",
+    "guest_size": 192
+  },
+  "verified_prologue_bytes": 16,
+  "unwind_extent": [
+    "0x6637f0",
+    "0x6639e8"
+  ],
+  "changed_bytes": 3,
+  "code_bytes_unchanged": true,
+  "scope": "Only WAR224 1.2 copy"
+}

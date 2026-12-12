@@ -1,0 +1,36 @@
+{
+  "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\bot_diagnostics\\build\\conker_bot_diagnostics.nrm",
+  "sha256": "20401d0345b06b81b75b69c9eda03b3363707bf826c1631957113ab71fd87ef3",
+  "hooks": 11,
+  "profile": "integer",
+  "hook_functions": [
+    "0x1508bf14",
+    "0x1509b570",
+    "0x1509b5ac",
+    "0x1509b704",
+    "0x1509be40",
+    "0x1509bfb0",
+    "0x1509e640",
+    "0x1509f284",
+    "0x1509ddfc",
+    "0x150a02d0",
+    "0x1509f818"
+  ],
+  "compiler_cpu": "mips2",
+  "excluded_unsupported_hook_bodies": [
+    "0x15089bc0",
+    "0x1509c440",
+    "0x15097a8c",
+    "0x1509e900",
+    "0x150a03b0",
+    "0x1509f850",
+    "0x15096d78",
+    "0x1509e730",
+    "0x1509d8fc",
+    "0x1509dfc4",
+    "0x150adaf0",
+    "0x150ae118"
+  ],
+  "source_commit": "5ea55d149eef2ff1ea36718013025c5e67619db9",
+  "behavior": "Diagnostic only; original participant counts"
+}

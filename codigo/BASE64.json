@@ -1,0 +1,15 @@
+{
+  "source": "<carpeta-del-proyecto>",
+  "backup": "<carpeta-del-proyecto>\\native-saved-roster64-v55-before128-20261118",
+  "main_sha256": "24d53ebc0e17083684ccf61e93a98022eebf111bf5b03114b88cc2aff31abc07",
+  "frozen_files": 797,
+  "target_participants": 128,
+  "actor_capacity": 157,
+  "actor_records": 158,
+  "teams": [
+    102,
+    26
+  ],
+  "matrix_capacity": 6144,
+  "game_started": false
+}

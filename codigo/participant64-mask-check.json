@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "rom": "raptor16-tables64-v2",
+  "initializer_cases": [
+    {
+      "count": 1,
+      "original_mask": "0x0",
+      "words": [
+        "0x0",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 1,
+      "original_mask": "0x1",
+      "words": [
+        "0x1",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 1,
+      "original_mask": "0x8001",
+      "words": [
+        "0x8001",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 1,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 1,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 15,
+      "original_mask": "0x0",
+      "words": [
+        "0x0",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 15,
+      "original_mask": "0x1",
+      "words": [
+        "0x1",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 15,
+      "original_mask": "0x8001",
+      "words": [
+        "0x8001",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 15,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 15,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 16,
+      "original_mask": "0x0",
+      "words": [
+        "0x0",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 16,
+      "original_mask": "0x1",
+      "words": [
+        "0x1",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 16,
+      "original_mask": "0x8001",
+      "words": [
+        "0x8001",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 16,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 16,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffff",
+        "0x0"
+      ],
+      "instructions": 18
+    },
+    {
+      "count": 17,
+      "original_mask": "0x0",
+      "words": [
+        "0x10000",
+        "0x0"
+      ],
+      "instructions": 28
+    },
+    {
+      "count": 17,
+      "original_mask": "0x1",
+      "words": [
+        "0x10001",
+        "0x0"
+      ],
+      "instructions": 28
+    },
+    {
+      "count": 17,
+      "original_mask": "0x8001",
+      "words": [
+        "0x18001",
+        "0x0"
+      ],
+      "instructions": 28
+    },
+    {
+      "count": 17,
+      "original_mask": "0xffff",
+      "words": [
+        "0x1ffff",
+        "0x0"
+      ],
+      "instructions": 28
+    },
+    {
+      "count": 17,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0x1ffff",
+        "0x0"
+      ],
+      "instructions": 28
+    },
+    {
+      "count": 31,
+      "original_mask": "0x0",
+      "words": [
+        "0x7fff0000",
+        "0x0"
+      ],
+      "instructions": 168
+    },
+    {
+      "count": 31,
+      "original_mask": "0x1",
+      "words": [
+        "0x7fff0001",
+        "0x0"
+      ],
+      "instructions": 168
+    },
+    {
+      "count": 31,
+      "original_mask": "0x8001",
+      "words": [
+        "0x7fff8001",
+        "0x0"
+      ],
+      "instructions": 168
+    },
+    {
+      "count": 31,
+      "original_mask": "0xffff",
+      "words": [
+        "0x7fffffff",
+        "0x0"
+      ],
+      "instructions": 168
+    },
+    {
+      "count": 31,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0x7fffffff",
+        "0x0"
+      ],
+      "instructions": 168
+    },
+    {
+      "count": 32,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0x0"
+      ],
+      "instructions": 178
+    },
+    {
+      "count": 32,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0x0"
+      ],
+      "instructions": 178
+    },
+    {
+      "count": 32,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0x0"
+      ],
+      "instructions": 178
+    },
+    {
+      "count": 32,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0x0"
+      ],
+      "instructions": 178
+    },
+    {
+      "count": 32,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0x0"
+      ],
+      "instructions": 178
+    },
+    {
+      "count": 33,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0x1"
+      ],
+      "instructions": 187
+    },
+    {
+      "count": 33,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0x1"
+      ],
+      "instructions": 187
+    },
+    {
+      "count": 33,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0x1"
+      ],
+      "instructions": 187
+    },
+    {
+      "count": 33,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0x1"
+      ],
+      "instructions": 187
+    },
+    {
+      "count": 33,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0x1"
+      ],
+      "instructions": 187
+    },
+    {
+      "count": 63,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0x7fffffff"
+      ],
+      "instructions": 457
+    },
+    {
+      "count": 63,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0x7fffffff"
+      ],
+      "instructions": 457
+    },
+    {
+      "count": 63,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0x7fffffff"
+      ],
+      "instructions": 457
+    },
+    {
+      "count": 63,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0x7fffffff"
+      ],
+      "instructions": 457
+    },
+    {
+      "count": 63,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0x7fffffff"
+      ],
+      "instructions": 457
+    },
+    {
+      "count": 64,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0xffffffff"
+      ],
+      "instructions": 466
+    },
+    {
+      "count": 64,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0xffffffff"
+      ],
+      "instructions": 466
+    },
+    {
+      "count": 64,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0xffffffff"
+      ],
+      "instructions": 466
+    },
+    {
+      "count": 64,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 466
+    },
+    {
+      "count": 64,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 466
+    },
+    {
+      "count": 65,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 65,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 65,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 65,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 65,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 255,
+      "original_mask": "0x0",
+      "words": [
+        "0xffff0000",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 255,
+      "original_mask": "0x1",
+      "words": [
+        "0xffff0001",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 255,
+      "original_mask": "0x8001",
+      "words": [
+        "0xffff8001",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 255,
+      "original_mask": "0xffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    },
+    {
+      "count": 255,
+      "original_mask": "0xffffffff",
+      "words": [
+        "0xffffffff",
+        "0xffffffff"
+      ],
+      "instructions": 467
+    }
+  ],
+  "query_case_count": 3332,
+  "query_results_digest": "4aa3c28874a3e7c3dd01e10b2a93206ac7334efbd8258e6d44858acdc3ec3a3e",
+  "all64_indices_and_invalid_indices": true,
+  "unrelated_registers_preserved": true,
+  "reset_clears_both_words": true,
+  "four_integrity_guards": true,
+  "cic6105": true,
+  "limitations": "Tests actual ROM instructions against synthetic inputs, not64 live participants. Sound caches and other masks remain pending."
+}

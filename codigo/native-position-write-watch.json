@@ -1,0 +1,9 @@
+{
+  "pid": 32876,
+  "ram_base": "0x1c6c8e70000",
+  "main_base": "0x7ff628d30000",
+  "hits": [],
+  "detached": true,
+  "guest_memory_writes": false,
+  "debug_registers_restored": true
+}

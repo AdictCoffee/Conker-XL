@@ -1,0 +1,57 @@
+{
+  "rom": "raptor16-capacity77-v2.z64",
+  "rom_sha256": "3e0c1c39690975a8880951c264c5753ed40a7a470aee14a4a8d16e4af01f5e95",
+  "participants": 16,
+  "humans": 1,
+  "bots": 15,
+  "internal_actor_capacity": 77,
+  "bots_moved_between_samples": 15,
+  "distinct_participant_state_pointers": 16,
+  "guest_page_pointers_valid_in_samples": true,
+  "guest_faults_detected_in_samples": false,
+  "graphics_task_entry_intact_in_samples": true,
+  "old_actor_pool_zero_in_samples": true,
+  "selector_instructions_verified_if_resident": [
+    {
+      "pc": "0x1507a2f8",
+      "physical": "0x3272f8",
+      "word": "27bdff90"
+    },
+    {
+      "pc": "0x1507a348",
+      "physical": "0x327348",
+      "word": "2841004d"
+    },
+    {
+      "pc": "0x1507a360",
+      "physical": "0x327360",
+      "word": "afa4006c"
+    },
+    {
+      "pc": "0x1507a364",
+      "physical": "0x327364",
+      "word": "8fa4006c"
+    },
+    {
+      "pc": "0x1507a3a8",
+      "physical": "0x3273a8",
+      "word": "27bd0070"
+    }
+  ],
+  "observed_match_results": {
+    "source": "Direct observation of Project64 results screen",
+    "text": "STATS / YOU LOSE",
+    "dinosaur_score": 20,
+    "caveman_score": 5
+  },
+  "subsequent_video_setting_trial": {
+    "Direct3D Clear Mode": "Always",
+    "verified_in_gameplay": false
+  },
+  "remaining": [
+    "64 participants and RAPTOR51/13 balancing are not implemented",
+    "HEIST, WAR and other maps are not verified",
+    "Visual artifacts were observed; video settings are being compared",
+    "Samples and one completed match do not prove long-term stability or selector function coverage"
+  ]
+}

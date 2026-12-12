@@ -1,0 +1,80 @@
+{
+  "pid": 65008,
+  "identified_tables": [
+    {
+      "table": "0x7c490000",
+      "entries": [
+        {
+          "virtual": "0x1507c3e0",
+          "host": "0x1507c3e0",
+          "physical": "-0x34253c20",
+          "value": "0x14c48300"
+        },
+        {
+          "virtual": "0x1507c000",
+          "host": "0x1507c000",
+          "physical": "-0x34254000",
+          "value": "0x720c463b"
+        },
+        {
+          "virtual": "0x1507d000",
+          "host": "0x1507d000",
+          "physical": "-0x34253000",
+          "value": "0x8b04c483"
+        },
+        {
+          "virtual": "0x80410000",
+          "host": "0x496e0000",
+          "physical": "0x410000",
+          "value": "0x1"
+        },
+        {
+          "virtual": "0x800cc2d0",
+          "host": "0x4939c2d0",
+          "physical": "0xcc2d0",
+          "value": "0x0"
+        }
+      ]
+    },
+    {
+      "table": "0x7c890000",
+      "entries": [
+        {
+          "virtual": "0x1507c3e0",
+          "host": "0x496b03e0",
+          "physical": "0x3e03e0",
+          "value": "0x10001"
+        },
+        {
+          "virtual": "0x1507c000",
+          "host": "0x496b0000",
+          "physical": "0x3e0000",
+          "value": "0x10001"
+        },
+        {
+          "virtual": "0x1507d000",
+          "host": "0x49649000",
+          "physical": "0x379000",
+          "value": "0x8e0a00f8"
+        },
+        {
+          "virtual": "0x80410000",
+          "host": "0x496e0000",
+          "physical": "0x410000",
+          "value": "0x1"
+        },
+        {
+          "virtual": "0x800cc2d0",
+          "host": "0x4939c2d0",
+          "physical": "0xcc2d0",
+          "value": "0x0"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://github.com/zeromus/pj64/blob/master/Tlb.cpp",
+    "https://github.com/zeromus/pj64/blob/master/Memory.cpp"
+  ],
+  "process_writes": false
+}

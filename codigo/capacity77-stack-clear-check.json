@@ -1,0 +1,49 @@
+{
+  "rom": "raptor16-capacity77-v1.z64",
+  "update_cases": [
+    {
+      "active_actors": 0,
+      "reverse_dependencies": false,
+      "updates": 0,
+      "finalizers": 0,
+      "instructions": 816,
+      "stack_and_saved_registers_preserved": true
+    },
+    {
+      "active_actors": 16,
+      "reverse_dependencies": false,
+      "updates": 16,
+      "finalizers": 16,
+      "instructions": 6482,
+      "stack_and_saved_registers_preserved": true
+    },
+    {
+      "active_actors": 64,
+      "reverse_dependencies": false,
+      "updates": 64,
+      "finalizers": 64,
+      "instructions": 38162,
+      "stack_and_saved_registers_preserved": true
+    },
+    {
+      "active_actors": 77,
+      "reverse_dependencies": false,
+      "updates": 77,
+      "finalizers": 77,
+      "instructions": 50310,
+      "stack_and_saved_registers_preserved": true
+    },
+    {
+      "active_actors": 77,
+      "reverse_dependencies": true,
+      "updates": 77,
+      "finalizers": 77,
+      "instructions": 50161,
+      "stack_and_saved_registers_preserved": true
+    }
+  ],
+  "effects_clear_records": 77,
+  "effects_instructions": 336,
+  "effects_padding_preserved": true,
+  "limits": "Offline execution with recorded game callbacks; not runtime gameplay or64 participants"
+}

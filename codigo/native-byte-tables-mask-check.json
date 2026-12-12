@@ -1,0 +1,18 @@
+{
+  "result": "PASSED",
+  "tested_mod_sha256": "dffd90fa65c9fb45436df16d25a439ef774b92b7c0da8896bcdd328cdfe91bdc",
+  "initialization_cases": 33,
+  "query_cases": 2211,
+  "retail_low16_wrapper_cases": 336,
+  "high_and_invalid_wrapper_cases": 56,
+  "reset_wrapper_cases": 10,
+  "dispatch_routes": 7,
+  "active_bits": 64,
+  "event_iteration_limit": 16,
+  "participants": 16,
+  "high_count_gameplay_tested": false,
+  "limitations": [
+    "Event arrays and constructor remain16",
+    "Aggregate APIs and projectile filters still pending"
+  ]
+}

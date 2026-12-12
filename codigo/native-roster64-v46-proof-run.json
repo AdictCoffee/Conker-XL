@@ -1,0 +1,102 @@
+[
+  {
+    "check": "check_native_vectors",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_actor_pool",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_relation_branches",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_scratch_reserve",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_effects",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_render_mask",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_contact_mask",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_status_masks",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_active_mask",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_byte_tables",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_cache",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_event_initialization",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_ray_scratch",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_ray_producer",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_ray_pipeline",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "audit_native_actor_imports",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_actor_capacity",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_cache_bounds",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_contact_scan",
+    "exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "check_native_roster64",
+    "exit_code": 0,
+    "error": ""
+  }
+]

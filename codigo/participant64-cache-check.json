@@ -1,0 +1,14 @@
+{
+  "rom": "raptor16-tables64-v3",
+  "cache_bytes": 1536,
+  "single_queries": 1280,
+  "list_lookups": 14,
+  "participant_scans": 65,
+  "all64_row_invalidations": 8,
+  "population_cases": 7,
+  "boot_and_resource_clear_passed": true,
+  "old_adjacent_pointer_preserved": true,
+  "code_guards_and_crc_passed": true,
+  "actual_participant_limit": 16,
+  "limitations": "Synthetic integer execution; library shifts/bzero and geometric fallback modeled. No64-player gameplay."
+}

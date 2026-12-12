@@ -1,0 +1,17 @@
+{
+  "captured_rdram_bytes": 8388608,
+  "expansion_region_available": true,
+  "kernel_heap_end_pointer": "0x803f5000",
+  "kernel_heap_first_block": "0x800e9d14",
+  "proposed_actor_pool": {
+    "start": "0x80410000",
+    "bytes_for_existing26_records": 21112
+  },
+  "limitations": [
+    "Readable extra RAM and an observed heap bound do not prove every access has been relocated.",
+    "The pool and every initializer must be audited before participant count64."
+  ],
+  "upper4mb_nonzero_bytes": 0,
+  "proposed_pool_initially_zero": true,
+  "heap_outside_proposed_pool": true
+}

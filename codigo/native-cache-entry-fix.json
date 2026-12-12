@@ -1,0 +1,48 @@
+{
+  "status": "Applied",
+  "original_sha256": "47058a338e24a3a023bfd73b183725f2d235493781fc356371ac2c58d863d857",
+  "patched_sha256": "666a3ce49220ecbabc45c8da9e6a800cad7f82f2b9a1c78c40060ff16a9f38c3",
+  "repairs": [
+    {
+      "name": "func_15017930",
+      "vram": "0x15017930",
+      "size": 496,
+      "table_file_offset": "0x1f389a0",
+      "entry_rva": "0xe566",
+      "body_rva": "0x66a240",
+      "body_prefix": "4053555657415641574883ec288b82e8000000488bda83e828488bf94863d041",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r14",
+        "push r15",
+        "sub rsp, 0x28"
+      ],
+      "purpose": "cache replacement; original ABI retained"
+    },
+    {
+      "name": "func_150A2864",
+      "vram": "0x150a2864",
+      "size": 220,
+      "table_file_offset": "0x1f3ea80",
+      "entry_rva": "0xd4f9",
+      "body_rva": "0x218100",
+      "body_prefix": "48895c241855564154415541564883ec208b82e8000000488bda488bf183e840",
+      "instructions": [
+        "mov qword ptr [rsp + 0x18], rbx",
+        "push rbp",
+        "push rsi",
+        "push r12",
+        "push r13",
+        "push r14"
+      ],
+      "purpose": "cache replacement; original ABI retained"
+    }
+  ],
+  "changed_bytes": 6,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-cache-entry-fix.exe",
+  "original_downloads_untouched": true
+}

@@ -1,0 +1,81 @@
+{
+  "status": "Applied",
+  "original_sha256": "666a3ce49220ecbabc45c8da9e6a800cad7f82f2b9a1c78c40060ff16a9f38c3",
+  "patched_sha256": "50d59e8f5b463a7f216d01aca1e9a3bcf7cff8a61c14202c07c01182e459d070",
+  "repairs": [
+    {
+      "name": "func_15007A70",
+      "vram": "0x15007a70",
+      "size": 204,
+      "table_file_offset": "0x1f37a80",
+      "entry_rva": "0x61b85",
+      "body_rva": "0x5d9010",
+      "body_prefix": "40535556574883ec288b82e8000000488bd983e818bd140000804c63c0488bfa",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "sub rsp, 0x28",
+        "mov eax, dword ptr [rdx + 0xe8]"
+      ],
+      "purpose": "event replacement; original ABI retained"
+    },
+    {
+      "name": "func_15018DFC",
+      "vram": "0x15018dfc",
+      "size": 140,
+      "table_file_offset": "0x1f38ab0",
+      "entry_rva": "0x3c70e",
+      "body_rva": "0x6803c0",
+      "body_prefix": "48895c24084889742410574883ec208b82e8000000be1400008083e818488bda",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "mov qword ptr [rsp + 0x10], rsi",
+        "push rdi",
+        "sub rsp, 0x20"
+      ],
+      "purpose": "event replacement; original ABI retained"
+    },
+    {
+      "name": "func_15085710",
+      "vram": "0x15085710",
+      "size": 668,
+      "table_file_offset": "0x1f3dcf0",
+      "entry_rva": "0xd4b3",
+      "body_rva": "0xa21ca0",
+      "body_prefix": "48895c2408574883ec208b4220488bda4c8b82e8000000488bf941bb00000080",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "push rdi",
+        "sub rsp, 0x20",
+        "mov eax, dword ptr [rdx + 0x20]"
+      ],
+      "purpose": "event replacement; original ABI retained"
+    },
+    {
+      "name": "func_15175958",
+      "vram": "0x15175958",
+      "size": 3844,
+      "table_file_offset": "0x1f48020",
+      "entry_rva": "0x4e968",
+      "body_rva": "0x9c30f0",
+      "body_prefix": "405355565741544155415641574883ec488b82e8000000488bf92dc80000000f",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "event replacement; original ABI retained"
+    }
+  ],
+  "changed_bytes": 12,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-events-entry-fix.exe",
+  "original_downloads_untouched": true
+}

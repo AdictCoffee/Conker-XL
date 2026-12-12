@@ -1,0 +1,14 @@
+﻿{
+    "state":  "Experimental224 running; gameplay unverified",
+    "pid":  13364,
+    "participants":  224,
+    "teams":  [
+                  179,
+                  45
+              ],
+    "goal":  100,
+    "mod_sha256":  "34111be5899a14cf59beb7dd7aff7893a8c15a360aad9bb3bd6c453378048d13",
+    "numeric_sha256":  "28085996f6402f49570d53a965ccb873af42e8f91727fa3676ea2a2ea1dcf60d",
+    "gameplay_verified":  false,
+    "installed":  "2026-12-11T23:54:45.2352563-03:00"
+}

@@ -1,0 +1,158 @@
+{
+  "result": "PASSED standalone compiled codec; no game package or installation",
+  "source_sha256": "a9faf5a5a980897c2e4fe87ee20f4883613d3d7725423bdf9ee277d258218f38",
+  "binary_sha256": "0ef0f91553e723daddb3d6daef74380681d5b70045ac7abe42eaa8f409eb5a7e",
+  "payload_cases": [
+    {
+      "payload": 208,
+      "extra": 0,
+      "pattern": "0x0",
+      "tail": 208
+    },
+    {
+      "payload": 208,
+      "extra": 0,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 208
+    },
+    {
+      "payload": 208,
+      "extra": 0,
+      "pattern": "0x10018000000180000000",
+      "tail": 208
+    },
+    {
+      "payload": 208,
+      "extra": 4,
+      "pattern": "0x0",
+      "tail": 212
+    },
+    {
+      "payload": 208,
+      "extra": 4,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 212
+    },
+    {
+      "payload": 208,
+      "extra": 4,
+      "pattern": "0x10018000000180000000",
+      "tail": 212
+    },
+    {
+      "payload": 208,
+      "extra": 20,
+      "pattern": "0x0",
+      "tail": 228
+    },
+    {
+      "payload": 208,
+      "extra": 20,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 228
+    },
+    {
+      "payload": 208,
+      "extra": 20,
+      "pattern": "0x10018000000180000000",
+      "tail": 228
+    },
+    {
+      "payload": 208,
+      "extra": 256,
+      "pattern": "0x0",
+      "tail": 464
+    },
+    {
+      "payload": 208,
+      "extra": 256,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 464
+    },
+    {
+      "payload": 208,
+      "extra": 256,
+      "pattern": "0x10018000000180000000",
+      "tail": 464
+    },
+    {
+      "payload": 176,
+      "extra": 0,
+      "pattern": "0x0",
+      "tail": 176
+    },
+    {
+      "payload": 176,
+      "extra": 0,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 176
+    },
+    {
+      "payload": 176,
+      "extra": 0,
+      "pattern": "0x10018000000180000000",
+      "tail": 176
+    },
+    {
+      "payload": 176,
+      "extra": 4,
+      "pattern": "0x0",
+      "tail": 180
+    },
+    {
+      "payload": 176,
+      "extra": 4,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 180
+    },
+    {
+      "payload": 176,
+      "extra": 4,
+      "pattern": "0x10018000000180000000",
+      "tail": 180
+    },
+    {
+      "payload": 176,
+      "extra": 20,
+      "pattern": "0x0",
+      "tail": 196
+    },
+    {
+      "payload": 176,
+      "extra": 20,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 196
+    },
+    {
+      "payload": 176,
+      "extra": 20,
+      "pattern": "0x10018000000180000000",
+      "tail": 196
+    },
+    {
+      "payload": 176,
+      "extra": 256,
+      "pattern": "0x0",
+      "tail": 432
+    },
+    {
+      "payload": 176,
+      "extra": 256,
+      "pattern": "0x1fffffffffffffffffff",
+      "tail": 432
+    },
+    {
+      "payload": 176,
+      "extra": 256,
+      "pattern": "0x10018000000180000000",
+      "tail": 432
+    }
+  ],
+  "mask_queries": 1848,
+  "caller_extra_bytes_preserved": true,
+  "mismatch_rejected_without_payload_writes": true,
+  "descriptor_bounds_checked": true,
+  "constants_and_invalid_indices": true,
+  "saved_registers_and_canaries": true,
+  "limitations": "Real compiled helper code with synthetic payloads; constructor stack wrappers, descriptor propagation, object copies and native gameplay not tested"
+}

@@ -1,0 +1,782 @@
+{
+  "status": "PASSED low16 pilot",
+  "pid": 21616,
+  "rdram_base": "0x28a272c0000",
+  "build": {
+    "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\participant_vectors_candidates\\build\\conker_participant_vectors.nrm",
+    "sha256": "acc603c3b88ed5f9470d8483a1daa750b754284c80ea23b36b646ba77d7369c5",
+    "compiler_cpu": "mips2",
+    "replacements": [
+      "func_1508A6FC",
+      "func_1508B3F8",
+      "func_1508B9BC",
+      "func_1508D850",
+      "func_1508DC24",
+      "func_1508BC20",
+      "func_1508BF14",
+      "func_1508A1BC",
+      "func_1508CAD8",
+      "func_15089BC0",
+      "func_150ADED0",
+      "func_150ADEE4"
+    ],
+    "direct_memory_sites": [
+      "0x1508aaa4",
+      "0x1508aab0",
+      "0x1508b8cc",
+      "0x1508e594",
+      "0x1508bb20",
+      "0x1508d884",
+      "0x1508d8a0"
+    ],
+    "interpreter_store_pc": "0x150ADEF0",
+    "interpreter_load_pc": "0x150ADED8",
+    "capacity": 64,
+    "participants": 16,
+    "ranking_capacity": 64,
+    "runtime_verified": false,
+    "limitations": [
+      "Flags, targets, ranking, float banks and candidate lists expanded",
+      "Legacy low16 mirrors retained",
+      "Actor capacity and other tables unchanged",
+      "Other participant arrays, actors, masks and relationships still require conversion before raising the count"
+    ],
+    "float_memory_sites": [
+      "0x15089d20",
+      "0x15089d30",
+      "0x15089d3c",
+      "0x15089d48",
+      "0x15089d70",
+      "0x15089d7c",
+      "0x15089d88",
+      "0x15089d94",
+      "0x15089dbc",
+      "0x15089dc8",
+      "0x15089dd4",
+      "0x15089de0",
+      "0x15089e08",
+      "0x15089e14",
+      "0x15089e20",
+      "0x15089e2c",
+      "0x15089e58",
+      "0x15089e68",
+      "0x15089e78",
+      "0x15089e84",
+      "0x15089eac",
+      "0x15089eb8",
+      "0x15089ec4",
+      "0x15089ed0",
+      "0x15089ef8",
+      "0x15089f04",
+      "0x15089f10",
+      "0x15089f1c",
+      "0x15089f44",
+      "0x15089f50",
+      "0x15089f5c",
+      "0x15089f68",
+      "0x1508ac00",
+      "0x1508ac28",
+      "0x1508ac40",
+      "0x1508ac68",
+      "0x1508acc0",
+      "0x1508accc",
+      "0x1508ace4",
+      "0x1508acf0",
+      "0x1508ce20",
+      "0x1508ce38",
+      "0x1508ce54",
+      "0x1508ceb4",
+      "0x1508cec0",
+      "0x1508cec8",
+      "0x1508ced8",
+      "0x1508cee8",
+      "0x1508d11c",
+      "0x1508d150",
+      "0x1508d170",
+      "0x1508d184"
+    ],
+    "float_initializer_legacy_sites": [],
+    "float_initializer_converted": true,
+    "candidate_rows": 64,
+    "candidate_columns": 64,
+    "candidate_retail_sites": [
+      "0x1508a220",
+      "0x1508a224",
+      "0x1508b9f8",
+      "0x1508b9fc",
+      "0x1508bf88",
+      "0x1508bf8c",
+      "0x1508bf90",
+      "0x1508a264",
+      "0x1508ba84",
+      "0x1508c088",
+      "0x1508ba88",
+      "0x1508c094",
+      "0x1508a280",
+      "0x1508a63c",
+      "0x1508a64c",
+      "0x1508a690"
+    ],
+    "float_extra_slots_seeded_after_final_constructor_writes": true
+  },
+  "code_check": {
+    "result": "PASSED",
+    "bank_access_cases": 29,
+    "interpreter_register_preservation_cases": 12,
+    "comparison_detects_unmirrored_write": true,
+    "capacity": 64,
+    "live_participants_unchanged": 16,
+    "limitation": "Integer fixtures execute compiled code; no gameplay or host tail-dispatch emulation.",
+    "ranking_cell_cases": 36,
+    "ranking_row_instruction_cases": 6,
+    "ranking_clear_and_mirror_canaries": true,
+    "ranking_mismatch_detected": true,
+    "ranking_capacity": 64,
+    "float_bank_cases": 24,
+    "float_high_slot_does_not_corrupt_next_legacy_bank": true,
+    "float_mismatch_detected": true,
+    "float_extra_slots_seeded_from_first_entry": true,
+    "float_transfer_wrapper_patterns": 34,
+    "float_wrappers_preserve_other_fprs_gprs_hi_lo": true,
+    "initializer_jump_table_routes_executed": 8,
+    "initializer_dispatch_preserves_registers": true,
+    "candidate_initializer_cells_checked": 8192,
+    "candidate_actual_clear_paths": 64,
+    "candidate_actual_pointer_and_branch_paths": 5,
+    "candidate_clear_preserves_neighbor_rows_weights_and_callee_registers": true,
+    "candidate_missed_write_detected": true,
+    "final_float_defaults_checked": 192,
+    "candidate_first_difference_log_values_and_bounds_checked": true,
+    "candidate_preparation_requires_constructed_allocation_and_runs_once": true,
+    "candidate_high_count_gameplay_tested": false
+  },
+  "boot_check": {
+    "base": "0x28a272c0000",
+    "allocation": "0x28a272c0000",
+    "region_size": 536870912,
+    "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-21616.bin",
+    "participants": 1,
+    "humans": 1,
+    "resource": "0x0",
+    "paused_snapshot": true,
+    "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-21616.bin",
+    "diagnostics": {
+      "magic": 1112424788,
+      "version": 1,
+      "frames": 418,
+      "event_count": 0,
+      "resource": 0,
+      "participants": 1,
+      "humans": 1,
+      "allocation": 2164581552,
+      "allocation_size": 1048576,
+      "allocation_ok": 1,
+      "last_owner": 352960432,
+      "last_hook": 352960432,
+      "depth": 0,
+      "overflow": 0,
+      "address": "0x81001880",
+      "canaries": [
+        "4d454d31",
+        "4d454d32"
+      ]
+    },
+    "raptor_cap": 16,
+    "mode_index": 0,
+    "multiplayer_flag": 0,
+    "score_option18": 20,
+    "score_option18_max": 40,
+    "native_vectors": {
+      "magic": 1447379766,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "vm_stores": 0,
+      "vm_reads": 0,
+      "direct_stores": 0,
+      "direct_reads": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "address": "0x810444a0"
+    },
+    "native_rankings": {
+      "magic": 1380857396,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "mirrors": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "reserved": 0,
+      "address": "0x810446d0"
+    },
+    "native_float_banks": {
+      "magic": 1179406132,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "direct_stores": 0,
+      "direct_reads": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "address": "0x810456f8"
+    },
+    "native_candidates": {
+      "magic": 1128353334,
+      "version": 1,
+      "capacity": 64,
+      "resource": 0,
+      "participants": 0,
+      "initializations": 0,
+      "mirrors": 0,
+      "comparison_frames": 0,
+      "mismatch_frames": 0,
+      "float_finalizations": 0,
+      "address": "0x81045b20"
+    },
+    "native_candidate_differences": [],
+    "native_candidate_ready": {
+      "magic": 1129464886,
+      "version": 1,
+      "resource": 0,
+      "participants": 0,
+      "preparations": 0,
+      "legacy_first_id": 0,
+      "new_first_id": 0,
+      "frame": 0
+    },
+    "hook_calls": [
+      {
+        "pc": 352894740,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352957808,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352957868,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352958212,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352960064,
+        "entries": 420,
+        "returns": 420
+      },
+      {
+        "pc": 352960432,
+        "entries": 420,
+        "returns": 420
+      },
+      {
+        "pc": 352970304,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352973444,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352968188,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352977616,
+        "entries": 0,
+        "returns": 0
+      },
+      {
+        "pc": 352974872,
+        "entries": 0,
+        "returns": 0
+      }
+    ],
+    "last_match_motion": {
+      "magic": 1297045041,
+      "version": 1,
+      "matches": 0,
+      "active": 0,
+      "resource": 0,
+      "participants": 0,
+      "humans": 0,
+      "samples": 0,
+      "moved_mask": 0,
+      "first_frame": 0,
+      "last_frame": 0,
+      "distinct_last_states": 0,
+      "bots_moved": []
+    }
+  },
+  "snapshots": [
+    {
+      "file": "native-candidates-match-a-read.json",
+      "data": {
+        "base": "0x28a272c0000",
+        "allocation": "0x28a272c0000",
+        "region_size": 536870912,
+        "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-21616.bin",
+        "participants": 16,
+        "humans": 1,
+        "resource": "0x8017ece0",
+        "paused_snapshot": true,
+        "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-21616.bin",
+        "diagnostics": {
+          "magic": 1112424788,
+          "version": 1,
+          "frames": 3324,
+          "event_count": 412,
+          "resource": 2149051616,
+          "participants": 16,
+          "humans": 1,
+          "allocation": 2164581552,
+          "allocation_size": 1048576,
+          "allocation_ok": 1,
+          "last_owner": 352960064,
+          "last_hook": 352960064,
+          "depth": 0,
+          "overflow": 0,
+          "address": "0x81001880",
+          "canaries": [
+            "4d454d31",
+            "4d454d32"
+          ]
+        },
+        "raptor_cap": 16,
+        "mode_index": 2,
+        "multiplayer_flag": 1,
+        "score_option18": 40,
+        "score_option18_max": 40,
+        "native_vectors": {
+          "magic": 1447379766,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 1,
+          "vm_stores": 19137,
+          "vm_reads": 45062,
+          "direct_stores": 17,
+          "direct_reads": 0,
+          "comparison_frames": 1159,
+          "mismatch_frames": 0,
+          "address": "0x810444a0",
+          "low16_matches": {
+            "0x5c": true,
+            "0x11c": true
+          }
+        },
+        "native_rankings": {
+          "magic": 1380857396,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2,
+          "comparison_frames": 1159,
+          "mismatch_frames": 0,
+          "reserved": 0,
+          "address": "0x810446d0",
+          "low16_matches": true,
+          "low16_nonzero_cells": 256
+        },
+        "native_float_banks": {
+          "magic": 1179406132,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "direct_stores": 1541,
+          "direct_reads": 2676,
+          "comparison_frames": 1159,
+          "mismatch_frames": 0,
+          "address": "0x810456f8",
+          "low16_matches": {
+            "0x17a8": true,
+            "0x17e8": true,
+            "0x1828": true,
+            "0x1868": true
+          }
+        },
+        "native_candidates": {
+          "magic": 1128353334,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 1160,
+          "comparison_frames": 1159,
+          "mismatch_frames": 0,
+          "float_finalizations": 2,
+          "address": "0x81045b20",
+          "low16_matches": {
+            "0x5dc": true,
+            "0x9dc": true
+          },
+          "valid_low16_ids": 112
+        },
+        "native_candidate_differences": [],
+        "native_candidate_ready": {
+          "magic": 1129464886,
+          "version": 1,
+          "resource": 2149051616,
+          "participants": 16,
+          "preparations": 1,
+          "legacy_first_id": 4294967295,
+          "new_first_id": 0,
+          "frame": 4326
+        },
+        "hook_calls": [
+          {
+            "pc": 352894740,
+            "entries": 1160,
+            "returns": 1160
+          },
+          {
+            "pc": 352957808,
+            "entries": 2,
+            "returns": 2
+          },
+          {
+            "pc": 352957868,
+            "entries": 4,
+            "returns": 4
+          },
+          {
+            "pc": 352958212,
+            "entries": 11,
+            "returns": 11
+          },
+          {
+            "pc": 352960064,
+            "entries": 4488,
+            "returns": 4488
+          },
+          {
+            "pc": 352960432,
+            "entries": 3348,
+            "returns": 3348
+          },
+          {
+            "pc": 352970304,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352973444,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352968188,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352977616,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352974872,
+            "entries": 0,
+            "returns": 0
+          }
+        ],
+        "last_match_motion": {
+          "magic": 1297045041,
+          "version": 1,
+          "matches": 1,
+          "active": 1,
+          "resource": 2149051616,
+          "participants": 16,
+          "humans": 1,
+          "samples": 1159,
+          "moved_mask": 65535,
+          "first_frame": 2166,
+          "last_frame": 3324,
+          "distinct_last_states": 16,
+          "bots_moved": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "file": "native-candidates-match-b-read.json",
+      "data": {
+        "base": "0x28a272c0000",
+        "allocation": "0x28a272c0000",
+        "region_size": 536870912,
+        "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-21616.bin",
+        "participants": 16,
+        "humans": 1,
+        "resource": "0x8017ece0",
+        "paused_snapshot": true,
+        "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-21616.bin",
+        "diagnostics": {
+          "magic": 1112424788,
+          "version": 1,
+          "frames": 3847,
+          "event_count": 690,
+          "resource": 2149051616,
+          "participants": 16,
+          "humans": 1,
+          "allocation": 2164581552,
+          "allocation_size": 1048576,
+          "allocation_ok": 1,
+          "last_owner": 352960064,
+          "last_hook": 352960064,
+          "depth": 0,
+          "overflow": 0,
+          "address": "0x81001880",
+          "canaries": [
+            "4d454d31",
+            "4d454d32"
+          ]
+        },
+        "raptor_cap": 16,
+        "mode_index": 2,
+        "multiplayer_flag": 1,
+        "score_option18": 40,
+        "score_option18_max": 40,
+        "native_vectors": {
+          "magic": 1447379766,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 1,
+          "vm_stores": 27057,
+          "vm_reads": 63530,
+          "direct_stores": 31,
+          "direct_reads": 0,
+          "comparison_frames": 1682,
+          "mismatch_frames": 0,
+          "address": "0x810444a0",
+          "low16_matches": {
+            "0x5c": true,
+            "0x11c": true
+          }
+        },
+        "native_rankings": {
+          "magic": 1380857396,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 2,
+          "comparison_frames": 1682,
+          "mismatch_frames": 0,
+          "reserved": 0,
+          "address": "0x810446d0",
+          "low16_matches": true,
+          "low16_nonzero_cells": 256
+        },
+        "native_float_banks": {
+          "magic": 1179406132,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "direct_stores": 1541,
+          "direct_reads": 2676,
+          "comparison_frames": 1682,
+          "mismatch_frames": 0,
+          "address": "0x810456f8",
+          "low16_matches": {
+            "0x17a8": true,
+            "0x17e8": true,
+            "0x1828": true,
+            "0x1868": true
+          }
+        },
+        "native_candidates": {
+          "magic": 1128353334,
+          "version": 1,
+          "capacity": 64,
+          "resource": 2149051616,
+          "participants": 16,
+          "initializations": 2,
+          "mirrors": 1683,
+          "comparison_frames": 1682,
+          "mismatch_frames": 0,
+          "float_finalizations": 2,
+          "address": "0x81045b20",
+          "low16_matches": {
+            "0x5dc": true,
+            "0x9dc": true
+          },
+          "valid_low16_ids": 128
+        },
+        "native_candidate_differences": [],
+        "native_candidate_ready": {
+          "magic": 1129464886,
+          "version": 1,
+          "resource": 2149051616,
+          "participants": 16,
+          "preparations": 1,
+          "legacy_first_id": 4294967295,
+          "new_first_id": 0,
+          "frame": 4326
+        },
+        "hook_calls": [
+          {
+            "pc": 352894740,
+            "entries": 1683,
+            "returns": 1683
+          },
+          {
+            "pc": 352957808,
+            "entries": 2,
+            "returns": 2
+          },
+          {
+            "pc": 352957868,
+            "entries": 4,
+            "returns": 4
+          },
+          {
+            "pc": 352958212,
+            "entries": 11,
+            "returns": 11
+          },
+          {
+            "pc": 352960064,
+            "entries": 5534,
+            "returns": 5534
+          },
+          {
+            "pc": 352960432,
+            "entries": 3888,
+            "returns": 3888
+          },
+          {
+            "pc": 352970304,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352973444,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352968188,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352977616,
+            "entries": 0,
+            "returns": 0
+          },
+          {
+            "pc": 352974872,
+            "entries": 0,
+            "returns": 0
+          }
+        ],
+        "last_match_motion": {
+          "magic": 1297045041,
+          "version": 1,
+          "matches": 1,
+          "active": 1,
+          "resource": 2149051616,
+          "participants": 16,
+          "humans": 1,
+          "samples": 1682,
+          "moved_mask": 65535,
+          "first_frame": 2166,
+          "last_frame": 3847,
+          "distinct_last_states": 16,
+          "bots_moved": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      }
+    }
+  ],
+  "packages": {
+    "conker_bot_diagnostics.nrm": "20401d0345b06b81b75b69c9eda03b3363707bf826c1631957113ab71fd87ef3",
+    "conker_numeric_pilot.nrm": "04bc9f2cbcde615168fee53ac69288e303cc910705c8b3a0470b8617be1dc8c8",
+    "conker_participant_vectors.nrm": "acc603c3b88ed5f9470d8483a1daa750b754284c80ea23b36b646ba77d7369c5"
+  },
+  "participants_target": 16,
+  "participants64_enabled": false,
+  "question_pending": false,
+  "executable_ilt_repair": {
+    "status": "Full candidate mod passed boot and low16 gameplay after repair; candidate data had 15 initial differences under investigation",
+    "guest_pc": "0x1508a1bc",
+    "file_offset": "0x1f3dfd0",
+    "old_table_pointer": "0x140042b8b",
+    "new_table_pointer": "0x140a4a290",
+    "old_thunk_rva": "0x42b8b",
+    "new_body_rva": "0xa4a290",
+    "runtime_patch_bytes": 12,
+    "ilt_slot_bytes": 5,
+    "original_sha256": "58b5348af48e855ac3a1bbb834169c1f60ad689c9f4c123a38ebcb906dec905e",
+    "patched_sha256": "47fdda239e0be6aa22c8ce0b76730dc24b6c354bef084ca4b7423df563e8aef2",
+    "changed_byte_offsets": [
+      "0x1f3dfd0",
+      "0x1f3dfd1",
+      "0x1f3dfd2"
+    ],
+    "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-candidate-ilt-fix.exe",
+    "executable_code_bytes_unchanged": true,
+    "original_downloads_untouched": true,
+    "boot_verified_pids": [
+      31344,
+      29968
+    ]
+  }
+}

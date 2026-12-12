@@ -1,0 +1,18 @@
+[manifest]
+id = "conker_numeric_pilot"
+version = "0.1.0"
+display_name = "RAPTOR Numeric Pilot (up to 16)"
+description = "Numeric team totals with P1-P4 labels; RAPTOR target40 and up to16 using the companion expanded-table mod. Experimental: no64 bots yet."
+short_description = "Numeric menu and bounded16-participant RAPTOR pilot."
+authors = ["AdictCoffee"]
+game_id = "conker"
+minimum_recomp_version = "0.1.5"
+dependencies = []
+optional_dependencies = []
+native_libraries = []
+[inputs]
+elf_path = "build/mod.elf"
+mod_filename = "conker_numeric_pilot"
+func_reference_syms_file = "../syms/conker.us.syms.toml"
+data_reference_syms_files = ["../syms/conker.us.datasyms.toml"]
+additional_files = []

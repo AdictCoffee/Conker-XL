@@ -1,0 +1,114 @@
+{
+  "status": "Applied",
+  "original_sha256": "77578f0250caa9e2c20bc47257ed1da6bd8287acf0191112d5de1108a77a4833",
+  "patched_sha256": "0fa29927c4a42a7abf9488a8791d40dda556e3ea690aabeb72a461c0016fd94a",
+  "repairs": [
+    {
+      "name": "func_15004E00",
+      "table_file_offset": "0x1f376d0",
+      "old_pointer": "0x140040647",
+      "new_pointer": "0x140581700",
+      "instructions": [
+        "xor r10d, r10d",
+        "mov r9, rcx",
+        "mov qword ptr [rcx + 0xc6660], r10"
+      ]
+    },
+    {
+      "name": "func_1502BD84",
+      "table_file_offset": "0x1f39270",
+      "old_pointer": "0x140058bb1",
+      "new_pointer": "0x1406f9300",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "sub rsp, 0x20"
+      ]
+    },
+    {
+      "name": "func_1503DF0C",
+      "table_file_offset": "0x1f39b40",
+      "old_pointer": "0x14003b5f2",
+      "new_pointer": "0x140783cc0",
+      "instructions": [
+        "mov r8, qword ptr [rdx + 0x20]",
+        "mov r10, rcx",
+        "shl r8, 4",
+        "mov r11d, 0x80000008"
+      ]
+    },
+    {
+      "name": "func_1503E1F4",
+      "table_file_offset": "0x1f39b60",
+      "old_pointer": "0x140066090",
+      "new_pointer": "0x140784870",
+      "instructions": [
+        "mov r8, qword ptr [rdx + 0x20]",
+        "xor eax, eax",
+        "cmp r8, 0x20",
+        "setl al"
+      ]
+    },
+    {
+      "name": "func_1503EA54",
+      "table_file_offset": "0x1f39bb0",
+      "old_pointer": "0x14002801f",
+      "new_pointer": "0x140786d30",
+      "instructions": [
+        "push rbx",
+        "push rdi",
+        "sub rsp, 0x18",
+        "mov r8, qword ptr [rdx + 0x20]",
+        "mov r9, rdx"
+      ]
+    },
+    {
+      "name": "func_1503ECA0",
+      "table_file_offset": "0x1f39bd0",
+      "old_pointer": "0x14001a537",
+      "new_pointer": "0x140787a20",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ]
+    },
+    {
+      "name": "func_1503EF4C",
+      "table_file_offset": "0x1f39c00",
+      "old_pointer": "0x14003e7ca",
+      "new_pointer": "0x140788630",
+      "instructions": [
+        "mov qword ptr [rsp + 8], rbx",
+        "mov qword ptr [rsp + 0x10], rdi",
+        "mov rax, qword ptr [rdx + 0x20]"
+      ]
+    },
+    {
+      "name": "func_1503EFC4",
+      "table_file_offset": "0x1f39c10",
+      "old_pointer": "0x1400446f7",
+      "new_pointer": "0x140788790",
+      "instructions": [
+        "mov qword ptr [rsp + 0x10], rbx",
+        "mov qword ptr [rsp + 0x18], rbp",
+        "push rdi",
+        "push r12"
+      ]
+    }
+  ],
+  "changed_bytes": 24,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-effects-entry-fix.exe",
+  "original_downloads_untouched": true
+}

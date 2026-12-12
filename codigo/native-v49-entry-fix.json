@@ -1,0 +1,52 @@
+{
+  "original_sha256": "511fe30f244e9afb41caeacd3f197b85aa5be50e34a923f4320a25a7ad0b335d",
+  "patched_sha256": "f2cdbe98c7ce03704d24a9afa7f7aa1d50b5f132cf5ccc6c6443b4822967b005",
+  "repairs": [
+    {
+      "name": "func_150ADE94",
+      "pc": "0x150ade94",
+      "table_offset": "0x1f3fb70",
+      "entry_rva": "0x2bfa3",
+      "body_rva": "0x2efe30",
+      "chain": [
+        [
+          "0x2bfa3",
+          "0x2efe30"
+        ]
+      ],
+      "body_prefix": "488b426041b90000008048214258488b42304c8b42584903",
+      "guest_size": 12,
+      "leaf_end": "0x2efe52",
+      "native_dispatch_tail": "0x664a0"
+    },
+    {
+      "name": "func_150ADF68",
+      "pc": "0x150adf68",
+      "table_offset": "0x1f3fc60",
+      "entry_rva": "0x61248",
+      "body_rva": "0x2f01c0",
+      "chain": [
+        [
+          "0x61248",
+          "0x2f01c0"
+        ]
+      ],
+      "body_prefix": "4c8b4a6033c04c334a584983f9010f92c04533c048894258",
+      "guest_size": 16,
+      "leaf_end": "0x2f01f6",
+      "native_dispatch_tail": "0x664a0"
+    }
+  ],
+  "changed_offsets": [
+    "0x1f3fb70",
+    "0x1f3fb71",
+    "0x1f3fb72",
+    "0x1f3fc60",
+    "0x1f3fc61",
+    "0x1f3fc62"
+  ],
+  "changed_bytes": 6,
+  "code_bytes_unchanged": true,
+  "leaf_body_extents_verified": true,
+  "backup": "%USERPROFILE%\\Downloads\\Proyecto CONKER XXL\\conker-bots\\conker-bots\\native-backups\\ConkerRecomp-v48-before-script-relations.exe"
+}

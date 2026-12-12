@@ -1,0 +1,10 @@
+{
+  "mod": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\cbfd-native-source\\mods\\numeric_options\\build\\conker_numeric_pilot.nrm",
+  "sha256": "5e11bfccf78662313b2053cb29a857deaff64899d77ab633f0c2ce91c0572493",
+  "config_source_sha256": "d2b0e3b2fa776831faeb63602f6d0716e70caa176a4de257caeeaf6ff6197909",
+  "menu_replacement": false,
+  "menu_in_companion": "conker_participant_vectors",
+  "participants": 16,
+  "raptor_goal": 40,
+  "runtime_verified": false
+}

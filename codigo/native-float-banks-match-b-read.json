@@ -1,0 +1,176 @@
+{
+  "pid": 19028,
+  "checked_regions": 151,
+  "found": [
+    {
+      "base": "0x22f0ad10000",
+      "allocation": "0x22f0ad10000",
+      "region_size": 536870912,
+      "output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-ram-19028.bin",
+      "participants": 1,
+      "humans": 1,
+      "resource": "0x0",
+      "paused_snapshot": true,
+      "mod_output": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-mod-ram-19028.bin",
+      "diagnostics": {
+        "magic": 1112424788,
+        "version": 1,
+        "frames": 11344,
+        "event_count": 1844,
+        "resource": 0,
+        "participants": 1,
+        "humans": 1,
+        "allocation": 2164543600,
+        "allocation_size": 1048576,
+        "allocation_ok": 1,
+        "last_owner": 352960432,
+        "last_hook": 352960432,
+        "depth": 0,
+        "overflow": 0,
+        "address": "0x81001880",
+        "canaries": [
+          "4d454d31",
+          "4d454d32"
+        ]
+      },
+      "raptor_cap": 16,
+      "mode_index": 2,
+      "multiplayer_flag": 0,
+      "score_option18": 40,
+      "score_option18_max": 40,
+      "native_vectors": {
+        "magic": 1447379766,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2148872288,
+        "participants": 16,
+        "initializations": 1,
+        "vm_stores": 75922,
+        "vm_reads": 185235,
+        "direct_stores": 120,
+        "direct_reads": 0,
+        "comparison_frames": 4834,
+        "mismatch_frames": 0,
+        "address": "0x81043540",
+        "low16_matches": {
+          "0x5c": false,
+          "0x11c": false
+        }
+      },
+      "native_rankings": {
+        "magic": 1380857396,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2148872432,
+        "participants": 1,
+        "initializations": 3,
+        "mirrors": 3,
+        "comparison_frames": 4834,
+        "mismatch_frames": 0,
+        "reserved": 0,
+        "address": "0x81043770"
+      },
+      "native_float_banks": {
+        "magic": 1179406132,
+        "version": 1,
+        "capacity": 64,
+        "resource": 2148872432,
+        "participants": 1,
+        "initializations": 3,
+        "direct_stores": 5880,
+        "direct_reads": 10986,
+        "comparison_frames": 4834,
+        "mismatch_frames": 0,
+        "address": "0x81044798"
+      },
+      "hook_calls": [
+        {
+          "pc": 352894740,
+          "entries": 4835,
+          "returns": 4835
+        },
+        {
+          "pc": 352957808,
+          "entries": 3,
+          "returns": 3
+        },
+        {
+          "pc": 352957868,
+          "entries": 6,
+          "returns": 6
+        },
+        {
+          "pc": 352958212,
+          "entries": 17,
+          "returns": 17
+        },
+        {
+          "pc": 352960064,
+          "entries": 14966,
+          "returns": 14966
+        },
+        {
+          "pc": 352960432,
+          "entries": 11506,
+          "returns": 11506
+        },
+        {
+          "pc": 352970304,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352973444,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352968188,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352977616,
+          "entries": 0,
+          "returns": 0
+        },
+        {
+          "pc": 352974872,
+          "entries": 0,
+          "returns": 0
+        }
+      ],
+      "last_match_motion": {
+        "magic": 1297045041,
+        "version": 1,
+        "matches": 2,
+        "active": 0,
+        "resource": 2148872288,
+        "participants": 16,
+        "humans": 1,
+        "samples": 2144,
+        "moved_mask": 65535,
+        "first_frame": 5149,
+        "last_frame": 7292,
+        "distinct_last_states": 16,
+        "bots_moved": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  ]
+}

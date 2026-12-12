@@ -1,0 +1,15 @@
+{
+  "dll": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-host-hooks\\conker_host_hooks.dll",
+  "sha256": "d87b21504522369ff5253e7fb518b8c42a1830ea04f5cf676a165ce85b23c6e7",
+  "exports": [
+    "conker_forward_object_begin",
+    "conker_forward_object_end",
+    "conker_forward_shadow_begin",
+    "conker_forward_shadow_end",
+    "conker_forward_aim",
+    "conker_bridge_status"
+  ],
+  "binding_proof": "native-hook-bindings.json",
+  "status": "Compiled, not runtime-validated",
+  "executable_bytes_changed": false
+}

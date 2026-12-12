@@ -1,0 +1,190 @@
+{
+  "source": "Read-only v54 snapshots30/100 seconds, unchanged positions",
+  "stalled": [
+    {
+      "i": 31,
+      "kind": 1,
+      "hp": 5,
+      "tag": 44,
+      "participant": 31,
+      "roster": 254,
+      "team": 0,
+      "position": [
+        2620.11572265625,
+        106.65625,
+        -716.3827514648438
+      ],
+      "floor": 106.65625,
+      "state": "0x801f7edc",
+      "held": 64,
+      "assigned_point": 4294967295,
+      "assigned_code": null,
+      "preferred": 63,
+      "action": 4,
+      "pickup_goal": 121,
+      "target": 57,
+      "candidates": [
+        [
+          52,
+          19434
+        ],
+        [
+          55,
+          19174
+        ],
+        [
+          53,
+          14426
+        ],
+        [
+          60,
+          13202
+        ],
+        [
+          57,
+          8928
+        ],
+        [
+          59,
+          8720
+        ]
+      ],
+      "relations": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "i": 39,
+      "kind": 1,
+      "hp": 5,
+      "tag": 52,
+      "participant": 39,
+      "roster": 254,
+      "team": 0,
+      "position": [
+        2573.015869140625,
+        71.0,
+        -741.11279296875
+      ],
+      "floor": 71.0,
+      "state": "0x801fbe5c",
+      "held": 64,
+      "assigned_point": 4294967295,
+      "assigned_code": null,
+      "preferred": 63,
+      "action": 4,
+      "pickup_goal": 121,
+      "target": 52,
+      "candidates": [
+        [
+          52,
+          19330
+        ],
+        [
+          55,
+          19178
+        ],
+        [
+          53,
+          14140
+        ],
+        [
+          60,
+          12850
+        ],
+        [
+          59,
+          8890
+        ],
+        [
+          57,
+          8578
+        ]
+      ],
+      "relations": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    },
+    {
+      "i": 47,
+      "kind": 1,
+      "hp": 5,
+      "tag": 60,
+      "participant": 47,
+      "roster": 254,
+      "team": 0,
+      "position": [
+        2528.658447265625,
+        71.109375,
+        -765.0277099609375
+      ],
+      "floor": 71.109375,
+      "state": "0x801ffddc",
+      "held": 64,
+      "assigned_point": 4294967295,
+      "assigned_code": null,
+      "preferred": 63,
+      "action": 4,
+      "pickup_goal": 121,
+      "target": 63,
+      "candidates": [
+        [
+          62,
+          19400
+        ],
+        [
+          52,
+          19238
+        ],
+        [
+          55,
+          19192
+        ],
+        [
+          53,
+          13866
+        ],
+        [
+          60,
+          12504
+        ],
+        [
+          59,
+          9064
+        ]
+      ],
+      "relations": [
+        "0x0",
+        "0x0",
+        "0x0",
+        "0x0"
+      ]
+    }
+  ],
+  "markers": [
+    37,
+    32,
+    118,
+    119,
+    120,
+    117,
+    121,
+    123
+  ],
+  "codes": [
+    65,
+    65,
+    63,
+    63,
+    65,
+    65,
+    63,
+    63
+  ]
+}

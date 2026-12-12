@@ -1,0 +1,14 @@
+{
+  "old_pool": "0x800cc2d0",
+  "new_pool": "0x80410000",
+  "capacity_changed": false,
+  "literal_groups": 774,
+  "kernel_groups": 2,
+  "relocation_instruction_patches": 1562,
+  "status": "unverified runtime rehearsal",
+  "requires_rdram_bytes": 8388608,
+  "remaining": [
+    "Computed-pointer and CFG completeness",
+    "Object reset, rendering, AI and match restarts"
+  ]
+}

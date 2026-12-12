@@ -1,0 +1,1270 @@
+{
+  "status": "Candidates only: identifiers and other constants must not be changed blindly",
+  "rom": "raptor16-capacity77-v1.z64",
+  "remaining": [
+    {
+      "pc": "0x15025d1c",
+      "word": "24060019",
+      "nearest_actor_reference_bytes": 36,
+      "context": [
+        "15025D0C AFA00024 sw        $zero, 0x24($sp)",
+        "15025D10 AFA0001C sw        $zero, 0x1c($sp)",
+        "15025D14 AFA00010 sw        $zero, 0x10($sp)",
+        "15025D18 3C05431C lui       $a1, 0x431c",
+        "15025D1C 24060019 addiu     $a2, $zero, 0x19",
+        "15025D20 0D414BE7 jal       0x15052f9c",
+        "15025D24 24070004 addiu     $a3, $zero, 4",
+        "15025D28 10000222 b         0x150265b4",
+        "15025D2C 24020001 addiu     $v0, $zero, 1"
+      ]
+    },
+    {
+      "pc": "0x150361a8",
+      "word": "24160019",
+      "nearest_actor_reference_bytes": 24,
+      "context": [
+        "15036198 00008825 move      $s1, $zero",
+        "1503619C 3C0142FE lui       $at, 0x42fe",
+        "150361A0 31F80001 andi      $t8, $t7, 1",
+        "150361A4 17000048 bnez      $t8, 0x150362c8",
+        "150361A8 24160019 addiu     $s6, $zero, 0x19",
+        "150361AC 4481F000 mtc1      $at, $f30",
+        "150361B0 3C014316 lui       $at, 0x4316",
+        "150361B4 4481E000 mtc1      $at, $f28",
+        "150361B8 3C0142C8 lui       $at, 0x42c8"
+      ]
+    },
+    {
+      "pc": "0x1503715c",
+      "word": "24100019",
+      "nearest_actor_reference_bytes": 472,
+      "context": [
+        "1503714C 2411001A addiu     $s1, $zero, 0x1a",
+        "15037150 100000FC b         0x15037544",
+        "15037154 90423FFA lbu       $v0, 0x3ffa($v0)",
+        "15037158 3C02800C lui       $v0, 0x800c",
+        "1503715C 24100019 addiu     $s0, $zero, 0x19",
+        "15037160 24110018 addiu     $s1, $zero, 0x18",
+        "15037164 100000F7 b         0x15037544",
+        "15037168 90423FFA lbu       $v0, 0x3ffa($v0)",
+        "1503716C 3C02800C lui       $v0, 0x800c"
+      ]
+    },
+    {
+      "pc": "0x15038244",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 108,
+      "context": [
+        "15038234 91390065 lbu       $t9, 0x65($t1)",
+        "15038238 24680001 addiu     $t0, $v1, 1",
+        "1503823C 8FAE0058 lw        $t6, 0x58($sp)",
+        "15038240 5119006A beql      $t0, $t9, 0x150383ec",
+        "15038244 24010019 addiu     $at, $zero, 0x19",
+        "15038248 15C00003 bnez      $t6, 0x15038258",
+        "1503824C 8FAF0054 lw        $t7, 0x54($sp)",
+        "15038250 51A40066 beql      $t5, $a0, 0x150383ec",
+        "15038254 24010019 addiu     $at, $zero, 0x19"
+      ]
+    },
+    {
+      "pc": "0x15038254",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 124,
+      "context": [
+        "15038244 24010019 addiu     $at, $zero, 0x19",
+        "15038248 15C00003 bnez      $t6, 0x15038258",
+        "1503824C 8FAF0054 lw        $t7, 0x54($sp)",
+        "15038250 51A40066 beql      $t5, $a0, 0x150383ec",
+        "15038254 24010019 addiu     $at, $zero, 0x19",
+        "15038258 11E40063 beq       $t7, $a0, 0x150383e8",
+        "1503825C 8FB800A0 lw        $t8, 0xa0($sp)",
+        "15038260 57000007 bnel      $t8, $zero, 0x15038280",
+        "15038264 920F0127 lbu       $t7, 0x127($s0)"
+      ]
+    },
+    {
+      "pc": "0x15038284",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 172,
+      "context": [
+        "15038274 55C10005 bnel      $t6, $at, 0x1503828c",
+        "15038278 953802F8 lhu       $t8, 0x2f8($t1)",
+        "1503827C 920F0127 lbu       $t7, 0x127($s0)",
+        "15038280 514F005A beql      $t2, $t7, 0x150383ec",
+        "15038284 24010019 addiu     $at, $zero, 0x19",
+        "15038288 953802F8 lhu       $t8, 0x2f8($t1)",
+        "1503828C 24010005 addiu     $at, $zero, 5",
+        "15038290 33190007 andi      $t9, $t8, 7",
+        "15038294 57210005 bnel      $t9, $at, 0x150382ac"
+      ]
+    },
+    {
+      "pc": "0x150382a4",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 204,
+      "context": [
+        "15038294 57210005 bnel      $t9, $at, 0x150382ac",
+        "15038298 C5260014 lwc1      $f6, 0x14($t1)",
+        "1503829C 920E0127 lbu       $t6, 0x127($s0)",
+        "150382A0 554E0052 bnel      $t2, $t6, 0x150383ec",
+        "150382A4 24010019 addiu     $at, $zero, 0x19",
+        "150382A8 C5260014 lwc1      $f6, 0x14($t1)",
+        "150382AC C6080014 lwc1      $f8, 0x14($s0)",
+        "150382B0 C52A001C lwc1      $f10, 0x1c($t1)",
+        "150382B4 C612001C lwc1      $f18, 0x1c($s0)"
+      ]
+    },
+    {
+      "pc": "0x15038330",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 252,
+      "context": [
+        "15038320 00000000 nop       ",
+        "15038324 45030004 bc1tl     0x15038338",
+        "15038328 861801A4 lh        $t8, 0x1a4($s0)",
+        "1503832C 5584002F bnel      $t4, $a0, 0x150383ec",
+        "15038330 24010019 addiu     $at, $zero, 0x19",
+        "15038334 861801A4 lh        $t8, 0x1a4($s0)",
+        "15038338 861901AA lh        $t9, 0x1aa($s0)",
+        "1503833C 860E01A8 lh        $t6, 0x1a8($s0)",
+        "15038340 44989000 mtc1      $t8, $f18"
+      ]
+    },
+    {
+      "pc": "0x150383e8",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 68,
+      "context": [
+        "150383D8 E56E0000 swc1      $f14, ($t3)",
+        "150383DC 92190004 lbu       $t9, 4($s0)",
+        "150383E0 0060F825 move      $ra, $v1",
+        "150383E4 11990004 beq       $t4, $t9, 0x150383f8",
+        "150383E8 24010019 addiu     $at, $zero, 0x19",
+        "150383EC 01001825 move      $v1, $t0",
+        "150383F0 1501FF7D bne       $t0, $at, 0x150381e8",
+        "150383F4 2610032C addiu     $s0, $s0, 0x32c",
+        "150383F8 2401FFFF addiu     $at, $zero, -1"
+      ]
+    },
+    {
+      "pc": "0x1503f98c",
+      "word": "28810019",
+      "nearest_actor_reference_bytes": 20,
+      "context": [
+        "1503F97C 90A20000 lbu       $v0, ($a1)",
+        "1503F980 3C070080 lui       $a3, 0x80",
+        "1503F984 2406032C addiu     $a2, $zero, 0x32c",
+        "1503F988 24440001 addiu     $a0, $v0, 1",
+        "1503F98C 28810019 slti      $at, $a0, 0x19",
+        "1503F990 14200002 bnez      $at, 0x1503f99c",
+        "1503F994 3C03800D lui       $v1, 0x800d",
+        "1503F998 00002025 move      $a0, $zero",
+        "1503F99C 10820011 beq       $a0, $v0, 0x1503f9e4"
+      ]
+    },
+    {
+      "pc": "0x1503f9cc",
+      "word": "28810019",
+      "nearest_actor_reference_bytes": 44,
+      "context": [
+        "1503F9BC 24840001 addiu     $a0, $a0, 1",
+        "1503F9C0 03E00008 jr        $ra",
+        "1503F9C4 A0A40000 sb        $a0, ($a1)",
+        "1503F9C8 24840001 addiu     $a0, $a0, 1",
+        "1503F9CC 28810019 slti      $at, $a0, 0x19",
+        "1503F9D0 14200002 bnez      $at, 0x1503f9dc",
+        "1503F9D4 00000000 nop       ",
+        "1503F9D8 00002025 move      $a0, $zero",
+        "1503F9DC 1482FFF1 bne       $a0, $v0, 0x1503f9a4"
+      ]
+    },
+    {
+      "pc": "0x1505457c",
+      "word": "2b210019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "1505456C 92030108 lbu       $v1, 0x108($s0)",
+        "15054570 3C09800D lui       $t1, 0x800d",
+        "15054574 2529C2D0 addiu     $t1, $t1, -0x3d30 ; reference 800CC2D0 actor_array",
+        "15054578 3079007F andi      $t9, $v1, 0x7f",
+        "1505457C 2B210019 slti      $at, $t9, 0x19",
+        "15054580 10200013 beqz      $at, 0x150545d0",
+        "15054584 00194080 sll       $t0, $t9, 2",
+        "15054588 01194023 subu      $t0, $t0, $t9",
+        "1505458C 00084080 sll       $t0, $t0, 2"
+      ]
+    },
+    {
+      "pc": "0x15057454",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 120,
+      "context": [
+        "15057444 24A50001 addiu     $a1, $a1, 1",
+        "15057448 24A70001 addiu     $a3, $a1, 1",
+        "1505744C 46001406 mov.s     $f16, $f2",
+        "15057450 24A50001 addiu     $a1, $a1, 1",
+        "15057454 24010019 addiu     $at, $zero, 0x19",
+        "15057458 14A1FFBB bne       $a1, $at, 0x15057348",
+        "1505745C 2484032C addiu     $a0, $a0, 0x32c",
+        "15057460 10E0002E beqz      $a3, 0x1505751c",
+        "15057464 00002025 move      $a0, $zero"
+      ]
+    },
+    {
+      "pc": "0x1505b12c",
+      "word": "24040019",
+      "nearest_actor_reference_bytes": 108,
+      "context": [
+        "1505B11C 44807000 mtc1      $zero, $f14",
+        "1505B120 93A8004B lbu       $t0, 0x4b($sp)",
+        "1505B124 29E10004 slti      $at, $t7, 4",
+        "1505B128 10200004 beqz      $at, 0x1505b13c",
+        "1505B12C 24040019 addiu     $a0, $zero, 0x19",
+        "1505B130 8E19031C lw        $t9, 0x31c($s0)",
+        "1505B134 24180001 addiu     $t8, $zero, 1",
+        "1505B138 A3380057 sb        $t8, 0x57($t9)",
+        "1505B13C 15000005 bnez      $t0, 0x1505b154"
+      ]
+    },
+    {
+      "pc": "0x1505d250",
+      "word": "24090019",
+      "nearest_actor_reference_bytes": 12,
+      "context": [
+        "1505D240 3C01800D lui       $at, 0x800d",
+        "1505D244 A4281292 sh        $t0, 0x1292($at) ; reference 800D1292 actor_array_field",
+        "1505D248 8FAA003C lw        $t2, 0x3c($sp)",
+        "1505D24C 3C01800C lui       $at, 0x800c",
+        "1505D250 24090019 addiu     $t1, $zero, 0x19",
+        "1505D254 A0293E78 sb        $t1, 0x3e78($at)",
+        "1505D258 3C01800D lui       $at, 0x800d",
+        "1505D25C AC2A1510 sw        $t2, 0x1510($at) ; reference 800D1510 actor_array_field",
+        "1505D260 3C0142C8 lui       $at, 0x42c8"
+      ]
+    },
+    {
+      "pc": "0x1505d294",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 4,
+      "context": [
+        "1505D284 E4201368 swc1      $f0, 0x1368($at) ; reference 800D1368 actor_array_field",
+        "1505D288 3C01800D lui       $at, 0x800d",
+        "1505D28C 3C04800D lui       $a0, 0x800d",
+        "1505D290 2484121C addiu     $a0, $a0, 0x121c ; reference 800D121C actor_array_field",
+        "1505D294 24050019 addiu     $a1, $zero, 0x19",
+        "1505D298 0D4171F6 jal       0x1505c7d8",
+        "1505D29C E420136C swc1      $f0, 0x136c($at) ; reference 800D136C actor_array_field",
+        "1505D2A0 8FAE0018 lw        $t6, 0x18($sp)",
+        "1505D2A4 3C01800C lui       $at, 0x800c"
+      ]
+    },
+    {
+      "pc": "0x1505d754",
+      "word": "24150019",
+      "nearest_actor_reference_bytes": 48,
+      "context": [
+        "1505D744 3C01800D lui       $at, 0x800d",
+        "1505D748 A020C26D sb        $zero, -0x3d93($at)",
+        "1505D74C 8E4E0000 lw        $t6, ($s2)",
+        "1505D750 00137880 sll       $t7, $s3, 2",
+        "1505D754 24150019 addiu     $s5, $zero, 0x19",
+        "1505D758 168E0011 bne       $s4, $t6, 0x1505d7a0",
+        "1505D75C 01F37823 subu      $t7, $t7, $s3",
+        "1505D760 000F7880 sll       $t7, $t7, 2",
+        "1505D764 01F37821 addu      $t7, $t7, $s3"
+      ]
+    },
+    {
+      "pc": "0x1505dd58",
+      "word": "2b010019",
+      "nearest_actor_reference_bytes": 184,
+      "context": [
+        "1505DD48 4600A586 mov.s     $f22, $f20",
+        "1505DD4C A5EE0000 sh        $t6, ($t7)",
+        "1505DD50 26310001 addiu     $s1, $s1, 1",
+        "1505DD54 323800FF andi      $t8, $s1, 0xff",
+        "1505DD58 2B010019 slti      $at, $t8, 0x19",
+        "1505DD5C 1420FF84 bnez      $at, 0x1505db70",
+        "1505DD60 03008825 move      $s1, $t8",
+        "1505DD64 03C01025 move      $v0, $fp",
+        "1505DD68 8FBF008C lw        $ra, 0x8c($sp)"
+      ]
+    },
+    {
+      "pc": "0x15061a70",
+      "word": "2a810019",
+      "nearest_actor_reference_bytes": 44,
+      "context": [
+        "15061A60 26940001 addiu     $s4, $s4, 1",
+        "15061A64 A1D40000 sb        $s4, ($t6)",
+        "15061A68 26D60001 addiu     $s6, $s6, 1",
+        "15061A6C 26940001 addiu     $s4, $s4, 1",
+        "15061A70 2A810019 slti      $at, $s4, 0x19",
+        "15061A74 1420FFDB bnez      $at, 0x150619e4",
+        "15061A78 2610032C addiu     $s0, $s0, 0x32c",
+        "15061A7C 52C0002A beql      $s6, $zero, 0x15061b28",
+        "15061A80 8FBF0034 lw        $ra, 0x34($sp)"
+      ]
+    },
+    {
+      "pc": "0x15062a04",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 28,
+      "context": [
+        "150629F4 8FA90024 lw        $t1, 0x24($sp)",
+        "150629F8 8FAA0020 lw        $t2, 0x20($sp)",
+        "150629FC 00002025 move      $a0, $zero",
+        "15062A00 2408032C addiu     $t0, $zero, 0x32c",
+        "15062A04 24050019 addiu     $a1, $zero, 0x19",
+        "15062A08 50870014 beql      $a0, $a3, 0x15062a5c",
+        "15062A0C 24840001 addiu     $a0, $a0, 1",
+        "15062A10 50860012 beql      $a0, $a2, 0x15062a5c",
+        "15062A14 24840001 addiu     $a0, $a0, 1"
+      ]
+    },
+    {
+      "pc": "0x15062e9c",
+      "word": "24150019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "15062E8C 3C16800C lui       $s6, 0x800c",
+        "15062E90 26D65338 addiu     $s6, $s6, 0x5338",
+        "15062E94 2610C2D0 addiu     $s0, $s0, -0x3d30 ; reference 800CC2D0 actor_array",
+        "15062E98 2417000C addiu     $s7, $zero, 0xc",
+        "15062E9C 24150019 addiu     $s5, $zero, 0x19",
+        "15062EA0 8FB40070 lw        $s4, 0x70($sp)",
+        "15062EA4 8FB30078 lw        $s3, 0x78($sp)",
+        "15062EA8 8FB20074 lw        $s2, 0x74($sp)",
+        "15062EAC 8E0A0000 lw        $t2, ($s0) ; reference 800D0000 actor_array_field"
+      ]
+    },
+    {
+      "pc": "0x15063994",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 608,
+      "context": [
+        "15063984 00002825 move      $a1, $zero",
+        "15063988 8E02031C lw        $v0, 0x31c($s0)",
+        "1506398C A04001B4 sb        $zero, 0x1b4($v0)",
+        "15063990 26310001 addiu     $s1, $s1, 1",
+        "15063994 24010019 addiu     $at, $zero, 0x19",
+        "15063998 1621FF62 bne       $s1, $at, 0x15063724",
+        "1506399C 2610032C addiu     $s0, $s0, 0x32c",
+        "150639A0 8FBF002C lw        $ra, 0x2c($sp)",
+        "150639A4 8FB0001C lw        $s0, 0x1c($sp)"
+      ]
+    },
+    {
+      "pc": "0x1506c500",
+      "word": "2f210019",
+      "nearest_actor_reference_bytes": 20,
+      "context": [
+        "1506C4F0 004FC023 subu      $t8, $v0, $t7",
+        "1506C4F4 2401032C addiu     $at, $zero, 0x32c",
+        "1506C4F8 0301001A div       $zero, $t8, $at",
+        "1506C4FC 0000C812 mflo      $t9",
+        "1506C500 2F210019 sltiu     $at, $t9, 0x19",
+        "1506C504 8FA300EC lw        $v1, 0xec($sp)",
+        "1506C508 14200009 bnez      $at, 0x1506c530",
+        "1506C50C 00408025 move      $s0, $v0",
+        "1506C510 18600007 blez      $v1, 0x1506c530"
+      ]
+    },
+    {
+      "pc": "0x15070afc",
+      "word": "240a0019",
+      "nearest_actor_reference_bytes": 352,
+      "context": [
+        "15070AEC A3B8006C sb        $t8, 0x6c($sp)",
+        "15070AF0 A3B9006D sb        $t9, 0x6d($sp)",
+        "15070AF4 A3A8006E sb        $t0, 0x6e($sp)",
+        "15070AF8 A3A9006F sb        $t1, 0x6f($sp)",
+        "15070AFC 240A0019 addiu     $t2, $zero, 0x19",
+        "15070B00 240B000A addiu     $t3, $zero, 0xa",
+        "15070B04 240C000C addiu     $t4, $zero, 0xc",
+        "15070B08 240D0015 addiu     $t5, $zero, 0x15",
+        "15070B0C 240E0050 addiu     $t6, $zero, 0x50"
+      ]
+    },
+    {
+      "pc": "0x15070b7c",
+      "word": "24090019",
+      "nearest_actor_reference_bytes": 224,
+      "context": [
+        "15070B6C 240F000F addiu     $t7, $zero, 0xf",
+        "15070B70 24180050 addiu     $t8, $zero, 0x50",
+        "15070B74 24190050 addiu     $t9, $zero, 0x50",
+        "15070B78 2408000A addiu     $t0, $zero, 0xa",
+        "15070B7C 24090019 addiu     $t1, $zero, 0x19",
+        "15070B80 E7A00030 swc1      $f0, 0x30($sp)",
+        "15070B84 E7A20034 swc1      $f2, 0x34($sp)",
+        "15070B88 E7AC0038 swc1      $f12, 0x38($sp)",
+        "15070B8C E7A0003C swc1      $f0, 0x3c($sp)"
+      ]
+    },
+    {
+      "pc": "0x15071c54",
+      "word": "24180019",
+      "nearest_actor_reference_bytes": 428,
+      "context": [
+        "15071C44 240EFFC0 addiu     $t6, $zero, -0x40",
+        "15071C48 240F003C addiu     $t7, $zero, 0x3c",
+        "15071C4C AD0C0004 sw        $t4, 4($t0)",
+        "15071C50 8D210008 lw        $at, 8($t1)",
+        "15071C54 24180019 addiu     $t8, $zero, 0x19",
+        "15071C58 24190014 addiu     $t9, $zero, 0x14",
+        "15071C5C AD010008 sw        $at, 8($t0)",
+        "15071C60 3C01800A lui       $at, 0x800a",
+        "15071C64 C4249F34 lwc1      $f4, -0x60cc($at)"
+      ]
+    },
+    {
+      "pc": "0x15072014",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "15072004 3C03800D lui       $v1, 0x800d",
+        "15072008 2406FFFF addiu     $a2, $zero, -1",
+        "1507200C 2463C2D0 addiu     $v1, $v1, -0x3d30 ; reference 800CC2D0 actor_array",
+        "15072010 00001025 move      $v0, $zero",
+        "15072014 24050019 addiu     $a1, $zero, 0x19",
+        "15072018 24840001 addiu     $a0, $a0, 1",
+        "1507201C 906F0065 lbu       $t7, 0x65($v1) ; reference 800D0065 actor_array_field",
+        "15072020 548F0004 bnel      $a0, $t7, 0x15072034",
+        "15072024 24420001 addiu     $v0, $v0, 1"
+      ]
+    },
+    {
+      "pc": "0x150729a0",
+      "word": "240e0019",
+      "nearest_actor_reference_bytes": 336,
+      "context": [
+        "15072990 0D417994 jal       0x1505e650",
+        "15072994 AFA00018 sw        $zero, 0x18($sp)",
+        "15072998 3C0F800D lui       $t7, 0x800d",
+        "1507299C 8DEF154C lw        $t7, 0x154c($t7)",
+        "150729A0 240E0019 addiu     $t6, $zero, 0x19",
+        "150729A4 A1EE0089 sb        $t6, 0x89($t7) ; reference 800D0089 actor_array_field",
+        "150729A8 8FBF0024 lw        $ra, 0x24($sp)",
+        "150729AC 03E00008 jr        $ra",
+        "150729B0 27BD0028 addiu     $sp, $sp, 0x28"
+      ]
+    },
+    {
+      "pc": "0x15074d40",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 224,
+      "context": [
+        "15074D30 0D40CD72 jal       0x150335c8",
+        "15074D34 AFA00014 sw        $zero, 0x14($sp)",
+        "15074D38 A20001CA sb        $zero, 0x1ca($s0)",
+        "15074D3C 8FB9003C lw        $t9, 0x3c($sp)",
+        "15074D40 24010019 addiu     $at, $zero, 0x19",
+        "15074D44 8F280000 lw        $t0, ($t9)",
+        "15074D48 55010024 bnel      $t0, $at, 0x15074ddc",
+        "15074D4C 8FBF0034 lw        $ra, 0x34($sp)",
+        "15074D50 C60C0020 lwc1      $f12, 0x20($s0)"
+      ]
+    },
+    {
+      "pc": "0x1507696c",
+      "word": "24160019",
+      "nearest_actor_reference_bytes": 56,
+      "context": [
+        "1507695C 4481C000 mtc1      $at, $f24",
+        "15076960 26B51891 addiu     $s5, $s5, 0x1891",
+        "15076964 26F71C90 addiu     $s7, $s7, 0x1c90",
+        "15076968 00009825 move      $s3, $zero",
+        "1507696C 24160019 addiu     $s6, $zero, 0x19",
+        "15076970 468025A0 cvt.s.w   $f22, $f4",
+        "15076974 8E2A0000 lw        $t2, ($s1)",
+        "15076978 51400043 beql      $t2, $zero, 0x15076a88",
+        "1507697C 26730001 addiu     $s3, $s3, 1"
+      ]
+    },
+    {
+      "pc": "0x15076bd4",
+      "word": "24030019",
+      "nearest_actor_reference_bytes": 40,
+      "context": [
+        "15076BC4 00001812 mflo      $v1",
+        "15076BC8 3C04800D lui       $a0, 0x800d",
+        "15076BCC 13200002 beqz      $t9, 0x15076bd8",
+        "15076BD0 3C09800D lui       $t1, 0x800d",
+        "15076BD4 24030019 addiu     $v1, $zero, 0x19",
+        "15076BD8 10600024 beqz      $v1, 0x15076c6c",
+        "15076BDC 00034080 sll       $t0, $v1, 2",
+        "15076BE0 01034023 subu      $t0, $t0, $v1",
+        "15076BE4 00084080 sll       $t0, $t0, 2"
+      ]
+    },
+    {
+      "pc": "0x15077ca8",
+      "word": "241e0019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "15077C98 26D61891 addiu     $s6, $s6, 0x1891",
+        "15077C9C 26F71893 addiu     $s7, $s7, 0x1893",
+        "15077CA0 2610C2D0 addiu     $s0, $s0, -0x3d30 ; reference 800CC2D0 actor_array",
+        "15077CA4 00008825 move      $s1, $zero",
+        "15077CA8 241E0019 addiu     $fp, $zero, 0x19",
+        "15077CAC 241300FF addiu     $s3, $zero, 0xff",
+        "15077CB0 A1C00222 sb        $zero, 0x222($t6)",
+        "15077CB4 8E030000 lw        $v1, ($s0) ; reference 800D0000 actor_array_field",
+        "15077CB8 5060002A beql      $v1, $zero, 0x15077d64"
+      ]
+    },
+    {
+      "pc": "0x150780c0",
+      "word": "24140019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "150780B0 26523E78 addiu     $s2, $s2, 0x3e78",
+        "150780B4 2673154C addiu     $s3, $s3, 0x154c",
+        "150780B8 2631C2D0 addiu     $s1, $s1, -0x3d30 ; reference 800CC2D0 actor_array",
+        "150780BC 00008025 move      $s0, $zero",
+        "150780C0 24140019 addiu     $s4, $zero, 0x19",
+        "150780C4 46802520 cvt.s.w   $f20, $f4",
+        "150780C8 8E380000 lw        $t8, ($s1) ; reference 800D0000 actor_array_field",
+        "150780CC 53000010 beql      $t8, $zero, 0x15078110",
+        "150780D0 26100001 addiu     $s0, $s0, 1"
+      ]
+    },
+    {
+      "pc": "0x1507a348",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 56,
+      "context": [
+        "1507A338 24420001 addiu     $v0, $v0, 1",
+        "1507A33C A3220000 sb        $v0, ($t9)",
+        "1507A340 24840001 addiu     $a0, $a0, 1",
+        "1507A344 24420001 addiu     $v0, $v0, 1",
+        "1507A348 28410019 slti      $at, $v0, 0x19",
+        "1507A34C 1420FFF3 bnez      $at, 0x1507a31c",
+        "1507A350 2463032C addiu     $v1, $v1, 0x32c",
+        "1507A354 50800014 beql      $a0, $zero, 0x1507a3a8",
+        "1507A358 8FBF0014 lw        $ra, 0x14($sp)"
+      ]
+    },
+    {
+      "pc": "0x15081758",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 100,
+      "context": [
+        "15081748 240CFFFF addiu     $t4, $zero, -1",
+        "1508174C AE610034 sw        $at, 0x34($s3)",
+        "15081750 8F210000 lw        $at, ($t9)",
+        "15081754 03C02025 move      $a0, $fp",
+        "15081758 24050019 addiu     $a1, $zero, 0x19",
+        "1508175C AE610038 sw        $at, 0x38($s3)",
+        "15081760 8F290004 lw        $t1, 4($t9)",
+        "15081764 AE69003C sw        $t1, 0x3c($s3)",
+        "15081768 8F210008 lw        $at, 8($t9)"
+      ]
+    },
+    {
+      "pc": "0x150817f0",
+      "word": "2a010019",
+      "nearest_actor_reference_bytes": 52,
+      "context": [
+        "150817E0 262F0001 addiu     $t7, $s1, 1",
+        "150817E4 10400002 beqz      $v0, 0x150817f0",
+        "150817E8 03C27021 addu      $t6, $fp, $v0",
+        "150817EC A1CFFFFF sb        $t7, -1($t6)",
+        "150817F0 2A010019 slti      $at, $s0, 0x19",
+        "150817F4 02008825 move      $s1, $s0",
+        "150817F8 1420FFF2 bnez      $at, 0x150817c4",
+        "150817FC 2652032C addiu     $s2, $s2, 0x32c",
+        "15081800 8FB8014C lw        $t8, 0x14c($sp)"
+      ]
+    },
+    {
+      "pc": "0x15081b5c",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 520,
+      "context": [
+        "15081B4C C7A80114 lwc1      $f8, 0x114($sp)",
+        "15081B50 4614403C c.lt.s    $f8, $f20",
+        "15081B54 00000000 nop       ",
+        "15081B58 45020021 bc1fl     0x15081be0",
+        "15081B5C 24010019 addiu     $at, $zero, 0x19",
+        "15081B60 C6600004 lwc1      $f0, 4($s3)",
+        "15081B64 03D14821 addu      $t1, $fp, $s1",
+        "15081B68 4600B032 c.eq.s    $f22, $f0",
+        "15081B6C 00000000 nop       "
+      ]
+    },
+    {
+      "pc": "0x15081b84",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 560,
+      "context": [
+        "15081B74 912B0000 lbu       $t3, ($t1)",
+        "15081B78 4600403C c.lt.s    $f8, $f0",
+        "15081B7C 00000000 nop       ",
+        "15081B80 45020017 bc1fl     0x15081be0",
+        "15081B84 24010019 addiu     $at, $zero, 0x19",
+        "15081B88 912B0000 lbu       $t3, ($t1)",
+        "15081B8C C7AA0114 lwc1      $f10, 0x114($sp)",
+        "15081B90 52CB0013 beql      $s6, $t3, 0x15081be0",
+        "15081B94 24010019 addiu     $at, $zero, 0x19"
+      ]
+    },
+    {
+      "pc": "0x15081b94",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 576,
+      "context": [
+        "15081B84 24010019 addiu     $at, $zero, 0x19",
+        "15081B88 912B0000 lbu       $t3, ($t1)",
+        "15081B8C C7AA0114 lwc1      $f10, 0x114($sp)",
+        "15081B90 52CB0013 beql      $s6, $t3, 0x15081be0",
+        "15081B94 24010019 addiu     $at, $zero, 0x19",
+        "15081B98 E66A0004 swc1      $f10, 4($s3)",
+        "15081B9C AE720000 sw        $s2, ($s3)",
+        "15081BA0 8E810000 lw        $at, ($s4)",
+        "15081BA4 240E0002 addiu     $t6, $zero, 2"
+      ]
+    },
+    {
+      "pc": "0x15081bdc",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 648,
+      "context": [
+        "15081BCC AE6F0024 sw        $t7, 0x24($s3)",
+        "15081BD0 8EA10008 lw        $at, 8($s5)",
+        "15081BD4 A26E0059 sb        $t6, 0x59($s3)",
+        "15081BD8 AE610028 sw        $at, 0x28($s3)",
+        "15081BDC 24010019 addiu     $at, $zero, 0x19",
+        "15081BE0 1601FF48 bne       $s0, $at, 0x15081904",
+        "15081BE4 02008825 move      $s1, $s0",
+        "15081BE8 8FBF007C lw        $ra, 0x7c($sp)",
+        "15081BEC D7B40048 ldc1      $f20, 0x48($sp)"
+      ]
+    },
+    {
+      "pc": "0x150847d0",
+      "word": "29a10019",
+      "nearest_actor_reference_bytes": 468,
+      "context": [
+        "150847C0 00008825 move      $s1, $zero",
+        "150847C4 14CCFFDA bne       $a2, $t4, 0x15084730",
+        "150847C8 24A50002 addiu     $a1, $a1, 2",
+        "150847CC 25AD0001 addiu     $t5, $t5, 1",
+        "150847D0 29A10019 slti      $at, $t5, 0x19",
+        "150847D4 1420FF9D bnez      $at, 0x1508464c",
+        "150847D8 00000000 nop       ",
+        "150847DC 11600031 beqz      $t3, 0x150848a4",
+        "150847E0 02D5C021 addu      $t8, $s6, $s5"
+      ]
+    },
+    {
+      "pc": "0x15085b88",
+      "word": "24060019",
+      "nearest_actor_reference_bytes": 132,
+      "context": [
+        "15085B78 00803825 move      $a3, $a0",
+        "15085B7C 00002025 move      $a0, $zero",
+        "15085B80 24050002 addiu     $a1, $zero, 2",
+        "15085B84 0D40AD72 jal       0x1502b5c8",
+        "15085B88 24060019 addiu     $a2, $zero, 0x19",
+        "15085B8C 14400007 bnez      $v0, 0x15085bac",
+        "15085B90 3C018008 lui       $at, 0x8008",
+        "15085B94 A4207290 sh        $zero, 0x7290($at)",
+        "15085B98 3C018008 lui       $at, 0x8008"
+      ]
+    },
+    {
+      "pc": "0x1508e18c",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "1508E17C 8D8C23B0 lw        $t4, 0x23b0($t4)",
+        "1508E180 3C0E800D lui       $t6, 0x800d",
+        "1508E184 25CEC2D0 addiu     $t6, $t6, -0x3d30 ; reference 800CC2D0 actor_array",
+        "1508E188 8D820010 lw        $v0, 0x10($t4) ; reference 800D0010 actor_array_field",
+        "1508E18C 28410019 slti      $at, $v0, 0x19",
+        "1508E190 10200022 beqz      $at, 0x1508e21c",
+        "1508E194 00026880 sll       $t5, $v0, 2",
+        "1508E198 01A26823 subu      $t5, $t5, $v0",
+        "1508E19C 000D6880 sll       $t5, $t5, 2"
+      ]
+    },
+    {
+      "pc": "0x15093784",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 644,
+      "context": [
+        "15093774 AC580000 sw        $t8, ($v0)",
+        "15093778 AC4E0004 sw        $t6, 4($v0)",
+        "1509377C 26100008 addiu     $s0, $s0, 8",
+        "15093780 26310001 addiu     $s1, $s1, 1",
+        "15093784 24010019 addiu     $at, $zero, 0x19",
+        "15093788 1621FF5E bne       $s1, $at, 0x15093504",
+        "1509378C 2652032C addiu     $s2, $s2, 0x32c",
+        "15093790 3C198009 lui       $t9, 0x8009",
+        "15093794 8339FD90 lb        $t9, -0x270($t9) ; reference 8008FD90 human_count"
+      ]
+    },
+    {
+      "pc": "0x1509dbf8",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 624,
+      "context": [
+        "1509DBE8 24010005 addiu     $at, $zero, 5",
+        "1509DBEC 10C10030 beq       $a2, $at, 0x1509dcb0",
+        "1509DBF0 24010006 addiu     $at, $zero, 6",
+        "1509DBF4 10C1002E beq       $a2, $at, 0x1509dcb0",
+        "1509DBF8 24010019 addiu     $at, $zero, 0x19",
+        "1509DBFC 14C1003F bne       $a2, $at, 0x1509dcfc",
+        "1509DC00 8FAE0044 lw        $t6, 0x44($sp)",
+        "1509DC04 15C2003D bne       $t6, $v0, 0x1509dcfc",
+        "1509DC08 00004025 move      $t0, $zero"
+      ]
+    },
+    {
+      "pc": "0x1509ee58",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 68,
+      "context": [
+        "1509EE48 8FA60040 lw        $a2, 0x40($sp)",
+        "1509EE4C 10000063 b         0x1509efdc",
+        "1509EE50 24020001 addiu     $v0, $zero, 1",
+        "1509EE54 26100001 addiu     $s0, $s0, 1",
+        "1509EE58 24010019 addiu     $at, $zero, 0x19",
+        "1509EE5C 1601FFEF bne       $s0, $at, 0x1509ee1c",
+        "1509EE60 2463032C addiu     $v1, $v1, 0x32c",
+        "1509EE64 1000005D b         0x1509efdc",
+        "1509EE68 00001025 move      $v0, $zero"
+      ]
+    },
+    {
+      "pc": "0x150a06d0",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 88,
+      "context": [
+        "150A06C0 01801025 move      $v0, $t4",
+        "150A06C4 100000BB b         0x150a09b4",
+        "150A06C8 9202003B lbu       $v0, 0x3b($s0)",
+        "150A06CC 24840001 addiu     $a0, $a0, 1",
+        "150A06D0 24010019 addiu     $at, $zero, 0x19",
+        "150A06D4 1481FFEA bne       $a0, $at, 0x150a0680",
+        "150A06D8 2610032C addiu     $s0, $s0, 0x32c",
+        "150A06DC 100000B5 b         0x150a09b4",
+        "150A06E0 00001025 move      $v0, $zero"
+      ]
+    },
+    {
+      "pc": "0x150a0e14",
+      "word": "24150019",
+      "nearest_actor_reference_bytes": 32,
+      "context": [
+        "150A0E04 4480B000 mtc1      $zero, $f22",
+        "150A0E08 26733098 addiu     $s3, $s3, 0x3098",
+        "150A0E0C 241E0006 addiu     $fp, $zero, 6",
+        "150A0E10 24160001 addiu     $s6, $zero, 1",
+        "150A0E14 24150019 addiu     $s5, $zero, 0x19",
+        "150A0E18 8E6E0000 lw        $t6, ($s3) ; reference 800D0000 actor_array_field",
+        "150A0E1C 01D48021 addu      $s0, $t6, $s4",
+        "150A0E20 920F0014 lbu       $t7, 0x14($s0)",
+        "150A0E24 55E00072 bnel      $t7, $zero, 0x150a0ff0"
+      ]
+    },
+    {
+      "pc": "0x150b1a0c",
+      "word": "240e0019",
+      "nearest_actor_reference_bytes": 100,
+      "context": [
+        "150B19FC 01E1C024 and       $t8, $t7, $at",
+        "150B1A00 3C013F80 lui       $at, 0x3f80",
+        "150B1A04 44812000 mtc1      $at, $f4",
+        "150B1A08 44801000 mtc1      $zero, $f2",
+        "150B1A0C 240E0019 addiu     $t6, $zero, 0x19",
+        "150B1A10 4606203C c.lt.s    $f4, $f6",
+        "150B1A14 AE1800F8 sw        $t8, 0xf8($s0)",
+        "150B1A18 37090080 ori       $t1, $t8, 0x80",
+        "150B1A1C A20E00B0 sb        $t6, 0xb0($s0)"
+      ]
+    },
+    {
+      "pc": "0x150bdda0",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 60,
+      "context": [
+        "150BDD90 240A0001 addiu     $t2, $zero, 1",
+        "150BDD94 004A5804 sllv      $t3, $t2, $v0",
+        "150BDD98 01636024 and       $t4, $t3, $v1",
+        "150BDD9C 1580000B bnez      $t4, 0x150bddcc",
+        "150BDDA0 28410019 slti      $at, $v0, 0x19",
+        "150BDDA4 5020000A beql      $at, $zero, 0x150bddd0",
+        "150BDDA8 28410019 slti      $at, $v0, 0x19",
+        "150BDDAC 24420001 addiu     $v0, $v0, 1",
+        "150BDDB0 240D0001 addiu     $t5, $zero, 1"
+      ]
+    },
+    {
+      "pc": "0x150bdda8",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 68,
+      "context": [
+        "150BDD98 01636024 and       $t4, $t3, $v1",
+        "150BDD9C 1580000B bnez      $t4, 0x150bddcc",
+        "150BDDA0 28410019 slti      $at, $v0, 0x19",
+        "150BDDA4 5020000A beql      $at, $zero, 0x150bddd0",
+        "150BDDA8 28410019 slti      $at, $v0, 0x19",
+        "150BDDAC 24420001 addiu     $v0, $v0, 1",
+        "150BDDB0 240D0001 addiu     $t5, $zero, 1",
+        "150BDDB4 004D7004 sllv      $t6, $t5, $v0",
+        "150BDDB8 01C37824 and       $t7, $t6, $v1"
+      ]
+    },
+    {
+      "pc": "0x150bddc0",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 92,
+      "context": [
+        "150BDDB0 240D0001 addiu     $t5, $zero, 1",
+        "150BDDB4 004D7004 sllv      $t6, $t5, $v0",
+        "150BDDB8 01C37824 and       $t7, $t6, $v1",
+        "150BDDBC 15E00003 bnez      $t7, 0x150bddcc",
+        "150BDDC0 28410019 slti      $at, $v0, 0x19",
+        "150BDDC4 5420FFFA bnel      $at, $zero, 0x150bddb0",
+        "150BDDC8 24420001 addiu     $v0, $v0, 1",
+        "150BDDCC 28410019 slti      $at, $v0, 0x19",
+        "150BDDD0 5020002A beql      $at, $zero, 0x150bde7c"
+      ]
+    },
+    {
+      "pc": "0x150bddcc",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 104,
+      "context": [
+        "150BDDBC 15E00003 bnez      $t7, 0x150bddcc",
+        "150BDDC0 28410019 slti      $at, $v0, 0x19",
+        "150BDDC4 5420FFFA bnel      $at, $zero, 0x150bddb0",
+        "150BDDC8 24420001 addiu     $v0, $v0, 1",
+        "150BDDCC 28410019 slti      $at, $v0, 0x19",
+        "150BDDD0 5020002A beql      $at, $zero, 0x150bde7c",
+        "150BDDD4 8FBF0034 lw        $ra, 0x34($sp)",
+        "150BDDD8 00470019 multu     $v0, $a3",
+        "150BDDDC 0000C812 mflo      $t9"
+      ]
+    },
+    {
+      "pc": "0x150bde6c",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 264,
+      "context": [
+        "150BDE5C 8D19031C lw        $t9, 0x31c($t0)",
+        "150BDE60 10000005 b         0x150bde78",
+        "150BDE64 A720019E sh        $zero, 0x19e($t9)",
+        "150BDE68 24420001 addiu     $v0, $v0, 1",
+        "150BDE6C 28410019 slti      $at, $v0, 0x19",
+        "150BDE70 5420FFC8 bnel      $at, $zero, 0x150bdd94",
+        "150BDE74 240A0001 addiu     $t2, $zero, 1",
+        "150BDE78 8FBF0034 lw        $ra, 0x34($sp)",
+        "150BDE7C 8FB00030 lw        $s0, 0x30($sp)"
+      ]
+    },
+    {
+      "pc": "0x150c4928",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 312,
+      "context": [
+        "150C4918 0D42B688 jal       0x150ada20",
+        "150C491C 00408825 move      $s1, $v0",
+        "150C4920 0D42B69A jal       0x150ada68",
+        "150C4924 00408025 move      $s0, $v0",
+        "150C4928 24010019 addiu     $at, $zero, 0x19",
+        "150C492C 0201001B divu      $zero, $s0, $at",
+        "150C4930 3C01800A lui       $at, 0x800a",
+        "150C4934 C42A03D0 lwc1      $f10, 0x3d0($at)",
+        "150C4938 3C01800A lui       $at, 0x800a"
+      ]
+    },
+    {
+      "pc": "0x150c99fc",
+      "word": "27280019",
+      "nearest_actor_reference_bytes": 596,
+      "context": [
+        "150C99EC AFA0003C sw        $zero, 0x3c($sp)",
+        "150C99F0 24010051 addiu     $at, $zero, 0x51",
+        "150C99F4 0041001B divu      $zero, $v0, $at",
+        "150C99F8 0000C810 mfhi      $t9",
+        "150C99FC 27280019 addiu     $t0, $t9, 0x19",
+        "150C9A00 24090005 addiu     $t1, $zero, 5",
+        "150C9A04 240A0005 addiu     $t2, $zero, 5",
+        "150C9A08 240B00FF addiu     $t3, $zero, 0xff",
+        "150C9A0C A7A80042 sh        $t0, 0x42($sp)"
+      ]
+    },
+    {
+      "pc": "0x150d797c",
+      "word": "24090019",
+      "nearest_actor_reference_bytes": 72,
+      "context": [
+        "150D796C 860200E4 lh        $v0, 0xe4($s0)",
+        "150D7970 90590006 lbu       $t9, 6($v0)",
+        "150D7974 AFB90074 sw        $t9, 0x74($sp)",
+        "150D7978 860200E4 lh        $v0, 0xe4($s0)",
+        "150D797C 24090019 addiu     $t1, $zero, 0x19",
+        "150D7980 A20900B0 sb        $t1, 0xb0($s0)",
+        "150D7984 10400002 beqz      $v0, 0x150d7990",
+        "150D7988 02002825 move      $a1, $s0",
+        "150D798C A6020090 sh        $v0, 0x90($s0)"
+      ]
+    },
+    {
+      "pc": "0x150e165c",
+      "word": "24150019",
+      "nearest_actor_reference_bytes": 16,
+      "context": [
+        "150E164C 2610C2D0 addiu     $s0, $s0, -0x3d30 ; reference 800CC2D0 actor_array",
+        "150E1650 46105480 add.s     $f18, $f10, $f16",
+        "150E1654 00008825 move      $s1, $zero",
+        "150E1658 2417FFFF addiu     $s7, $zero, -1",
+        "150E165C 24150019 addiu     $s5, $zero, 0x19",
+        "150E1660 46049000 add.s     $f0, $f18, $f4",
+        "150E1664 8FB400FC lw        $s4, 0xfc($sp)",
+        "150E1668 11C00004 beqz      $t6, 0x150e167c",
+        "150E166C 46000584 sqrt.s    $f22, $f0"
+      ]
+    },
+    {
+      "pc": "0x150ee038",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 220,
+      "context": [
+        "150EE028 C602003C lwc1      $f2, 0x3c($s0)",
+        "150EE02C 3C01C0A0 lui       $at, 0xc0a0",
+        "150EE030 02002025 move      $a0, $s0",
+        "150EE034 4602403C c.lt.s    $f8, $f2",
+        "150EE038 24050019 addiu     $a1, $zero, 0x19",
+        "150EE03C 2406000E addiu     $a2, $zero, 0xe",
+        "150EE040 00003825 move      $a3, $zero",
+        "150EE044 4502000A bc1fl     0x150ee070",
+        "150EE048 44812000 mtc1      $at, $f4"
+      ]
+    },
+    {
+      "pc": "0x150ee0b4",
+      "word": "24050019",
+      "nearest_actor_reference_bytes": 96,
+      "context": [
+        "150EE0A4 24030001 addiu     $v1, $zero, 1",
+        "150EE0A8 1060000B beqz      $v1, 0x150ee0d8",
+        "150EE0AC 00000000 nop       ",
+        "150EE0B0 02002025 move      $a0, $s0",
+        "150EE0B4 24050019 addiu     $a1, $zero, 0x19",
+        "150EE0B8 2406000D addiu     $a2, $zero, 0xd",
+        "150EE0BC 00003825 move      $a3, $zero",
+        "150EE0C0 0D4534EC jal       0x1514d3b0",
+        "150EE0C4 AFA30130 sw        $v1, 0x130($sp)"
+      ]
+    },
+    {
+      "pc": "0x150ee4d4",
+      "word": "240c0019",
+      "nearest_actor_reference_bytes": 116,
+      "context": [
+        "150EE4C4 46003201 sub.s     $f8, $f6, $f0",
+        "150EE4C8 E44801BC swc1      $f8, 0x1bc($v0)",
+        "150EE4CC 8CCE031C lw        $t6, 0x31c($a2)",
+        "150EE4D0 90E20000 lbu       $v0, ($a3)",
+        "150EE4D4 240C0019 addiu     $t4, $zero, 0x19",
+        "150EE4D8 91CB0197 lbu       $t3, 0x197($t6)",
+        "150EE4DC 11600005 beqz      $t3, 0x150ee4f4",
+        "150EE4E0 00000000 nop       ",
+        "150EE4E4 8FA50174 lw        $a1, 0x174($sp)"
+      ]
+    },
+    {
+      "pc": "0x150f39cc",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 156,
+      "context": [
+        "150F39BC 24630001 addiu     $v1, $v1, 1",
+        "150F39C0 A2030222 sb        $v1, 0x222($s0)",
+        "150F39C4 46000086 mov.s     $f2, $f0",
+        "150F39C8 24630001 addiu     $v1, $v1, 1",
+        "150F39CC 24010019 addiu     $at, $zero, 0x19",
+        "150F39D0 1461FFD9 bne       $v1, $at, 0x150f3938",
+        "150F39D4 24A5032C addiu     $a1, $a1, 0x32c",
+        "150F39D8 C6000018 lwc1      $f0, 0x18($s0)",
+        "150F39DC 3C01C2B4 lui       $at, 0xc2b4"
+      ]
+    },
+    {
+      "pc": "0x150f3a9c",
+      "word": "240b0019",
+      "nearest_actor_reference_bytes": 364,
+      "context": [
+        "150F3A8C 448C9000 mtc1      $t4, $f18",
+        "150F3A90 C60000C4 lwc1      $f0, 0xc4($s0)",
+        "150F3A94 46062202 mul.s     $f8, $f4, $f6",
+        "150F3A98 96180076 lhu       $t8, 0x76($s0)",
+        "150F3A9C 240B0019 addiu     $t3, $zero, 0x19",
+        "150F3AA0 02002025 move      $a0, $s0",
+        "150F3AA4 24050008 addiu     $a1, $zero, 8",
+        "150F3AA8 46809320 cvt.s.w   $f12, $f18",
+        "150F3AAC 46006281 sub.s     $f10, $f12, $f0"
+      ]
+    },
+    {
+      "pc": "0x150f8984",
+      "word": "24060019",
+      "nearest_actor_reference_bytes": 8,
+      "context": [
+        "150F8974 00008025 move      $s0, $zero",
+        "150F8978 3C02800D lui       $v0, 0x800d",
+        "150F897C 2442C2D0 addiu     $v0, $v0, -0x3d30 ; reference 800CC2D0 actor_array",
+        "150F8980 00001825 move      $v1, $zero",
+        "150F8984 24060019 addiu     $a2, $zero, 0x19",
+        "150F8988 240501EB addiu     $a1, $zero, 0x1eb",
+        "150F898C 24040098 addiu     $a0, $zero, 0x98",
+        "150F8990 904E0004 lbu       $t6, 4($v0) ; reference 800D0004 actor_array_field",
+        "150F8994 24630001 addiu     $v1, $v1, 1"
+      ]
+    },
+    {
+      "pc": "0x150f8ac4",
+      "word": "240c0019",
+      "nearest_actor_reference_bytes": 328,
+      "context": [
+        "150F8AB4 9267000C lbu       $a3, 0xc($s3)",
+        "150F8AB8 0D4593C3 jal       0x15164f0c",
+        "150F8ABC AFAE0010 sw        $t6, 0x10($sp)",
+        "150F8AC0 240F0001 addiu     $t7, $zero, 1",
+        "150F8AC4 240C0019 addiu     $t4, $zero, 0x19",
+        "150F8AC8 24180001 addiu     $t8, $zero, 1",
+        "150F8ACC 24190008 addiu     $t9, $zero, 8",
+        "150F8AD0 2409FFFF addiu     $t1, $zero, -1",
+        "150F8AD4 A3AF01F0 sb        $t7, 0x1f0($sp)"
+      ]
+    },
+    {
+      "pc": "0x15104b0c",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 48,
+      "context": [
+        "15104AFC 51C00003 beql      $t6, $zero, 0x15104b0c",
+        "15104B00 24420001 addiu     $v0, $v0, 1",
+        "15104B04 00603025 move      $a2, $v1",
+        "15104B08 24420001 addiu     $v0, $v0, 1",
+        "15104B0C 28410019 slti      $at, $v0, 0x19",
+        "15104B10 10200003 beqz      $at, 0x15104b20",
+        "15104B14 2463032C addiu     $v1, $v1, 0x32c",
+        "15104B18 50C0FFF4 beql      $a2, $zero, 0x15104aec",
+        "15104B1C 8C6B0000 lw        $t3, ($v1)"
+      ]
+    },
+    {
+      "pc": "0x151142cc",
+      "word": "2a010019",
+      "nearest_actor_reference_bytes": 240,
+      "context": [
+        "151142BC 03CE2021 addu      $a0, $fp, $t6",
+        "151142C0 0D4451CF jal       0x1511473c",
+        "151142C4 02602825 move      $a1, $s3",
+        "151142C8 26100001 addiu     $s0, $s0, 1",
+        "151142CC 2A010019 slti      $at, $s0, 0x19",
+        "151142D0 50200007 beql      $at, $zero, 0x151142f0",
+        "151142D4 8EB80000 lw        $t8, ($s5)",
+        "151142D8 8E8F0000 lw        $t7, ($s4)",
+        "151142DC 01F22821 addu      $a1, $t7, $s2"
+      ]
+    },
+    {
+      "pc": "0x15146b0c",
+      "word": "24190019",
+      "nearest_actor_reference_bytes": 228,
+      "context": [
+        "15146AFC 240F000E addiu     $t7, $zero, 0xe",
+        "15146B00 AD0C0004 sw        $t4, 4($t0)",
+        "15146B04 8D210008 lw        $at, 8($t1)",
+        "15146B08 24180003 addiu     $t8, $zero, 3",
+        "15146B0C 24190019 addiu     $t9, $zero, 0x19",
+        "15146B10 AD010008 sw        $at, 8($t0)",
+        "15146B14 3C01800A lui       $at, 0x800a",
+        "15146B18 C4245708 lwc1      $f4, 0x5708($at)",
+        "15146B1C 3C01800A lui       $at, 0x800a"
+      ]
+    },
+    {
+      "pc": "0x15146b5c",
+      "word": "240b0019",
+      "nearest_actor_reference_bytes": 308,
+      "context": [
+        "15146B4C C4245718 lwc1      $f4, 0x5718($at)",
+        "15146B50 3C01800A lui       $at, 0x800a",
+        "15146B54 E7A60030 swc1      $f6, 0x30($sp)",
+        "15146B58 C426571C lwc1      $f6, 0x571c($at)",
+        "15146B5C 240B0019 addiu     $t3, $zero, 0x19",
+        "15146B60 A7A00034 sh        $zero, 0x34($sp)",
+        "15146B64 A7AD0036 sh        $t5, 0x36($sp)",
+        "15146B68 A7AE0038 sh        $t6, 0x38($sp)",
+        "15146B6C A7AF003A sh        $t7, 0x3a($sp)"
+      ]
+    },
+    {
+      "pc": "0x15156088",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 60,
+      "context": [
+        "15156078 17010002 bne       $t8, $at, 0x15156084",
+        "1515607C 00000000 nop       ",
+        "15156080 0006000D break     6",
+        "15156084 00001012 mflo      $v0",
+        "15156088 28410019 slti      $at, $v0, 0x19",
+        "1515608C 0442003B bltzl     $v0, 0x1515617c",
+        "15156090 8FBF0014 lw        $ra, 0x14($sp)",
+        "15156094 50200039 beql      $at, $zero, 0x1515617c",
+        "15156098 8FBF0014 lw        $ra, 0x14($sp)"
+      ]
+    },
+    {
+      "pc": "0x15156134",
+      "word": "28410019",
+      "nearest_actor_reference_bytes": 112,
+      "context": [
+        "15156124 15610002 bne       $t3, $at, 0x15156130",
+        "15156128 00000000 nop       ",
+        "1515612C 0006000D break     6",
+        "15156130 00001812 mflo      $v1",
+        "15156134 28410019 slti      $at, $v0, 0x19",
+        "15156138 04420010 bltzl     $v0, 0x1515617c",
+        "1515613C 8FBF0014 lw        $ra, 0x14($sp)",
+        "15156140 5020000E beql      $at, $zero, 0x1515617c",
+        "15156144 8FBF0014 lw        $ra, 0x14($sp)"
+      ]
+    },
+    {
+      "pc": "0x1515614c",
+      "word": "28610019",
+      "nearest_actor_reference_bytes": 136,
+      "context": [
+        "1515613C 8FBF0014 lw        $ra, 0x14($sp)",
+        "15156140 5020000E beql      $at, $zero, 0x1515617c",
+        "15156144 8FBF0014 lw        $ra, 0x14($sp)",
+        "15156148 0460000B bltz      $v1, 0x15156178",
+        "1515614C 28610019 slti      $at, $v1, 0x19",
+        "15156150 5020000A beql      $at, $zero, 0x1515617c",
+        "15156154 8FBF0014 lw        $ra, 0x14($sp)",
+        "15156158 90E40010 lbu       $a0, 0x10($a3)",
+        "1515615C 14440003 bne       $v0, $a0, 0x1515616c"
+      ]
+    },
+    {
+      "pc": "0x1516fea4",
+      "word": "24120019",
+      "nearest_actor_reference_bytes": 40,
+      "context": [
+        "1516FE94 14580006 bne       $v0, $t8, 0x1516feb0",
+        "1516FE98 32D3FFFF andi      $s3, $s6, 0xffff",
+        "1516FE9C 24170004 addiu     $s7, $zero, 4",
+        "1516FEA0 0000F025 move      $fp, $zero",
+        "1516FEA4 24120019 addiu     $s2, $zero, 0x19",
+        "1516FEA8 1000000A b         0x1516fed4",
+        "1516FEAC 00402825 move      $a1, $v0",
+        "1516FEB0 251E0014 addiu     $fp, $t0, 0x14",
+        "1516FEB4 001EBC03 sra       $s7, $fp, 0x10"
+      ]
+    },
+    {
+      "pc": "0x15170810",
+      "word": "24010019",
+      "nearest_actor_reference_bytes": 748,
+      "context": [
+        "15170800 5460000A bnel      $v1, $zero, 0x1517082c",
+        "15170804 240100FE addiu     $at, $zero, 0xfe",
+        "15170808 0D42B688 jal       0x150ada20",
+        "1517080C AFA30020 sw        $v1, 0x20($sp)",
+        "15170810 24010019 addiu     $at, $zero, 0x19",
+        "15170814 0041001B divu      $zero, $v0, $at",
+        "15170818 00007010 mfhi      $t6",
+        "1517081C 25CF00C8 addiu     $t7, $t6, 0xc8",
+        "15170820 8FA30020 lw        $v1, 0x20($sp)"
+      ]
+    },
+    {
+      "pc": "0x15176a38",
+      "word": "28610019",
+      "nearest_actor_reference_bytes": 368,
+      "context": [
+        "15176A28 0D42B688 jal       0x150ada20",
+        "15176A2C 00000000 nop       ",
+        "15176A30 304300FF andi      $v1, $v0, 0xff",
+        "15176A34 44801000 mtc1      $zero, $f2",
+        "15176A38 28610019 slti      $at, $v1, 0x19",
+        "15176A3C 1020004C beqz      $at, 0x15176b70",
+        "15176A40 3C0140A0 lui       $at, 0x40a0",
+        "15176A44 44812000 mtc1      $at, $f4",
+        "15176A48 2861000D slti      $at, $v1, 0xd"
+      ]
+    },
+    {
+      "pc": "0x151896c8",
+      "word": "29010019",
+      "nearest_actor_reference_bytes": 64,
+      "context": [
+        "151896B8 02E1001A div       $zero, $s7, $at",
+        "151896BC 00004012 mflo      $t0",
+        "151896C0 0100B825 move      $s7, $t0",
+        "151896C4 05000003 bltz      $t0, 0x151896d4",
+        "151896C8 29010019 slti      $at, $t0, 0x19",
+        "151896CC 54200004 bnel      $at, $zero, 0x151896e0",
+        "151896D0 8C890094 lw        $t1, 0x94($a0)",
+        "151896D4 10000027 b         0x15189774",
+        "151896D8 02C01025 move      $v0, $s6"
+      ]
+    },
+    {
+      "pc": "0x151a697c",
+      "word": "25ae0019",
+      "nearest_actor_reference_bytes": 544,
+      "context": [
+        "151A696C 46048180 add.s     $f6, $f16, $f4",
+        "151A6970 0D42B688 jal       0x150ada20",
+        "151A6974 E7A600C4 swc1      $f6, 0xc4($sp)",
+        "151A6978 304D000F andi      $t5, $v0, 0xf",
+        "151A697C 25AE0019 addiu     $t6, $t5, 0x19",
+        "151A6980 0D42B688 jal       0x150ada20",
+        "151A6984 A7AE0096 sh        $t6, 0x96($sp)",
+        "151A6988 0056001B divu      $zero, $v0, $s6",
+        "151A698C 00007810 mfhi      $t7"
+      ]
+    },
+    {
+      "pc": "0x151a6d70",
+      "word": "240f0019",
+      "nearest_actor_reference_bytes": 468,
+      "context": [
+        "151A6D60 E7B20064 swc1      $f18, 0x64($sp)",
+        "151A6D64 44819000 mtc1      $at, $f18",
+        "151A6D68 240D0050 addiu     $t5, $zero, 0x50",
+        "151A6D6C 240E0032 addiu     $t6, $zero, 0x32",
+        "151A6D70 240F0019 addiu     $t7, $zero, 0x19",
+        "151A6D74 A7AA0050 sh        $t2, 0x50($sp)",
+        "151A6D78 A7A00058 sh        $zero, 0x58($sp)",
+        "151A6D7C A7AB005A sh        $t3, 0x5a($sp)",
+        "151A6D80 A7AC005C sh        $t4, 0x5c($sp)"
+      ]
+    },
+    {
+      "pc": "0x151d5d20",
+      "word": "29810019",
+      "nearest_actor_reference_bytes": 356,
+      "context": [
+        "151D5D10 01405827 not       $t3, $t2",
+        "151D5D14 028BA024 and       $s4, $s4, $t3",
+        "151D5D18 26310001 addiu     $s1, $s1, 1",
+        "151D5D1C 322C00FF andi      $t4, $s1, 0xff",
+        "151D5D20 29810019 slti      $at, $t4, 0x19",
+        "151D5D24 1420FFA8 bnez      $at, 0x151d5bc8",
+        "151D5D28 01808825 move      $s1, $t4",
+        "151D5D2C 02801025 move      $v0, $s4",
+        "151D5D30 8FBF004C lw        $ra, 0x4c($sp)"
+      ]
+    }
+  ]
+}

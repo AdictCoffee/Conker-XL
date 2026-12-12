@@ -1,0 +1,472 @@
+{
+  "participants": 16,
+  "humans": 1,
+  "bots": 15,
+  "bots_moved": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "distinct_state_pointers": 16,
+  "stable_resource": true,
+  "reports": [
+    {
+      "snapshot": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-vectors-match-a-ram.bin",
+      "participants": 16,
+      "humans": 1,
+      "phase": 0,
+      "resource": "0x8017ec80",
+      "actors": [
+        {
+          "index": 0,
+          "actor_address": "0x800cc2d0",
+          "state": "0x801a4010",
+          "position": [
+            5030.0,
+            -73.3359375,
+            1172.0
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 1,
+          "actor_address": "0x800cc5fc",
+          "state": "0x801e020c",
+          "position": [
+            741.507080078125,
+            0.0,
+            -1358.6414794921875
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 2,
+          "actor_address": "0x800cc928",
+          "state": "0x801e08fc",
+          "position": [
+            2880.060791015625,
+            -43.125,
+            1883.7838134765625
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 3,
+          "actor_address": "0x800ccc54",
+          "state": "0x801e0fec",
+          "position": [
+            3038.43701171875,
+            56.03125,
+            928.0294799804688
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 4,
+          "actor_address": "0x800ccf80",
+          "state": "0x801e17bc",
+          "position": [
+            2991.89111328125,
+            74.76953125,
+            548.75146484375
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 5,
+          "actor_address": "0x800cd2ac",
+          "state": "0x801e1f8c",
+          "position": [
+            2404.6630859375,
+            56.2265625,
+            -37.96518325805664
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 6,
+          "actor_address": "0x800cd5d8",
+          "state": "0x801ea50c",
+          "position": [
+            5935.26708984375,
+            330.86328125,
+            3238.951904296875
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 7,
+          "actor_address": "0x800cd904",
+          "state": "0x801eab7c",
+          "position": [
+            7012.4169921875,
+            120.95703125,
+            1977.638671875
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 8,
+          "actor_address": "0x800cdc30",
+          "state": "0x801eb430",
+          "position": [
+            899.4033203125,
+            0.0,
+            -1316.517578125
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 9,
+          "actor_address": "0x800cdf5c",
+          "state": "0x801ebbcc",
+          "position": [
+            553.45166015625,
+            -0.8359375,
+            -1250.7642822265625
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 10,
+          "actor_address": "0x800ce288",
+          "state": "0x801ee20c",
+          "position": [
+            2522.09130859375,
+            176.66796875,
+            2100.682861328125
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 11,
+          "actor_address": "0x800ce5b4",
+          "state": "0x801ee9ac",
+          "position": [
+            378.02569580078125,
+            0.0,
+            -1405.3316650390625
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 12,
+          "actor_address": "0x800ce8e0",
+          "state": "0x801ef19c",
+          "position": [
+            -639.099365234375,
+            0.0,
+            1323.6904296875
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 13,
+          "actor_address": "0x800cec0c",
+          "state": "0x801ef98c",
+          "position": [
+            -5984.34765625,
+            -84.0,
+            -969.391357421875
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 14,
+          "actor_address": "0x800cef38",
+          "state": "0x801f017c",
+          "position": [
+            -7013.3857421875,
+            158.11328125,
+            -2271.009521484375
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 15,
+          "actor_address": "0x800cf264",
+          "state": "0x801f096c",
+          "position": [
+            -5356.85107421875,
+            -74.05859375,
+            -1281.489013671875
+          ],
+          "actor_flags": "0x1f"
+        }
+      ],
+      "limitations": "Movement and captured fields do not prove complete mode stability.",
+      "flags": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targets": [
+        4294967295,
+        9,
+        10,
+        8,
+        11,
+        8,
+        12,
+        15,
+        1,
+        4294967295,
+        4294967295,
+        1,
+        5,
+        4,
+        3,
+        0
+      ],
+      "resource_participants": 16
+    },
+    {
+      "snapshot": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-vectors-match-b-ram.bin",
+      "participants": 16,
+      "humans": 1,
+      "phase": 0,
+      "resource": "0x8017ec80",
+      "actors": [
+        {
+          "index": 0,
+          "actor_address": "0x800cc2d0",
+          "state": "0x801a4010",
+          "position": [
+            5030.0,
+            -73.3359375,
+            1172.0
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 1,
+          "actor_address": "0x800cc5fc",
+          "state": "0x801e020c",
+          "position": [
+            6174.25439453125,
+            310.19140625,
+            3074.212158203125
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 2,
+          "actor_address": "0x800cc928",
+          "state": "0x801e08fc",
+          "position": [
+            1270.811279296875,
+            0.0,
+            1215.905517578125
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 3,
+          "actor_address": "0x800ccc54",
+          "state": "0x801e0fec",
+          "position": [
+            1385.9110107421875,
+            101.59004211425781,
+            596.1607055664062
+          ],
+          "actor_flags": "0x5"
+        },
+        {
+          "index": 4,
+          "actor_address": "0x800ccf80",
+          "state": "0x801e17bc",
+          "position": [
+            1348.1419677734375,
+            0.0,
+            51.60033416748047
+          ],
+          "actor_flags": "0x5"
+        },
+        {
+          "index": 5,
+          "actor_address": "0x800cd2ac",
+          "state": "0x801e1f8c",
+          "position": [
+            5702.0,
+            370.45001220703125,
+            2917.0
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 6,
+          "actor_address": "0x800cd5d8",
+          "state": "0x801ea50c",
+          "position": [
+            3478.4990234375,
+            35.9765625,
+            918.8364868164062
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 7,
+          "actor_address": "0x800cd904",
+          "state": "0x801eab7c",
+          "position": [
+            2941.886474609375,
+            73.48828125,
+            586.7200317382812
+          ],
+          "actor_flags": "0x1"
+        },
+        {
+          "index": 8,
+          "actor_address": "0x800cdc30",
+          "state": "0x801eb430",
+          "position": [
+            1515.0733642578125,
+            0.0,
+            89.73810577392578
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 9,
+          "actor_address": "0x800cdf5c",
+          "state": "0x801ebbcc",
+          "position": [
+            -6159.26220703125,
+            -77.38671875,
+            -929.5892333984375
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 10,
+          "actor_address": "0x800ce288",
+          "state": "0x801ee1e0",
+          "position": [
+            -6767.9208984375,
+            16.52734375,
+            -1302.156494140625
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 11,
+          "actor_address": "0x800ce5b4",
+          "state": "0x801ee9ac",
+          "position": [
+            1277.001220703125,
+            0.0,
+            178.3491973876953
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 12,
+          "actor_address": "0x800ce8e0",
+          "state": "0x801ef19c",
+          "position": [
+            1310.6661376953125,
+            0.0,
+            483.248046875
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 13,
+          "actor_address": "0x800cec0c",
+          "state": "0x801ef98c",
+          "position": [
+            -5906.1416015625,
+            -84.0,
+            -1000.4805908203125
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 14,
+          "actor_address": "0x800cef38",
+          "state": "0x801f017c",
+          "position": [
+            -3199.580078125,
+            0.0,
+            -48.01252746582031
+          ],
+          "actor_flags": "0x1f"
+        },
+        {
+          "index": 15,
+          "actor_address": "0x800cf264",
+          "state": "0x801f096c",
+          "position": [
+            -733.7291259765625,
+            0.0,
+            -1294.73974609375
+          ],
+          "actor_flags": "0x1f"
+        }
+      ],
+      "limitations": "Movement and captured fields do not prove complete mode stability.",
+      "flags": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "targets": [
+        4294967295,
+        12,
+        11,
+        4294967295,
+        4294967295,
+        12,
+        8,
+        12,
+        4,
+        5,
+        7,
+        4,
+        3,
+        6,
+        0,
+        5
+      ],
+      "resource_participants": 16
+    }
+  ]
+}

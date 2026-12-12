@@ -1,0 +1,53 @@
+# Datos del juego: NUNCA al repositorio
+*.z64
+*.n64
+*.v64
+*.rom
+conker_data/
+rom_versions/
+saves/
+
+# Ejecutables y mods generados
+*.exe
+*.dll
+*.nrm
+
+# Generado a partir de la ROM o por la compilación
+codigo/cbfd-native-source/mods/participant_vectors_roster64/src/vectors.s
+codigo/cbfd-native-source/mods/numeric_pilot/src/menu.s
+codigo/native-actor-dispatch-audit.json
+codigo/raptor128-dispatch-audit.json
+# Informes locales con bloques copiados del ejecutable
+codigo/native-hook-cfg-audit.json
+codigo/native-pi-cfg-audit.json
+codigo/native-status-hook-cfg-audit.json
+codigo/native-roster64-v39-retry-exception.json
+codigo/native-vm-store-watch-first.json
+codigo/cbfd-native-source/mods/*/build/
+codigo/cbfd-native-source/conker/
+codigo/native-test/
+codigo/game.bin
+codigo/baseline.z64
+codigo/rom_inventory.json
+codigo/native-tools/
+codigo/python-libs/
+*.o
+*.elf
+*.bin
+*.pkl
+*.log
+*.out
+*.err
+crash.log
+__pycache__/
+
+# Paquete para jugar (se sube como Release, no como código)
+release/
+
+# Ajustes personales del juego
+controls.json
+general.json
+graphics.json
+sound.json
+texture_packs.json
+*.json.bak

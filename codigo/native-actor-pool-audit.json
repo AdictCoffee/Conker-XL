@@ -1,0 +1,6813 @@
+{
+  "status": "Audit only; not a complete computed-pointer proof.",
+  "actor_capacity": 25,
+  "participants": 16,
+  "group_count": 774,
+  "replacement_function_count": 418,
+  "functions_with_indirect_jumps": 48,
+  "functions_with_external_branches": 4,
+  "functions_with_native_patches": 3,
+  "functions": [
+    {
+      "function": "func_1000CEAC",
+      "vram": "0x1000ceac",
+      "size": 1100,
+      "literal_sites": [
+        "0x1000d160",
+        "0x1000d164"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1000EB00",
+      "vram": "0x1000eb00",
+      "size": 196,
+      "literal_sites": [
+        "0x1000eb14",
+        "0x1000eb28"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150054C4",
+      "vram": "0x150054c4",
+      "size": 852,
+      "literal_sites": [
+        "0x15005580",
+        "0x15005584"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15007B3C",
+      "vram": "0x15007b3c",
+      "size": 1704,
+      "literal_sites": [
+        "0x15008140",
+        "0x15008144",
+        "0x15008170",
+        "0x15008174"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15007b94",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150162B0",
+      "vram": "0x150162b0",
+      "size": 180,
+      "literal_sites": [
+        "0x150162b8",
+        "0x150162bc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15016370",
+      "vram": "0x15016370",
+      "size": 92,
+      "literal_sites": [
+        "0x1501637c",
+        "0x15016380"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150169A0",
+      "vram": "0x150169a0",
+      "size": 1908,
+      "literal_sites": [
+        "0x15016fc8",
+        "0x15016fcc"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150169d8",
+          "word": "01c00008",
+          "register": 14
+        },
+        {
+          "pc": "0x15016bfc",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1501C730",
+      "vram": "0x1501c730",
+      "size": 304,
+      "literal_sites": [
+        "0x1501c7c8",
+        "0x1501c7cc",
+        "0x1501c7f4",
+        "0x1501c7f8"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1501c77c",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1501DE18",
+      "vram": "0x1501de18",
+      "size": 236,
+      "literal_sites": [
+        "0x1501de88",
+        "0x1501de94"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1501DF04",
+      "vram": "0x1501df04",
+      "size": 344,
+      "literal_sites": [
+        "0x1501df38",
+        "0x1501df3c",
+        "0x1501dff0",
+        "0x1501dff4",
+        "0x1501dff8",
+        "0x1501dffc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1501EA18",
+      "vram": "0x1501ea18",
+      "size": 544,
+      "literal_sites": [
+        "0x1501eb84",
+        "0x1501eb88",
+        "0x1501eb8c",
+        "0x1501eb90"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502178C",
+      "vram": "0x1502178c",
+      "size": 1580,
+      "literal_sites": [
+        "0x150218b4",
+        "0x150218b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15021DB8",
+      "vram": "0x15021db8",
+      "size": 620,
+      "literal_sites": [
+        "0x15021e08",
+        "0x15021e14"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15022024",
+      "vram": "0x15022024",
+      "size": 364,
+      "literal_sites": [
+        "0x1502207c",
+        "0x15022088"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15022398",
+      "vram": "0x15022398",
+      "size": 400,
+      "literal_sites": [
+        "0x150224f4",
+        "0x150224f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150228E4",
+      "vram": "0x150228e4",
+      "size": 180,
+      "literal_sites": [
+        "0x15022930",
+        "0x15022934"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150235DC",
+      "vram": "0x150235dc",
+      "size": 432,
+      "literal_sites": [
+        "0x150235e0",
+        "0x150235e4",
+        "0x15023618",
+        "0x1502361c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502378C",
+      "vram": "0x1502378c",
+      "size": 228,
+      "literal_sites": [
+        "0x150237b0",
+        "0x150237b4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502460C",
+      "vram": "0x1502460c",
+      "size": 8128,
+      "literal_sites": [
+        "0x15025c20",
+        "0x15025c24",
+        "0x15025d3c",
+        "0x15025d40",
+        "0x15026234",
+        "0x15026238",
+        "0x150262a0",
+        "0x150262a4",
+        "0x150264bc",
+        "0x150264c0"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15025118",
+          "word": "03200008",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15026234",
+        "0x150262a0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150265CC",
+      "vram": "0x150265cc",
+      "size": 13804,
+      "literal_sites": [
+        "0x1502863c",
+        "0x15028640",
+        "0x150286d8",
+        "0x150286dc",
+        "0x15029a7c",
+        "0x15029a80"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15027030",
+          "word": "03200008",
+          "register": 25
+        },
+        {
+          "pc": "0x1502757c",
+          "word": "03200008",
+          "register": 25
+        },
+        {
+          "pc": "0x15028764",
+          "word": "03000008",
+          "register": 24
+        },
+        {
+          "pc": "0x15028844",
+          "word": "03200008",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502BAD0",
+      "vram": "0x1502bad0",
+      "size": 692,
+      "literal_sites": [
+        "0x1502bb30",
+        "0x1502bb34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502BEE4",
+      "vram": "0x1502bee4",
+      "size": 704,
+      "literal_sites": [
+        "0x1502bf10",
+        "0x1502bf14",
+        "0x1502bf20",
+        "0x1502bf24",
+        "0x1502bf68",
+        "0x1502bf6c",
+        "0x1502bf74",
+        "0x1502bf78",
+        "0x1502c134",
+        "0x1502c138",
+        "0x1502c13c",
+        "0x1502c140"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C1A4",
+      "vram": "0x1502c1a4",
+      "size": 476,
+      "literal_sites": [
+        "0x1502c1d0",
+        "0x1502c1ec",
+        "0x1502c33c",
+        "0x1502c340"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C3BC",
+      "vram": "0x1502c3bc",
+      "size": 76,
+      "literal_sites": [
+        "0x1502c3e0",
+        "0x1502c3e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C408",
+      "vram": "0x1502c408",
+      "size": 512,
+      "literal_sites": [
+        "0x1502c44c",
+        "0x1502c450"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C608",
+      "vram": "0x1502c608",
+      "size": 224,
+      "literal_sites": [
+        "0x1502c63c",
+        "0x1502c640"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C6E8",
+      "vram": "0x1502c6e8",
+      "size": 652,
+      "literal_sites": [
+        "0x1502c72c",
+        "0x1502c73c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502C974",
+      "vram": "0x1502c974",
+      "size": 704,
+      "literal_sites": [
+        "0x1502c9ac",
+        "0x1502c9d8",
+        "0x1502c9f8",
+        "0x1502c9fc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502CCFC",
+      "vram": "0x1502ccfc",
+      "size": 2128,
+      "literal_sites": [
+        "0x1502cd54",
+        "0x1502cd58"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": [
+        {
+          "kind": "hook",
+          "func": "func_1502CCFC",
+          "before_vram": 352505088,
+          "text": "{ extern void conker_object_matrix_group_begin(uint8_t*, recomp_context*); conker_object_matrix_group_begin(rdram, ctx); }"
+        },
+        {
+          "kind": "hook",
+          "func": "func_1502CCFC",
+          "before_vram": 352507204,
+          "text": "{ extern void conker_object_matrix_group_end(uint8_t*, recomp_context*); conker_object_matrix_group_end(rdram, ctx); }"
+        }
+      ]
+    },
+    {
+      "function": "func_1502D54C",
+      "vram": "0x1502d54c",
+      "size": 228,
+      "literal_sites": [
+        "0x1502d56c",
+        "0x1502d570"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502DB84",
+      "vram": "0x1502db84",
+      "size": 948,
+      "literal_sites": [
+        "0x1502db9c",
+        "0x1502dba0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502DF38",
+      "vram": "0x1502df38",
+      "size": 1340,
+      "literal_sites": [
+        "0x1502df58",
+        "0x1502df5c",
+        "0x1502e134",
+        "0x1502e13c",
+        "0x1502e32c",
+        "0x1502e330"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502E4C4",
+      "vram": "0x1502e4c4",
+      "size": 1336,
+      "literal_sites": [
+        "0x1502e4cc",
+        "0x1502e4d8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502EE8C",
+      "vram": "0x1502ee8c",
+      "size": 104,
+      "literal_sites": [
+        "0x1502eeb4",
+        "0x1502eebc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502EEF4",
+      "vram": "0x1502eef4",
+      "size": 296,
+      "literal_sites": [
+        "0x1502ef38",
+        "0x1502ef3c",
+        "0x1502efe4",
+        "0x1502efe8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502F01C",
+      "vram": "0x1502f01c",
+      "size": 584,
+      "literal_sites": [
+        "0x1502f06c",
+        "0x1502f070"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502F264",
+      "vram": "0x1502f264",
+      "size": 356,
+      "literal_sites": [
+        "0x1502f264",
+        "0x1502f268"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502F3C8",
+      "vram": "0x1502f3c8",
+      "size": 200,
+      "literal_sites": [
+        "0x1502f3e0",
+        "0x1502f3e4",
+        "0x1502f3e8",
+        "0x1502f3ec",
+        "0x1502f3f0",
+        "0x1502f3f4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502F9FC",
+      "vram": "0x1502f9fc",
+      "size": 492,
+      "literal_sites": [
+        "0x1502fa30",
+        "0x1502fa34",
+        "0x1502fb14",
+        "0x1502fb18"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1502FBE8",
+      "vram": "0x1502fbe8",
+      "size": 392,
+      "literal_sites": [
+        "0x1502fbfc",
+        "0x1502fc00"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150311C4",
+      "vram": "0x150311c4",
+      "size": 1896,
+      "literal_sites": [
+        "0x150312ac",
+        "0x150312b8",
+        "0x15031310",
+        "0x15031314"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150312ac"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15033FE0",
+      "vram": "0x15033fe0",
+      "size": 476,
+      "literal_sites": [
+        "0x15034014",
+        "0x15034018"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15034098",
+          "word": "01200008",
+          "register": 9
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150341BC",
+      "vram": "0x150341bc",
+      "size": 388,
+      "literal_sites": [
+        "0x150341bc",
+        "0x150341c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15034340",
+      "vram": "0x15034340",
+      "size": 112,
+      "literal_sites": [
+        "0x15034360",
+        "0x15034364"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150343B0",
+      "vram": "0x150343b0",
+      "size": 112,
+      "literal_sites": [
+        "0x150343d0",
+        "0x150343d4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15034420",
+      "vram": "0x15034420",
+      "size": 128,
+      "literal_sites": [
+        "0x15034444",
+        "0x1503444c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150344A0",
+      "vram": "0x150344a0",
+      "size": 156,
+      "literal_sites": [
+        "0x150344c8",
+        "0x150344d0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503453C",
+      "vram": "0x1503453c",
+      "size": 168,
+      "literal_sites": [
+        "0x15034568",
+        "0x15034570"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150345c4",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150345E4",
+      "vram": "0x150345e4",
+      "size": 324,
+      "literal_sites": [
+        "0x150345f4",
+        "0x150345f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150347E8",
+      "vram": "0x150347e8",
+      "size": 120,
+      "literal_sites": [
+        "0x15034800",
+        "0x15034804",
+        "0x1503480c",
+        "0x15034810"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1503480c"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15035808",
+      "vram": "0x15035808",
+      "size": 1380,
+      "literal_sites": [
+        "0x15035880",
+        "0x15035888",
+        "0x150358b4",
+        "0x150358b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15036148",
+      "vram": "0x15036148",
+      "size": 456,
+      "literal_sites": [
+        "0x1503618c",
+        "0x15036190"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15036310",
+      "vram": "0x15036310",
+      "size": 608,
+      "literal_sites": [
+        "0x1503633c",
+        "0x15036340"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15036570",
+      "vram": "0x15036570",
+      "size": 852,
+      "literal_sites": [
+        "0x15036588",
+        "0x1503658c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150368C4",
+      "vram": "0x150368c4",
+      "size": 940,
+      "literal_sites": [
+        "0x15036900",
+        "0x15036904"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15036CE8",
+      "vram": "0x15036ce8",
+      "size": 588,
+      "literal_sites": [
+        "0x15036cf8",
+        "0x15036cfc"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15036d5c",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15036F34",
+      "vram": "0x15036f34",
+      "size": 1892,
+      "literal_sites": [
+        "0x15036f74",
+        "0x15036f84"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15036fec",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15037698",
+      "vram": "0x15037698",
+      "size": 488,
+      "literal_sites": [
+        "0x150376f8",
+        "0x15037700"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15037880",
+      "vram": "0x15037880",
+      "size": 348,
+      "literal_sites": [
+        "0x150378a0",
+        "0x150378a4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150379DC",
+      "vram": "0x150379dc",
+      "size": 1764,
+      "literal_sites": [
+        "0x15037a8c",
+        "0x15037a90"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150380C0",
+      "vram": "0x150380c0",
+      "size": 936,
+      "literal_sites": [
+        "0x15038148",
+        "0x1503814c",
+        "0x150381cc",
+        "0x150381d8",
+        "0x15038424",
+        "0x1503842c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15038620",
+      "vram": "0x15038620",
+      "size": 5172,
+      "literal_sites": [
+        "0x1503865c",
+        "0x15038660",
+        "0x15038eb0",
+        "0x15038edc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15039A78",
+      "vram": "0x15039a78",
+      "size": 592,
+      "literal_sites": [
+        "0x15039ab4",
+        "0x15039abc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503A60C",
+      "vram": "0x1503a60c",
+      "size": 108,
+      "literal_sites": [
+        "0x1503a60c",
+        "0x1503a618"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503A678",
+      "vram": "0x1503a678",
+      "size": 376,
+      "literal_sites": [
+        "0x1503a68c",
+        "0x1503a690"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503A830",
+      "vram": "0x1503a830",
+      "size": 3800,
+      "literal_sites": [
+        "0x1503a990",
+        "0x1503a998",
+        "0x1503a9dc",
+        "0x1503a9e4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1503a934",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503B95C",
+      "vram": "0x1503b95c",
+      "size": 96,
+      "literal_sites": [
+        "0x1503b980",
+        "0x1503b988"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503B9BC",
+      "vram": "0x1503b9bc",
+      "size": 4572,
+      "literal_sites": [
+        "0x1503b9e0",
+        "0x1503b9e4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503CB98",
+      "vram": "0x1503cb98",
+      "size": 904,
+      "literal_sites": [
+        "0x1503cc18",
+        "0x1503cc1c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503DE70",
+      "vram": "0x1503de70",
+      "size": 156,
+      "literal_sites": [
+        "0x1503de90",
+        "0x1503de98",
+        "0x1503de9c",
+        "0x1503dedc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1503de90"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503DF48",
+      "vram": "0x1503df48",
+      "size": 684,
+      "literal_sites": [
+        "0x1503dfa8",
+        "0x1503dfac"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1503e13c",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1503e174",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1503e1ac",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503E260",
+      "vram": "0x1503e260",
+      "size": 356,
+      "literal_sites": [
+        "0x1503e2e0",
+        "0x1503e2e4",
+        "0x1503e360",
+        "0x1503e364"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503E3C4",
+      "vram": "0x1503e3c4",
+      "size": 564,
+      "literal_sites": [
+        "0x1503e40c",
+        "0x1503e418"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503E82C",
+      "vram": "0x1503e82c",
+      "size": 552,
+      "literal_sites": [
+        "0x1503e878",
+        "0x1503e87c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503EEC0",
+      "vram": "0x1503eec0",
+      "size": 140,
+      "literal_sites": [
+        "0x1503ef24",
+        "0x1503ef28"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503F108",
+      "vram": "0x1503f108",
+      "size": 100,
+      "literal_sites": [
+        "0x1503f140",
+        "0x1503f150"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503F16C",
+      "vram": "0x1503f16c",
+      "size": 324,
+      "literal_sites": [
+        "0x1503f1c8",
+        "0x1503f1cc",
+        "0x1503f224",
+        "0x1503f228",
+        "0x1503f27c",
+        "0x1503f280"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503F2B0",
+      "vram": "0x1503f2b0",
+      "size": 340,
+      "literal_sites": [
+        "0x1503f338",
+        "0x1503f33c",
+        "0x1503f388",
+        "0x1503f38c",
+        "0x1503f3d4",
+        "0x1503f3d8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1503F964",
+      "vram": "0x1503f964",
+      "size": 140,
+      "literal_sites": [
+        "0x1503f994",
+        "0x1503f9a0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1503f994",
+        "0x1503f9a0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044660",
+      "vram": "0x15044660",
+      "size": 624,
+      "literal_sites": [
+        "0x150446dc",
+        "0x150446e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044B78",
+      "vram": "0x15044b78",
+      "size": 364,
+      "literal_sites": [
+        "0x15044b7c",
+        "0x15044b80"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044DA0",
+      "vram": "0x15044da0",
+      "size": 72,
+      "literal_sites": [
+        "0x15044da4",
+        "0x15044da8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044DE8",
+      "vram": "0x15044de8",
+      "size": 88,
+      "literal_sites": [
+        "0x15044dec",
+        "0x15044df0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044E40",
+      "vram": "0x15044e40",
+      "size": 72,
+      "literal_sites": [
+        "0x15044e44",
+        "0x15044e48"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15044E88",
+      "vram": "0x15044e88",
+      "size": 72,
+      "literal_sites": [
+        "0x15044e8c",
+        "0x15044e90"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1504A730",
+      "vram": "0x1504a730",
+      "size": 1696,
+      "literal_sites": [
+        "0x1504a7c0",
+        "0x1504a7e4",
+        "0x1504ac90",
+        "0x1504ac94",
+        "0x1504ad84",
+        "0x1504ad88"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1504aaf8",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1504ab2c",
+          "word": "0040f809",
+          "register": 2
+        },
+        {
+          "pc": "0x1504ac70",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1504ADD0",
+      "vram": "0x1504add0",
+      "size": 292,
+      "literal_sites": [
+        "0x1504ae10",
+        "0x1504ae34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1504ae10"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1504AF10",
+      "vram": "0x1504af10",
+      "size": 492,
+      "literal_sites": [
+        "0x1504af9c",
+        "0x1504afc8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1504af9c"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1504BAF0",
+      "vram": "0x1504baf0",
+      "size": 152,
+      "literal_sites": [
+        "0x1504bafc",
+        "0x1504bb00"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1504CB98",
+      "vram": "0x1504cb98",
+      "size": 18000,
+      "literal_sites": [
+        "0x1504f734",
+        "0x1504f738",
+        "0x1504f7a4",
+        "0x1504f7a8",
+        "0x1504fac0",
+        "0x1504fac4",
+        "0x1504fb64",
+        "0x1504fb6c",
+        "0x1504fb84",
+        "0x1504fb88",
+        "0x1504fba8",
+        "0x1504fbac",
+        "0x1504fc48",
+        "0x1504fc50"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150528C8",
+      "vram": "0x150528c8",
+      "size": 1576,
+      "literal_sites": [
+        "0x15052938",
+        "0x1505293c",
+        "0x150529a4",
+        "0x150529b0",
+        "0x15052ab4",
+        "0x15052ab8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15052F58",
+      "vram": "0x15052f58",
+      "size": 68,
+      "literal_sites": [
+        "0x15052f78",
+        "0x15052f7c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15052F9C",
+      "vram": "0x15052f9c",
+      "size": 736,
+      "literal_sites": [
+        "0x15052fec",
+        "0x15053014"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505327C",
+      "vram": "0x1505327c",
+      "size": 436,
+      "literal_sites": [
+        "0x15053284",
+        "0x15053290",
+        "0x1505333c",
+        "0x15053344",
+        "0x150533c4",
+        "0x150533cc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150538CC",
+      "vram": "0x150538cc",
+      "size": 4108,
+      "literal_sites": [
+        "0x15053a2c",
+        "0x15053a30",
+        "0x15053a6c",
+        "0x15053a70",
+        "0x15053bf4",
+        "0x15053bf8",
+        "0x15053dbc",
+        "0x15053dc8",
+        "0x15053e44",
+        "0x15053e50",
+        "0x150542e0",
+        "0x150542e4",
+        "0x15054570",
+        "0x15054574",
+        "0x15054638",
+        "0x1505463c"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15053f94",
+          "word": "01600008",
+          "register": 11
+        },
+        {
+          "pc": "0x15054078",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15053dc8",
+        "0x15053e44"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150548E4",
+      "vram": "0x150548e4",
+      "size": 296,
+      "literal_sites": [
+        "0x15054938",
+        "0x1505493c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15054A94",
+      "vram": "0x15054a94",
+      "size": 1248,
+      "literal_sites": [
+        "0x15054ab4",
+        "0x15054ab8",
+        "0x15054e88",
+        "0x15054e8c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15054e88"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15054F74",
+      "vram": "0x15054f74",
+      "size": 748,
+      "literal_sites": [
+        "0x15054f9c",
+        "0x15054fa0",
+        "0x150550b8",
+        "0x150550c4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15055D48",
+      "vram": "0x15055d48",
+      "size": 260,
+      "literal_sites": [
+        "0x15055d60",
+        "0x15055d64"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150562FC",
+      "vram": "0x150562fc",
+      "size": 1600,
+      "literal_sites": [
+        "0x15056334",
+        "0x15056338"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505693C",
+      "vram": "0x1505693c",
+      "size": 196,
+      "literal_sites": [
+        "0x150569a0",
+        "0x150569a4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15056B08",
+      "vram": "0x15056b08",
+      "size": 6420,
+      "literal_sites": [
+        "0x15056e14",
+        "0x15056e18",
+        "0x15057220",
+        "0x15057234",
+        "0x1505732c",
+        "0x1505733c",
+        "0x150574c8",
+        "0x150574cc",
+        "0x150575d0",
+        "0x150575dc",
+        "0x150575e4",
+        "0x150575f4",
+        "0x150576e0",
+        "0x150576e8",
+        "0x150577cc",
+        "0x150577d0",
+        "0x150577d4",
+        "0x150577d8",
+        "0x150577dc",
+        "0x150577e0",
+        "0x1505790c",
+        "0x15057910",
+        "0x150579e8",
+        "0x15057a14",
+        "0x15057b44",
+        "0x15057b48",
+        "0x15057ff4",
+        "0x15058004"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150576e0",
+        "0x15058004"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15058898",
+      "vram": "0x15058898",
+      "size": 1548,
+      "literal_sites": [
+        "0x15058964",
+        "0x1505896c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505959C",
+      "vram": "0x1505959c",
+      "size": 608,
+      "literal_sites": [
+        "0x150595f4",
+        "0x150595fc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150597FC",
+      "vram": "0x150597fc",
+      "size": 460,
+      "literal_sites": [
+        "0x15059820",
+        "0x15059824",
+        "0x150598a0",
+        "0x150598a4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505A9AC",
+      "vram": "0x1505a9ac",
+      "size": 3148,
+      "literal_sites": [
+        "0x1505b0bc",
+        "0x1505b0c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505B9C4",
+      "vram": "0x1505b9c4",
+      "size": 1916,
+      "literal_sites": [
+        "0x1505bb74",
+        "0x1505bb78",
+        "0x1505bcac",
+        "0x1505bcb0",
+        "0x1505bdec",
+        "0x1505bdf0",
+        "0x1505bfdc",
+        "0x1505bfe4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1505bd94",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505C7D8",
+      "vram": "0x1505c7d8",
+      "size": 2124,
+      "literal_sites": [
+        "0x1505c9cc",
+        "0x1505c9e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505D024",
+      "vram": "0x1505d024",
+      "size": 416,
+      "literal_sites": [
+        "0x1505d0d4",
+        "0x1505d0dc",
+        "0x1505d0e4",
+        "0x1505d0e8",
+        "0x1505d0ec",
+        "0x1505d0f0",
+        "0x1505d0f4",
+        "0x1505d0fc",
+        "0x1505d114",
+        "0x1505d118",
+        "0x1505d140",
+        "0x1505d154",
+        "0x1505d178",
+        "0x1505d194"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1505d0dc",
+        "0x1505d0fc"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505D1C4",
+      "vram": "0x1505d1c4",
+      "size": 244,
+      "literal_sites": [
+        "0x1505d1e4",
+        "0x1505d1e8",
+        "0x1505d204",
+        "0x1505d208",
+        "0x1505d210",
+        "0x1505d218",
+        "0x1505d21c",
+        "0x1505d220",
+        "0x1505d228",
+        "0x1505d230",
+        "0x1505d238",
+        "0x1505d23c",
+        "0x1505d240",
+        "0x1505d244",
+        "0x1505d258",
+        "0x1505d25c",
+        "0x1505d26c",
+        "0x1505d270",
+        "0x1505d274",
+        "0x1505d27c",
+        "0x1505d280",
+        "0x1505d284",
+        "0x1505d288",
+        "0x1505d28c",
+        "0x1505d290",
+        "0x1505d29c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1505d29c"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505D6F0",
+      "vram": "0x1505d6f0",
+      "size": 1004,
+      "literal_sites": [
+        "0x1505d77c",
+        "0x1505d784",
+        "0x1505d804",
+        "0x1505d828"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505DADC",
+      "vram": "0x1505dadc",
+      "size": 716,
+      "literal_sites": [
+        "0x1505db58",
+        "0x1505db64"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505DDA8",
+      "vram": "0x1505dda8",
+      "size": 360,
+      "literal_sites": [
+        "0x1505de08",
+        "0x1505de10"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505DF10",
+      "vram": "0x1505df10",
+      "size": 204,
+      "literal_sites": [
+        "0x1505df4c",
+        "0x1505df50"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505E0C4",
+      "vram": "0x1505e0c4",
+      "size": 1420,
+      "literal_sites": [
+        "0x1505e178",
+        "0x1505e17c",
+        "0x1505e1f0",
+        "0x1505e1f4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505ED34",
+      "vram": "0x1505ed34",
+      "size": 380,
+      "literal_sites": [
+        "0x1505ed38",
+        "0x1505ed3c",
+        "0x1505ed44",
+        "0x1505ed48",
+        "0x1505ed94",
+        "0x1505ed98",
+        "0x1505edf0",
+        "0x1505edf4",
+        "0x1505ee0c",
+        "0x1505ee10"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505EEB0",
+      "vram": "0x1505eeb0",
+      "size": 68,
+      "literal_sites": [
+        "0x1505eeb0",
+        "0x1505eeb4",
+        "0x1505eeb8",
+        "0x1505eebc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505EEF4",
+      "vram": "0x1505eef4",
+      "size": 220,
+      "literal_sites": [
+        "0x1505eef4",
+        "0x1505eef8",
+        "0x1505eefc",
+        "0x1505ef00",
+        "0x1505ef08",
+        "0x1505ef0c",
+        "0x1505ef10",
+        "0x1505ef20"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1505ef08",
+        "0x1505ef20"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505EFD0",
+      "vram": "0x1505efd0",
+      "size": 220,
+      "literal_sites": [
+        "0x1505efd0",
+        "0x1505efd4",
+        "0x1505efd8",
+        "0x1505efdc",
+        "0x1505efe4",
+        "0x1505efe8",
+        "0x1505efec",
+        "0x1505effc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1505efe4",
+        "0x1505effc"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1505F0AC",
+      "vram": "0x1505f0ac",
+      "size": 220,
+      "literal_sites": [
+        "0x1505f0ac",
+        "0x1505f0b0",
+        "0x1505f0b4",
+        "0x1505f0b8",
+        "0x1505f0c0",
+        "0x1505f0c4",
+        "0x1505f0c8",
+        "0x1505f0d8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1505f0c0",
+        "0x1505f0d8"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15060D54",
+      "vram": "0x15060d54",
+      "size": 468,
+      "literal_sites": [
+        "0x15060d54",
+        "0x15060d58",
+        "0x15060d5c",
+        "0x15060d60",
+        "0x15060d68",
+        "0x15060d6c",
+        "0x15060d70",
+        "0x15060d80",
+        "0x15060d84",
+        "0x15060dbc",
+        "0x15060dc0",
+        "0x15060dc4",
+        "0x15060dc8",
+        "0x15060dd0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15060d68"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15060F28",
+      "vram": "0x15060f28",
+      "size": 704,
+      "literal_sites": [
+        "0x15060f98",
+        "0x15060f9c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150619A8",
+      "vram": "0x150619a8",
+      "size": 420,
+      "literal_sites": [
+        "0x150619cc",
+        "0x150619d4",
+        "0x15061a98",
+        "0x15061a9c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15061B4C",
+      "vram": "0x15061b4c",
+      "size": 2216,
+      "literal_sites": [
+        "0x15061b98",
+        "0x15061bb0",
+        "0x150623a8",
+        "0x150623ac"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150623F4",
+      "vram": "0x150623f4",
+      "size": 760,
+      "literal_sites": [
+        "0x15062554",
+        "0x15062560"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150626EC",
+      "vram": "0x150626ec",
+      "size": 232,
+      "literal_sites": [
+        "0x15062718",
+        "0x1506271c",
+        "0x15062720",
+        "0x15062724",
+        "0x15062728",
+        "0x1506272c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15062800",
+      "vram": "0x15062800",
+      "size": 708,
+      "literal_sites": [
+        "0x15062854",
+        "0x15062858",
+        "0x150629e4",
+        "0x150629e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15062E24",
+      "vram": "0x15062e24",
+      "size": 412,
+      "literal_sites": [
+        "0x15062e88",
+        "0x15062e94",
+        "0x15062f0c",
+        "0x15062f18"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15062e88"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063168",
+      "vram": "0x15063168",
+      "size": 236,
+      "literal_sites": [
+        "0x15063194",
+        "0x15063198",
+        "0x150631b4",
+        "0x150631c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063254",
+      "vram": "0x15063254",
+      "size": 316,
+      "literal_sites": [
+        "0x150632d8",
+        "0x150632dc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063390",
+      "vram": "0x15063390",
+      "size": 116,
+      "literal_sites": [
+        "0x1506339c",
+        "0x150633a0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063404",
+      "vram": "0x15063404",
+      "size": 224,
+      "literal_sites": [
+        "0x15063408",
+        "0x1506340c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150634E4",
+      "vram": "0x150634e4",
+      "size": 140,
+      "literal_sites": [
+        "0x150634e8",
+        "0x150634ec"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063570",
+      "vram": "0x15063570",
+      "size": 184,
+      "literal_sites": [
+        "0x15063574",
+        "0x15063578"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150636A4",
+      "vram": "0x150636a4",
+      "size": 76,
+      "literal_sites": [
+        "0x150636b8",
+        "0x150636c4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150636c4"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150636F0",
+      "vram": "0x150636f0",
+      "size": 716,
+      "literal_sites": [
+        "0x1506370c",
+        "0x15063714"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150637ec",
+          "word": "01600008",
+          "register": 11
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063B64",
+      "vram": "0x15063b64",
+      "size": 252,
+      "literal_sites": [
+        "0x15063bf0",
+        "0x15063bf4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15063C60",
+      "vram": "0x15063c60",
+      "size": 548,
+      "literal_sites": [
+        "0x15063c60",
+        "0x15063c64",
+        "0x15063c68",
+        "0x15063c6c",
+        "0x15063c74",
+        "0x15063c78",
+        "0x15063c7c",
+        "0x15063c80",
+        "0x15063c84",
+        "0x15063c98",
+        "0x15063c9c",
+        "0x15063cdc",
+        "0x15063ce0",
+        "0x15063ce8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15063c74"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150649A0",
+      "vram": "0x150649a0",
+      "size": 116,
+      "literal_sites": [
+        "0x150649a0",
+        "0x150649a4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15064A14",
+      "vram": "0x15064a14",
+      "size": 384,
+      "literal_sites": [
+        "0x15064a24",
+        "0x15064a28"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15065A5C",
+      "vram": "0x15065a5c",
+      "size": 19348,
+      "literal_sites": [
+        "0x15066544",
+        "0x15066560",
+        "0x150668f0",
+        "0x150668f4",
+        "0x15069a60",
+        "0x15069a64"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15065b7c",
+          "word": "03200008",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506AAE0",
+      "vram": "0x1506aae0",
+      "size": 156,
+      "literal_sites": [
+        "0x1506ab08",
+        "0x1506ab0c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506B2BC",
+      "vram": "0x1506b2bc",
+      "size": 108,
+      "literal_sites": [
+        "0x1506b2dc",
+        "0x1506b2e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506B370",
+      "vram": "0x1506b370",
+      "size": 64,
+      "literal_sites": [
+        "0x1506b380",
+        "0x1506b384"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506B3B8",
+      "vram": "0x1506b3b8",
+      "size": 308,
+      "literal_sites": [
+        "0x1506b3bc",
+        "0x1506b3c8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506C460",
+      "vram": "0x1506c460",
+      "size": 2572,
+      "literal_sites": [
+        "0x1506c47c",
+        "0x1506c480",
+        "0x1506c488",
+        "0x1506c48c",
+        "0x1506c4e8",
+        "0x1506c4ec",
+        "0x1506c6b0",
+        "0x1506c6b4",
+        "0x1506c930",
+        "0x1506c934",
+        "0x1506c9ac",
+        "0x1506c9bc",
+        "0x1506c9c8",
+        "0x1506c9cc",
+        "0x1506c9f0",
+        "0x1506c9f4",
+        "0x1506ca0c",
+        "0x1506ca10",
+        "0x1506ca8c",
+        "0x1506ca90"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1506c7d8",
+          "word": "01600008",
+          "register": 11
+        },
+        {
+          "pc": "0x1506cd98",
+          "word": "01800008",
+          "register": 12
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506CE6C",
+      "vram": "0x1506ce6c",
+      "size": 1148,
+      "literal_sites": [
+        "0x1506d160",
+        "0x1506d168",
+        "0x1506d184",
+        "0x1506d188"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1506d108",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506D958",
+      "vram": "0x1506d958",
+      "size": 288,
+      "literal_sites": [
+        "0x1506d960",
+        "0x1506d964",
+        "0x1506d97c",
+        "0x1506d980",
+        "0x1506d990",
+        "0x1506d998",
+        "0x1506d9a8",
+        "0x1506d9ac",
+        "0x1506d9b0",
+        "0x1506d9c0",
+        "0x1506d9c8",
+        "0x1506d9cc",
+        "0x1506d9d0",
+        "0x1506d9d4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1506d990",
+        "0x1506d9c0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506EA98",
+      "vram": "0x1506ea98",
+      "size": 296,
+      "literal_sites": [
+        "0x1506eaa8",
+        "0x1506eaac"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506EBC0",
+      "vram": "0x1506ebc0",
+      "size": 144,
+      "literal_sites": [
+        "0x1506ebc8",
+        "0x1506ebcc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1506EC50",
+      "vram": "0x1506ec50",
+      "size": 128,
+      "literal_sites": [
+        "0x1506ec7c",
+        "0x1506ec8c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15070300",
+      "vram": "0x15070300",
+      "size": 912,
+      "literal_sites": [
+        "0x15070320",
+        "0x15070324"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15070C40",
+      "vram": "0x15070c40",
+      "size": 156,
+      "literal_sites": [
+        "0x15070c58",
+        "0x15070c5c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15071A64",
+      "vram": "0x15071a64",
+      "size": 180,
+      "literal_sites": [
+        "0x15071a9c",
+        "0x15071aa8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15071aa8"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15071FDC",
+      "vram": "0x15071fdc",
+      "size": 456,
+      "literal_sites": [
+        "0x15072004",
+        "0x1507200c",
+        "0x1507203c",
+        "0x15072040",
+        "0x15072064",
+        "0x15072068",
+        "0x15072074",
+        "0x1507207c",
+        "0x150720b4",
+        "0x150720bc",
+        "0x150720c4",
+        "0x150720d8",
+        "0x150720e4",
+        "0x150720ec",
+        "0x150720fc",
+        "0x1507210c",
+        "0x15072110",
+        "0x15072118",
+        "0x1507211c",
+        "0x1507212c",
+        "0x15072134",
+        "0x15072148",
+        "0x1507214c",
+        "0x15072150",
+        "0x15072168",
+        "0x15072170",
+        "0x15072174",
+        "0x1507217c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1507207c"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15072208",
+      "vram": "0x15072208",
+      "size": 232,
+      "literal_sites": [
+        "0x1507220c",
+        "0x15072210",
+        "0x15072220",
+        "0x15072224",
+        "0x15072248",
+        "0x1507224c",
+        "0x15072250",
+        "0x15072254"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15072420",
+      "vram": "0x15072420",
+      "size": 588,
+      "literal_sites": [
+        "0x150724f0",
+        "0x15072514"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150724f0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507266C",
+      "vram": "0x1507266c",
+      "size": 212,
+      "literal_sites": [
+        "0x15072680",
+        "0x150726c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15072740",
+      "vram": "0x15072740",
+      "size": 108,
+      "literal_sites": [
+        "0x1507274c",
+        "0x15072784"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150727F0",
+      "vram": "0x150727f0",
+      "size": 296,
+      "literal_sites": [
+        "0x150727f0",
+        "0x150727f4",
+        "0x150727f8",
+        "0x150727fc",
+        "0x15072804",
+        "0x15072814",
+        "0x15072818",
+        "0x1507282c",
+        "0x15072830",
+        "0x15072838",
+        "0x1507283c",
+        "0x15072850"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15072804"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15073118",
+      "vram": "0x15073118",
+      "size": 788,
+      "literal_sites": [
+        "0x15073204",
+        "0x15073238"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507342C",
+      "vram": "0x1507342c",
+      "size": 1212,
+      "literal_sites": [
+        "0x1507343c",
+        "0x15073440"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150738E8",
+      "vram": "0x150738e8",
+      "size": 188,
+      "literal_sites": [
+        "0x150738fc",
+        "0x15073900"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15073A50",
+      "vram": "0x15073a50",
+      "size": 232,
+      "literal_sites": [
+        "0x15073a64",
+        "0x15073a68"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15073C50",
+      "vram": "0x15073c50",
+      "size": 104,
+      "literal_sites": [
+        "0x15073c64",
+        "0x15073c98"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15073FA0",
+      "vram": "0x15073fa0",
+      "size": 1700,
+      "literal_sites": [
+        "0x15074040",
+        "0x15074044",
+        "0x15074370",
+        "0x15074374",
+        "0x15074390",
+        "0x150743a8",
+        "0x150743ec",
+        "0x150743f0",
+        "0x15074420",
+        "0x1507444c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150743ec"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150746F0",
+      "vram": "0x150746f0",
+      "size": 244,
+      "literal_sites": [
+        "0x15074730",
+        "0x15074734"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150747E4",
+      "vram": "0x150747e4",
+      "size": 92,
+      "literal_sites": [
+        "0x150747ec",
+        "0x150747f0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150748F4",
+      "vram": "0x150748f4",
+      "size": 24,
+      "literal_sites": [
+        "0x150748fc",
+        "0x15074900"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507490C",
+      "vram": "0x1507490c",
+      "size": 116,
+      "literal_sites": [
+        "0x15074914",
+        "0x15074918"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15074980",
+      "vram": "0x15074980",
+      "size": 196,
+      "literal_sites": [
+        "0x150749c0",
+        "0x150749d4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15074A94",
+      "vram": "0x15074a94",
+      "size": 232,
+      "literal_sites": [
+        "0x15074aa4",
+        "0x15074aa8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "mvmt_imp_set_up_smoke_15074E04",
+      "vram": "0x15074e04",
+      "size": 124,
+      "literal_sites": [
+        "0x15074e1c",
+        "0x15074e20"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507515C",
+      "vram": "0x1507515c",
+      "size": 676,
+      "literal_sites": [
+        "0x1507515c",
+        "0x15075160",
+        "0x15075164",
+        "0x15075168",
+        "0x15075170",
+        "0x15075178",
+        "0x1507517c",
+        "0x15075180",
+        "0x1507519c",
+        "0x150751a0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15075178"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507652C",
+      "vram": "0x1507652c",
+      "size": 112,
+      "literal_sites": [
+        "0x15076554",
+        "0x15076584"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15076584"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150767F4",
+      "vram": "0x150767f4",
+      "size": 232,
+      "literal_sites": [
+        "0x15076804",
+        "0x15076808",
+        "0x15076860",
+        "0x1507689c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150768DC",
+      "vram": "0x150768dc",
+      "size": 640,
+      "literal_sites": [
+        "0x15076930",
+        "0x15076934",
+        "0x15076adc",
+        "0x15076ae0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15076B94",
+      "vram": "0x15076b94",
+      "size": 232,
+      "literal_sites": [
+        "0x15076ba8",
+        "0x15076bac",
+        "0x15076bd0",
+        "0x15076c00"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15076bd0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150770E4",
+      "vram": "0x150770e4",
+      "size": 144,
+      "literal_sites": [
+        "0x15077100",
+        "0x15077130"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150779D4",
+      "vram": "0x150779d4",
+      "size": 204,
+      "literal_sites": [
+        "0x15077a24",
+        "0x15077a28"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15077C38",
+      "vram": "0x15077c38",
+      "size": 360,
+      "literal_sites": [
+        "0x15077c7c",
+        "0x15077ca0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15078074",
+      "vram": "0x15078074",
+      "size": 200,
+      "literal_sites": [
+        "0x1507809c",
+        "0x150780b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507813C",
+      "vram": "0x1507813c",
+      "size": 104,
+      "literal_sites": [
+        "0x1507814c",
+        "0x15078180"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507839C",
+      "vram": "0x1507839c",
+      "size": 388,
+      "literal_sites": [
+        "0x150783c0",
+        "0x150783c4",
+        "0x15078410",
+        "0x15078414",
+        "0x15078454",
+        "0x15078488"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15078544",
+      "vram": "0x15078544",
+      "size": 600,
+      "literal_sites": [
+        "0x150785ac",
+        "0x150785b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507879C",
+      "vram": "0x1507879c",
+      "size": 216,
+      "literal_sites": [
+        "0x150787ac",
+        "0x150787e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15078900",
+      "vram": "0x15078900",
+      "size": 264,
+      "literal_sites": [
+        "0x1507895c",
+        "0x15078994",
+        "0x150789ac",
+        "0x150789e4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15078A08",
+      "vram": "0x15078a08",
+      "size": 88,
+      "literal_sites": [
+        "0x15078a10",
+        "0x15078a44"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15078A60",
+      "vram": "0x15078a60",
+      "size": 1452,
+      "literal_sites": [
+        "0x15078ab4",
+        "0x15078abc",
+        "0x15078af4",
+        "0x15078afc",
+        "0x15078b2c",
+        "0x15078b34",
+        "0x15078b64",
+        "0x15078b6c",
+        "0x15078b9c",
+        "0x15078ba4",
+        "0x15078bdc",
+        "0x15078be4",
+        "0x15078c18",
+        "0x15078c1c",
+        "0x15078d38",
+        "0x15078d40",
+        "0x15078d70",
+        "0x15078d78",
+        "0x15078da8",
+        "0x15078db0",
+        "0x15078e00",
+        "0x15078e08",
+        "0x15078e1c",
+        "0x15078e20",
+        "0x15078e30",
+        "0x15078e34",
+        "0x15078e44",
+        "0x15078e48",
+        "0x15078e6c",
+        "0x15078e9c",
+        "0x15078ecc",
+        "0x15078ed4",
+        "0x15078ee8",
+        "0x15078f18",
+        "0x15078f48",
+        "0x15078f50"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15078a88",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507911C",
+      "vram": "0x1507911c",
+      "size": 212,
+      "literal_sites": [
+        "0x15079184",
+        "0x15079188"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079334",
+      "vram": "0x15079334",
+      "size": 92,
+      "literal_sites": [
+        "0x1507933c",
+        "0x15079340"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150793D8",
+      "vram": "0x150793d8",
+      "size": 408,
+      "literal_sites": [
+        "0x150793dc",
+        "0x150793e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079570",
+      "vram": "0x15079570",
+      "size": 236,
+      "literal_sites": [
+        "0x15079584",
+        "0x15079588",
+        "0x150795d4",
+        "0x15079638"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507965C",
+      "vram": "0x1507965c",
+      "size": 112,
+      "literal_sites": [
+        "0x15079698",
+        "0x1507969c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150796CC",
+      "vram": "0x150796cc",
+      "size": 196,
+      "literal_sites": [
+        "0x15079728",
+        "0x15079734",
+        "0x15079760",
+        "0x15079768"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15079734"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079880",
+      "vram": "0x15079880",
+      "size": 120,
+      "literal_sites": [
+        "0x15079894",
+        "0x15079898"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079A98",
+      "vram": "0x15079a98",
+      "size": 152,
+      "literal_sites": [
+        "0x15079af0",
+        "0x15079af8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079B30",
+      "vram": "0x15079b30",
+      "size": 1012,
+      "literal_sites": [
+        "0x15079bd4",
+        "0x15079bd8",
+        "0x15079c38",
+        "0x15079c3c",
+        "0x15079c74",
+        "0x15079c78",
+        "0x15079cb4",
+        "0x15079cb8",
+        "0x15079d80",
+        "0x15079d8c",
+        "0x15079db8",
+        "0x15079dc4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15079ba8",
+          "word": "03000008",
+          "register": 24
+        },
+        {
+          "pc": "0x15079c0c",
+          "word": "01a00008",
+          "register": 13
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15079d8c",
+        "0x15079dc4"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15079FBC",
+      "vram": "0x15079fbc",
+      "size": 324,
+      "literal_sites": [
+        "0x15079fc0",
+        "0x15079fc4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A164",
+      "vram": "0x1507a164",
+      "size": 172,
+      "literal_sites": [
+        "0x1507a16c",
+        "0x1507a170"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A2F8",
+      "vram": "0x1507a2f8",
+      "size": 188,
+      "literal_sites": [
+        "0x1507a300",
+        "0x1507a310"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A620",
+      "vram": "0x1507a620",
+      "size": 220,
+      "literal_sites": [
+        "0x1507a638",
+        "0x1507a678"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A8A8",
+      "vram": "0x1507a8a8",
+      "size": 68,
+      "literal_sites": [
+        "0x1507a8b0",
+        "0x1507a8b4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A8EC",
+      "vram": "0x1507a8ec",
+      "size": 152,
+      "literal_sites": [
+        "0x1507a8fc",
+        "0x1507a938"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507A984",
+      "vram": "0x1507a984",
+      "size": 196,
+      "literal_sites": [
+        "0x1507a9b0",
+        "0x1507a9bc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1507a9bc"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507AA48",
+      "vram": "0x1507aa48",
+      "size": 616,
+      "literal_sites": [
+        "0x1507ac50",
+        "0x1507ac80"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1507aa90",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507B058",
+      "vram": "0x1507b058",
+      "size": 260,
+      "literal_sites": [
+        "0x1507b084",
+        "0x1507b088"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507B7E8",
+      "vram": "0x1507b7e8",
+      "size": 156,
+      "literal_sites": [
+        "0x1507b7f8",
+        "0x1507b7fc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507B974",
+      "vram": "0x1507b974",
+      "size": 212,
+      "literal_sites": [
+        "0x1507b984",
+        "0x1507b988"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507BDB0",
+      "vram": "0x1507bdb0",
+      "size": 1148,
+      "literal_sites": [
+        "0x1507be38",
+        "0x1507be3c"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1507bfd0",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507C22C",
+      "vram": "0x1507c22c",
+      "size": 248,
+      "literal_sites": [
+        "0x1507c250",
+        "0x1507c25c",
+        "0x1507c260",
+        "0x1507c26c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507C370",
+      "vram": "0x1507c370",
+      "size": 112,
+      "literal_sites": [
+        "0x1507c388",
+        "0x1507c38c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507C8FC",
+      "vram": "0x1507c8fc",
+      "size": 1040,
+      "literal_sites": [
+        "0x1507c940",
+        "0x1507c944"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507CD0C",
+      "vram": "0x1507cd0c",
+      "size": 88,
+      "literal_sites": [
+        "0x1507cd14",
+        "0x1507cd18"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507CD64",
+      "vram": "0x1507cd64",
+      "size": 1012,
+      "literal_sites": [
+        "0x1507cd7c",
+        "0x1507cd80"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1507ceb4",
+          "word": "03200008",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507D158",
+      "vram": "0x1507d158",
+      "size": 128,
+      "literal_sites": [
+        "0x1507d17c",
+        "0x1507d1ac"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507D1D8",
+      "vram": "0x1507d1d8",
+      "size": 800,
+      "literal_sites": [
+        "0x1507d1fc",
+        "0x1507d200",
+        "0x1507d2f4",
+        "0x1507d2f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507D4F8",
+      "vram": "0x1507d4f8",
+      "size": 604,
+      "literal_sites": [
+        "0x1507d558",
+        "0x1507d55c",
+        "0x1507d6d0",
+        "0x1507d6d4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507EFD0",
+      "vram": "0x1507efd0",
+      "size": 1156,
+      "literal_sites": [
+        "0x1507f0cc",
+        "0x1507f0d0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1507FFD8",
+      "vram": "0x1507ffd8",
+      "size": 552,
+      "literal_sites": [
+        "0x150800a4",
+        "0x150800c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15080228",
+      "vram": "0x15080228",
+      "size": 288,
+      "literal_sites": [
+        "0x15080264",
+        "0x15080268"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15080620",
+      "vram": "0x15080620",
+      "size": 136,
+      "literal_sites": [
+        "0x1508065c",
+        "0x15080664",
+        "0x15080690",
+        "0x15080698"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150806A8",
+      "vram": "0x150806a8",
+      "size": 112,
+      "literal_sites": [
+        "0x150806c8",
+        "0x150806cc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15080D20",
+      "vram": "0x15080d20",
+      "size": 876,
+      "literal_sites": [
+        "0x15080ffc",
+        "0x15081000"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15081574",
+      "vram": "0x15081574",
+      "size": 284,
+      "literal_sites": [
+        "0x150815b4",
+        "0x150815c0",
+        "0x150815c4",
+        "0x150815d4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15081690",
+      "vram": "0x15081690",
+      "size": 1424,
+      "literal_sites": [
+        "0x150817b0",
+        "0x150817bc",
+        "0x15081950",
+        "0x15081954"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150819d8",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15081E78",
+      "vram": "0x15081e78",
+      "size": 1864,
+      "literal_sites": [
+        "0x150824f8",
+        "0x15082500"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15081eec",
+          "word": "01200008",
+          "register": 9
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150825C0",
+      "vram": "0x150825c0",
+      "size": 924,
+      "literal_sites": [
+        "0x150826f8",
+        "0x15082704",
+        "0x1508273c",
+        "0x15082740",
+        "0x15082778",
+        "0x1508277c",
+        "0x1508280c",
+        "0x15082810"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15082704"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15082A44",
+      "vram": "0x15082a44",
+      "size": 2152,
+      "literal_sites": [
+        "0x15082ac0",
+        "0x15082ac4",
+        "0x15082b18",
+        "0x15082b1c",
+        "0x15082b4c",
+        "0x15082b50"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150836CC",
+      "vram": "0x150836cc",
+      "size": 264,
+      "literal_sites": [
+        "0x15083728",
+        "0x1508372c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150837D4",
+      "vram": "0x150837d4",
+      "size": 280,
+      "literal_sites": [
+        "0x15083808",
+        "0x1508380c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15083AC8",
+      "vram": "0x15083ac8",
+      "size": 728,
+      "literal_sites": [
+        "0x15083b10",
+        "0x15083b14",
+        "0x15083b4c",
+        "0x15083b50",
+        "0x15083d38",
+        "0x15083d3c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15083E90",
+      "vram": "0x15083e90",
+      "size": 288,
+      "literal_sites": [
+        "0x15083eac",
+        "0x15083eb0",
+        "0x15083eb4",
+        "0x15083eb8",
+        "0x15083ec0",
+        "0x15083ec4",
+        "0x15083ed8",
+        "0x15083edc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15083ec0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15083FB0",
+      "vram": "0x15083fb0",
+      "size": 80,
+      "literal_sites": [
+        "0x15083fd4",
+        "0x15083fd8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15084000",
+      "vram": "0x15084000",
+      "size": 68,
+      "literal_sites": [
+        "0x15084018",
+        "0x1508401c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15084558",
+      "vram": "0x15084558",
+      "size": 1096,
+      "literal_sites": [
+        "0x150845c8",
+        "0x150845cc",
+        "0x150845e8",
+        "0x150845fc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15084A18",
+      "vram": "0x15084a18",
+      "size": 536,
+      "literal_sites": [
+        "0x15084aa0",
+        "0x15084aa4",
+        "0x15084b5c",
+        "0x15084b60"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15084D70",
+      "vram": "0x15084d70",
+      "size": 1696,
+      "literal_sites": [
+        "0x15084e30",
+        "0x15084e38",
+        "0x15084e4c",
+        "0x15084e7c",
+        "0x15084ecc",
+        "0x15084ef8",
+        "0x15084fa0",
+        "0x15084fc8",
+        "0x150853e8",
+        "0x150853f0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15084fa0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15085430",
+      "vram": "0x15085430",
+      "size": 736,
+      "literal_sites": [
+        "0x1508548c",
+        "0x15085490"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15085ABC",
+      "vram": "0x15085abc",
+      "size": 180,
+      "literal_sites": [
+        "0x15085b00",
+        "0x15085b04"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15087350",
+      "vram": "0x15087350",
+      "size": 2416,
+      "literal_sites": [
+        "0x150873b0",
+        "0x150873b4",
+        "0x150877bc",
+        "0x150877c8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15087CC0",
+      "vram": "0x15087cc0",
+      "size": 268,
+      "literal_sites": [
+        "0x15087d10",
+        "0x15087d14"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508802C",
+      "vram": "0x1508802c",
+      "size": 204,
+      "literal_sites": [
+        "0x15088040",
+        "0x15088044"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150880F8",
+      "vram": "0x150880f8",
+      "size": 212,
+      "literal_sites": [
+        "0x15088138",
+        "0x15088160"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150883B0",
+      "vram": "0x150883b0",
+      "size": 428,
+      "literal_sites": [
+        "0x1508842c",
+        "0x15088430"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508855C",
+      "vram": "0x1508855c",
+      "size": 144,
+      "literal_sites": [
+        "0x15088564",
+        "0x15088568"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508868C",
+      "vram": "0x1508868c",
+      "size": 244,
+      "literal_sites": [
+        "0x15088734",
+        "0x15088738"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15089F9C",
+      "vram": "0x15089f9c",
+      "size": 544,
+      "literal_sites": [
+        "0x1508a054",
+        "0x1508a058"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508A1BC",
+      "vram": "0x1508a1bc",
+      "size": 1344,
+      "literal_sites": [
+        "0x1508a2dc",
+        "0x1508a2e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508A6FC",
+      "vram": "0x1508a6fc",
+      "size": 2712,
+      "literal_sites": [
+        "0x1508a844",
+        "0x1508a848",
+        "0x1508ac58",
+        "0x1508ac60",
+        "0x1508b078",
+        "0x1508b07c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508B3F8",
+      "vram": "0x1508b3f8",
+      "size": 1476,
+      "literal_sites": [
+        "0x1508b534",
+        "0x1508b538"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508B9BC",
+      "vram": "0x1508b9bc",
+      "size": 612,
+      "literal_sites": [
+        "0x1508bb7c",
+        "0x1508bb80"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508C5B8",
+      "vram": "0x1508c5b8",
+      "size": 1044,
+      "literal_sites": [
+        "0x1508c638",
+        "0x1508c648",
+        "0x1508c83c",
+        "0x1508c840",
+        "0x1508c84c",
+        "0x1508c858"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508C9CC",
+      "vram": "0x1508c9cc",
+      "size": 188,
+      "literal_sites": [
+        "0x1508c9dc",
+        "0x1508c9e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508CAD8",
+      "vram": "0x1508cad8",
+      "size": 3448,
+      "literal_sites": [
+        "0x1508cb34",
+        "0x1508cb44"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508D850",
+      "vram": "0x1508d850",
+      "size": 460,
+      "literal_sites": [
+        "0x1508d854",
+        "0x1508d860"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508DAEC",
+      "vram": "0x1508daec",
+      "size": 312,
+      "literal_sites": [
+        "0x1508db90",
+        "0x1508db98"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508DC24",
+      "vram": "0x1508dc24",
+      "size": 2724,
+      "literal_sites": [
+        "0x1508dc60",
+        "0x1508dcc8",
+        "0x1508e180",
+        "0x1508e184",
+        "0x1508e1c0",
+        "0x1508e1cc",
+        "0x1508e26c",
+        "0x1508e288"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1508e1cc",
+        "0x1508e26c",
+        "0x1508e288"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508E89C",
+      "vram": "0x1508e89c",
+      "size": 756,
+      "literal_sites": [
+        "0x1508ea50",
+        "0x1508ea54",
+        "0x1508ead0",
+        "0x1508ead4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508EB90",
+      "vram": "0x1508eb90",
+      "size": 104,
+      "literal_sites": [
+        "0x1508ebac",
+        "0x1508ebdc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508EBF8",
+      "vram": "0x1508ebf8",
+      "size": 100,
+      "literal_sites": [
+        "0x1508ec0c",
+        "0x1508ec3c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508EC5C",
+      "vram": "0x1508ec5c",
+      "size": 100,
+      "literal_sites": [
+        "0x1508ec70",
+        "0x1508eca0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508F0D4",
+      "vram": "0x1508f0d4",
+      "size": 1768,
+      "literal_sites": [
+        "0x1508f1c4",
+        "0x1508f1c8",
+        "0x1508f23c",
+        "0x1508f240",
+        "0x1508f2dc",
+        "0x1508f2e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1508F9F4",
+      "vram": "0x1508f9f4",
+      "size": 836,
+      "literal_sites": [
+        "0x1508fa28",
+        "0x1508fa34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1508fa34"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150900F0",
+      "vram": "0x150900f0",
+      "size": 1344,
+      "literal_sites": [
+        "0x15090338",
+        "0x1509033c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1509093C",
+      "vram": "0x1509093c",
+      "size": 2232,
+      "literal_sites": [
+        "0x15090940",
+        "0x15090944",
+        "0x150909e4",
+        "0x150909ec"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150909ec"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150918EC",
+      "vram": "0x150918ec",
+      "size": 7980,
+      "literal_sites": [
+        "0x1509212c",
+        "0x15092130",
+        "0x150926b4",
+        "0x150926bc",
+        "0x15092bf4",
+        "0x15092bf8",
+        "0x150934fc",
+        "0x15093500"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15092178",
+          "word": "03200008",
+          "register": 25
+        },
+        {
+          "pc": "0x150927bc",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15093B58",
+      "vram": "0x15093b58",
+      "size": 3432,
+      "literal_sites": [
+        "0x15093e40",
+        "0x15093e44",
+        "0x150941dc",
+        "0x150941e0",
+        "0x15094268",
+        "0x1509426c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15096D78",
+      "vram": "0x15096d78",
+      "size": 2084,
+      "literal_sites": [
+        "0x15097100",
+        "0x15097104",
+        "0x1509712c",
+        "0x15097134"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15096df0",
+          "word": "01000008",
+          "register": 8
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15097A8C",
+      "vram": "0x15097a8c",
+      "size": 8584,
+      "literal_sites": [
+        "0x15097ed8",
+        "0x15097edc",
+        "0x15098044",
+        "0x15098048",
+        "0x150980e0",
+        "0x150980e4",
+        "0x1509813c",
+        "0x15098140",
+        "0x150981d8",
+        "0x150981dc",
+        "0x1509823c",
+        "0x15098248",
+        "0x150982fc",
+        "0x15098300",
+        "0x150983f4",
+        "0x150983f8",
+        "0x15098d84",
+        "0x15098d88",
+        "0x15099200",
+        "0x15099208",
+        "0x15099304",
+        "0x15099308",
+        "0x150996b0",
+        "0x150996b4",
+        "0x15099864",
+        "0x15099868",
+        "0x150999c0",
+        "0x150999c4",
+        "0x15099a88",
+        "0x15099a8c",
+        "0x15099b30",
+        "0x15099b34",
+        "0x15099b38",
+        "0x15099b3c",
+        "0x15099bb0",
+        "0x15099bb4",
+        "0x15099bc0",
+        "0x15099bc4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15097ae0",
+          "word": "01e00008",
+          "register": 15
+        },
+        {
+          "pc": "0x15099690",
+          "word": "01800008",
+          "register": 12
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15098248",
+        "0x15099200"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_15099C14",
+      "vram": "0x15099c14",
+      "size": 6284,
+      "literal_sites": [
+        "0x1509a15c",
+        "0x1509a160",
+        "0x1509a23c",
+        "0x1509a240",
+        "0x1509a28c",
+        "0x1509a290",
+        "0x1509a36c",
+        "0x1509a370",
+        "0x1509adb0",
+        "0x1509adb4",
+        "0x1509adf4",
+        "0x1509adf8",
+        "0x1509af0c",
+        "0x1509af10",
+        "0x1509b42c",
+        "0x1509b434"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15099cec",
+          "word": "01c00008",
+          "register": 14
+        },
+        {
+          "pc": "0x1509ac94",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1509D180",
+      "vram": "0x1509d180",
+      "size": 1536,
+      "literal_sites": [
+        "0x1509d62c",
+        "0x1509d630"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1509d1ac",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1509DDFC",
+      "vram": "0x1509ddfc",
+      "size": 200,
+      "literal_sites": [
+        "0x1509de64",
+        "0x1509de68"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1509ED74",
+      "vram": "0x1509ed74",
+      "size": 636,
+      "literal_sites": [
+        "0x1509ee10",
+        "0x1509ee14"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1509edc8",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1509F850",
+      "vram": "0x1509f850",
+      "size": 1468,
+      "literal_sites": [
+        "0x1509fa74",
+        "0x1509fa88"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1509f880",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A04D8",
+      "vram": "0x150a04d8",
+      "size": 1272,
+      "literal_sites": [
+        "0x150a0564",
+        "0x150a0568",
+        "0x150a0674",
+        "0x150a0678",
+        "0x150a0744",
+        "0x150a0748",
+        "0x150a0844",
+        "0x150a084c"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150a0514",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A09D0",
+      "vram": "0x150a09d0",
+      "size": 836,
+      "literal_sites": [
+        "0x150a0ac0",
+        "0x150a0ac8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150a0ac8"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A0D8C",
+      "vram": "0x150a0d8c",
+      "size": 692,
+      "literal_sites": [
+        "0x150a0e30",
+        "0x150a0e34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A11C4",
+      "vram": "0x150a11c4",
+      "size": 3036,
+      "literal_sites": [
+        "0x150a12ac",
+        "0x150a12b4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150a1738",
+          "word": "01c00008",
+          "register": 14
+        },
+        {
+          "pc": "0x150a1790",
+          "word": "01800008",
+          "register": 12
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A29C8",
+      "vram": "0x150a29c8",
+      "size": 292,
+      "literal_sites": [
+        "0x150a2ab4",
+        "0x150a2ac0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A2AEC",
+      "vram": "0x150a2aec",
+      "size": 440,
+      "literal_sites": [
+        "0x150a2bec",
+        "0x150a2bf8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A2EE4",
+      "vram": "0x150a2ee4",
+      "size": 192,
+      "literal_sites": [
+        "0x150a2f4c",
+        "0x150a2f50"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A4B04",
+      "vram": "0x150a4b04",
+      "size": 1112,
+      "literal_sites": [
+        "0x150a4ba0",
+        "0x150a4ba4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [
+        {
+          "pc": "0x150a4b6c",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4b74",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4b80",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4b9c",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4c4c",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4c88",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        },
+        {
+          "pc": "0x150a4cb0",
+          "target": "0x150a4f5c",
+          "known_function": "func_150A4F5C"
+        }
+      ],
+      "sites_in_delay_slots": [
+        "0x150a4ba0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150A4FA0",
+      "vram": "0x150a4fa0",
+      "size": 288,
+      "literal_sites": [
+        "0x150a4fdc",
+        "0x150a4fe0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AB228",
+      "vram": "0x150ab228",
+      "size": 484,
+      "literal_sites": [
+        "0x150ab3c4",
+        "0x150ab3c8"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150ab404",
+          "word": "01200008",
+          "register": 9
+        }
+      ],
+      "external_branches": [
+        {
+          "pc": "0x150ab320",
+          "target": "0x150ac2d8",
+          "known_function": "func_150AC2D8"
+        }
+      ],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AB6F0",
+      "vram": "0x150ab6f0",
+      "size": 664,
+      "literal_sites": [
+        "0x150ab790",
+        "0x150ab794"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x150ab984",
+          "word": "01000008",
+          "register": 8
+        }
+      ],
+      "external_branches": [
+        {
+          "pc": "0x150ab71c",
+          "target": "0x150ac2a0",
+          "known_function": "func_150AC2A0"
+        },
+        {
+          "pc": "0x150ab7d0",
+          "target": "0x150ac290",
+          "known_function": "func_150AC290"
+        },
+        {
+          "pc": "0x150ab834",
+          "target": "0x150ac2a0",
+          "known_function": "func_150AC2A0"
+        }
+      ],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AB988",
+      "vram": "0x150ab988",
+      "size": 920,
+      "literal_sites": [
+        "0x150aba64",
+        "0x150aba68"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [
+        {
+          "pc": "0x150aba08",
+          "target": "0x150ab6f0",
+          "known_function": "func_150AB6F0"
+        },
+        {
+          "pc": "0x150abb88",
+          "target": "0x150ab6f0",
+          "known_function": "func_150AB6F0"
+        },
+        {
+          "pc": "0x150abbb0",
+          "target": "0x150ab6f0",
+          "known_function": "func_150AB6F0"
+        },
+        {
+          "pc": "0x150abcf0",
+          "target": "0x150ac0f8",
+          "known_function": "func_150AC0F8"
+        },
+        {
+          "pc": "0x150abcfc",
+          "target": "0x150ac0f8",
+          "known_function": "func_150AC0F8"
+        },
+        {
+          "pc": "0x150abd10",
+          "target": "0x150ac0f8",
+          "known_function": "func_150AC0F8"
+        }
+      ],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AC3E4",
+      "vram": "0x150ac3e4",
+      "size": 156,
+      "literal_sites": [
+        "0x150ac43c",
+        "0x150ac440"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AC964",
+      "vram": "0x150ac964",
+      "size": 76,
+      "literal_sites": [
+        "0x150ac974",
+        "0x150ac978"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AE5B0",
+      "vram": "0x150ae5b0",
+      "size": 480,
+      "literal_sites": [
+        "0x150ae620",
+        "0x150ae62c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150AF200",
+      "vram": "0x150af200",
+      "size": 224,
+      "literal_sites": [
+        "0x150af210",
+        "0x150af214",
+        "0x150af254",
+        "0x150af258",
+        "0x150af2b0",
+        "0x150af2b4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B0D20",
+      "vram": "0x150b0d20",
+      "size": 976,
+      "literal_sites": [
+        "0x150b0d9c",
+        "0x150b0da0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B10F0",
+      "vram": "0x150b10f0",
+      "size": 524,
+      "literal_sites": [
+        "0x150b10f8",
+        "0x150b1104",
+        "0x150b1254",
+        "0x150b1268"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B1484",
+      "vram": "0x150b1484",
+      "size": 856,
+      "literal_sites": [
+        "0x150b153c",
+        "0x150b1540",
+        "0x150b15a8",
+        "0x150b15b0",
+        "0x150b15e8",
+        "0x150b15ec"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B17DC",
+      "vram": "0x150b17dc",
+      "size": 516,
+      "literal_sites": [
+        "0x150b197c",
+        "0x150b1980"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B19E0",
+      "vram": "0x150b19e0",
+      "size": 976,
+      "literal_sites": [
+        "0x150b1a6c",
+        "0x150b1a70",
+        "0x150b1a74",
+        "0x150b1a7c",
+        "0x150b1c8c",
+        "0x150b1c90"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150B58F0",
+      "vram": "0x150b58f0",
+      "size": 96,
+      "literal_sites": [
+        "0x150b5930",
+        "0x150b593c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150BDB70",
+      "vram": "0x150bdb70",
+      "size": 800,
+      "literal_sites": [
+        "0x150bdbe0",
+        "0x150bdbe4",
+        "0x150bdd60",
+        "0x150bdd64"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150BE438",
+      "vram": "0x150be438",
+      "size": 92,
+      "literal_sites": [
+        "0x150be458",
+        "0x150be460"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150BE850",
+      "vram": "0x150be850",
+      "size": 352,
+      "literal_sites": [
+        "0x150be8f4",
+        "0x150be8f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150be8f4"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150BFA7C",
+      "vram": "0x150bfa7c",
+      "size": 1380,
+      "literal_sites": [
+        "0x150bfb54",
+        "0x150bfb58"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150C3230",
+      "vram": "0x150c3230",
+      "size": 836,
+      "literal_sites": [
+        "0x150c3268",
+        "0x150c326c",
+        "0x150c33a0",
+        "0x150c33d0",
+        "0x150c33f4",
+        "0x150c3428",
+        "0x150c34c0",
+        "0x150c34c4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150C3574",
+      "vram": "0x150c3574",
+      "size": 1056,
+      "literal_sites": [
+        "0x150c3728",
+        "0x150c372c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150C44A4",
+      "vram": "0x150c44a4",
+      "size": 1588,
+      "literal_sites": [
+        "0x150c47bc",
+        "0x150c47f0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150c47bc",
+        "0x150c47f0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150C7E00",
+      "vram": "0x150c7e00",
+      "size": 1360,
+      "literal_sites": [
+        "0x150c7ec8",
+        "0x150c7ed4",
+        "0x150c7f28",
+        "0x150c7f2c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150c7f28"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150C9BDC",
+      "vram": "0x150c9bdc",
+      "size": 488,
+      "literal_sites": [
+        "0x150c9c40",
+        "0x150c9c44",
+        "0x150c9c50",
+        "0x150c9c54",
+        "0x150c9d6c",
+        "0x150c9d70"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150CE740",
+      "vram": "0x150ce740",
+      "size": 2000,
+      "literal_sites": [
+        "0x150ce930",
+        "0x150ce9e8",
+        "0x150cec50",
+        "0x150cec54"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150ce930"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150CF0A0",
+      "vram": "0x150cf0a0",
+      "size": 160,
+      "literal_sites": [
+        "0x150cf0c0",
+        "0x150cf0d0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150CF530",
+      "vram": "0x150cf530",
+      "size": 72,
+      "literal_sites": [
+        "0x150cf538",
+        "0x150cf53c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D0650",
+      "vram": "0x150d0650",
+      "size": 224,
+      "literal_sites": [
+        "0x150d06c0",
+        "0x150d06cc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D0E90",
+      "vram": "0x150d0e90",
+      "size": 596,
+      "literal_sites": [
+        "0x150d0ea0",
+        "0x150d0ebc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D1410",
+      "vram": "0x150d1410",
+      "size": 92,
+      "literal_sites": [
+        "0x150d142c",
+        "0x150d1430"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D3A68",
+      "vram": "0x150d3a68",
+      "size": 1388,
+      "literal_sites": [
+        "0x150d3dd8",
+        "0x150d3de4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150d3de4"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D7928",
+      "vram": "0x150d7928",
+      "size": 2440,
+      "literal_sites": [
+        "0x150d7998",
+        "0x150d79c4",
+        "0x150d7ba0",
+        "0x150d7bd0",
+        "0x150d7c60",
+        "0x150d7c84",
+        "0x150d7c9c",
+        "0x150d7ca0",
+        "0x150d7e38",
+        "0x150d7e68",
+        "0x150d7f28",
+        "0x150d7f2c",
+        "0x150d8018",
+        "0x150d801c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150D942C",
+      "vram": "0x150d942c",
+      "size": 2128,
+      "literal_sites": [
+        "0x150d9898",
+        "0x150d989c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150E0BE0",
+      "vram": "0x150e0be0",
+      "size": 432,
+      "literal_sites": [
+        "0x150e0c40",
+        "0x150e0c4c",
+        "0x150e0c84",
+        "0x150e0c94"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150e0c84"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150E1570",
+      "vram": "0x150e1570",
+      "size": 656,
+      "literal_sites": [
+        "0x150e1638",
+        "0x150e164c",
+        "0x150e1758",
+        "0x150e175c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150E1D14",
+      "vram": "0x150e1d14",
+      "size": 3016,
+      "literal_sites": [
+        "0x150e2750",
+        "0x150e2754"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150EB614",
+      "vram": "0x150eb614",
+      "size": 688,
+      "literal_sites": [
+        "0x150eb63c",
+        "0x150eb640"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150ED578",
+      "vram": "0x150ed578",
+      "size": 192,
+      "literal_sites": [
+        "0x150ed59c",
+        "0x150ed5a0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150ED748",
+      "vram": "0x150ed748",
+      "size": 5436,
+      "literal_sites": [
+        "0x150ed824",
+        "0x150ed858",
+        "0x150ed874",
+        "0x150ed878",
+        "0x150ed93c",
+        "0x150ed968",
+        "0x150ede14",
+        "0x150ede18",
+        "0x150ee110",
+        "0x150ee114",
+        "0x150ee410",
+        "0x150ee424",
+        "0x150ee544",
+        "0x150ee548",
+        "0x150ee68c",
+        "0x150ee6b8",
+        "0x150ee6bc",
+        "0x150ee6fc",
+        "0x150ee9d4",
+        "0x150ee9d8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150EEC84",
+      "vram": "0x150eec84",
+      "size": 292,
+      "literal_sites": [
+        "0x150eed28",
+        "0x150eed3c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150EF38C",
+      "vram": "0x150ef38c",
+      "size": 1016,
+      "literal_sites": [
+        "0x150ef720",
+        "0x150ef724"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F1B48",
+      "vram": "0x150f1b48",
+      "size": 360,
+      "literal_sites": [
+        "0x150f1b6c",
+        "0x150f1b74"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F20F0",
+      "vram": "0x150f20f0",
+      "size": 320,
+      "literal_sites": [
+        "0x150f2120",
+        "0x150f2124"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F2A60",
+      "vram": "0x150f2a60",
+      "size": 556,
+      "literal_sites": [
+        "0x150f2a80",
+        "0x150f2a84",
+        "0x150f2a88",
+        "0x150f2a94",
+        "0x150f2b20",
+        "0x150f2b24",
+        "0x150f2b58",
+        "0x150f2b5c",
+        "0x150f2b70",
+        "0x150f2b74",
+        "0x150f2b84",
+        "0x150f2b94",
+        "0x150f2bac",
+        "0x150f2bb8",
+        "0x150f2bcc",
+        "0x150f2bd4",
+        "0x150f2bd8",
+        "0x150f2bdc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150f2bd4"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F2D14",
+      "vram": "0x150f2d14",
+      "size": 1152,
+      "literal_sites": [
+        "0x150f2da8",
+        "0x150f2dac"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F34F4",
+      "vram": "0x150f34f4",
+      "size": 3836,
+      "literal_sites": [
+        "0x150f365c",
+        "0x150f3668",
+        "0x150f3818",
+        "0x150f381c",
+        "0x150f3928",
+        "0x150f3930",
+        "0x150f3f2c",
+        "0x150f3f30",
+        "0x150f3fcc",
+        "0x150f3fd0",
+        "0x150f4090",
+        "0x150f4094",
+        "0x150f4098",
+        "0x150f409c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150f4090"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F51E8",
+      "vram": "0x150f51e8",
+      "size": 188,
+      "literal_sites": [
+        "0x150f51f4",
+        "0x150f51f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150F892C",
+      "vram": "0x150f892c",
+      "size": 3572,
+      "literal_sites": [
+        "0x150f8978",
+        "0x150f897c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_150FDD10",
+      "vram": "0x150fdd10",
+      "size": 144,
+      "literal_sites": [
+        "0x150fdd3c",
+        "0x150fdd44",
+        "0x150fdd48",
+        "0x150fdd4c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x150fdd44"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_150FFB6C",
+      "vram": "0x150ffb6c",
+      "size": 112,
+      "literal_sites": [
+        "0x150ffb88",
+        "0x150ffb8c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15100600",
+      "vram": "0x15100600",
+      "size": 2704,
+      "literal_sites": [
+        "0x15100620",
+        "0x15100628"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x15100628"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_151044F4",
+      "vram": "0x151044f4",
+      "size": 44,
+      "literal_sites": [
+        "0x151044f4",
+        "0x151044f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15104A80",
+      "vram": "0x15104a80",
+      "size": 452,
+      "literal_sites": [
+        "0x15104ad8",
+        "0x15104adc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1510E950",
+      "vram": "0x1510e950",
+      "size": 3320,
+      "literal_sites": [
+        "0x1510f0cc",
+        "0x1510f0fc",
+        "0x1510f540",
+        "0x1510f544"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15112520",
+      "vram": "0x15112520",
+      "size": 1376,
+      "literal_sites": [
+        "0x15112524",
+        "0x15112528"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15113218",
+      "vram": "0x15113218",
+      "size": 940,
+      "literal_sites": [
+        "0x151133c8",
+        "0x151133cc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15114188",
+      "vram": "0x15114188",
+      "size": 448,
+      "literal_sites": [
+        "0x151141c8",
+        "0x151141dc"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15114274",
+          "word": "00e0f809",
+          "register": 7
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x151141c8"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511473C",
+      "vram": "0x1511473c",
+      "size": 364,
+      "literal_sites": [
+        "0x151147ac",
+        "0x151147b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15115368",
+      "vram": "0x15115368",
+      "size": 600,
+      "literal_sites": [
+        "0x15115424",
+        "0x15115530"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511617C",
+      "vram": "0x1511617c",
+      "size": 344,
+      "literal_sites": [
+        "0x151161cc",
+        "0x15116240"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511650C",
+      "vram": "0x1511650c",
+      "size": 892,
+      "literal_sites": [
+        "0x1511652c",
+        "0x15116530"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15117F3C",
+      "vram": "0x15117f3c",
+      "size": 2608,
+      "literal_sites": [
+        "0x15118234",
+        "0x15118248",
+        "0x15118274",
+        "0x15118278",
+        "0x151182b0",
+        "0x151182b4",
+        "0x151182f0",
+        "0x151182f4",
+        "0x1511832c",
+        "0x15118330",
+        "0x1511836c",
+        "0x15118370",
+        "0x15118418",
+        "0x1511841c",
+        "0x15118454",
+        "0x15118458"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15117f94",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15119FC0",
+      "vram": "0x15119fc0",
+      "size": 1104,
+      "literal_sites": [
+        "0x1511a0cc",
+        "0x1511a0d0",
+        "0x1511a11c",
+        "0x1511a120",
+        "0x1511a36c",
+        "0x1511a370"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511BEBC",
+      "vram": "0x1511bebc",
+      "size": 1668,
+      "literal_sites": [
+        "0x1511c0ec",
+        "0x1511c0f0"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1511c1a8",
+          "word": "0040f809",
+          "register": 2
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511DF6C",
+      "vram": "0x1511df6c",
+      "size": 2068,
+      "literal_sites": [
+        "0x1511e2b4",
+        "0x1511e2c8",
+        "0x1511e30c",
+        "0x1511e310",
+        "0x1511e348",
+        "0x1511e34c",
+        "0x1511e3c0",
+        "0x1511e3c4",
+        "0x1511e3f8",
+        "0x1511e3fc",
+        "0x1511e56c",
+        "0x1511e570"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511EF40",
+      "vram": "0x1511ef40",
+      "size": 988,
+      "literal_sites": [
+        "0x1511f008",
+        "0x1511f00c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1511F990",
+      "vram": "0x1511f990",
+      "size": 656,
+      "literal_sites": [
+        "0x1511fa30",
+        "0x1511fa34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151219D0",
+      "vram": "0x151219d0",
+      "size": 560,
+      "literal_sites": [
+        "0x15121a38",
+        "0x15121a3c",
+        "0x15121ad0",
+        "0x15121adc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15124770",
+      "vram": "0x15124770",
+      "size": 80,
+      "literal_sites": [
+        "0x15124794",
+        "0x15124798"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151254F4",
+      "vram": "0x151254f4",
+      "size": 160,
+      "literal_sites": [
+        "0x15125540",
+        "0x15125548"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15126378",
+      "vram": "0x15126378",
+      "size": 4520,
+      "literal_sites": [
+        "0x15126428",
+        "0x1512642c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": [
+        {
+          "kind": "hook",
+          "func": "func_15126378",
+          "before_vram": 353529504,
+          "text": "{ extern void conker_aim_stick(uint8_t*, recomp_context*); conker_aim_stick(rdram, ctx); }"
+        }
+      ]
+    },
+    {
+      "function": "func_15127EB8",
+      "vram": "0x15127eb8",
+      "size": 308,
+      "literal_sites": [
+        "0x15127f54",
+        "0x15127f58"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1512868C",
+      "vram": "0x1512868c",
+      "size": 232,
+      "literal_sites": [
+        "0x151286f4",
+        "0x151286f8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15128CB0",
+      "vram": "0x15128cb0",
+      "size": 3088,
+      "literal_sites": [
+        "0x15129314",
+        "0x15129318"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15128e18",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1512E4B0",
+      "vram": "0x1512e4b0",
+      "size": 320,
+      "literal_sites": [
+        "0x1512e4c8",
+        "0x1512e4f4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1512e4c8"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1512E8E0",
+      "vram": "0x1512e8e0",
+      "size": 5408,
+      "literal_sites": [
+        "0x1512f308",
+        "0x1512f310",
+        "0x1512f41c",
+        "0x1512f420"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x1512f310"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_151420F8",
+      "vram": "0x151420f8",
+      "size": 136,
+      "literal_sites": [
+        "0x15142114",
+        "0x15142118"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15143E94",
+      "vram": "0x15143e94",
+      "size": 392,
+      "literal_sites": [
+        "0x15143edc",
+        "0x15143ee0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15146970",
+      "vram": "0x15146970",
+      "size": 296,
+      "literal_sites": [
+        "0x15146a24",
+        "0x15146a28"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15146998",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1514D15C",
+      "vram": "0x1514d15c",
+      "size": 436,
+      "literal_sites": [
+        "0x1514d18c",
+        "0x1514d190"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1514d204",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1514d264",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1514d2a4",
+          "word": "0320f809",
+          "register": 25
+        },
+        {
+          "pc": "0x1514d2f0",
+          "word": "0040f809",
+          "register": 2
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151557FC",
+      "vram": "0x151557fc",
+      "size": 160,
+      "literal_sites": [
+        "0x15155838",
+        "0x15155868"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1515589C",
+      "vram": "0x1515589c",
+      "size": 1120,
+      "literal_sites": [
+        "0x151558a4",
+        "0x151558a8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15155CFC",
+      "vram": "0x15155cfc",
+      "size": 508,
+      "literal_sites": [
+        "0x15155d58",
+        "0x15155d5c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15156028",
+      "vram": "0x15156028",
+      "size": 360,
+      "literal_sites": [
+        "0x15156048",
+        "0x1515604c",
+        "0x151560c0",
+        "0x151560c4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x151560c0"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_1515FBC4",
+      "vram": "0x1515fbc4",
+      "size": 112,
+      "literal_sites": [
+        "0x1515fbf4",
+        "0x1515fbf8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516A7B0",
+      "vram": "0x1516a7b0",
+      "size": 704,
+      "literal_sites": [
+        "0x1516aa38",
+        "0x1516aa4c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516AA70",
+      "vram": "0x1516aa70",
+      "size": 3148,
+      "literal_sites": [
+        "0x1516b65c",
+        "0x1516b68c"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x1516ab30",
+          "word": "03200008",
+          "register": 25
+        },
+        {
+          "pc": "0x1516b16c",
+          "word": "0060f809",
+          "register": 3
+        },
+        {
+          "pc": "0x1516b344",
+          "word": "0060f809",
+          "register": 3
+        },
+        {
+          "pc": "0x1516b634",
+          "word": "0060f809",
+          "register": 3
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516CC58",
+      "vram": "0x1516cc58",
+      "size": 1140,
+      "literal_sites": [
+        "0x1516cdec",
+        "0x1516cdf4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516DB90",
+      "vram": "0x1516db90",
+      "size": 3048,
+      "literal_sites": [
+        "0x1516dc64",
+        "0x1516dc68",
+        "0x1516dfa8",
+        "0x1516dfb0",
+        "0x1516e0a0",
+        "0x1516e0d0",
+        "0x1516e6bc",
+        "0x1516e6c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516ED68",
+      "vram": "0x1516ed68",
+      "size": 364,
+      "literal_sites": [
+        "0x1516ed84",
+        "0x1516edb4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1516FE1C",
+      "vram": "0x1516fe1c",
+      "size": 536,
+      "literal_sites": [
+        "0x1516fe78",
+        "0x1516fe7c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15170500",
+      "vram": "0x15170500",
+      "size": 736,
+      "literal_sites": [
+        "0x15170520",
+        "0x15170524"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15172D80",
+      "vram": "0x15172d80",
+      "size": 252,
+      "literal_sites": [
+        "0x15172dc8",
+        "0x15172dcc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15174690",
+      "vram": "0x15174690",
+      "size": 656,
+      "literal_sites": [
+        "0x151746cc",
+        "0x151746d0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1517685C",
+      "vram": "0x1517685c",
+      "size": 808,
+      "literal_sites": [
+        "0x151768c4",
+        "0x151768c8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15176B84",
+      "vram": "0x15176b84",
+      "size": 620,
+      "literal_sites": [
+        "0x15176cc4",
+        "0x15176cc8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15178C9C",
+      "vram": "0x15178c9c",
+      "size": 264,
+      "literal_sites": [
+        "0x15178cf0",
+        "0x15178cf4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1517AD00",
+      "vram": "0x1517ad00",
+      "size": 2048,
+      "literal_sites": [
+        "0x1517ad50",
+        "0x1517ad54",
+        "0x1517ad70",
+        "0x1517ad78"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1517DE5C",
+      "vram": "0x1517de5c",
+      "size": 512,
+      "literal_sites": [
+        "0x1517de90",
+        "0x1517de94"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151814FC",
+      "vram": "0x151814fc",
+      "size": 1996,
+      "literal_sites": [
+        "0x151815e8",
+        "0x151815ec",
+        "0x1518186c",
+        "0x15181870"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151827D0",
+      "vram": "0x151827d0",
+      "size": 1164,
+      "literal_sites": [
+        "0x15182884",
+        "0x1518288c",
+        "0x15182a88",
+        "0x15182a8c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15183290",
+      "vram": "0x15183290",
+      "size": 1568,
+      "literal_sites": [
+        "0x151833b4",
+        "0x151833d0"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15183358",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15184150",
+      "vram": "0x15184150",
+      "size": 536,
+      "literal_sites": [
+        "0x1518417c",
+        "0x15184180"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15184368",
+      "vram": "0x15184368",
+      "size": 2696,
+      "literal_sites": [
+        "0x151843bc",
+        "0x151843c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15184DF0",
+      "vram": "0x15184df0",
+      "size": 436,
+      "literal_sites": [
+        "0x15184e48",
+        "0x15184e58"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15184FA4",
+      "vram": "0x15184fa4",
+      "size": 1200,
+      "literal_sites": [
+        "0x15184fc8",
+        "0x15184fcc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15186794",
+      "vram": "0x15186794",
+      "size": 2844,
+      "literal_sites": [
+        "0x1518698c",
+        "0x15186990",
+        "0x15186cd0",
+        "0x15186cd4"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": [
+        {
+          "kind": "hook",
+          "func": "func_15186794",
+          "before_vram": 353920920,
+          "text": "{ extern void conker_shadow_matrix_group_begin(uint8_t*, recomp_context*); conker_shadow_matrix_group_begin(rdram, ctx); }"
+        },
+        {
+          "kind": "hook",
+          "func": "func_15186794",
+          "before_vram": 353923752,
+          "text": "{ extern void conker_shadow_matrix_group_end(uint8_t*, recomp_context*); conker_shadow_matrix_group_end(rdram, ctx); }"
+        }
+      ]
+    },
+    {
+      "function": "func_151895F4",
+      "vram": "0x151895f4",
+      "size": 432,
+      "literal_sites": [
+        "0x15189680",
+        "0x15189688"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151905BC",
+      "vram": "0x151905bc",
+      "size": 264,
+      "literal_sites": [
+        "0x15190604",
+        "0x15190610"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15194BF0",
+      "vram": "0x15194bf0",
+      "size": 400,
+      "literal_sites": [
+        "0x15194cb0",
+        "0x15194cb4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15194c30",
+          "word": "01e00008",
+          "register": 15
+        },
+        {
+          "pc": "0x15194c6c",
+          "word": "03000008",
+          "register": 24
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15194FF4",
+      "vram": "0x15194ff4",
+      "size": 492,
+      "literal_sites": [
+        "0x151950b0",
+        "0x151950b4"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x15195048",
+          "word": "01c00008",
+          "register": 14
+        },
+        {
+          "pc": "0x15195068",
+          "word": "01e00008",
+          "register": 15
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_15198570",
+      "vram": "0x15198570",
+      "size": 604,
+      "literal_sites": [
+        "0x151985dc",
+        "0x151985e4",
+        "0x15198610",
+        "0x15198614",
+        "0x15198618",
+        "0x1519863c",
+        "0x15198640",
+        "0x15198644",
+        "0x15198650",
+        "0x15198658",
+        "0x15198660",
+        "0x15198664",
+        "0x1519866c",
+        "0x15198674",
+        "0x151986dc",
+        "0x151986e0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151987CC",
+      "vram": "0x151987cc",
+      "size": 432,
+      "literal_sites": [
+        "0x151987ec",
+        "0x151987f0",
+        "0x15198800",
+        "0x15198804"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_1519CDB0",
+      "vram": "0x1519cdb0",
+      "size": 448,
+      "literal_sites": [
+        "0x1519ce20",
+        "0x1519ce34"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151A6B68",
+      "vram": "0x151a6b68",
+      "size": 112,
+      "literal_sites": [
+        "0x151a6b98",
+        "0x151a6b9c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151ACA60",
+      "vram": "0x151aca60",
+      "size": 216,
+      "literal_sites": [
+        "0x151acae4",
+        "0x151acae8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151B22F4",
+      "vram": "0x151b22f4",
+      "size": 84,
+      "literal_sites": [
+        "0x151b22f8",
+        "0x151b22fc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151B9F00",
+      "vram": "0x151b9f00",
+      "size": 388,
+      "literal_sites": [
+        "0x151b9f64",
+        "0x151b9f68"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151BA084",
+      "vram": "0x151ba084",
+      "size": 996,
+      "literal_sites": [
+        "0x151ba140",
+        "0x151ba184",
+        "0x151ba188",
+        "0x151ba194"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151BDD8C",
+      "vram": "0x151bdd8c",
+      "size": 800,
+      "literal_sites": [
+        "0x151bdf9c",
+        "0x151bdfa0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151BECB8",
+      "vram": "0x151becb8",
+      "size": 476,
+      "literal_sites": [
+        "0x151becf4",
+        "0x151becfc",
+        "0x151bee48",
+        "0x151bee4c"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151D3E6C",
+      "vram": "0x151d3e6c",
+      "size": 168,
+      "literal_sites": [
+        "0x151d3ea0",
+        "0x151d3eac"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151D40D4",
+      "vram": "0x151d40d4",
+      "size": 532,
+      "literal_sites": [
+        "0x151d4250",
+        "0x151d4254"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151D42E8",
+      "vram": "0x151d42e8",
+      "size": 288,
+      "literal_sites": [
+        "0x151d43bc",
+        "0x151d43c0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151D4DAC",
+      "vram": "0x151d4dac",
+      "size": 924,
+      "literal_sites": [
+        "0x151d5060",
+        "0x151d5070"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151D5B6C",
+      "vram": "0x151d5b6c",
+      "size": 500,
+      "literal_sites": [
+        "0x151d5bb4",
+        "0x151d5bbc"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x151d5c68",
+          "word": "0320f809",
+          "register": 25
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151DE6D4",
+      "vram": "0x151de6d4",
+      "size": 256,
+      "literal_sites": [
+        "0x151de6e4",
+        "0x151de6e8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151DF1BC",
+      "vram": "0x151df1bc",
+      "size": 952,
+      "literal_sites": [
+        "0x151df294",
+        "0x151df298"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E53E8",
+      "vram": "0x151e53e8",
+      "size": 404,
+      "literal_sites": [
+        "0x151e5490",
+        "0x151e54b8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [
+        "0x151e5490"
+      ],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E565C",
+      "vram": "0x151e565c",
+      "size": 2312,
+      "literal_sites": [
+        "0x151e58a4",
+        "0x151e58a8",
+        "0x151e5a94",
+        "0x151e5a98",
+        "0x151e5d60",
+        "0x151e5d6c"
+      ],
+      "indirect_jumps": [
+        {
+          "pc": "0x151e5ba0",
+          "word": "01c00008",
+          "register": 14
+        }
+      ],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E5FF4",
+      "vram": "0x151e5ff4",
+      "size": 2416,
+      "literal_sites": [
+        "0x151e5ff8",
+        "0x151e5ffc"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E7F60",
+      "vram": "0x151e7f60",
+      "size": 652,
+      "literal_sites": [
+        "0x151e80ac",
+        "0x151e80b4",
+        "0x151e8164",
+        "0x151e8168"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E89A0",
+      "vram": "0x151e89a0",
+      "size": 3276,
+      "literal_sites": [
+        "0x151e8ac4",
+        "0x151e8ac8"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151E9D18",
+      "vram": "0x151e9d18",
+      "size": 1092,
+      "literal_sites": [
+        "0x151e9f6c",
+        "0x151e9f70"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151EA15C",
+      "vram": "0x151ea15c",
+      "size": 3232,
+      "literal_sites": [
+        "0x151eaac8",
+        "0x151eaad0"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    },
+    {
+      "function": "func_151EE184",
+      "vram": "0x151ee184",
+      "size": 2660,
+      "literal_sites": [
+        "0x151ee82c",
+        "0x151ee830"
+      ],
+      "indirect_jumps": [],
+      "external_branches": [],
+      "sites_in_delay_slots": [],
+      "native_patches": []
+    }
+  ]
+}

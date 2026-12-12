@@ -1,0 +1,51 @@
+{
+  "status": "Inspected; not applied",
+  "original_sha256": "50d59e8f5b463a7f216d01aca1e9a3bcf7cff8a61c14202c07c01182e459d070",
+  "patched_sha256": "c689e2447bab19903b3b03a5e337ad826deb21a77c4ad65c250140fb62c635cb",
+  "repairs": [
+    {
+      "name": "func_151C0698",
+      "vram": "0x151c0698",
+      "size": 2676,
+      "table_file_offset": "0x1f4aff0",
+      "entry_rva": "0x3ed97",
+      "body_rva": "0x388c00",
+      "body_prefix": "405355565741544155415641574883ec388b82e8000000488bf92d080300000f",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "typed filter constructor; calling ABI retained"
+    },
+    {
+      "name": "func_151C229C",
+      "vram": "0x151c229c",
+      "size": 1176,
+      "table_file_offset": "0x1f4b0e0",
+      "entry_rva": "0x5fd7b",
+      "body_rva": "0x390820",
+      "body_prefix": "405355565741544155415641574883ec288b82e8000000488bf92da001000048",
+      "instructions": [
+        "push rbx",
+        "push rbp",
+        "push rsi",
+        "push rdi",
+        "push r12",
+        "push r13",
+        "push r14",
+        "push r15"
+      ],
+      "purpose": "typed filter constructor; calling ABI retained"
+    }
+  ],
+  "changed_bytes": 6,
+  "executable_code_bytes_unchanged": true,
+  "backup": "%USERPROFILE%\\Documents\\Codex\\2026-10-03\\chat\\work\\conker-bots\\native-backups\\ConkerRecomp-before-ray-pipeline-entry-fix.exe",
+  "original_downloads_untouched": true
+}

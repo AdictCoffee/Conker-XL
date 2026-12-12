@@ -1,0 +1,183 @@
+{
+  "status": "Audit only; not an implemented high-count initializer",
+  "prepared_code_rewrites": 27,
+  "function": {
+    "name": "func_15089BC0",
+    "vram": 352885696,
+    "size": 988
+  },
+  "entry_instructions": [
+    {
+      "pc": "0x15089bc0",
+      "word": "27bdffd8",
+      "op": 9,
+      "rs": 29,
+      "rt": 29,
+      "imm": "0xffd8"
+    },
+    {
+      "pc": "0x15089bc4",
+      "word": "afbf0014",
+      "op": 43,
+      "rs": 29,
+      "rt": 31,
+      "imm": "0x14"
+    },
+    {
+      "pc": "0x15089bc8",
+      "word": "3c04800d",
+      "op": 15,
+      "rs": 0,
+      "rt": 4,
+      "imm": "0x800d"
+    },
+    {
+      "pc": "0x15089bcc",
+      "word": "8c842e48",
+      "op": 35,
+      "rs": 4,
+      "rt": 4,
+      "imm": "0x2e48"
+    },
+    {
+      "pc": "0x15089bd0",
+      "word": "0d426d5c",
+      "op": 3,
+      "rs": 10,
+      "rt": 2,
+      "imm": "0x6d5c"
+    },
+    {
+      "pc": "0x15089bd4",
+      "word": "afa4001c",
+      "op": 43,
+      "rs": 29,
+      "rt": 4,
+      "imm": "0x1c"
+    },
+    {
+      "pc": "0x15089bd8",
+      "word": "14400003",
+      "op": 5,
+      "rs": 2,
+      "rt": 0,
+      "imm": "0x3"
+    },
+    {
+      "pc": "0x15089bdc",
+      "word": "8fa4001c",
+      "op": 35,
+      "rs": 29,
+      "rt": 4,
+      "imm": "0x1c"
+    },
+    {
+      "pc": "0x15089be0",
+      "word": "100000ea",
+      "op": 4,
+      "rs": 0,
+      "rt": 0,
+      "imm": "0xea"
+    },
+    {
+      "pc": "0x15089be4",
+      "word": "00001025",
+      "op": 0,
+      "rs": 0,
+      "rt": 0,
+      "imm": "0x1025"
+    },
+    {
+      "pc": "0x15089be8",
+      "word": "248eff49",
+      "op": 9,
+      "rs": 4,
+      "rt": 14,
+      "imm": "0xff49"
+    },
+    {
+      "pc": "0x15089bec",
+      "word": "2dc10008",
+      "op": 11,
+      "rs": 14,
+      "rt": 1,
+      "imm": "0x8"
+    },
+    {
+      "pc": "0x15089bf0",
+      "word": "1020001b",
+      "op": 4,
+      "rs": 1,
+      "rt": 0,
+      "imm": "0x1b"
+    },
+    {
+      "pc": "0x15089bf4",
+      "word": "000e7080",
+      "op": 0,
+      "rs": 0,
+      "rt": 14,
+      "imm": "0x7080"
+    },
+    {
+      "pc": "0x15089bf8",
+      "word": "3c01800a",
+      "op": 15,
+      "rs": 0,
+      "rt": 1,
+      "imm": "0x800a"
+    },
+    {
+      "pc": "0x15089bfc",
+      "word": "002e0821",
+      "op": 0,
+      "rs": 1,
+      "rt": 14,
+      "imm": "0x821"
+    },
+    {
+      "pc": "0x15089c00",
+      "word": "8c2eda24",
+      "op": 35,
+      "rs": 1,
+      "rt": 14,
+      "imm": "0xda24"
+    },
+    {
+      "pc": "0x15089c04",
+      "word": "01c00008",
+      "op": 0,
+      "rs": 14,
+      "rt": 0,
+      "imm": "0x8"
+    },
+    {
+      "pc": "0x15089c08",
+      "word": "00000000",
+      "op": 0,
+      "rs": 0,
+      "rt": 0,
+      "imm": "0x0"
+    },
+    {
+      "pc": "0x15089c0c",
+      "word": "3c01800d",
+      "op": 15,
+      "rs": 0,
+      "rt": 1,
+      "imm": "0x800d"
+    }
+  ],
+  "existing_stack_zero_accesses": [],
+  "jump_table_address": "0x8009da24",
+  "jump_table_targets": [
+    "0x15089c3c",
+    "0x15089c18",
+    "0x15089c0c",
+    "0x15089c30",
+    "0x15089c24",
+    "0x15089c60",
+    "0x15089c48",
+    "0x15089c54"
+  ]
+}

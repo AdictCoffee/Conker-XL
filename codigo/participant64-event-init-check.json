@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "participants": 1,
+      "original_mask": "0x1",
+      "initialized_records": 1,
+      "game_setter_calls": 3,
+      "instructions": 1497
+    },
+    {
+      "participants": 16,
+      "original_mask": "0xffff",
+      "initialized_records": 16,
+      "game_setter_calls": 48,
+      "instructions": 2772
+    },
+    {
+      "participants": 64,
+      "original_mask": "0xffff",
+      "initialized_records": 64,
+      "game_setter_calls": 192,
+      "instructions": 7300
+    },
+    {
+      "participants": 64,
+      "original_mask": "0x8001",
+      "initialized_records": 50,
+      "game_setter_calls": 150,
+      "instructions": 6110
+    }
+  ],
+  "all64_event_records_in_bounds": true,
+  "saved_registers_stack_and_return_preserved": true,
+  "actual_game_setters_executed": true,
+  "limitation": "Synthetic participants and RAM; only kernel clearing is stubbed. This does not verify AI, collisions, sound caches or real64-person gameplay."
+}
