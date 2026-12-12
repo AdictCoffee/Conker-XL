@@ -1,6 +1,7 @@
 # Créditos
 
-- **Conker XL**: AdictCoffee.
+- **Conker XL**: AdictCoffee, con ayuda de **Claude** (Anthropic) y **ChatGPT / Codex** (OpenAI)
+  en el análisis, la programación y las pruebas.
 - **Conker's Bad Fur Day** © Rare. Este proyecto no incluye datos del juego ni está afiliado a Rare,
   Microsoft ni Nintendo. Necesitas tu propia copia del juego.
 - **Conker's Bad Fur Day: Recompiled** — la versión nativa para PC sobre la que funciona este mod:

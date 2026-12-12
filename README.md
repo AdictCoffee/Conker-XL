@@ -4,7 +4,8 @@
 [Conker's Bad Fur Day: Recompiled](https://github.com/sciaschi/CBFD-Recompiled)
 (la versión nativa para PC del juego de N64).
 
-Creado por **AdictCoffee** (antes se llamaba CONKER 224). Proyecto de la comunidad, sin fines de lucro y sin relación con Rare,
+Creado por **AdictCoffee** (antes se llamaba CONKER 224), con ayuda de **Claude** (Anthropic) y
+**ChatGPT / Codex** (OpenAI) en el análisis, la programación y las pruebas. Proyecto de la comunidad, sin fines de lucro y sin relación con Rare,
 Microsoft ni Nintendo.
 
 **El ZIP de instalación contiene recetas, parches y código propio.** El instalador reconstruye los
@@ -44,9 +45,20 @@ dos mods en tu PC a partir de **tu propia ROM** y prepara una copia de **Conker'
 
 La lista completa de versiones está en [CHANGELOG.md](CHANGELOG.md).
 
+## Antes de jugar: rendimiento y balance
+
+> **Rendimiento.** Con el máximo de jugadores el juego exige mucho al procesador: **se recomienda una CPU de
+> gama alta**. Conker XL se probó en un **Intel Core Ultra 9 275HX**. Ahí las mayores caídas de rendimiento
+> fueron en **HEIST**. En todos los modos las caídas son más fuertes al principio de la partida y luego se
+> estabilizan. Si tu equipo sufre, baja la cantidad de jugadores en el menú.
+>
+> **Balance.** Conker XL está hecho **para divertirse**: llevar el juego a 224 jugadores deja algunos modos
+> claramente desbalanceados. Más adelante se podría ajustar mejor, por ejemplo con otro reparto de jugadores,
+> cambios en las reglas o mapas ampliados, entre otras opciones.
+
 ## Problemas conocidos
 
-- Con 224 jugadores el rendimiento depende mucho de la CPU.
+- Con 224 jugadores el rendimiento depende mucho de la CPU (ver la sección anterior).
 - En TANK, algunos tanques pueden quedarse un rato atascados en puntos fijos de su base.
 - En HEIST quedan tres sonidos repetidos (177, 1342 y 1343) cuyo origen aún no se identificó.
 - Si el juego se cierra, Windows deja `crash.log` junto a `ConkerRecomp.exe` (carpeta `Juego`): adjúntalo en **Issues**.
@@ -88,5 +100,11 @@ and your own **US ROM** (`.z64`, `.n64` or `.v64`). Then run `JUGAR CONKER XL.ba
 time, and go to *Start Game → MULTI*. Up adds players, down removes them.
 
 The package ships recipes for both mods. The installer rebuilds them from your ROM and patches a separate
-copy of the official executable. Made by **AdictCoffee**. Non-profit community project, not affiliated with Rare, Microsoft or
+copy of the official executable. **Performance and balance:** with the maximum number of players a high-end CPU is recommended. It was tested
+on an Intel Core Ultra 9 275HX; the biggest drops were in HEIST, and in every mode they are strongest at the
+start of a match and then settle. Conker XL is made for fun: some modes are clearly unbalanced at 224 players,
+and better balancing (player distribution, rule changes, larger maps, etc.) may come in the future.
+
+Made by **AdictCoffee**, with help from **Claude** (Anthropic) and **ChatGPT / Codex** (OpenAI).
+Non-profit community project, not affiliated with Rare, Microsoft or
 Nintendo. Licensed under the GNU GPL v3.
